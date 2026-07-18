@@ -71,6 +71,30 @@ class NonTeiXmlError(InvalidGrobidResponseError):
     """Raised when XML content is not a TEI document."""
 
 
+class LLMServiceUnavailableError(ExternalToolError):
+    """Raised when the configured LLM service cannot process requests."""
+
+
+class LLMTimeoutError(ExternalToolError):
+    """Raised when an LLM request exceeds configured timeouts."""
+
+
+class LLMConnectionError(ExternalToolError):
+    """Raised when the LLM service connection cannot be established."""
+
+
+class LLMResponseError(ExternalToolError):
+    """Raised when an LLM provider returns a non-success response."""
+
+
+class MalformedLLMResponseError(ExternalToolError):
+    """Raised when an LLM provider response does not match the client contract."""
+
+
+class ExhaustedFakeLLMResponseError(ExternalToolError):
+    """Raised when the deterministic fake LLM response queue is empty."""
+
+
 class SchemaValidationError(PocketPlatformError):
     """Raised when data cannot satisfy a schema-level scientific invariant."""
 
