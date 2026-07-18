@@ -1,0 +1,38 @@
+# Python environments and caches
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Local configuration and temporary work
+.env
+.tmp/
+
+# Local job data and generated runtime artifacts
+data/jobs/
+data/uploads/
+runs/
+*.tmp
+*.log
+
+# Generated analysis reports and scientific input/output artifacts
+binding_pocket_report*.json
+*_report*.json
+*.pdb
+*.pqr
+*.cif
+*.mmcif
+*.pdf
+*.grid
+*.dx
+
+# Python build metadata
+*.egg-info/
