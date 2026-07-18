@@ -43,6 +43,34 @@ class ExternalToolError(PocketPlatformError):
     """Raised when an external scientific command or service fails."""
 
 
+class GrobidServiceUnavailableError(ExternalToolError):
+    """Raised when the configured GROBID service cannot process requests."""
+
+
+class GrobidTimeoutError(ExternalToolError):
+    """Raised when a GROBID request exceeds configured timeouts."""
+
+
+class GrobidConnectionError(ExternalToolError):
+    """Raised when the GROBID service connection cannot be established."""
+
+
+class GrobidResponseError(ExternalToolError):
+    """Raised when GROBID returns a non-success response."""
+
+
+class InvalidGrobidResponseError(ExternalToolError):
+    """Raised when GROBID returns content that is not valid TEI XML."""
+
+
+class MalformedTeiXmlError(InvalidGrobidResponseError):
+    """Raised when TEI XML cannot be parsed."""
+
+
+class NonTeiXmlError(InvalidGrobidResponseError):
+    """Raised when XML content is not a TEI document."""
+
+
 class SchemaValidationError(PocketPlatformError):
     """Raised when data cannot satisfy a schema-level scientific invariant."""
 

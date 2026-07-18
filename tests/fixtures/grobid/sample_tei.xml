@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kinase pocket observations</title>
+      </titleStmt>
+      <publicationStmt>
+        <date when="2024">2024</date>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <analytic>
+            <author>
+              <persName><forename>Ada</forename><surname>Lovelace</surname></persName>
+            </author>
+          </analytic>
+          <idno type="DOI">10.1234/example</idno>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <abstract>
+        <p>Lys85 and Asp133 support ligand recognition near Val135.</p>
+      </abstract>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <head>Introduction</head>
+        <p>The active site contains A:LYS85 and ligand group C-4'.</p>
+      </div>
+      <div>
+        <head>Results</head>
+        <p>Asp133 and Val135 remain visible in the binding-site discussion.</p>
+        <figure>
+          <label>Figure 1</label>
+          <figDesc>Caption preserves Lys85, Asp133, Val135 and C-4'.</figDesc>
+        </figure>
+        <table>
+          <head>Table 1</head>
+          <p>Table caption preserves A:LYS85 and C-4'.</p>
+        </table>
+      </div>
+      <div>
+        <head>Acknowledgements</head>
+        <p>This administrative section should be removed by cleaning.</p>
+      </div>
+      <div>
+        <head>References</head>
+        <p>1. A reference entry.</p>
+      </div>
+    </body>
+  </text>
+</TEI>
