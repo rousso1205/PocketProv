@@ -55,7 +55,7 @@ def test_json_mode_request() -> None:
 
     def handler(request: httpx.Request) -> httpx.Response:
         captured_payloads.append(_request_json(request))
-        return httpx.Response(200, json={"response": "{}", "done": True})
+        return httpx.Response(200, json={"response": '{"status":"ok"}', "done": True})
 
     client = OllamaClient(
         settings(json_response_mode=True),
@@ -65,7 +65,77 @@ def test_json_mode_request() -> None:
     response = client.generate(LLMRequest(prompt="return json"))
 
     assert captured_payloads[0]["format"] == "json"
+    assert captured_payloads[0]["think"] is False
     assert response.request_metadata["json_response_mode"] is True
+    assert response.raw_text == '{"status":"ok"}'
+
+
+def test_json_schema_format_request_matches_ollama_generate_contract() -> None:
+    captured_payloads: list[dict[str, object]] = []
+    schema = {
+        "type": "object",
+        "properties": {"status": {"type": "string", "const": "ok"}},
+        "required": ["status"],
+    }
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        captured_payloads.append(_request_json(request))
+        return httpx.Response(200, json={"response": '{"status":"ok"}'})
+
+    client = OllamaClient(
+        settings(json_response_mode=True),
+        http_client=httpx.Client(transport=httpx.MockTransport(handler)),
+    )
+
+    response = client.generate(
+        LLMRequest(
+            prompt="Return an object whose status field is exactly ok.",
+            response_json_schema=schema,
+        )
+    )
+
+    assert captured_payloads[0] == {
+        "model": "llama3.1",
+        "prompt": "Return an object whose status field is exactly ok.",
+        "stream": False,
+        "think": False,
+        "format": schema,
+    }
+    assert response.raw_text == '{"status":"ok"}'
+
+
+def test_empty_json_object_is_rejected_when_required_structured_fields_are_expected() -> None:
+    schema = {
+        "type": "object",
+        "properties": {"status": {"type": "string"}},
+        "required": ["status"],
+    }
+    client = OllamaClient(
+        settings(json_response_mode=True),
+        http_client=httpx.Client(
+            transport=httpx.MockTransport(
+                lambda request: httpx.Response(200, json={"response": "{\n\n\n}"})
+            )
+        ),
+    )
+
+    with pytest.raises(MalformedLLMResponseError):
+        client.generate(LLMRequest(prompt="return json", response_json_schema=schema))
+
+
+def test_empty_json_object_is_allowed_without_required_schema_fields() -> None:
+    client = OllamaClient(
+        settings(json_response_mode=True),
+        http_client=httpx.Client(
+            transport=httpx.MockTransport(
+                lambda request: httpx.Response(200, json={"response": "{}"})
+            )
+        ),
+    )
+
+    response = client.generate(LLMRequest(prompt="return any json"))
+
+    assert response.raw_text == "{}"
 
 
 def test_timeout_raises_typed_error() -> None:

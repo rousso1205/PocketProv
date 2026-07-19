@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 from typing import Any, Protocol, cast
 
 import httpx
@@ -69,7 +70,8 @@ class OllamaClient:
             "stream": False,
         }
         if json_mode:
-            payload["format"] = "json"
+            payload["think"] = False
+            payload["format"] = request.response_json_schema or "json"
 
         timeout = httpx.Timeout(
             connect=self.settings.timeout_seconds,
@@ -87,6 +89,8 @@ class OllamaClient:
         raw_text = response_data.get("response")
         if not isinstance(raw_text, str):
             raise MalformedLLMResponseError("Ollama response is missing string field 'response'")
+        if json_mode:
+            _reject_empty_structured_response(raw_text, request.response_json_schema)
 
         return LLMResponse(
             raw_text=raw_text,
@@ -151,6 +155,27 @@ def _parse_response_json(response: httpx.Response) -> dict[str, Any]:
     if not isinstance(parsed, dict):
         raise MalformedLLMResponseError("LLM provider response JSON must be an object")
     return cast(dict[str, Any], parsed)
+
+
+def _reject_empty_structured_response(
+    raw_text: str,
+    response_json_schema: dict[str, Any] | None,
+) -> None:
+    if not _schema_requires_fields(response_json_schema):
+        return
+    try:
+        parsed = json.loads(raw_text)
+    except json.JSONDecodeError:
+        return
+    if isinstance(parsed, dict) and not parsed:
+        raise MalformedLLMResponseError("Ollama returned an empty JSON object")
+
+
+def _schema_requires_fields(response_json_schema: dict[str, Any] | None) -> bool:
+    if response_json_schema is None:
+        return False
+    required = response_json_schema.get("required")
+    return isinstance(required, list) and len(required) > 0
 
 
 def _json_mode(request: LLMRequest, settings: LLMSettings) -> bool:

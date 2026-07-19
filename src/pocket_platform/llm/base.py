@@ -22,6 +22,7 @@ class LLMRequest(BaseModel):
     timeout_seconds: float | None = Field(default=None, gt=0.0)
     retry_count: int | None = Field(default=None, ge=0)
     json_response_mode: bool | None = None
+    response_json_schema: dict[str, Any] | None = Field(default=None)
     request_metadata: dict[str, str | int | float | bool | None] = Field(default_factory=dict)
 
 
