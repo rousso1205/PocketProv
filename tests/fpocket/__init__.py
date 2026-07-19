@@ -1,0 +1,1 @@
+"""Fpocket test package namespace."""

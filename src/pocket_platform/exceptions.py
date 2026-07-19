@@ -43,6 +43,34 @@ class ExternalToolError(PocketPlatformError):
     """Raised when an external scientific command or service fails."""
 
 
+class FpocketExecutionError(ExternalToolError):
+    """Raised when Fpocket execution or expected raw output fails."""
+
+
+class FpocketExecutableUnavailableError(FpocketExecutionError):
+    """Raised when the configured Fpocket executable cannot be started."""
+
+
+class FpocketTimeoutError(FpocketExecutionError):
+    """Raised when Fpocket exceeds its configured timeout."""
+
+
+class FpocketNonZeroExitError(FpocketExecutionError):
+    """Raised when Fpocket returns a non-zero exit status."""
+
+
+class FpocketInvalidInputError(FpocketExecutionError):
+    """Raised when Fpocket receives an unsupported or unresolved input artifact."""
+
+
+class FpocketMissingOutputError(FpocketExecutionError):
+    """Raised when Fpocket does not produce expected output files."""
+
+
+class MalformedFpocketOutputError(FpocketExecutionError):
+    """Raised when Fpocket output files cannot be parsed into scientific records."""
+
+
 class GrobidServiceUnavailableError(ExternalToolError):
     """Raised when the configured GROBID service cannot process requests."""
 

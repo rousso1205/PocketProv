@@ -1,0 +1,10 @@
+Pocket 1 :
+	Score : 0.0
+	Druggability Score : 0.75
+	Pocket volume (Monte Carlo) : 123.4
+	Number of Alpha Spheres : 2
+	Mean alpha-sphere radius : 1.5
+
+Pocket 2 :
+	Druggability Score : 0.10
+	Pocket volume (Monte Carlo) : 0.0
