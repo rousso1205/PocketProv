@@ -1,0 +1,4 @@
+HEADER    NO PROTEIN STRUCTURE
+HETATM    1  O   HOH A   1       1.000   2.000   3.000  1.00 20.00           O
+HETATM    2  C1  ATP A   2       2.000   2.000   3.000  1.00 20.00           C
+END

@@ -33,6 +33,8 @@ binding_pocket_report*.json
 *.pdf
 *.grid
 *.dx
+!tests/fixtures/
+!tests/fixtures/**
 
 # Python build metadata
 *.egg-info/

@@ -1,0 +1,39 @@
+HEADER    POCKET PLATFORM TEST STRUCTURE
+TITLE     VALID STRUCTURE FIXTURE
+FOOBAR    UNSUPPORTED RECORD FOR WARNING COVERAGE
+MODEL        1
+ATOM      1  N   ALA A  85      11.000  10.000   9.000  1.00 20.00           N
+ATOM      2  CA  ALA A  85      12.000  10.000   9.000  1.00 20.00           C
+ATOM      3  C   ALA A  85      12.500  11.000   9.000  1.00 20.00           C
+ATOM      4  O   ALA A  85      13.000  11.000   9.000  1.00 20.00           O
+ATOM      5  N   LYS A  86      14.000  10.000   9.000  1.00 20.00           N
+ATOM      6  CA ALYS A  86      15.000  10.000   9.000  0.50 20.00           C
+ATOM      7  CA BLYS A  86      15.100  10.100   9.100  0.50 20.00           C
+ATOM      8  C   LYS A  86      16.000  10.000   9.000  1.00 20.00           C
+ATOM      9  O   LYS A  86      17.000  10.000   9.000  1.00 20.00           O
+ATOM     10  N   ASP A 133A     18.000  10.000   9.000  1.00 20.00           N
+ATOM     11  CA  ASP A 133A     19.000  10.000   9.000  1.00 20.00           C
+ATOM     12  C   ASP A 133A     20.000  10.000   9.000  1.00 20.00           C
+ATOM     13  O   ASP A 133A     21.000  10.000   9.000  1.00 20.00           O
+ATOM     14  N   VAL B   1      10.000  20.000   9.000  1.00 20.00           N
+ATOM     15  C   VAL B   1      11.000  20.000   9.000  1.00 20.00           C
+ATOM     16  O   VAL B   1      12.000  20.000   9.000  1.00 20.00           O
+ATOM     17  N   GLY     1      10.000  30.000   9.000  1.00 20.00           N
+ATOM     18  CA  GLY     1      11.000  30.000   9.000  1.00 20.00           C
+ATOM     19  C   GLY     1      12.000  30.000   9.000  1.00 20.00           C
+ATOM     20  O   GLY     1      13.000  30.000   9.000  1.00 20.00           O
+HETATM   21  SE  MSE C   1      30.000  30.000   9.000  1.00 20.00          SE
+HETATM   22  CA  MSE C   1      31.000  30.000   9.000  1.00 20.00           C
+HETATM   23  C1  ATP A 501      40.000  10.000   9.000  1.00 20.00           C
+HETATM   24  O   HOH A 601      41.000  10.000   9.000  1.00 20.00           O
+HETATM   25  MG   MG A 701      42.000  10.000   9.000  1.00 20.00          MG
+TER
+ENDMDL
+MODEL        2
+ATOM     26  N   ALA A  85      11.100  10.100   9.100  1.00 20.00           N
+ATOM     27  CA  ALA A  85      12.100  10.100   9.100  1.00 20.00           C
+ATOM     28  C   ALA A  85      12.600  11.100   9.100  1.00 20.00           C
+ATOM     29  O   ALA A  85      13.100  11.100   9.100  1.00 20.00           O
+TER
+ENDMDL
+END
