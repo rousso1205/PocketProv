@@ -10,6 +10,7 @@ from pydantic import BaseModel, Field, model_validator
 from pocket_platform.config import RankingSettings
 from pocket_platform.matching.pocket_matcher import CandidatePocketMatchAudit
 from pocket_platform.merging.merge_engine import MergedPocketAudit
+from pocket_platform.ranking.descriptor_normalization import DescriptorNormalizationResult
 from pocket_platform.ranking.explanation import build_ranking_explanation
 from pocket_platform.schemas.common import WarningRecord
 
@@ -57,8 +58,14 @@ class ScoringInput(BaseModel):
     jaccard_similarity: float | None = None
     mapping_quality: float | None = None
     evidence_completeness: float | None = None
-    fpocket_score: float | None = None
-    druggability_score: float | None = None
+    fpocket_score: float | None = Field(
+        default=None,
+        description="Per-job normalized Fpocket score for ranking, not raw parser output.",
+    )
+    druggability_score: float | None = Field(
+        default=None,
+        description="Per-job normalized druggability score for ranking, not raw parser output.",
+    )
     mapping_ambiguity_remains: bool = False
     fpocket_descriptors_incomplete: bool = False
     provenance: str = Field(default="baseline_ranking")
@@ -137,11 +144,19 @@ class RankingScorer:
         ]
         return PocketRankingResult(ranked_pockets=ranked)
 
-    def score_unmerged(self, audit: CandidatePocketMatchAudit) -> RankedPocket:
+    def score_unmerged(
+        self,
+        audit: CandidatePocketMatchAudit,
+        descriptor_normalization: DescriptorNormalizationResult | None = None,
+    ) -> RankedPocket:
         """Build a ranking record from one unmerged matching audit."""
 
         candidate = audit.match_result.fpocket_candidate
         metrics = audit.match_result.metrics
+        descriptor_values = _normalized_descriptor_values(
+            descriptor_normalization,
+            [candidate.candidate_id],
+        )
         return self._score_one(
             ScoringInput(
                 pocket_id=candidate.candidate_id,
@@ -151,29 +166,31 @@ class RankingScorer:
                 jaccard_similarity=metrics.jaccard_similarity,
                 mapping_quality=audit.mapping_quality,
                 evidence_completeness=audit.evidence_completeness,
-                fpocket_score=candidate.descriptors.score,
-                druggability_score=candidate.descriptors.druggability_score,
+                fpocket_score=descriptor_values["score"],
+                druggability_score=descriptor_values["druggability_score"],
                 mapping_ambiguity_remains=_audit_has_ambiguity(audit),
-                fpocket_descriptors_incomplete=bool(
-                    candidate.descriptors.missing_descriptor_reasons
+                fpocket_descriptors_incomplete=_descriptors_incomplete(
+                    descriptor_normalization,
+                    [candidate.candidate_id],
                 ),
                 provenance=audit.match_result.match_id,
             )
         )
 
-    def score_merged(self, audit: MergedPocketAudit) -> RankedPocket:
+    def score_merged(
+        self,
+        audit: MergedPocketAudit,
+        descriptor_normalization: DescriptorNormalizationResult | None = None,
+    ) -> RankedPocket:
         """Build a ranking record from one merged-pocket audit."""
 
-        component_scores = [
-            candidate.descriptors.score
-            for candidate in audit.merged_pocket.component_candidates
-            if candidate.descriptors.score is not None
+        candidate_ids = [
+            candidate.candidate_id for candidate in audit.merged_pocket.component_candidates
         ]
-        component_druggability_scores = [
-            candidate.descriptors.druggability_score
-            for candidate in audit.merged_pocket.component_candidates
-            if candidate.descriptors.druggability_score is not None
-        ]
+        descriptor_values = _normalized_descriptor_values(
+            descriptor_normalization,
+            candidate_ids,
+        )
         return self._score_one(
             ScoringInput(
                 pocket_id=audit.merged_pocket.merged_id,
@@ -183,12 +200,12 @@ class RankingScorer:
                 jaccard_similarity=audit.merged_pocket.metrics.jaccard_similarity,
                 mapping_quality=_mean_or_none(_component_mapping_quality(audit)),
                 evidence_completeness=_mean_or_none(_component_evidence_completeness(audit)),
-                fpocket_score=_mean_or_none(component_scores),
-                druggability_score=_mean_or_none(component_druggability_scores),
+                fpocket_score=descriptor_values["score"],
+                druggability_score=descriptor_values["druggability_score"],
                 mapping_ambiguity_remains=_merged_audit_has_ambiguity(audit),
-                fpocket_descriptors_incomplete=any(
-                    candidate.descriptors.missing_descriptor_reasons
-                    for candidate in audit.merged_pocket.component_candidates
+                fpocket_descriptors_incomplete=_descriptors_incomplete(
+                    descriptor_normalization,
+                    candidate_ids,
                 ),
                 provenance=audit.merged_pocket.merged_id,
             )
@@ -329,3 +346,45 @@ def _mean_or_none(values: list[float]) -> float | None:
     if not values:
         return None
     return sum(values) / len(values)
+
+
+def _normalized_descriptor_values(
+    normalization: DescriptorNormalizationResult | None,
+    candidate_ids: list[str],
+) -> dict[str, float | None]:
+    if normalization is None:
+        return {"score": None, "druggability_score": None}
+    return {
+        "score": _mean_or_none(
+            [
+                value
+                for candidate_id in candidate_ids
+                if (value := normalization.normalized_value(candidate_id, "score")) is not None
+            ]
+        ),
+        "druggability_score": _mean_or_none(
+            [
+                value
+                for candidate_id in candidate_ids
+                if (
+                    value := normalization.normalized_value(
+                        candidate_id,
+                        "druggability_score",
+                    )
+                )
+                is not None
+            ]
+        ),
+    }
+
+
+def _descriptors_incomplete(
+    normalization: DescriptorNormalizationResult | None,
+    candidate_ids: list[str],
+) -> bool:
+    if normalization is None:
+        return True
+    return any(
+        normalization.candidate_has_missing_descriptors(candidate_id)
+        for candidate_id in candidate_ids
+    )

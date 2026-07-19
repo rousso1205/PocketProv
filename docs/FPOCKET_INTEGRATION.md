@@ -73,6 +73,16 @@ Missing scientific metrics remain `None`. The parser records
 values. Parsed numerical zero, such as an Fpocket score of `0.0` or volume of
 `0.0`, remains a real parsed value and is distinguishable from missing data.
 
+## Descriptor Normalization
+
+The parser preserves raw Fpocket descriptor values unchanged. It does not
+normalize score, druggability, volume, alpha-sphere count, or mean
+alpha-sphere radius for ranking.
+
+Ranking uses a separate per-analysis-job normalization stage documented in
+`docs/DESCRIPTOR_NORMALIZATION.md`. Raw descriptor values remain auditable on
+`FpocketCandidate.descriptors`; normalized values are separate ranking inputs.
+
 ## Errors
 
 Typed errors are raised for:

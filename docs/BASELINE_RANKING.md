@@ -17,12 +17,16 @@ The scorer accepts bounded component values:
 - Jaccard similarity
 - mapping quality
 - evidence completeness
-- Fpocket score
-- druggability score
+- normalized Fpocket score
+- normalized druggability score
 
 The component range for this baseline scorer is `0..1`. Values outside that
 range, NaN values, and infinite values are rejected rather than silently
 normalized. Fpocket descriptors that are missing upstream remain missing here.
+
+Raw Fpocket descriptor values are not ranking inputs. They are normalized
+separately per analysis job as described in
+`docs/DESCRIPTOR_NORMALIZATION.md`, then passed to the scorer.
 
 ## Formula
 
@@ -50,7 +54,9 @@ Every component records:
 - exclusion reason when unavailable
 
 The scorer emits warnings when components are unavailable. Parsed numerical
-zero remains a real available value and is distinct from missing data.
+zero remains a real available raw descriptor value and is distinct from missing
+data. If normalized to `0.0`, it remains an available ranking component rather
+than a missing value.
 
 ## Score Semantics
 
@@ -84,11 +90,12 @@ Merged and unmerged candidates can therefore be compared in one baseline list.
 
 ## Scientific Boundaries
 
-The scorer does not call external tools, inspect protein coordinates, merge
-pockets, generate grids, or use bound ligands. Bound ligands remain a separate
-retrospective validation concept.
+The scorer does not normalize raw descriptors internally, call external tools,
+inspect protein coordinates, merge pockets, generate grids, or use bound
+ligands. Bound ligands remain a separate retrospective validation concept.
 
 The scorer can build input records from existing unmerged match audits and
-merged pocket audits. For merged pockets, descriptor components are averaged
-across available component descriptors; missing component descriptors remain
-excluded. This is a baseline audit choice, not a claim of biological probability.
+merged pocket audits when provided with the descriptor-normalization result. For
+merged pockets, normalized descriptor components are averaged across available
+component descriptors; missing component descriptors remain excluded. This is a
+baseline audit choice, not a claim of biological probability.
