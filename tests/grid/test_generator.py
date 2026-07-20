@@ -11,8 +11,7 @@ from pocket_platform.grid.generator import (
 )
 from pocket_platform.schemas.common import AtomCoordinate, FileArtifact, ResidueIdentity
 from pocket_platform.schemas.fpocket import AlphaSphere, FpocketCandidate, FpocketDescriptorSet
-from pocket_platform.schemas.grid import GridPoint
-from pocket_platform.schemas.matching import MergeDecision, MergedPocket, PocketMatchMetrics
+from pocket_platform.schemas.grid import GridPoint, SelectedPocketReference
 
 
 def test_single_alpha_sphere_generates_boundary_points() -> None:
@@ -132,25 +131,14 @@ def sphere(sphere_id: str, x: float, y: float, z: float, radius: float) -> Alpha
     )
 
 
-def source_pocket() -> MergedPocket:
-    candidates = [candidate("pocket1"), candidate("pocket2")]
-    return MergedPocket(
-        merged_id="merged1",
-        component_candidates=candidates,
-        merge_decision=MergeDecision(
-            decision_id="merge1",
-            candidate_ids=["pocket1", "pocket2"],
-            should_merge=True,
-            reason="test",
-            spatially_adjacent=True,
-            same_literature_pocket=True,
-        ),
-        metrics=PocketMatchMetrics(
-            literature_recall=0.0,
-            literature_residue_denominator=0,
-            matched_literature_residue_count=0,
-            denominator_basis="successfully_mapped_residues",
-        ),
+def source_pocket() -> SelectedPocketReference:
+    return SelectedPocketReference(
+        kind="merged",
+        selected_result_id="merged1",
+        source_component_ids=["pocket2", "pocket1"],
+        chain_ids=["A"],
+        source_files=[candidate("pocket1").pocket_atom_file, candidate("pocket2").pocket_atom_file],
+        provenance="test",
     )
 
 

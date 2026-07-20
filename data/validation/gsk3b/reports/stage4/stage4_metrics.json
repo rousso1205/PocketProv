@@ -1,0 +1,20 @@
+{
+  "best_candidate_ids": [
+    "pocket1",
+    "pocket2",
+    "pocket81"
+  ],
+  "best_candidate_precision": 0.32,
+  "best_jaccard_similarity": 0.15254237288135594,
+  "best_primary_benchmark_recall": 1.0,
+  "best_unique_residue_recall": 1.0,
+  "candidates_with_at_least_one_contact": 21,
+  "failed_scientific_checks": [],
+  "literature_mention_count": 14,
+  "mapped_chain_specific_residue_count": 36,
+  "parsed_fpocket_candidate_count": 83,
+  "scientific_validation_passed": true,
+  "stage_passed": true,
+  "technical_execution_passed": true,
+  "unique_literature_residue_count": 9
+}

@@ -1,0 +1,87 @@
+{
+  "all_pairings": [
+    {
+      "chain_overlap": true,
+      "classification": "corresponding",
+      "ligand_chain_id": "A",
+      "ligand_copy_scientific_passed": false,
+      "ligand_id": "A:MRI:501",
+      "selected_pocket_chain_id": "A"
+    },
+    {
+      "chain_overlap": false,
+      "classification": "non_corresponding_equivalent_copy",
+      "ligand_chain_id": "A",
+      "ligand_copy_scientific_passed": false,
+      "ligand_id": "A:MRI:501",
+      "selected_pocket_chain_id": "B"
+    },
+    {
+      "chain_overlap": false,
+      "classification": "non_corresponding_equivalent_copy",
+      "ligand_chain_id": "B",
+      "ligand_copy_scientific_passed": true,
+      "ligand_id": "B:MRI:501",
+      "selected_pocket_chain_id": "A"
+    },
+    {
+      "chain_overlap": true,
+      "classification": "corresponding",
+      "ligand_chain_id": "B",
+      "ligand_copy_scientific_passed": true,
+      "ligand_id": "B:MRI:501",
+      "selected_pocket_chain_id": "B"
+    }
+  ],
+  "corresponding_copy_count": 2,
+  "corresponding_pairings": [
+    {
+      "chain_overlap": true,
+      "classification": "corresponding",
+      "ligand_chain_id": "A",
+      "ligand_copy_scientific_passed": false,
+      "ligand_id": "A:MRI:501",
+      "selected_pocket_chain_id": "A"
+    },
+    {
+      "chain_overlap": true,
+      "classification": "corresponding",
+      "ligand_chain_id": "B",
+      "ligand_copy_scientific_passed": true,
+      "ligand_id": "B:MRI:501",
+      "selected_pocket_chain_id": "B"
+    }
+  ],
+  "failed_corresponding_pairings": [
+    {
+      "chain_overlap": true,
+      "classification": "corresponding",
+      "failed_checks": [
+        "ligand_centroid_outside_box",
+        "ligand_box_coverage_below_0.90",
+        "ligand_grid_coverage_3.0_below_0.80",
+        "ligand_alpha_sphere_coverage_below_0.75"
+      ],
+      "ligand_chain_id": "A",
+      "ligand_copy_scientific_passed": false,
+      "ligand_id": "A:MRI:501",
+      "selected_pocket_chain_id": "A"
+    }
+  ],
+  "failure_reason": null,
+  "pass_policy": "at_least_one_corresponding_copy_meets_fixed_thresholds",
+  "pooled_metrics_label": "pooled_across_equivalent_copies_not_used_for_pass",
+  "pooled_metrics_used_for_pass": false,
+  "stage7_scientific_validation_passed": true,
+  "validated_corresponding_copy_count": 1,
+  "validated_corresponding_pairings": [
+    {
+      "chain_overlap": true,
+      "classification": "corresponding",
+      "ligand_chain_id": "B",
+      "ligand_copy_scientific_passed": true,
+      "ligand_id": "B:MRI:501",
+      "selected_pocket_chain_id": "B"
+    }
+  ]
+}

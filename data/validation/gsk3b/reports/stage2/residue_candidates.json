@@ -1,0 +1,632 @@
+[
+  {
+    "candidate_id": "candidate-0001",
+    "candidate_type": "expression_tag_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Expression and purification",
+      "source_id": "section-0002",
+      "start_char": null,
+      "text": "The resulting construct had an appended His6-affinity purification tag and a cleavage site for the TEV protease to GSK3b sequence."
+    },
+    "residue": null,
+    "rule": "expression_tag",
+    "source_notation": "His6"
+  },
+  {
+    "candidate_id": "candidate-0002",
+    "candidate_type": "expression_tag_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Expression and purification",
+      "source_id": "section-0002",
+      "start_char": null,
+      "text": "The cell lysate was applied to Ni-NTA metal affinity chromatography, and then, the His6-tagged protein was pooled and incubated with the recombinant TEV protease overnight to cleave the His6 tag."
+    },
+    "residue": null,
+    "rule": "expression_tag",
+    "source_notation": "His6"
+  },
+  {
+    "candidate_id": "candidate-0003",
+    "candidate_type": "crystallographic_notation_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Data collection and structural determination",
+      "source_id": "section-0004",
+      "start_char": null,
+      "text": "The crystals of GSK3b with morin complex belonged to the space group P2 1 ."
+    },
+    "residue": null,
+    "rule": "space_group",
+    "source_notation": "P21"
+  },
+  {
+    "candidate_id": "candidate-0004",
+    "candidate_type": "expression_tag_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Surface plasmon resonance (SPR)",
+      "source_id": "section-0005",
+      "start_char": null,
+      "text": "For the SPR experiment, we prepared the His6-tagged GSK3b protein by skipping the TEV cleavage step during purification."
+    },
+    "residue": null,
+    "rule": "expression_tag",
+    "source_notation": "His6"
+  },
+  {
+    "candidate_id": "candidate-0005",
+    "candidate_type": "expression_tag_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Surface plasmon resonance (SPR)",
+      "source_id": "section-0005",
+      "start_char": null,
+      "text": "The purified His6-tagged GSK3b protein was immobilized in the GLH sensor chip (BIO-RAD) by using the ProteOn\u2122 XPR36 machine."
+    },
+    "residue": null,
+    "rule": "expression_tag",
+    "source_notation": "His6"
+  },
+  {
+    "candidate_id": "candidate-0006",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural determination and overall structure",
+      "source_id": "section-0006",
+      "start_char": null,
+      "text": "The Gly-rich loop in the nucleotide-binding site in the active site pocket was additionally lined with Ser261 and Gly262 residues from the C-lobe of the other protomer in each dimeric group (Fig. 1D)."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "SER",
+      "residue_number": 261
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Ser261"
+  },
+  {
+    "candidate_id": "candidate-0007",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural determination and overall structure",
+      "source_id": "section-0006",
+      "start_char": null,
+      "text": "The Gly-rich loop in the nucleotide-binding site in the active site pocket was additionally lined with Ser261 and Gly262 residues from the C-lobe of the other protomer in each dimeric group (Fig. 1D)."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "GLY",
+      "residue_number": 262
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Gly262"
+  },
+  {
+    "candidate_id": "candidate-0008",
+    "candidate_type": "ambiguous_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural determination and overall structure",
+      "source_id": "section-0006",
+      "start_char": null,
+      "text": "The Gly-rich loop in the nucleotide-binding site in the active site pocket was additionally lined with Ser261 and Gly262 residues from the C-lobe of the other protomer in each dimeric group (Fig. 1D)."
+    },
+    "residue": null,
+    "rule": "figure_or_table_reference",
+    "source_notation": "Fig. 1D"
+  },
+  {
+    "candidate_id": "candidate-0009",
+    "candidate_type": "ligand_atom_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding of morin",
+      "source_id": "section-0007",
+      "start_char": null,
+      "text": "The B ring was linked to the A-C ring of morin at C-2 with a slight tilting angle (~10 ) in the map."
+    },
+    "residue": null,
+    "rule": "ligand_atom_label",
+    "source_notation": "C-2"
+  },
+  {
+    "candidate_id": "candidate-0010",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding of morin",
+      "source_id": "section-0007",
+      "start_char": null,
+      "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "VAL",
+      "residue_number": 110
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Val110"
+  },
+  {
+    "candidate_id": "candidate-0011",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding of morin",
+      "source_id": "section-0007",
+      "start_char": null,
+      "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "LEU",
+      "residue_number": 188
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Leu188"
+  },
+  {
+    "candidate_id": "candidate-0012",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding of morin",
+      "source_id": "section-0007",
+      "start_char": null,
+      "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "CYS",
+      "residue_number": 199
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Cys199"
+  },
+  {
+    "candidate_id": "candidate-0013",
+    "candidate_type": "ligand_atom_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding of morin",
+      "source_id": "section-0007",
+      "start_char": null,
+      "text": "The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. 2C)."
+    },
+    "residue": null,
+    "rule": "ligand_atom_label",
+    "source_notation": "C-7"
+  },
+  {
+    "candidate_id": "candidate-0014",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding of morin",
+      "source_id": "section-0007",
+      "start_char": null,
+      "text": "The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. 2C)."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "VAL",
+      "residue_number": 135
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Val135"
+  },
+  {
+    "candidate_id": "candidate-0015",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding of morin",
+      "source_id": "section-0007",
+      "start_char": null,
+      "text": "The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. 2C)."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "ASP",
+      "residue_number": 133
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Asp133"
+  },
+  {
+    "candidate_id": "candidate-0016",
+    "candidate_type": "ambiguous_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding of morin",
+      "source_id": "section-0007",
+      "start_char": null,
+      "text": "The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. 2C)."
+    },
+    "residue": null,
+    "rule": "figure_or_table_reference",
+    "source_notation": "Fig. 2C"
+  },
+  {
+    "candidate_id": "candidate-0017",
+    "candidate_type": "ligand_atom_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding of morin",
+      "source_id": "section-0007",
+      "start_char": null,
+      "text": "The hydroxyl group at the C-3 in the C ring makes a polar interaction with the side chain of Lys85."
+    },
+    "residue": null,
+    "rule": "ligand_atom_label",
+    "source_notation": "C-3"
+  },
+  {
+    "candidate_id": "candidate-0018",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding of morin",
+      "source_id": "section-0007",
+      "start_char": null,
+      "text": "The hydroxyl group at the C-3 in the C ring makes a polar interaction with the side chain of Lys85."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "LYS",
+      "residue_number": 85
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Lys85"
+  },
+  {
+    "candidate_id": "candidate-0019",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding of morin",
+      "source_id": "section-0007",
+      "start_char": null,
+      "text": "Only a hydrogen bond with the backbone carbonyl group of Asn64 was found in the B ring."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "ASN",
+      "residue_number": 64
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Asn64"
+  },
+  {
+    "candidate_id": "candidate-0020",
+    "candidate_type": "ligand_atom_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding of morin",
+      "source_id": "section-0007",
+      "start_char": null,
+      "text": "Interestingly, the hydroxyl group at C-4' of the B ring also formed a hydrogen bond with the backbone amide group of Gly262 in the other protomer in the dimeric unit, which appeared to reinforce the dimeric arrangement shown in the crystal structure (Fig. 2D)."
+    },
+    "residue": null,
+    "rule": "ligand_atom_label",
+    "source_notation": "C-4'"
+  },
+  {
+    "candidate_id": "candidate-0021",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding of morin",
+      "source_id": "section-0007",
+      "start_char": null,
+      "text": "Interestingly, the hydroxyl group at C-4' of the B ring also formed a hydrogen bond with the backbone amide group of Gly262 in the other protomer in the dimeric unit, which appeared to reinforce the dimeric arrangement shown in the crystal structure (Fig. 2D)."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "GLY",
+      "residue_number": 262
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Gly262"
+  },
+  {
+    "candidate_id": "candidate-0022",
+    "candidate_type": "ambiguous_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding of morin",
+      "source_id": "section-0007",
+      "start_char": null,
+      "text": "Interestingly, the hydroxyl group at C-4' of the B ring also formed a hydrogen bond with the backbone amide group of Gly262 in the other protomer in the dimeric unit, which appeared to reinforce the dimeric arrangement shown in the crystal structure (Fig. 2D)."
+    },
+    "residue": null,
+    "rule": "figure_or_table_reference",
+    "source_notation": "Fig. 2D"
+  },
+  {
+    "candidate_id": "candidate-0023",
+    "candidate_type": "ligand_atom_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": null,
+      "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+    },
+    "residue": null,
+    "rule": "ligand_atom_label",
+    "source_notation": "N-1"
+  },
+  {
+    "candidate_id": "candidate-0024",
+    "candidate_type": "ligand_atom_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": null,
+      "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+    },
+    "residue": null,
+    "rule": "ligand_atom_label",
+    "source_notation": "C-7"
+  },
+  {
+    "candidate_id": "candidate-0025",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": null,
+      "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "ASP",
+      "residue_number": 133
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Asp133"
+  },
+  {
+    "candidate_id": "candidate-0026",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": null,
+      "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "VAL",
+      "residue_number": 135
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Val135"
+  },
+  {
+    "candidate_id": "candidate-0027",
+    "candidate_type": "ambiguous_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": null,
+      "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+    },
+    "residue": null,
+    "rule": "figure_or_table_reference",
+    "source_notation": "Fig. 3A"
+  },
+  {
+    "candidate_id": "candidate-0028",
+    "candidate_type": "ambiguous_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": null,
+      "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+    },
+    "residue": null,
+    "rule": "resolution_or_distance_notation",
+    "source_notation": "3A"
+  },
+  {
+    "candidate_id": "candidate-0029",
+    "candidate_type": "ligand_atom_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": null,
+      "text": "The hydroxyl group at C-3 of the C ring overlaps with an oxygen atom in the a-phosphate that forms an ionic interaction with Lys85."
+    },
+    "residue": null,
+    "rule": "ligand_atom_label",
+    "source_notation": "C-3"
+  },
+  {
+    "candidate_id": "candidate-0030",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": null,
+      "text": "The hydroxyl group at C-3 of the C ring overlaps with an oxygen atom in the a-phosphate that forms an ionic interaction with Lys85."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "LYS",
+      "residue_number": 85
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Lys85"
+  },
+  {
+    "candidate_id": "candidate-0031",
+    "candidate_type": "ligand_atom_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": null,
+      "text": "The morin A and C rings show a similar binding pattern among GSK3b and DAPK1, but the hydroxyl group of C-4 0 in the morin B ring was definitely different."
+    },
+    "residue": null,
+    "rule": "ligand_atom_label",
+    "source_notation": "C-4"
+  },
+  {
+    "candidate_id": "candidate-0032",
+    "candidate_type": "ligand_atom_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": null,
+      "text": "The C-4' of morin bound GSK3b binds to the carboxyl group of Asn64, whereas those that bound DAPK1 bound to the \u03b52 oxygen of Glu64 and the amino group of Phe162 (Fig. 3B)."
+    },
+    "residue": null,
+    "rule": "ligand_atom_label",
+    "source_notation": "C-4'"
+  },
+  {
+    "candidate_id": "candidate-0033",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": null,
+      "text": "The C-4' of morin bound GSK3b binds to the carboxyl group of Asn64, whereas those that bound DAPK1 bound to the \u03b52 oxygen of Glu64 and the amino group of Phe162 (Fig. 3B)."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "ASN",
+      "residue_number": 64
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Asn64"
+  },
+  {
+    "candidate_id": "candidate-0034",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": null,
+      "text": "The C-4' of morin bound GSK3b binds to the carboxyl group of Asn64, whereas those that bound DAPK1 bound to the \u03b52 oxygen of Glu64 and the amino group of Phe162 (Fig. 3B)."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "GLU",
+      "residue_number": 64
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Glu64"
+  },
+  {
+    "candidate_id": "candidate-0035",
+    "candidate_type": "protein_residue_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": null,
+      "text": "The C-4' of morin bound GSK3b binds to the carboxyl group of Asn64, whereas those that bound DAPK1 bound to the \u03b52 oxygen of Glu64 and the amino group of Phe162 (Fig. 3B)."
+    },
+    "residue": {
+      "chain_id": null,
+      "insertion_code": null,
+      "is_standard_amino_acid": true,
+      "non_standard_label": null,
+      "residue_name": "PHE",
+      "residue_number": 162
+    },
+    "rule": "standard_three_letter_residue",
+    "source_notation": "Phe162"
+  },
+  {
+    "candidate_id": "candidate-0036",
+    "candidate_type": "ambiguous_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": null,
+      "text": "The C-4' of morin bound GSK3b binds to the carboxyl group of Asn64, whereas those that bound DAPK1 bound to the \u03b52 oxygen of Glu64 and the amino group of Phe162 (Fig. 3B)."
+    },
+    "residue": null,
+    "rule": "figure_or_table_reference",
+    "source_notation": "Fig. 3B"
+  },
+  {
+    "candidate_id": "candidate-0037",
+    "candidate_type": "expression_tag_candidate",
+    "evidence": {
+      "end_char": null,
+      "section_title": "Binding affinity of morin to GSK3b",
+      "source_id": "section-0009",
+      "start_char": null,
+      "text": "The N-terminally His6-tagged GSK3b protein was immobilized onto the NTA-coupled surface of the chip, and then 6 different concentrations of morin solution was passed over the chip."
+    },
+    "residue": null,
+    "rule": "expression_tag",
+    "source_notation": "His6"
+  }
+]

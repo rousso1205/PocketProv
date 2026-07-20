@@ -21,11 +21,11 @@ docking, visualization, or Streamlit.
 Stage 6 consumes the frozen ranking result. It does not rerank candidates or
 manually select a pocket ID.
 
-The current locked grid schema stores `GridGenerationResult.source_pocket` as a
-`MergedPocket`, while real Stage 5 may select an unmerged candidate. To avoid
-schema churn, Stage 6 records selected unmerged or merged source metadata in
-sidecar outputs and uses lower-level production grid functions directly. No
-fake merged pocket is created for unmerged results.
+The grid schema stores selected source metadata as `SelectedPocketReference`.
+This supports both unmerged Fpocket candidates and merged pockets without
+fabricating a merge decision. Stage 6 records this reference in
+`selected_ranked_pocket.json` and does not rerank or manually select a pocket
+ID.
 
 Stage 4 candidate JSON preserves residues and alpha spheres, but not the parsed
 pocket atom coordinate audit. Stage 6 therefore resolves selected Fpocket

@@ -12,8 +12,12 @@ from pocket_platform.grid.convex_hull import filter_points_by_convex_hull
 from pocket_platform.grid.steric_filter import filter_steric_clashes
 from pocket_platform.schemas.common import AtomCoordinate, FileArtifact, WarningRecord
 from pocket_platform.schemas.fpocket import AlphaSphere
-from pocket_platform.schemas.grid import GridGenerationResult, GridPoint, GridSpecification
-from pocket_platform.schemas.matching import MergedPocket
+from pocket_platform.schemas.grid import (
+    GridGenerationResult,
+    GridPoint,
+    GridSpecification,
+    SelectedPocketReference,
+)
 
 
 class GridBoundingBox(BaseModel):
@@ -43,7 +47,7 @@ class GridGenerationAudit(BaseModel):
 def generate_pocket_grid(
     *,
     grid_id: str,
-    source_pocket: MergedPocket,
+    source_pocket: SelectedPocketReference,
     alpha_spheres: list[AlphaSphere],
     pocket_heavy_atoms: list[AtomCoordinate],
     protein_heavy_atoms: list[AtomCoordinate],

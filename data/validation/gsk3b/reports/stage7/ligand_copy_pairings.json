@@ -1,0 +1,34 @@
+[
+  {
+    "chain_overlap": true,
+    "classification": "corresponding",
+    "ligand_chain_id": "A",
+    "ligand_copy_scientific_passed": false,
+    "ligand_id": "A:MRI:501",
+    "selected_pocket_chain_id": "A"
+  },
+  {
+    "chain_overlap": false,
+    "classification": "non_corresponding_equivalent_copy",
+    "ligand_chain_id": "A",
+    "ligand_copy_scientific_passed": false,
+    "ligand_id": "A:MRI:501",
+    "selected_pocket_chain_id": "B"
+  },
+  {
+    "chain_overlap": false,
+    "classification": "non_corresponding_equivalent_copy",
+    "ligand_chain_id": "B",
+    "ligand_copy_scientific_passed": true,
+    "ligand_id": "B:MRI:501",
+    "selected_pocket_chain_id": "A"
+  },
+  {
+    "chain_overlap": true,
+    "classification": "corresponding",
+    "ligand_chain_id": "B",
+    "ligand_copy_scientific_passed": true,
+    "ligand_id": "B:MRI:501",
+    "selected_pocket_chain_id": "B"
+  }
+]

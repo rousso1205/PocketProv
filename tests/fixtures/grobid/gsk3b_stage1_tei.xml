@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Morin binding observations for GSK3B</title>
+      </titleStmt>
+      <publicationStmt>
+        <date when="2024">2024</date>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <analytic>
+            <author>
+              <persName><forename>Ada</forename><surname>Lovelace</surname></persName>
+            </author>
+          </analytic>
+          <idno type="DOI">10.1234/gsk3b-stage1</idno>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <abstract>
+        <p>GSK3B was discussed with morin, Lys85, Asp133, and Val135.</p>
+      </abstract>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div>
+        <head>Introduction</head>
+        <p>The GSK3B binding site includes Lys85, Asp133, Val135, and Asn64.</p>
+      </div>
+      <div>
+        <head>Results</head>
+        <p>The C-4' group of morin is preserved as ligand notation.</p>
+        <p>DAPK1 appears as a comparison protein in the same article text.</p>
+        <figure>
+          <label>Figure 1</label>
+          <figDesc>Caption preserves GSK3B, DAPK1, morin, Lys85, Asp133, Val135, Asn64, and C-4'.</figDesc>
+        </figure>
+        <table>
+          <head>Table 1</head>
+          <p>Table caption preserves morin and C-4'.</p>
+        </table>
+      </div>
+      <div>
+        <head>Acknowledgements</head>
+        <p>This administrative section should be excluded from cleaned text.</p>
+      </div>
+      <div>
+        <head>References</head>
+        <p>1. This reference should be excluded from cleaned text.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

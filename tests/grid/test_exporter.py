@@ -4,8 +4,12 @@ from pocket_platform.grid.exporter import export_grid_csv, export_grid_pdb, expo
 from pocket_platform.jobs.artifacts import load_manifest
 from pocket_platform.schemas.common import AtomCoordinate, FileArtifact, ResidueIdentity
 from pocket_platform.schemas.fpocket import FpocketCandidate, FpocketDescriptorSet
-from pocket_platform.schemas.grid import GridGenerationResult, GridPoint, GridSpecification
-from pocket_platform.schemas.matching import MergeDecision, MergedPocket, PocketMatchMetrics
+from pocket_platform.schemas.grid import (
+    GridGenerationResult,
+    GridPoint,
+    GridSpecification,
+    SelectedPocketReference,
+)
 
 
 def test_xyz_export_creates_artifact_and_manifest_entry(tmp_path: Path) -> None:
@@ -65,25 +69,14 @@ def grid_result(grid_id: str) -> GridGenerationResult:
     )
 
 
-def source_pocket() -> MergedPocket:
-    candidates = [candidate("pocket1"), candidate("pocket2")]
-    return MergedPocket(
-        merged_id="merged1",
-        component_candidates=candidates,
-        merge_decision=MergeDecision(
-            decision_id="merge1",
-            candidate_ids=["pocket1", "pocket2"],
-            should_merge=True,
-            reason="test",
-            spatially_adjacent=True,
-            same_literature_pocket=True,
-        ),
-        metrics=PocketMatchMetrics(
-            literature_recall=0.0,
-            literature_residue_denominator=0,
-            matched_literature_residue_count=0,
-            denominator_basis="successfully_mapped_residues",
-        ),
+def source_pocket() -> SelectedPocketReference:
+    return SelectedPocketReference(
+        kind="merged",
+        selected_result_id="merged1",
+        source_component_ids=["pocket1", "pocket2"],
+        chain_ids=["A"],
+        source_files=[candidate("pocket1").pocket_atom_file, candidate("pocket2").pocket_atom_file],
+        provenance="test",
     )
 
 

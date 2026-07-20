@@ -32,7 +32,7 @@ from pocket_platform.jobs.artifacts import atomic_write_bytes  # noqa: E402
 from pocket_platform.jobs.manager import JobManager  # noqa: E402
 from pocket_platform.schemas.common import AtomCoordinate, ResidueIdentity  # noqa: E402
 from pocket_platform.schemas.fpocket import AlphaSphere, FpocketCandidate  # noqa: E402
-from pocket_platform.schemas.grid import GridPoint  # noqa: E402
+from pocket_platform.schemas.grid import GridPoint, SelectedPocketReference  # noqa: E402
 from pocket_platform.structure.parser import StructureParser, StructureParseResult  # noqa: E402
 
 DEFAULT_STRUCTURE_PATH = Path("data/validation/gsk3b/input/6AE3.pdb")
@@ -565,11 +565,23 @@ def _selected_payload(
         "source_candidates": [
             candidate.model_dump(mode="json") for candidate in geometry.candidates
         ],
-        "adapter_note": (
-            "Grid schema expects merged source pockets; Stage 6 records unmerged/merged "
-            "selection in this sidecar without changing locked schemas."
-        ),
+        "source_reference": _selected_reference(geometry).model_dump(mode="json"),
     }
+
+
+def _selected_reference(geometry: SelectedPocketGeometry) -> SelectedPocketReference:
+    return SelectedPocketReference(
+        kind="merged" if geometry.selected.pocket_kind == "merged" else "unmerged",
+        selected_result_id=geometry.selected.result_id,
+        source_component_ids=geometry.selected.source_component_ids,
+        chain_ids=geometry.selected.chains_represented,
+        source_files=[
+            artifact
+            for candidate in geometry.candidates
+            for artifact in [candidate.pocket_atom_file, *candidate.source_files]
+        ],
+        provenance="gsk3b_stage6_selected_ranked_pocket",
+    )
 
 
 def _audit_payload(audit: dict[str, Any], checksum: str) -> dict[str, Any]:

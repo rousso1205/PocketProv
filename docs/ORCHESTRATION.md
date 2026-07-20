@@ -79,12 +79,13 @@ Ranking explanations are preserved in the orchestration state. The current
 locked report schema has no dedicated field for ranking explanations, so this is
 an adapter gap for a future schema version.
 
-## Adapter Gaps
+## Adapter Notes
 
-The locked `GridGenerationResult` currently requires a `MergedPocket` as its
-source pocket. The baseline orchestrator therefore generates grids only when the
-selected ranked candidate is a merged pocket. Unmerged candidate grid generation
-requires a future schema extension or a separate wrapper.
+`GridGenerationResult.source_pocket` uses `SelectedPocketReference`, so the
+baseline orchestrator can generate a grid for either a selected unmerged
+Fpocket candidate or a selected merged pocket. The orchestrator resolves
+geometry through explicit candidate or merge-audit data and does not fabricate a
+fake merged pocket for unmerged results.
 
 The GROBID client already returns cleaned structured text, so the separate
 cleaning stage records that artifact and warnings rather than reparsing the raw
@@ -92,8 +93,6 @@ PDF.
 
 Next schema revision should address:
 
-- Allow `GridGenerationResult` to reference either a merged or unmerged selected
-  pocket.
 - Add a dedicated ranking-explanation field to `CompletePocketReport`.
 
 ## Scientific Boundaries

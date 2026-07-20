@@ -10,7 +10,8 @@ from pydantic import BaseModel, Field
 
 from pocket_platform.config import AppSettings
 from pocket_platform.exceptions import ArtifactWriteError, PocketPlatformError
-from pocket_platform.fpocket.runner import FpocketExecutionResult, FpocketRunner
+from pocket_platform.fpocket.docker_runner import build_fpocket_runner
+from pocket_platform.fpocket.runner import FpocketExecutionResult
 from pocket_platform.grid.exporter import export_grid_csv, export_grid_pdb, export_grid_xyz
 from pocket_platform.grid.generator import GridGenerationAudit, generate_pocket_grid
 from pocket_platform.jobs.artifacts import (
@@ -44,14 +45,14 @@ from pocket_platform.ranking.descriptor_normalization import (
 )
 from pocket_platform.ranking.scorer import PocketRankingResult, RankedPocket, RankingScorer
 from pocket_platform.schemas.common import AtomCoordinate, FileArtifact, WarningRecord
-from pocket_platform.schemas.fpocket import FpocketCandidate
-from pocket_platform.schemas.grid import GridGenerationResult
+from pocket_platform.schemas.fpocket import AlphaSphere, FpocketCandidate
+from pocket_platform.schemas.grid import GridGenerationResult, SelectedPocketReference
 from pocket_platform.schemas.literature import (
     LiteratureExtractionResult,
     LiteratureRefinementResult,
     PaperRelevance,
 )
-from pocket_platform.schemas.matching import MergeDecision, PocketMatchResult
+from pocket_platform.schemas.matching import MergeDecision, MergedPocket, PocketMatchResult
 from pocket_platform.schemas.report import CompletePocketReport
 from pocket_platform.structure.parser import StructureParser, StructureParseResult
 
@@ -413,6 +414,7 @@ class AnalysisPipeline:
                 ranking.ranked_pockets[0],
                 merging,
                 structure,
+                match_audits,
             ),
             warnings=lambda result: result.warnings,
         )
@@ -652,7 +654,7 @@ class AnalysisPipeline:
     def _run_fpocket(self, registered: RegisteredInputs) -> FpocketExecutionResult:
         if self.dependencies.run_fpocket is not None:
             return self.dependencies.run_fpocket(registered)
-        fpocket_runner = self.dependencies.fpocket_runner or FpocketRunner(
+        fpocket_runner = self.dependencies.fpocket_runner or build_fpocket_runner(
             self.dependencies.settings,
             self.dependencies.resolved_job_manager(),
         )
@@ -747,31 +749,69 @@ class AnalysisPipeline:
         selected: RankedPocket,
         merging: PocketMergingResult,
         structure: StructureParseResult,
+        match_audits: list[CandidatePocketMatchAudit] | None = None,
     ) -> GridGenerationAudit:
         if self.dependencies.generate_grid is not None:
             return self.dependencies.generate_grid(selected, merging, structure)
-        merged = next(
+        if selected.pocket_kind == "merged":
+            merged = next(
+                (
+                    audit
+                    for audit in merging.merged_pockets
+                    if audit.merged_pocket.merged_id == selected.pocket_id
+                ),
+                None,
+            )
+            if merged is None:
+                raise PocketPlatformError("selected merged pocket geometry is missing")
+            return self._generate_grid_from_resolved_geometry(
+                selected=selected,
+                source_reference=_reference_from_merged(merged.merged_pocket),
+                alpha_spheres=merged.union_alpha_spheres,
+                residues=merged.union_residues,
+                structure=structure,
+            )
+        if match_audits is None:
+            raise PocketPlatformError("unmerged grid generation requires match audit geometry")
+        audit = next(
             (
-                audit
-                for audit in merging.merged_pockets
-                if audit.merged_pocket.merged_id == selected.pocket_id
+                item
+                for item in match_audits
+                if item.accepted
+                and item.match_result.fpocket_candidate.candidate_id == selected.pocket_id
             ),
             None,
         )
-        if merged is None:
-            raise PocketPlatformError(
-                "grid generation currently requires a selected merged pocket"
-            )
+        if audit is None:
+            raise PocketPlatformError("selected unmerged pocket geometry is missing")
+        candidate = audit.match_result.fpocket_candidate
+        return self._generate_grid_from_resolved_geometry(
+            selected=selected,
+            source_reference=_reference_from_candidate(candidate),
+            alpha_spheres=candidate.alpha_spheres,
+            residues=candidate.residues,
+            structure=structure,
+        )
+
+    def _generate_grid_from_resolved_geometry(
+        self,
+        *,
+        selected: RankedPocket,
+        source_reference: SelectedPocketReference,
+        alpha_spheres: list[AlphaSphere],
+        residues: list[Any],
+        structure: StructureParseResult,
+    ) -> GridGenerationAudit:
         protein_atoms = [
             atom
             for record in structure.residue_records
             for atom in record.heavy_atom_coordinates
         ]
-        pocket_atoms = _pocket_atoms_for_residues(structure, merged.union_residues)
+        pocket_atoms = _pocket_atoms_for_residues(structure, residues)
         return generate_pocket_grid(
             grid_id=f"{selected.pocket_id}_grid",
-            source_pocket=merged.merged_pocket,
-            alpha_spheres=merged.union_alpha_spheres,
+            source_pocket=source_reference,
+            alpha_spheres=alpha_spheres,
             pocket_heavy_atoms=pocket_atoms,
             protein_heavy_atoms=protein_atoms,
             settings=self.dependencies.settings.grid,
@@ -782,8 +822,9 @@ class AnalysisPipeline:
         selected: RankedPocket,
         merging: PocketMergingResult,
         structure: StructureParseResult,
+        match_audits: list[CandidatePocketMatchAudit] | None = None,
     ) -> GridGenerationAudit:
-        grid = self._generate_grid(selected, merging, structure)
+        grid = self._generate_grid(selected, merging, structure, match_audits)
         if grid.final_point_count == 0:
             raise PocketPlatformError("selected pocket produced an empty grid")
         return grid
@@ -903,6 +944,43 @@ def _pocket_atoms_for_residues(
         in residue_keys
         for atom in record.heavy_atom_coordinates
     ]
+
+
+def _reference_from_candidate(candidate: FpocketCandidate) -> SelectedPocketReference:
+    return SelectedPocketReference(
+        kind="unmerged",
+        selected_result_id=candidate.candidate_id,
+        source_component_ids=[candidate.candidate_id],
+        chain_ids=[
+            residue.chain_id
+            for residue in candidate.residues
+            if residue.chain_id is not None
+        ],
+        source_files=[candidate.pocket_atom_file, *candidate.source_files],
+        provenance="selected_unmerged_fpocket_candidate",
+    )
+
+
+def _reference_from_merged(merged: MergedPocket) -> SelectedPocketReference:
+    return SelectedPocketReference(
+        kind="merged",
+        selected_result_id=merged.merged_id,
+        source_component_ids=[
+            candidate.candidate_id for candidate in merged.component_candidates
+        ],
+        chain_ids=[
+            residue.chain_id
+            for candidate in merged.component_candidates
+            for residue in candidate.residues
+            if residue.chain_id is not None
+        ],
+        source_files=[
+            artifact
+            for candidate in merged.component_candidates
+            for artifact in [candidate.pocket_atom_file, *candidate.source_files]
+        ],
+        provenance="selected_merged_fpocket_candidate",
+    )
 
 
 def _scoring_input_from_ranked(ranked: RankedPocket) -> Any:

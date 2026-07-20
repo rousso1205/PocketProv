@@ -1,0 +1,19 @@
+{
+  "alpha_sphere_retained_count": 833,
+  "bounding_box": {
+    "max_x": 63.43,
+    "max_y": 26.039,
+    "max_z": 23.798,
+    "min_x": 38.709,
+    "min_y": 1.404,
+    "min_z": -2.671
+  },
+  "checksum": "a9f5d922ffacc17153f4e7cd796c5860a10a49f9840d23c5322aa40ec38311d0",
+  "convex_hull_removed_count": 117,
+  "convex_hull_retained_count": 716,
+  "estimated_preallocation_grid_count": 5202,
+  "final_grid_point_count": 498,
+  "initial_allocated_point_count": 5202,
+  "steric_filter_removed_count": 218,
+  "warnings": []
+}

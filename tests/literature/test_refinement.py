@@ -5,7 +5,11 @@ import pytest
 
 from pocket_platform.config import LLMSettings
 from pocket_platform.exceptions import MalformedLLMResponseError
-from pocket_platform.literature.refinement import LiteratureRefinementStage
+from pocket_platform.literature.refinement import (
+    LiteratureRefinementStage,
+    refinement_payload_response_schema,
+)
+from pocket_platform.llm.base import LLMRequest
 from pocket_platform.llm.fake_client import FakeLLMClient
 from pocket_platform.schemas.common import EvidenceSpan, ResidueIdentity
 from pocket_platform.schemas.literature import (
@@ -101,11 +105,12 @@ def evidence_span(text: str) -> EvidenceSpan:
 def payload(
     *,
     accepted: list[ExtractedResidueMention],
-    rejected_mentions: list[RejectedResidueMention],
+    rejected_mentions: list[RejectedResidueMention] | None = None,
     pockets: list[ExtractedLiteraturePocket],
     change_type: str = "residue_removed",
     description: str = "changed",
 ) -> str:
+    _ = rejected_mentions
     return json.dumps(
         {
             "refinement": {
@@ -113,7 +118,6 @@ def payload(
                 "requested_target": "GSK3B",
                 "target_aliases": ["GSK-3β"],
                 "accepted_mentions": [item.model_dump(mode="json") for item in accepted],
-                "rejected_mentions": [item.model_dump(mode="json") for item in rejected_mentions],
                 "literature_pockets": [item.model_dump(mode="json") for item in pockets],
             },
             "change_log": [
@@ -163,7 +167,7 @@ def test_unsupported_residue_removed() -> None:
         )
     )
 
-    result = run_refinement(refiner)
+    result = run_refinement(refiner, rejected_items=[rejected("Glu64"), removed])
 
     assert {item.source_notation for item in result.rejected_mentions} == {"Glu64", "Foo999"}
     assert refiner.change_log[0].change_type == "residue_removed"
@@ -180,7 +184,7 @@ def test_explicitly_stated_missed_residue_added() -> None:
         )
     )
 
-    result = run_refinement(refiner)
+    result = run_refinement(refiner, accepted=[mention("Lys85", "LYS", 85), added])
 
     assert "Asp133" in {item.source_notation for item in result.accepted_mentions}
     assert refiner.change_log[0].change_type == "residue_added"
@@ -265,7 +269,7 @@ def test_pockets_rejected(reason: str, pocket_name: str) -> None:
         )
     )
 
-    result = run_refinement(refiner)
+    result = run_refinement(refiner, rejected_items=[rejected("Glu64"), rejected_pocket])
 
     assert reason in {item.reason for item in result.rejected_mentions}
 
@@ -286,6 +290,64 @@ def test_evidence_preserved_for_every_accepted_residue_and_chain_null_when_unsta
     assert result.accepted_mentions[0].residue.chain_id is None
 
 
+def test_refinement_succeeds_without_llm_rejected_mentions_and_restores_previous_records() -> None:
+    previous_rejected = [
+        rejected("His6", "expression_tag_artifact"),
+        rejected("Glu64", "comparison_protein_residue"),
+    ]
+    previous_json = [item.model_dump_json() for item in previous_rejected]
+    refiner = stage(
+        payload(
+            accepted=[mention("Lys85", "LYS", 85)],
+            pockets=[pocket("pocket-1", "ATP pocket", [mention("Lys85", "LYS", 85)])],
+        )
+    )
+
+    first = run_refinement(refiner, rejected_items=previous_rejected)
+    second = run_refinement(
+        stage(
+            payload(
+                accepted=[mention("Lys85", "LYS", 85)],
+                pockets=[pocket("pocket-1", "ATP pocket", [mention("Lys85", "LYS", 85)])],
+            )
+        ),
+        rejected_items=previous_rejected,
+    )
+
+    assert [item.model_dump_json() for item in first.rejected_mentions] == previous_json
+    assert [item.model_dump_json() for item in second.rejected_mentions] == previous_json
+
+
+def test_refinement_rejects_provider_owned_rejected_mentions_field() -> None:
+    provider_response = json.loads(
+        payload(
+            accepted=[mention("Lys85", "LYS", 85)],
+            pockets=[pocket("pocket-1", "ATP pocket", [mention("Lys85", "LYS", 85)])],
+        )
+    )
+    provider_response["refinement"]["rejected_mentions"] = [
+        rejected("Glu64").model_dump(mode="json")
+    ]
+    refiner = stage(json.dumps(provider_response), json.dumps(provider_response))
+
+    with pytest.raises(MalformedLLMResponseError, match="extra"):
+        run_refinement(refiner)
+
+
+def test_accepted_mentions_cannot_reference_previously_rejected_ids() -> None:
+    previous_rejected = [rejected("Glu64")]
+    accepted = mention("Lys85", "LYS", 85)
+    accepted.mention_id = previous_rejected[0].mention_id
+    invalid = payload(
+        accepted=[accepted],
+        pockets=[pocket("pocket-1", "ATP pocket", [accepted])],
+    )
+    refiner = stage(invalid, invalid)
+
+    with pytest.raises(MalformedLLMResponseError, match="previously rejected candidate"):
+        run_refinement(refiner, rejected_items=previous_rejected)
+
+
 def test_no_residue_added_from_general_knowledge() -> None:
     refiner = stage(
         payload(
@@ -298,6 +360,155 @@ def test_no_residue_added_from_general_knowledge() -> None:
     result = run_refinement(refiner)
 
     assert "Gly63" not in {item.source_notation for item in result.accepted_mentions}
+
+
+def test_refinement_requests_article_specific_json_schema() -> None:
+    class CapturingClient:
+        model_name = "capture"
+        endpoint = "capture://local"
+
+        def __init__(self) -> None:
+            self.requests: list[LLMRequest] = []
+
+        def generate(self, request: LLMRequest):
+            self.requests.append(request)
+            return FakeLLMClient(
+                [
+                    payload(
+                        accepted=[mention("Lys85", "LYS", 85)],
+                        rejected_mentions=[rejected("Glu64")],
+                        pockets=[
+                            pocket(
+                                "pocket-1",
+                                "ATP pocket",
+                                [mention("Lys85", "LYS", 85)],
+                            )
+                        ],
+                    )
+                ]
+            ).generate(request)
+
+    article_obj = article()
+    client = CapturingClient()
+    LiteratureRefinementStage(
+        llm_client=client,
+        settings=LLMSettings(provider_name="fake", model_name="fake-model"),
+    ).refine(
+        requested_target="GSK3B",
+        article=article_obj,
+        extraction=extraction(),
+        accepted_mentions=[mention("Lys85", "LYS", 85)],
+        rejected_mentions=[rejected("Glu64")],
+        target_aliases=["GSK-3β"],
+    )
+
+    expected_schema = refinement_payload_response_schema(
+        article=article_obj,
+        requested_target="GSK3B",
+        target_aliases=["GSK-3β"],
+    )
+    refinement_schema = expected_schema["$defs"]["RefinementDraft"]["properties"]
+    assert client.requests[0].response_json_schema == expected_schema
+    assert expected_schema["additionalProperties"] is False
+    assert "rejected_mentions" not in refinement_schema
+    assert refinement_schema["article_id"]["const"] == "paper-1"
+    assert refinement_schema["requested_target"]["const"] == "GSK3B"
+    assert refinement_schema["target_aliases"]["const"] == ["GSK-3β"]
+
+
+def test_wrapper_shaped_refinement_repairs_to_locked_payload() -> None:
+    invalid = json.dumps(
+        {
+            "response_type": "strict_json",
+            "refinement": {"fields": ["refinement", "change_log"]},
+            "change_log": [{"log_entry": "Added section evidence"}],
+        }
+    )
+    repaired = payload(
+        accepted=[mention("Lys85", "LYS", 85)],
+        rejected_mentions=[rejected("Glu64")],
+        pockets=[pocket("pocket-1", "ATP pocket", [mention("Lys85", "LYS", 85)])],
+    )
+    refiner = stage(invalid, repaired)
+
+    result = run_refinement(refiner)
+
+    assert refiner.last_invalid_response == invalid
+    assert result.article_id == "paper-1"
+    assert refiner.change_log[0].change_type == "residue_removed"
+
+
+def test_refinement_rejects_section_ids_in_previous_rejected_residue_mentions() -> None:
+    section_rejection = RejectedResidueMention(
+        mention_id="rejected-section-0011",
+        source_notation="section-0011",
+        normalized_residue=None,
+        evidence=evidence_span("The coordinates of GSK3b with morin have been deposited."),
+        reason="This is a standard reference in structural biology.",
+        attributed_target=None,
+    )
+    valid = payload(
+        accepted=[mention("Lys85", "LYS", 85)],
+        rejected_mentions=[rejected("Glu64"), section_rejection],
+        pockets=[pocket("pocket-1", "ATP pocket", [mention("Lys85", "LYS", 85)])],
+    )
+    refiner = stage(valid, valid)
+
+    with pytest.raises(MalformedLLMResponseError, match="uses section ID"):
+        run_refinement(refiner, rejected_items=[rejected("Glu64"), section_rejection])
+
+
+def test_refinement_repair_request_includes_schema_and_wrapper_guidance() -> None:
+    class CapturingClient:
+        model_name = "capture"
+        endpoint = "capture://local"
+
+        def __init__(self) -> None:
+            self.requests: list[LLMRequest] = []
+            self.responses = [
+                json.dumps(
+                    {
+                        "refinement": {"fields": ["refinement", "change_log"]},
+                        "change_log": [{"log_entry": "Added section evidence"}],
+                    }
+                ),
+                payload(
+                    accepted=[mention("Lys85", "LYS", 85)],
+                    rejected_mentions=[rejected("Glu64")],
+                    pockets=[
+                        pocket("pocket-1", "ATP pocket", [mention("Lys85", "LYS", 85)])
+                    ],
+                ),
+            ]
+
+        def generate(self, request: LLMRequest):
+            self.requests.append(request)
+            return FakeLLMClient([self.responses.pop(0)]).generate(request)
+
+    article_obj = article()
+    client = CapturingClient()
+    LiteratureRefinementStage(
+        llm_client=client,
+        settings=LLMSettings(provider_name="fake", model_name="fake-model"),
+    ).refine(
+        requested_target="GSK3B",
+        article=article_obj,
+        extraction=extraction(),
+        accepted_mentions=[mention("Lys85", "LYS", 85)],
+        rejected_mentions=[rejected("Glu64")],
+        target_aliases=["GSK-3β"],
+    )
+
+    assert len(client.requests) == 2
+    assert client.requests[1].response_json_schema == refinement_payload_response_schema(
+        article=article_obj,
+        requested_target="GSK3B",
+        target_aliases=["GSK-3β"],
+    )
+    assert "Required RefinementPayload JSON schema:" in client.requests[1].prompt
+    assert "Remove wrapper fields such as response_type" in client.requests[1].prompt
+    assert "Convert log_entry-style items into that shape" in client.requests[1].prompt
+    assert "article_id must exactly equal: paper-1" in client.requests[1].prompt
 
 
 def test_malformed_output_repaired_once() -> None:

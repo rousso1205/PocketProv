@@ -1,0 +1,24 @@
+{
+  "confidence": 0.95,
+  "contains_residue_level_binding_evidence": true,
+  "evidence": [
+    {
+      "end_char": 55,
+      "section_title": "Binding affinity of morin to GSK3b",
+      "source_id": "section-0009",
+      "start_char": 10,
+      "text": "The N-terminally His6-tagged GSK3b protein was immobilized onto the NTA-coupled surface of the chip, and then 6 different concentrations of morin solution was passed over the chip."
+    },
+    {
+      "end_char": 65,
+      "section_title": "Structural comparison of morin binding",
+      "source_id": "section-0008",
+      "start_char": 10,
+      "text": "The hydroxyl group at C-3 of the C ring overlaps with an oxygen atom in the a-phosphate that forms an ionic interaction with Lys85."
+    }
+  ],
+  "is_relevant": true,
+  "paper_id": "input:gsk3b_morin_paper.pdf",
+  "reason": "The paper provides detailed structural and binding evidence for morin's interaction with GSK3b, including: 1) Structural superposition with ADP-Mg2+ and inhibitory peptide, 2) Binding affinity measured via SPR, 3) Structural comparison with DAPK1/morin, 4) Detailed molecular interactions and binding modes, and 5) Biochemical data on binding affinity (Kd ~67 mM). These findings support the conclusion that morin binds to GSK3b with moderate affinity, and its structural features suggest potential for design of more potent inhibitors.",
+  "target_matches": true
+}

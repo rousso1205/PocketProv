@@ -50,6 +50,8 @@ def test_stage6_top_unmerged_result_generates_grid_and_exports(tmp_path: Path) -
     assert pdb_text.count("HETATM") == metrics["final_grid_point_count"]
     assert "center_x" in vina and "size_z" in vina
     assert selected["tie_or_ambiguity_state"] is False
+    assert selected["source_reference"]["kind"] == "unmerged"
+    assert selected["source_reference"]["source_component_ids"] == ["pocket_b"]
     assert "pocket1" not in summary
     assert str(tmp_path) not in summary
 
@@ -80,6 +82,9 @@ def test_stage6_top_merged_result_uses_union_components(tmp_path: Path) -> None:
         "pocket_a",
         "pocket_b",
     ]
+    assert selected["source_reference"]["kind"] == "merged"
+    assert selected["source_reference"]["selected_result_id"] == "merged_pocket_a_pocket_b"
+    assert selected["source_reference"]["source_component_ids"] == ["pocket_a", "pocket_b"]
 
 
 def test_stage6_tied_results_preserve_ambiguity_but_select_deterministically(

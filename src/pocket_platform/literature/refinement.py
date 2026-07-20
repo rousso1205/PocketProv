@@ -3,8 +3,9 @@
 from __future__ import annotations
 
 import json
+from copy import deepcopy
 from dataclasses import dataclass, field
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import BaseModel, Field, ValidationError
 
@@ -16,6 +17,7 @@ from pocket_platform.llm.prompts.refinement import (
     build_refinement_repair_prompt,
 )
 from pocket_platform.schemas.literature import (
+    ExtractedLiteraturePocket,
     ExtractedResidueMention,
     LiteratureExtractionResult,
     LiteratureRefinementResult,
@@ -40,8 +42,34 @@ class RefinementChange(BaseModel):
     related_id: str | None = None
 
 
+class RefinementDraft(BaseModel):
+    """Provider-owned refinement fields.
+
+    Rejected mentions are intentionally absent. They are immutable
+    application-owned audit records and are copied into the final public
+    LiteratureRefinementResult after provider output validation.
+    """
+
+    article_id: str
+    requested_target: str
+    target_aliases: list[str] = Field(default_factory=list)
+    accepted_mentions: list[ExtractedResidueMention] = Field(default_factory=list)
+    literature_pockets: list[ExtractedLiteraturePocket] = Field(default_factory=list)
+
+    model_config = {"extra": "forbid"}
+
+
+class RefinementProviderPayload(BaseModel):
+    """Provider response payload for accepted refinement plus sidecar change log."""
+
+    refinement: RefinementDraft
+    change_log: list[RefinementChange] = Field(default_factory=list)
+
+    model_config = {"extra": "forbid"}
+
+
 class RefinementPayload(BaseModel):
-    """Provider response payload for refinement plus sidecar change log."""
+    """Application-owned refinement payload returned by this module."""
 
     refinement: LiteratureRefinementResult
     change_log: list[RefinementChange] = Field(default_factory=list)
@@ -69,6 +97,11 @@ class LiteratureRefinementStage:
         """Return a schema-validated literature refinement result."""
 
         article_text = _structured_article_text(article, self.settings.maximum_article_characters)
+        response_schema = refinement_payload_response_schema(
+            article=article,
+            requested_target=requested_target,
+            target_aliases=target_aliases or [],
+        )
         response = self.llm_client.generate(
             LLMRequest(
                 prompt=build_refinement_prompt(
@@ -78,8 +111,10 @@ class LiteratureRefinementStage:
                     accepted_count=len(accepted_mentions),
                     rejected_count=len(rejected_mentions),
                     article_text=article_text,
+                    response_schema=response_schema,
                 ),
                 json_response_mode=True,
+                response_json_schema=response_schema,
                 request_metadata={
                     "stage": "literature_pocket_refinement",
                     "paper_id": article.metadata.paper_id,
@@ -93,6 +128,7 @@ class LiteratureRefinementStage:
                 article,
                 requested_target,
                 target_aliases or [],
+                accepted_mentions,
                 rejected_mentions,
             )
         except MalformedLLMResponseError as error:
@@ -104,8 +140,10 @@ class LiteratureRefinementStage:
                         article=article,
                         invalid_response=response.raw_text,
                         validation_error=str(error),
+                        response_schema=response_schema,
                     ),
                     json_response_mode=True,
+                    response_json_schema=response_schema,
                     request_metadata={
                         "stage": "literature_pocket_refinement_schema_repair",
                         "paper_id": article.metadata.paper_id,
@@ -118,6 +156,7 @@ class LiteratureRefinementStage:
                 article,
                 requested_target,
                 target_aliases or [],
+                accepted_mentions,
                 rejected_mentions,
             )
 
@@ -148,11 +187,36 @@ def refine_literature_pockets(
     )
 
 
+def refinement_payload_response_schema(
+    *,
+    article: StructuredArticle,
+    requested_target: str,
+    target_aliases: list[str],
+) -> dict[str, Any]:
+    """Return an article-specific provider schema for structured output.
+
+    The provider schema excludes rejected_mentions. The application restores
+    previously validated rejected audit records verbatim after parsing.
+    """
+
+    schema = deepcopy(RefinementProviderPayload.model_json_schema())
+    _forbid_extra_properties(schema)
+    refinement_properties = schema["$defs"]["RefinementDraft"]["properties"]
+    refinement_properties["article_id"]["const"] = article.metadata.paper_id
+    refinement_properties["requested_target"]["const"] = requested_target
+    refinement_properties["target_aliases"] = {
+        "const": target_aliases,
+        "title": "Target Aliases",
+    }
+    return schema
+
+
 def _parse_refinement_payload(
     raw_text: str,
     article: StructuredArticle,
     requested_target: str,
     target_aliases: list[str],
+    previous_accepted_mentions: list[ExtractedResidueMention],
     previous_rejected_mentions: list[RejectedResidueMention],
 ) -> RefinementPayload:
     try:
@@ -166,26 +230,54 @@ def _parse_refinement_payload(
         msg = "refinement response must contain refinement and change_log"
         raise MalformedLLMResponseError(msg)
     try:
-        payload = RefinementPayload.model_validate(parsed)
+        provider_payload = RefinementProviderPayload.model_validate(parsed)
     except ValidationError as error:
-        msg = "literature refinement response failed schema validation"
+        msg = f"literature refinement response failed schema validation: {error}"
         raise MalformedLLMResponseError(msg) from error
 
     _validate_refinement_contract(
-        payload.refinement,
+        provider_payload.refinement,
         article,
         requested_target,
         target_aliases,
+        previous_accepted_mentions,
         previous_rejected_mentions,
     )
-    return payload
+    accepted_by_id = {mention.mention_id: mention for mention in previous_accepted_mentions}
+    accepted_ids = {
+        mention.mention_id
+        for mention in provider_payload.refinement.accepted_mentions
+        if mention.mention_id in accepted_by_id
+    }
+    reconstructed_accepted = [
+        accepted_by_id[mention_id]
+        for mention_id in sorted(accepted_ids, key=_candidate_sort_key)
+    ]
+    reconstructed_pockets = _reconstruct_literature_pockets(
+        provider_payload.refinement.literature_pockets,
+        accepted_by_id,
+        accepted_ids,
+    )
+    refinement = LiteratureRefinementResult(
+        article_id=provider_payload.refinement.article_id,
+        requested_target=provider_payload.refinement.requested_target,
+        target_aliases=provider_payload.refinement.target_aliases,
+        accepted_mentions=reconstructed_accepted,
+        rejected_mentions=list(previous_rejected_mentions),
+        literature_pockets=reconstructed_pockets,
+    )
+    return RefinementPayload(
+        refinement=refinement,
+        change_log=provider_payload.change_log,
+    )
 
 
 def _validate_refinement_contract(
-    refinement: LiteratureRefinementResult,
+    refinement: RefinementDraft,
     article: StructuredArticle,
     requested_target: str,
     target_aliases: list[str],
+    previous_accepted_mentions: list[ExtractedResidueMention],
     previous_rejected_mentions: list[RejectedResidueMention],
 ) -> None:
     if refinement.article_id != article.metadata.paper_id:
@@ -195,21 +287,82 @@ def _validate_refinement_contract(
     if refinement.target_aliases != target_aliases:
         raise MalformedLLMResponseError("refinement target_aliases do not match input")
 
-    missing_rejected = {
-        mention.mention_id
-        for mention in previous_rejected_mentions
-        if mention.mention_id not in {item.mention_id for item in refinement.rejected_mentions}
-    }
-    if missing_rejected:
-        raise MalformedLLMResponseError(
-            f"refinement dropped previously rejected mentions: {sorted(missing_rejected)}"
-        )
+    rejected_ids = {mention.mention_id for mention in previous_rejected_mentions}
+    accepted_ids = {mention.mention_id for mention in previous_accepted_mentions}
 
-    for mention in refinement.accepted_mentions:
-        if not mention.evidence.text:
+    for accepted_mention in refinement.accepted_mentions:
+        if accepted_mention.mention_id in rejected_ids:
             raise MalformedLLMResponseError(
-                f"accepted mention {mention.mention_id} is missing evidence"
+                "refinement accepted mention references previously rejected candidate "
+                f"{accepted_mention.mention_id}"
             )
+        if accepted_mention.mention_id not in accepted_ids:
+            continue
+        trusted = next(
+            item
+            for item in previous_accepted_mentions
+            if item.mention_id == accepted_mention.mention_id
+        )
+        if accepted_mention.source_notation != trusted.source_notation:
+            raise MalformedLLMResponseError(
+                "refinement attempted to alter accepted mention source notation "
+                f"{accepted_mention.mention_id}"
+            )
+    for rejected_mention in previous_rejected_mentions:
+        if rejected_mention.source_notation.startswith("section-"):
+            msg = (
+                f"rejected mention {rejected_mention.mention_id} uses section ID "
+                "as residue notation"
+            )
+            raise MalformedLLMResponseError(msg)
+
+
+def _reconstruct_literature_pockets(
+    provider_pockets: list[ExtractedLiteraturePocket],
+    accepted_by_id: dict[str, ExtractedResidueMention],
+    accepted_ids: set[str],
+) -> list[ExtractedLiteraturePocket]:
+    pockets: list[ExtractedLiteraturePocket] = []
+    assigned_ids: set[str] = set()
+    for pocket in provider_pockets:
+        mention_ids = [
+            mention.mention_id
+            for mention in pocket.residue_mentions
+            if mention.mention_id in accepted_ids
+        ]
+        assigned_ids.update(mention_ids)
+        mentions = [accepted_by_id[mention_id] for mention_id in mention_ids]
+        pockets.append(pocket.model_copy(update={"residue_mentions": mentions}))
+    if accepted_ids and assigned_ids != accepted_ids:
+        missing = sorted(accepted_ids - assigned_ids, key=_candidate_sort_key)
+        raise MalformedLLMResponseError(
+            f"refinement left accepted candidates unassigned to pockets: {missing}"
+        )
+    if accepted_ids and not any(pocket.residue_mentions for pocket in pockets):
+        raise MalformedLLMResponseError(
+            "refinement accepted mentions but all literature pockets are empty"
+        )
+    return pockets
+
+
+def _candidate_sort_key(value: str) -> tuple[int, str]:
+    if value.startswith("candidate-"):
+        try:
+            return (int(value.removeprefix("candidate-")), value)
+        except ValueError:
+            pass
+    return (10**9, value)
+
+
+def _forbid_extra_properties(schema_part: Any) -> None:
+    if isinstance(schema_part, dict):
+        if schema_part.get("type") == "object" and "properties" in schema_part:
+            schema_part["additionalProperties"] = False
+        for value in schema_part.values():
+            _forbid_extra_properties(value)
+    elif isinstance(schema_part, list):
+        for item in schema_part:
+            _forbid_extra_properties(item)
 
 
 def _structured_article_text(article: StructuredArticle, maximum_characters: int) -> str:

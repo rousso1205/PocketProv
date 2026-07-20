@@ -1,0 +1,959 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Crystal structure of GSK3b in complex with the flavonoid, morin</title>
+				<funder ref="#_dFjZ9Z5 #_7qMwcaV #_5skr3cz #_YTVWnqr">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_9x8qqSX #_G6yvCDs #_TSGE2B5">
+					<orgName type="full">Ministry of Science and ICT</orgName>
+				</funder>
+				<funder ref="#_f6xfRaH">
+					<orgName type="full">Ministry of Agriculture, Food and Rural Affairs</orgName>
+					<orgName type="abbreviated">MAFRA</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Agriculture, Food and Rural Affairs Research Center Support Program</orgName>
+				</funder>
+				<funder ref="#_6Rcwt8d">
+					<orgName type="full">National Research Foundation of Korea</orgName>
+					<orgName type="abbreviated">NRF</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Kuglae</forename><surname>Kim</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Systems Biology</orgName>
+								<orgName type="department" key="dep2">College of Life Science and Biotechnology</orgName>
+								<orgName type="institution">Yonsei University</orgName>
+								<address>
+									<postCode>120-749</postCode>
+									<settlement>Seoul</settlement>
+									<country key="KR">Republic of Korea</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Pharmacology</orgName>
+								<orgName type="institution">University of North Carolina at Chapel Hill School of Medicine</orgName>
+								<address>
+									<addrLine>Chapel Hill</addrLine>
+									<postCode>27516</postCode>
+									<region>NC</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jeong</forename><forename type="middle">Seok</forename><surname>Cha</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Systems Biology</orgName>
+								<orgName type="department" key="dep2">College of Life Science and Biotechnology</orgName>
+								<orgName type="institution">Yonsei University</orgName>
+								<address>
+									<postCode>120-749</postCode>
+									<settlement>Seoul</settlement>
+									<country key="KR">Republic of Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jin-Sik</forename><surname>Kim</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Agricultural Biotechnology</orgName>
+								<orgName type="department" key="dep2">Center for Food Safety and Toxicology</orgName>
+								<orgName type="department" key="dep3">Center for Food and Bioconvergence</orgName>
+								<orgName type="department" key="dep4">Research Institute for Agriculture and Life Sciences</orgName>
+								<orgName type="institution">Seoul National University</orgName>
+								<address>
+									<postCode>08826</postCode>
+									<settlement>Seoul</settlement>
+									<country key="KR">Republic of Korea</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Unit on Structural and Chemical Biology of Membrane Proteins, Cell Biology and Neurobiology Branch</orgName>
+								<orgName type="institution" key="instit1">National Institute of Child Health and Human Development</orgName>
+								<orgName type="institution" key="instit2">National Institutes of Health</orgName>
+								<address>
+									<addrLine>35A Convent Drive</addrLine>
+									<postCode>20892</postCode>
+									<settlement>Bethesda</settlement>
+									<region>MD</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jinsook</forename><surname>Ahn</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Agricultural Biotechnology</orgName>
+								<orgName type="department" key="dep2">Center for Food Safety and Toxicology</orgName>
+								<orgName type="department" key="dep3">Center for Food and Bioconvergence</orgName>
+								<orgName type="department" key="dep4">Research Institute for Agriculture and Life Sciences</orgName>
+								<orgName type="institution">Seoul National University</orgName>
+								<address>
+									<postCode>08826</postCode>
+									<settlement>Seoul</settlement>
+									<country key="KR">Republic of Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Nam-Chul</forename><surname>Ha</surname></persName>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Hyun-Soo</forename><surname>Cho</surname></persName>
+							<email>hscho8@yonsei.ac.kr</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Systems Biology</orgName>
+								<orgName type="department" key="dep2">College of Life Science and Biotechnology</orgName>
+								<orgName type="institution">Yonsei University</orgName>
+								<address>
+									<postCode>120-749</postCode>
+									<settlement>Seoul</settlement>
+									<country key="KR">Republic of Korea</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Agricultural Biotechnology</orgName>
+								<orgName type="department" key="dep2">Center for Food Safety and Toxicology</orgName>
+								<orgName type="department" key="dep3">Center for Food and Bioconvergence</orgName>
+								<orgName type="department" key="dep4">Research Institute for Agriculture and Life Sciences</orgName>
+								<orgName type="institution">Seoul National University</orgName>
+								<address>
+									<postCode>08826</postCode>
+									<settlement>Seoul</settlement>
+									<country key="KR">Republic of Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Crystal structure of GSK3b in complex with the flavonoid, morin</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">756E39AF7940837AFE5233780A7A0555</idno>
+					<idno type="DOI">10.1016/j.bbrc.2018.08.182</idno>
+					<note type="submission">Received 21 August 2018 Accepted 28 August 2018</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-07-19T12:51+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>GSK3 Morin Alzheimer&apos;s disease Complex structure Natural compound</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>GSK3b is a key kinase that plays a role in cellular signaling pathways. In Alzheimer's disease (AD), GSK3b has been implicated in hyperphosphorylation of tau proteins in the neuron, which is a hallmark of AD. Morin, a flavonoid that is abundant in nature, was found as an inhibitor of GSK3b that can reduce tau pathology in vivo and in vitro. In this study, we determined the crystal structure of GSK3b in complex with morin. The structure revealed that morin inhibits GSK3b by binding to the ATP binding pocket. Our findings augment the potential of morin as a functional food to help prevent AD, as well as to provide structural information to develop new therapeutics based on the morin skeleton.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p>Glycogen synthase kinase 3b (GSK3b) is a Ser/Thr protein kinase that was originally identified as a key regulator of glycogen metabolism in the insulin signaling pathway. The enzyme is now known to be involved in various biological functions, including the Wnt, Hedgehog, Notch, and inflammation signaling pathways <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b1">2]</ref>. Unlike most kinases, GSK3b has a constitutive activity in its resting state and transduces cellular signaling via inhibition of its activity <ref type="bibr" target="#b2">[3]</ref>.</p><p>In neurons, GSK3b is highly expressed and plays important roles in regulating structural and metabolic plasticity by phosphorylating diverse proteins <ref type="bibr" target="#b3">[4]</ref>. Especially, GSK3b phosphorylates tau proteins, which are microtubule-associated proteins abundantly expressed in neurons of the peripheral and central nervous systems <ref type="bibr" target="#b4">[5]</ref>. The phosphorylation state of tau regulates the binding ability and stabilization of microtubules. However, the hyperphosphorylation of tau proteins can lead to their detachment from microtubules and formation of filamentous self-aggregates in the neuron <ref type="bibr" target="#b5">[6]</ref>. This insoluble deposition of tau proteins in neurons results in a class of diseases collectively known as tauopathies <ref type="bibr" target="#b6">[7]</ref>. Tauopathies encompass more than 20 clinicopathological entities, including Alzheimer's disease (AD). b-Amyloid precursor protein (APP), presenilin, and tau exert crucial roles in the pathogenesis of AD. Increased production of amyloid b protein (Ab), converted from APP by presenilin, results in deposition into plaque in the extracellular region, and leads to the pathogenic hyperphosphorylation of tau by increasing the activity of GSK3b. However, how GSK3b activity is elevated by Ab has not been fully understood <ref type="bibr" target="#b5">[6]</ref>.</p><p>Morin (3,5,7,2 0 ,4 0 -pentahydroxyflavone) is a flavonoid with antioxidant properties that can protect cells against damage from oxygen radicals. Morin was originally isolated from mulberry figs and heartwood of old fustic (Chlorophora tinctoria), and it is rich in many oriental medicinal herbs <ref type="bibr" target="#b7">[8]</ref>; thus, it can be isolated from nature. Morin has diverse physiological effects, including anticancer effects <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b9">10]</ref>. Morin was previously reported to directly inhibit GSK3b, resulting in blocking GSK3b-induced tau phosphorylation in vitro and in vivo <ref type="bibr" target="#b10">[11]</ref>. Furthermore, morin attenuated Ab-induced tau phosphorylation and cytotoxicity in human neurons <ref type="bibr" target="#b10">[11]</ref>. Reductions in tau hyperphosphorylation were observed in hippocampal neurons in a 3xTg-AD mouse model by intraperitoneal administration of morin for 7 days <ref type="bibr" target="#b10">[11]</ref>. However, it remains unknown how morin inhibits GSK3b at the atomic level. In this study, we present the structural basis for the role of morin by presenting the crystal structure of GSK3b in complex with morin.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Materials and methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Expression and purification</head><p>The expression and purification of the mouse GSK3b kinase domain have been previously described <ref type="bibr" target="#b11">[12]</ref>. Mouse GSK3b (residues 14e420) was ligated into the pFASTBAC-HTA vector (Invitrogen, USA) to generate the recombinant baculovirus for the Bacto-Bac baculovirus expression system (Invitrogen). The resulting construct had an appended His6-affinity purification tag and a cleavage site for the TEV protease to GSK3b sequence. According to the manufacturer's instructions, recombinant baculovirus was constructed. The protein was expressed after infection of the virus at a multiplicity of infection of 5 in 2.0 Â 10 6 SF9 cells in CCM3 media (Hyclone, USA). The cells were harvested by centrifugation and stored at À80 C until use. The cells were thawed in a buffer consisting of 20 mM HEPES (pH 7.5), 500 mM NaCl, 20 mM imidazole, 3 mM b-mercaptoethanol, and 10% glycerol and disrupted by homogenization (100 strokes). The cell lysate was applied to Ni-NTA metal affinity chromatography, and then, the His6-tagged protein was pooled and incubated with the recombinant TEV protease overnight to cleave the His6 tag. After changing the buffer by a desalting column in a buffer containing 20 mM HEPES (pH 7.5), 50 mM NaCl, and 1 mM DTT, Resource S column (GE Healthcare, USA) was applied using a linear gradient of 0.05e1 M NaCl in 20 mM HEPES (pH 7.5). The GSK3b protein was eluted at 150 mM NaCl, and the fractions were pooled. The final protein sample was concentrated to 5 mg/mL using a centrifugal concentrator (Millipore, USA).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Crystallization</head><p>Prior to the crystallization, morin (Sigma, USA) was incubated at 5 mM final concentration in the GSK3b protein sample (5 mg/ml) for 30 min at 4 C. Co-crystallization of the GSK3b protein with morin was performed using the hanging drop vapor diffusion technique. The plate crystals were observed at 17 C under a condition optimized for hanging drop experiments by mixing 1.5 mL of the protein sample with the same volume of the reservoir solution containing 18% (v/v) PEG 4000, 100 mM sodium citrate (pH 6.5), and 5% (v/v) 2-propanol.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Data collection and structural determination</head><p>The crystals were briefly soaked in a cryoprotectant solution of the reservoir solution supplemented with 20% ethylene glycol. Diffraction data were collected from single crystals flash-frozen at À173 C in a nitrogen stream. The dataset was measured to a 2.14 Å resolution using a beamline 5C on a Pohang accelerator laboratory synchrotron with X-rays at a 1.0 Å wavelength <ref type="bibr" target="#b12">[13]</ref>. The data were auto-indexed and processed with the HKL suite <ref type="bibr" target="#b13">[14]</ref>. The crystals of GSK3b with morin complex belonged to the space group P2 1 . The crystal structure was solved by molecular replacement using human GSK3b, PDB code 1I09 <ref type="bibr" target="#b14">[15]</ref> as the search model in the program MOLREP <ref type="bibr" target="#b15">[16]</ref>. Coot was used for the visualization of the electron density maps and the manual rebuilding of the atomic model <ref type="bibr" target="#b16">[17]</ref>. The model was refined using the program REFMAC5 <ref type="bibr" target="#b17">[18]</ref> at a 2.14 Å resolution.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">Surface plasmon resonance (SPR)</head><p>For the SPR experiment, we prepared the His6-tagged GSK3b protein by skipping the TEV cleavage step during purification. The purified His6-tagged GSK3b protein was immobilized in the GLH sensor chip (BIO-RAD) by using the ProteOn™ XPR36 machine. Morin in DMSO was prepared at various concentrations (0, 6.25, 12.5, 25, 50, and 100 mM), and each was passed over the GSK3bimmobilized chip. All data were processed by the 1:1 Langmuir binding model, and the binding kinetics and dissociation constant (kD) were calculated.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Structural determination and overall structure</head><p>Recombinant GSK3b produced in the insect cells using the baculovirus expression system was co-crystallized with morin. The crystal structure of the complex was solved by the molecular replacement method using a known structure of human GSK3b <ref type="bibr" target="#b14">[15]</ref> as a search model. The asymmetric unit contained four GSK3b protomers. The Ramachandran plot showed that 100% of the nonglycine residues were in favored or allowed regions. The refined model presented good stereochemistry, as evaluated by the program MolProbity <ref type="bibr" target="#b18">[19]</ref>. The crystallographic data and refinement statistics are shown in Table <ref type="table" target="#tab_0">1</ref>.</p><p>The overall structures of GSK3b was almost identical to the GSK3b structures of apo-form, ADP complex, ADP, and an inhibitory peptide bound complex <ref type="bibr" target="#b19">[20]</ref>. Each protomer consisted of the Nterminal domain (N-lobe) and the C-terminal domain (C-lobe) between the nucleotide and substrate binding sites as shown in Fig. <ref type="figure" target="#fig_0">1A</ref>. All protomers contained a phosphorylated tyrosine at residue 216 as observed in previous structures <ref type="bibr" target="#b19">[20]</ref>. The asymmetric unit could be divided into two dimers, and the root-mean-square deviation (RMSD) value between the two dimers was 2.68 Å between the 637 matched Ca atoms (Fig. <ref type="figure" target="#fig_0">1B</ref>). Each dimer consists of two GSK3b molecules that had interactions between the N-lobe and C-lobe (Fig. <ref type="figure" target="#fig_0">1C</ref>), which was different from the putative dimeric unit of human and mouse GSK3b <ref type="bibr" target="#b19">[20]</ref>. The Gly-rich loop in the nucleotide-binding site in the active site pocket was additionally lined with Ser261 and Gly262 residues from the C-lobe of the other protomer in each dimeric group (Fig. <ref type="figure" target="#fig_0">1D</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Binding of morin</head><p>The electron density for morin molecules was clear and strong enough to identify the molecules in the structure (Fig. <ref type="figure" target="#fig_1">2A</ref> and <ref type="figure">B</ref>). The two protomers (chains A and B) of GSK3b in the asymmetric unit contained morin molecules in the active site pockets. Flavonoids have the general structure of a 15-carbon skeleton, consisting of two phenyl rings (A and B) and heterocyclic ring (C). The planar A and C rings were combined, and the B ring was connected to the C2 in the C ring. The B ring of morin was called the resorcinol or metadihydroxybenzene group. The B ring was linked to the A-C ring of morin at C-2 with a slight tilting angle (~10 ) in the map.</p><p>Morin occupied the hydrophobic pocket for the adeninebinding site, lined with three b strands of the N-lobe, the connecting loop between the N-and C-lobes, and two b-strands of the C-lobe. The Gly-rich loop is known for nucleotide binding. Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings. The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. <ref type="figure" target="#fig_1">2C</ref>). The hydroxyl group at the C-3 in the C ring makes a polar interaction with the side chain of Lys85. The dihydroxybenzene group of the B ring occupied the nucleotidebinding site mainly via the hydrophobic interaction. Only a hydrogen bond with the backbone carbonyl group of Asn64 was found in the B ring. Interestingly, the hydroxyl group at C-4' of the B ring also formed a hydrogen bond with the backbone amide group of Gly262 in the other protomer in the dimeric unit, which appeared to reinforce the dimeric arrangement shown in the crystal structure (Fig. <ref type="figure" target="#fig_1">2D</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Structural comparison of morin binding</head><p>The structural superposition onto the GSK3b structure in complex with ADP-Mg 2þ and a inhibitory peptide (PDB code: 4NM3, RMSD 0.624 A between 291 Ca atoms) revealed differential binding between morin and ADP-Mg 2þ <ref type="bibr" target="#b2">[3]</ref>. The A and C rings of morin were structurally comparable to the adenine moiety of ADP, and exhibited deeper binding than the adenine moiety (Fig. <ref type="figure" target="#fig_2">3A</ref>). However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. <ref type="figure" target="#fig_2">3A</ref>). The hydroxyl group at C-3 of the C ring overlaps with an oxygen atom in the a-phosphate that forms an ionic interaction with Lys85.</p><p>The B ring of morin was protruding outward compared to ADP and forms a polar interaction.  We next compared the GSK3b/morin structure with the deathassociated protein kinase 1 (DAPK1)/morin structure, which is another morin-kinase complex structure (PDB code: 5AUY). Interestingly, like GSK3b, DAPK1 also phosphorylated the tau protein and was associated in AD <ref type="bibr" target="#b20">[21]</ref>. We assumed that morin has a synergetic role for AD, because it binds two AD-associating kinases, GSK3b and DAPK1. DAPK1 is a positive mediator of g-interferon induced programmed cell death, and the IC 50 value when it is with morin is 1.6 mM <ref type="bibr" target="#b21">[22]</ref>. In the DAPK1/morin structure, morin is flipped by 180 around the A and C ring axes, and was deeper in the ATP binding pocket compared to morin in the GSK3b complex structure. The morin A and C rings show a similar binding pattern among GSK3b and DAPK1, but the hydroxyl group of C-4 0 in the morin B ring was definitely different. The C-4' of morin bound GSK3b binds to the carboxyl group of Asn64, whereas those that bound DAPK1 bound to the ε2 oxygen of Glu64 and the amino group of Phe162 (Fig. <ref type="figure" target="#fig_2">3B</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">Binding affinity of morin to GSK3b</head><p>To measure the binding affinity of morin to GSK3b, we performed SPR experiments. The N-terminally His6-tagged GSK3b protein was immobilized onto the NTA-coupled surface of the chip, and then 6 different concentrations of morin solution was passed over the chip. The kinetic results showed that the binding affinity was about 67 mM, indicating weak binding between morin and GSK3b (Fig. <ref type="figure" target="#fig_3">4</ref>). This result was consistent with the previous result of a partial inhibition of GSK3b by treatment with 100 mM morin for tau phosphorylation <ref type="bibr" target="#b10">[11]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Discussion</head><p>This study presented the complex structure of GSK3b and morin at a 2.14 Å resolution, which provided the structural basis for understanding the specificity of morin to GSK3b. The hydrophobic adenine-binding site of GSK3b exhibited the ability to accommodate the molecular structure of the A-C ring of the flavonoid. The ribose-binding pocket of GSK3b, linked with the Gly-rich loop, also provides a platform for polar interaction with a hydroxyl group in the B ring. However, since morin was relatively small, compared to the size of the nucleotide binding pocket, the number of the polar interactions involved in morin was less than that of ADP. The dissociation constant of morin to GSK3b was measured as ~67 mM, consistently indicating that morin was not a strong inhibitor of GSK3b. However, if morin was modified based on the structure presented in this study, the derivatives would be stronger inhibitors. Thus, our structure would provide a valuable starting point to design more potent GSK3b inhibitors.</p><p>To date, many compounds that strongly inhibit GSK3b have been developed to control diverse human diseases, including AD. The inhibitory compounds have stronger affinities than morin, and some of them have a complex structure with GSK3b <ref type="bibr" target="#b22">[23]</ref>. However, it would be reasonable to control AD with functional foods rather than medicines because it is a slowly progressive and non-fatal disease until its later stages. Morin can be regarded as a safe ingredient from food and has been reported to have many physiological effects <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b9">10]</ref>. Morin could show anti-AD activity with minimal deleterious effects if it was taken every day at a reasonable dose. Morin also has the ability to penetrate the bloodebrain barrier, which would make morin more promising as a functional food ingredient to prevent or delay AD <ref type="bibr" target="#b10">[11]</ref>. Moreover, the mild inhibition of GSK3b would be beneficial for the control of type 2 diabetes mellitus because the inhibition of GSK3b is also involved in the activation of the insulin signaling <ref type="bibr" target="#b23">[24]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Accession number</head><p>The coordinates of GSK3b with morin and the structure factors have been deposited in the Protein Data Bank with the code as 6AE3. </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc>Fig. 1. Overall structure of GSK3b. (A) The dimeric structure of GSK3b/morin is shown in the cartoon representation. Each protomer is colored differently (light blue and cyan). The morin molecules and phosphorylated Tyr residues are shown in stick representations. (B) The superimposed structure of dimer group 1 (light blue and cyan for chains A and B, respectively) and group 2 (magenta and yellow for chains C and D, respectively) is shown in the ribbon diagram. (C) The superimposed structure of GSK3b/morin (light blue and cyan) and the putative dimeric unit previously observed (PDB code: 1H8F) (light blue and salmon) is shown in the cartoon diagram. (D) Close-up view of the dimeric interface between Gly-rich loop of protomer 1 (light blue) and C-lobe of protomer 2 (cyan), marked by a black box. (For interpretation of the references to color in this figure legend, the reader is referred to the Web version of this article.)</figDesc><graphic coords="3,104.09,66.73,396.95,341.97" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc>Fig. 2. The morin binding environment. (A) The protomer of GSK3b (cartoon diagram) in complex with morin (stick representation; yellow and red). The N-lobe is in green, and the C-lobe in light blue. The ATP binding pocket is marked by a red broken box. (B) The electron density map of morin and the vicinity residues (green and light blue) are shown in mesh. The 2Fo-Fc map of morin and residues are contoured at 2.0 s and are shown in the grey mesh. (C) The detailed view of the binding mode of morin to GSK3b is shown in stick diagram. Hydrogen bonds are indicated by the black dashed lines. The names of the rings and the carbon numbers of morin are labeled in red. (D) Closed up view of the interaction of morin (yellow) and G262 of protomer 2 (cyan) are shown in the stick diagram. (For interpretation of the references to color in this figure legend, the reader is referred to the Web version of this article.)</figDesc><graphic coords="4,94.39,66.73,396.95,328.59" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc>Fig. 3. Structural comparison of binding of morin to ADP-Mg 2þ in GSK3b, and to morin in DAPK1. (A) Superposed GSK3b structures in complex with morin (yellow backbone) and ADP-Mg 2þ (magenta backbone). N, O, and Mg 2þ are colored by blue, red, and green, respectively. The GSK3b is shown in a Ca representation. (B) The superposed structure of GSK3b/morin complex and DAPK1/morin (PDB; 5AUY) complex. The colors indicate the half circle symbols and labeled. N, O, and Mg 2þ are colored by blue, red, and green, respectively. (For interpretation of the references to color in this figure legend, the reader is referred to the Web version of this article.)</figDesc><graphic coords="4,94.39,477.75,396.95,163.28" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4 .</head><label>4</label><figDesc>Fig. 4. Surface plasmon resonance (SPR) of GSK3b and morin. The binding sensor grams of morin against GSK3b immobilized on the GLH sensor chip (left). The dissociation constant (Kd) values were calculated by an equilibrium analysis using the increasing concentration of the ligands (right).</figDesc><graphic coords="5,75.74,66.73,453.60,165.60" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc>Data collection and refinement statistics.</figDesc><table><row><cell>GSK3b morin complex</cell></row></table><note><p>The numbers in parentheses are statistics for the highest-resolution shell.</p><p>a R free was calculated with 5% of the data set.</p></note></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Please cite this article in press as: K. Kim, et al., Crystal structure of GSK3b in complex with the flavonoid, morin, Biochemical and Biophysical Research Communications (2018), https://doi.org/10.1016/j.bbrc.2018.08.182</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>We thank the staff scientists for assistance at the beamlines <rs type="grantNumber">5A</rs> and <rs type="grantNumber">1A</rs> of the Photon Factory, and the beamline <rs type="grantNumber">5C</rs>, <rs type="grantNumber">7A</rs>, and <rs type="grantNumber">11C</rs> of <rs type="projectName">Pohang Light Source</rs>. This work was supported by the <rs type="funder">National Research Foundation of Korea (NRF)</rs> grant funded by the <rs type="funder">Ministry of Science and ICT</rs> (<rs type="grantNumber">NRF-2016R1A2B2013305</rs> to HSC, <rs type="grantNumber">NRF-2016R1A5A1010764</rs> to HSC, <rs type="grantNumber">NRF-2017M3A9F6029755</rs> to HSC and NCH) and by <rs type="institution">Korea Institute of Planning and Evaluation for Technology in Food, Agriculture, Forestry (IPET)</rs> through <rs type="funder">Agriculture, Food and Rural Affairs Research Center Support Program</rs>, funded by <rs type="funder">Ministry of Agriculture, Food and Rural Affairs (MAFRA)</rs> (<rs type="grantNumber">710012-03-1-HD120</rs> to NCH).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_dFjZ9Z5">
+					<idno type="grant-number">5A</idno>
+				</org>
+				<org type="funding" xml:id="_7qMwcaV">
+					<idno type="grant-number">1A</idno>
+				</org>
+				<org type="funding" xml:id="_5skr3cz">
+					<idno type="grant-number">5C</idno>
+				</org>
+				<org type="funding" xml:id="_YTVWnqr">
+					<idno type="grant-number">7A</idno>
+				</org>
+				<org type="funded-project" xml:id="_6Rcwt8d">
+					<idno type="grant-number">11C</idno>
+					<orgName type="project" subtype="full">Pohang Light Source</orgName>
+				</org>
+				<org type="funding" xml:id="_9x8qqSX">
+					<idno type="grant-number">NRF-2016R1A2B2013305</idno>
+				</org>
+				<org type="funding" xml:id="_G6yvCDs">
+					<idno type="grant-number">NRF-2016R1A5A1010764</idno>
+				</org>
+				<org type="funding" xml:id="_TSGE2B5">
+					<idno type="grant-number">NRF-2017M3A9F6029755</idno>
+				</org>
+				<org type="funding" xml:id="_f6xfRaH">
+					<idno type="grant-number">710012-03-1-HD120</idno>
+				</org>
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Appendix A. Supplementary data Supplementary data related to this article can be found at <ref type="url" target="https://doi.org/10.1016/j.bbrc.2018.08.182">https://doi.org/10.1016/j.bbrc.2018.08.182</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Transparency document</head><p>Transparency document related to this article can be found online at <ref type="url" target="https://doi.org/10.1016/j.bbrc.2018.08.182">https://doi.org/10.1016/j.bbrc.2018.08.182</ref>.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Glycogen synthase kinase-3: properties, functions, and regulation</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">P</forename><surname>Hoeflich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Woodgett</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Rev</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<date type="published" when="2001">2001. 2527e2540</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Toll-like receptor-mediated cytokine production is differentially regulated by glycogen synthase kinase 3</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Martin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Rehani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Jope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Michalek</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Immunol</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="777" to="e784" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Structural basis of GSK-3 inhibition by N-terminal phosphorylation and by the Wnt receptor LRP6</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Stamos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Chu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Enos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Shah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">I</forename><surname>Weis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Elife</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page">1998</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Evidence that glycogen synthase kinase-3 isoforms have distinct substrate preference in the brain</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Soutar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">Y</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Williamson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Peggie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Hastie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Mclauchlan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Snider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">R</forename><surname>Gordon-Weeks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Sutherland</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurochem</title>
+		<imprint>
+			<biblScope unit="volume">115</biblScope>
+			<biblScope unit="page" from="974" to="e983" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Untangling the tau gene association with neurodegenerative disorders</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Pittman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">C</forename><surname>Fung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Silva</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hum. Mol. Genet</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="188" to="R195" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The GSK3 hypothesis of Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hooper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Killick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lovestone</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurochem</title>
+		<imprint>
+			<biblScope unit="volume">104</biblScope>
+			<biblScope unit="page" from="1433" to="e1439" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Tauopathies: classification and clinical update on neurodegenerative diseases associated with microtubule-associated protein tau</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Williams</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Intern. Med. J</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="652" to="e660" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">The isolation and purification of morin on an ionexchange resin</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Morris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Gage</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Sh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Am. Pharmaceut. Assoc</title>
+		<imprint>
+			<biblScope unit="volume">73</biblScope>
+			<biblScope unit="page" from="3340" to="e3341" />
+			<date type="published" when="1951">1951</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Combination treatment with flavonoid morin and telomerase inhibitor MST312 reduces cancer stem cell traits by targeting STAT3 and telomerase</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Chung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Oliva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dwabe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">V</forename><surname>Vadgama</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Oncol</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="487" to="e498" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Molecular mechanism of anti-cancerous potential of Morin extracted from mulberry in Hela cells</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Thakur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">J</forename><surname>Wei</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Food Chem. Toxicol</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="466" to="e475" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Morin attenuates tau hyperphosphorylation by inhibiting GSK3beta</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Gong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">R</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Piao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Jo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">Y</forename><surname>Chung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">C</forename><surname>Ha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Mattson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Dis</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="223" to="e230" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Structural analysis of mouse GSK3b fused with the LRP6 peptide</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Cha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-S</forename><surname>Cho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N.-C</forename><surname>Ha</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biodesign</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="55" to="e60" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">The protein crystallography beamlines at the Pohang light source II</title>
+		<author>
+			<persName><forename type="first">S.-Y</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S.-C</forename><surname>Ha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y.-G</forename><surname>Kim</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biodesign</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="30" to="e34" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Processing of X-ray diffraction data collected in oscillation mode</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Otwinowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Minor</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Meth. Enzymol</title>
+		<imprint>
+			<biblScope unit="volume">276</biblScope>
+			<biblScope unit="page" from="307" to="e326" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Structure of GSK3beta reveals a primed phosphorylation mechanism</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Haar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Coll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Austen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">M</forename><surname>Hsiao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Swenson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Jain</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="593" to="e596" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">MOLREP: an automated program for molecular replacement</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Vagin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Teplyakov</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Appl. Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="1022" to="e1025" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Coot: model-building tools for molecular graphics</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Emsley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Cowtan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr. D</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<date type="published" when="2004">2004. 2126e2132</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">REFMAC5 dictionary: organization of prior chemical knowledge and guidelines for its use</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Vagin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Steiner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Lebedev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Potterton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mcnicholas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Long</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">N</forename><surname>Murshudov</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr D Biol Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<date type="published" when="2004">2004. 2184e2195</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">MolProbity: all-atom contacts and structure validation for proteins and nucleic acids</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">W</forename><surname>Davis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Leaver-Fay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">B</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Block</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Kapral</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">W</forename><surname>Murray</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Res</title>
+		<editor>
+			<persName><forename type="first">W</forename><forename type="middle">B</forename><surname>Arendall 3rd</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">J</forename><surname>Snoeyink</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Richardson</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Richardson</surname></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="375" to="W383" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Crystal structure of glycogen synthase kinase 3 beta: structural basis for phosphateprimed substrate specificity and autoinhibition</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Dajani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Fraser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Roe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Young</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Good</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Dale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">H</forename><surname>Pearl</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="page" from="721" to="e732" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Death-associated protein kinase 1 has a critical role in aberrant tau protein regulation and function</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>You</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kimchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">Z</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Lee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Death Dis</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">1237</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Structural insight into the interactions between death-associated protein kinase 1 and natural flavonoids</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Yokoyama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kosaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mizuguchi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="page" from="7400" to="e7408" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Design and synthesis of 7-hydroxy-1H-benzoimidazole derivatives as novel inhibitors of glycogen synthase kinase-3beta</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Shin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">S</forename><surname>Heo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">Y</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">S</forename><surname>Cho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">E</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">L</forename><surname>Hyun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Cho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">S</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ro</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioorg. Med. Chem. Lett</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="5686" to="e5689" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Development of Akt-activated GSK3beta inhibitory peptide</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Piao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">Y</forename><surname>Yoon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">R</forename><surname>Moon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Jung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">C</forename><surname>Ha</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochem. Biophys. Res. Commun</title>
+		<imprint>
+			<biblScope unit="volume">434</biblScope>
+			<biblScope unit="page" from="735" to="e739" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

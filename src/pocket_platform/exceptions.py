@@ -71,6 +71,42 @@ class MalformedFpocketOutputError(FpocketExecutionError):
     """Raised when Fpocket output files cannot be parsed into scientific records."""
 
 
+class DockerFpocketError(FpocketExecutionError):
+    """Raised when Docker-backed Fpocket execution fails before parsing."""
+
+
+class DockerCliUnavailableError(DockerFpocketError):
+    """Raised when the configured Docker CLI cannot be started."""
+
+
+class DockerDaemonUnavailableError(DockerFpocketError):
+    """Raised when Docker is installed but the daemon is not reachable."""
+
+
+class DockerImageUnavailableError(DockerFpocketError):
+    """Raised when the configured Fpocket Docker image is not available locally."""
+
+
+class DockerFpocketInvalidConfigurationError(DockerFpocketError):
+    """Raised when Docker Fpocket settings are internally inconsistent."""
+
+
+class DockerFpocketStagingError(DockerFpocketError):
+    """Raised when a manifest-backed PDB cannot be staged for Docker execution."""
+
+
+class DockerFpocketTimeoutError(DockerFpocketError):
+    """Raised when Docker-backed Fpocket exceeds the configured timeout."""
+
+
+class DockerFpocketNonZeroExitError(DockerFpocketError):
+    """Raised when the Fpocket container exits with a non-zero status."""
+
+
+class DockerFpocketMissingOutputError(DockerFpocketError):
+    """Raised when Docker-backed Fpocket does not produce expected raw output."""
+
+
 class GrobidServiceUnavailableError(ExternalToolError):
     """Raised when the configured GROBID service cannot process requests."""
 

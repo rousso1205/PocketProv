@@ -97,9 +97,30 @@ class LLMSettings(BaseModel):
 class FpocketSettings(BaseModel):
     """Execution settings for real Fpocket geometric pocket detection."""
 
+    runner_mode: Literal["native", "docker"] = Field(
+        default="native",
+        description=(
+            "Fpocket execution backend; native preserves the original local executable path."
+        ),
+    )
     executable_path: Path = Field(
         default=Path("fpocket"),
         description="Path to the Fpocket executable.",
+    )
+    docker_executable_path: Path = Field(
+        default=Path("docker"),
+        description="Path to the Docker CLI used only when runner_mode is docker.",
+    )
+    docker_image: str = Field(
+        default="fpocket/fpocket:4.2.3",
+        min_length=1,
+        description=(
+            "Locally available Fpocket Docker image tag; images are never pulled automatically."
+        ),
+    )
+    docker_work_directory: str = Field(
+        default="/workdir",
+        description="Absolute Linux container work directory bind-mounted to the job staging area.",
     )
     timeout_seconds: PositiveFloat = Field(
         default=300.0,
@@ -113,6 +134,15 @@ class FpocketSettings(BaseModel):
         default=True,
         description="Keep raw Fpocket files for audit and parser debugging.",
     )
+
+    @model_validator(mode="after")
+    def docker_work_directory_must_be_absolute_linux_path(self) -> FpocketSettings:
+        """Require Docker container paths to be explicit Linux absolute paths."""
+
+        if not self.docker_work_directory.startswith("/") or "\\" in self.docker_work_directory:
+            msg = "docker_work_directory must be an absolute Linux path such as /workdir"
+            raise ValueError(msg)
+        return self
 
 
 class SequenceMappingSettings(BaseModel):
@@ -300,4 +330,3 @@ class AppSettings(BaseSettings):
     pocket_merging: PocketMergingSettings = Field(default_factory=PocketMergingSettings)
     grid: GridSettings = Field(default_factory=GridSettings)
     ranking: RankingSettings = Field(default_factory=RankingSettings)
-

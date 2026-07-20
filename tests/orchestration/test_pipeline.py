@@ -14,6 +14,7 @@ from pocket_platform.mapping.sequence_mapper import SequenceMappingResult
 from pocket_platform.mapping.spatial_clustering import SpatialClusteringResult
 from pocket_platform.matching.pocket_matcher import CandidatePocketMatchAudit
 from pocket_platform.matching.residue_contact import ResidueContactAudit
+from pocket_platform.merging.merge_engine import PocketMergingResult
 from pocket_platform.orchestration.pipeline import (
     AnalysisPipeline,
     AnalysisPipelineRequest,
@@ -110,6 +111,22 @@ def test_successful_merge_and_missing_descriptor_ranking_warning(tmp_path: Path)
         for warning in ranked.warnings
     }
     assert "ranking_components_unavailable" in warning_codes
+
+
+def test_unmerged_selected_pocket_generates_grid_without_fake_merge(tmp_path: Path) -> None:
+    deps = success_dependencies(tmp_path)
+    deps.merge_pockets = lambda candidates, audits: PocketMergingResult()
+    pipeline = AnalysisPipeline(deps)
+
+    result = pipeline.run(request())
+
+    assert result.report is not None
+    assert result.state.selected_ranked_pocket is not None
+    assert result.state.selected_ranked_pocket.pocket_kind == "unmerged"
+    assert result.state.grid_audit is not None
+    source = result.state.grid_audit.result.source_pocket
+    assert source.kind == "unmerged"
+    assert source.source_component_ids == [result.state.selected_ranked_pocket.pocket_id]
 
 
 def test_pipeline_output_is_deterministic(tmp_path: Path) -> None:

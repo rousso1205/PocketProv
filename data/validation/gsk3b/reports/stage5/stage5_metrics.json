@@ -1,0 +1,30 @@
+{
+  "eligible_merge_edge_count": 0,
+  "equivalent_chain_ambiguity": true,
+  "failed_checks": [],
+  "input_candidate_count": 83,
+  "merged_component_count": 0,
+  "merged_rankable_count": 0,
+  "rejected_merge_edge_count": 3403,
+  "scientific_validation_passed": true,
+  "score_label": "score_not_probability",
+  "stage_passed": true,
+  "technical_execution_passed": true,
+  "top_candidate_precision": 0.28125,
+  "top_chains_represented": [
+    "A",
+    "B"
+  ],
+  "top_jaccard_similarity": 0.15254237288135594,
+  "top_primary_benchmark_recall": 1.0,
+  "top_ranked_result_ids": [
+    "pocket1"
+  ],
+  "top_ranking_score": 0.5960441888619855,
+  "top_result_merged_status": "unmerged",
+  "top_source_component_ids": [
+    "pocket1"
+  ],
+  "top_unique_literature_recall": 1.0,
+  "unmerged_rankable_count": 83
+}

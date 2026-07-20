@@ -30,6 +30,103 @@ Stdout, stderr, the raw output directory, and parsed Fpocket files are registere
 as job-relative `FileArtifact` records. Absolute local paths are not exposed in
 the returned run model.
 
+## Docker Runner
+
+`DockerFpocketRunner` is an optional backend for local machines where Fpocket is
+available through Docker instead of a native executable. The default
+`runner_mode` remains `native`, so existing native behavior is unchanged.
+
+Docker mode uses the same validated PDB `FileArtifact` contract as the native
+runner. It resolves the source artifact through the job manifest, copies the PDB
+into a dedicated job-local staging directory, and invokes Docker with an argument
+list and `shell=False`.
+
+Conceptual command:
+
+```powershell
+docker run --rm -v <host-job-fpocket-docker-work>:/workdir fpocket/fpocket:4.2.3 fpocket -f /workdir/<input-file>
+```
+
+The absolute host path is used only inside the subprocess argument list so
+Docker Desktop can mount the local job directory, including Windows paths with
+spaces. User-facing artifacts and reports retain only job-relative paths.
+
+Docker mode registers:
+
+- staged PDB copy
+- stdout artifact
+- stderr artifact
+- raw output directory
+- parsed Fpocket files from the existing parser
+
+The original input artifact is preserved unchanged. Incomplete staging files are
+cleaned up when staging fails.
+
+## Docker Configuration
+
+Relevant environment settings:
+
+```powershell
+POCKET_PLATFORM__FPOCKET__RUNNER_MODE=docker
+POCKET_PLATFORM__FPOCKET__DOCKER_EXECUTABLE_PATH=docker
+POCKET_PLATFORM__FPOCKET__DOCKER_IMAGE=fpocket/fpocket:4.2.3
+POCKET_PLATFORM__FPOCKET__DOCKER_WORK_DIRECTORY=/workdir
+```
+
+`DOCKER_IMAGE` must name an image that already exists locally. The platform does
+not run `docker pull` automatically. `DOCKER_WORK_DIRECTORY` must be an absolute
+Linux container path.
+
+## Docker Preflight
+
+Before a real Docker-backed run, use the preflight method or equivalent commands
+to check:
+
+```powershell
+docker info
+docker image inspect fpocket/fpocket:4.2.3
+docker run --rm fpocket/fpocket:4.2.3 fpocket --help
+```
+
+The preflight also verifies that the manifest-backed PDB exists, is non-empty,
+and that the job `fpocket/docker_work/` directory is writable.
+
+Typed Docker errors distinguish:
+
+- Docker CLI unavailable
+- Docker daemon unavailable
+- configured image unavailable locally
+- invalid Docker runner configuration
+- input staging failure
+- container timeout
+- non-zero container exit
+- missing raw output directory
+
+## Real 6AE3 Smoke Test
+
+After installing or building the pinned local image, a manual local smoke test
+can be run outside the test suite:
+
+```powershell
+$env:POCKET_PLATFORM__FPOCKET__RUNNER_MODE="docker"
+$env:POCKET_PLATFORM__FPOCKET__DOCKER_IMAGE="fpocket/fpocket:4.2.3"
+.\.venv\Scripts\python.exe -m pytest tests/fpocket/test_docker_runner.py -p no:cacheprovider
+```
+
+For an end-to-end 6AE3 run, use the orchestration layer with Docker mode and a
+validated 6AE3 PDB input. The production ranking remains literature-guided and
+does not use bound ligand coordinates.
+
+## Docker Troubleshooting
+
+- If the CLI check fails, verify Docker Desktop is installed and `docker` is on
+  `PATH`.
+- If `docker info` fails, start Docker Desktop and wait for the daemon.
+- If image inspection fails, install or build `fpocket/fpocket:4.2.3` locally.
+- If output is missing, inspect the registered stdout and stderr artifacts.
+- If Windows path mounting fails, confirm Docker Desktop file sharing permits
+  the job root directory.
+
 ## Parsed Files
 
 The parser reads:

@@ -5,7 +5,11 @@ import pytest
 
 from pocket_platform.config import LLMSettings
 from pocket_platform.exceptions import MalformedLLMResponseError
-from pocket_platform.literature.extraction import LiteraturePocketExtractor
+from pocket_platform.literature.extraction import (
+    LiteraturePocketExtractor,
+    literature_extraction_response_schema,
+)
+from pocket_platform.llm.base import LLMRequest
 from pocket_platform.llm.fake_client import FakeLLMClient
 from pocket_platform.schemas.common import EvidenceSpan
 from pocket_platform.schemas.literature import (
@@ -136,6 +140,62 @@ def extractor(*responses: str) -> LiteraturePocketExtractor:
     )
 
 
+def test_extraction_requests_article_specific_json_schema() -> None:
+    class CapturingClient:
+        model_name = "capture"
+        endpoint = "capture://local"
+
+        def __init__(self) -> None:
+            self.requests: list[LLMRequest] = []
+
+        def generate(self, request: LLMRequest):
+            self.requests.append(request)
+            return FakeLLMClient(
+                [
+                    extraction_json(
+                        pockets=[pocket(residues=[residue("Lys85", "LYS", 85)])]
+                    )
+                ]
+            ).generate(request)
+
+    article_obj = article("GSK3B inhibitor binding involves Lys85.")
+    relevance_obj = relevance()
+    client = CapturingClient()
+
+    LiteraturePocketExtractor(
+        llm_client=client,
+        settings=LLMSettings(provider_name="fake", model_name="fake-model"),
+    ).extract(
+        requested_target="GSK3B",
+        article=article_obj,
+        relevance=relevance_obj,
+    )
+
+    expected_schema = literature_extraction_response_schema(article_obj, relevance_obj)
+    assert client.requests[0].response_json_schema == expected_schema
+    assert expected_schema["additionalProperties"] is False
+    assert expected_schema["properties"]["article_id"]["const"] == "paper-1"
+    assert expected_schema["properties"]["relevance"]["const"] == relevance_obj.model_dump(
+        mode="json"
+    )
+    assert expected_schema["properties"]["pockets"]["minItems"] == 1
+    assert (
+        expected_schema["$defs"]["ExtractedLiteraturePocket"]["properties"][
+            "residue_mentions"
+        ]["minItems"]
+        == 1
+    )
+
+
+def test_non_relevant_extraction_schema_allows_empty_pockets() -> None:
+    schema = literature_extraction_response_schema(
+        article("Unrelated article."),
+        relevance(is_relevant=False),
+    )
+
+    assert "minItems" not in schema["properties"]["pockets"]
+
+
 def test_one_pocket_with_valid_residues() -> None:
     result = extractor(
         extraction_json(pockets=[pocket(residues=[residue("Lys85", "LYS", 85)])])
@@ -189,6 +249,88 @@ def test_no_pocket_after_relevance_false() -> None:
 
     assert result.pockets == []
     assert result.rejected_mentions == []
+
+
+def test_empty_repaired_extraction_falls_back_to_explicit_article_residues() -> None:
+    empty = extraction_json(pockets=[], rejected_mentions=[])
+    pocket_extractor = extractor(empty, empty)
+
+    result = pocket_extractor.extract(
+        requested_target="GSK3B",
+        article=article("GSK3B inhibitor binding involves Lys85."),
+        relevance=relevance(),
+    )
+
+    assert pocket_extractor.last_invalid_response == empty
+    assert result.pockets[0].pocket_id == "fallback-literature-pocket-1"
+    assert result.pockets[0].residue_mentions[0].source_notation == "Lys85"
+    assert result.pockets[0].residue_mentions[0].attributed_target == "unknown"
+    assert result.pockets[0].residue_mentions[0].mention_id == "candidate-0001"
+
+
+def test_candidate_backed_extraction_reconstructs_trusted_evidence_and_section() -> None:
+    tampered = residue("Lys85", "LYS", 85)
+    tampered["mention_id"] = "candidate-0001"
+    tampered["source_notation"] = "Invented999"
+    tampered["evidence"] = evidence("invented evidence")
+
+    result = extractor(extraction_json(pockets=[pocket(residues=[tampered])])).extract(
+        requested_target="GSK3B",
+        article=article("GSK3B inhibitor binding involves Lys85."),
+        relevance=relevance(),
+    )
+
+    mention = result.pockets[0].residue_mentions[0]
+    assert mention.mention_id == "candidate-0001"
+    assert mention.source_notation == "Lys85"
+    assert mention.evidence.text == "GSK3B inhibitor binding involves Lys85."
+    assert mention.evidence.source_id == "section-1"
+
+
+def test_extraction_rejects_invented_candidate_id() -> None:
+    invented = residue("Lys85", "LYS", 85)
+    invented["mention_id"] = "candidate-9999"
+
+    with pytest.raises(MalformedLLMResponseError, match="unknown candidate ID"):
+        extractor(
+            extraction_json(pockets=[pocket(residues=[invented])]),
+            extraction_json(pockets=[pocket(residues=[invented])]),
+        ).extract(
+            requested_target="GSK3B",
+            article=article("GSK3B inhibitor binding involves Lys85."),
+            relevance=relevance(),
+        )
+
+
+def test_empty_repaired_extraction_without_article_residues_still_fails() -> None:
+    empty = extraction_json(pockets=[], rejected_mentions=[])
+    pocket_extractor = extractor(empty, empty)
+
+    with pytest.raises(MalformedLLMResponseError, match="no deterministic protein residue"):
+        pocket_extractor.extract(
+            requested_target="GSK3B",
+            article=article("GSK3B inhibitor binding is described without residue notation."),
+            relevance=relevance(),
+        )
+
+
+def test_empty_repaired_extraction_fallback_preserves_comparison_sentence_residues() -> None:
+    empty = extraction_json(pockets=[], rejected_mentions=[])
+    text = (
+        "The C-4' of morin bound GSK3b binds to the carboxyl group of Asn64, "
+        "whereas those that bound DAPK1 bound to the ε2 oxygen of Glu64 and "
+        "the amino group of Phe162."
+    )
+
+    result = extractor(empty, empty).extract(
+        requested_target="GSK3B",
+        article=article(text),
+        relevance=relevance(),
+    )
+
+    mentions = result.pockets[0].residue_mentions
+    assert [item.source_notation for item in mentions] == ["Asn64", "Glu64", "Phe162"]
+    assert {item.evidence.text for item in mentions} == {text}
 
 
 def test_comparison_protein_residue_mentions_preserved() -> None:
@@ -295,6 +437,112 @@ def test_malformed_json_with_successful_repair() -> None:
 
     assert result.pockets[0].residue_mentions[0].source_notation == "Lys85"
     assert pocket_extractor.last_invalid_response == "not json"
+
+
+def test_article_summary_shaped_extraction_repairs_to_locked_result() -> None:
+    invalid = json.dumps(
+        {
+            "paper_id": "paper-1",
+            "title": "Pocket article",
+            "abstract": "summary",
+            "sections": [],
+            "figures": [],
+        }
+    )
+    repaired = extraction_json(pockets=[pocket(residues=[residue("Lys85", "LYS", 85)])])
+    pocket_extractor = extractor(invalid, repaired)
+
+    result = pocket_extractor.extract(
+        requested_target="GSK3B",
+        article=article("GSK3B inhibitor binding involves Lys85."),
+        relevance=relevance(),
+    )
+
+    assert pocket_extractor.last_invalid_response == invalid
+    assert result.article_id == "paper-1"
+    assert result.pockets[0].residue_mentions[0].source_notation == "Lys85"
+
+
+def test_empty_extraction_repair_prompt_includes_residue_evidence_hints() -> None:
+    class CapturingClient:
+        model_name = "capture"
+        endpoint = "capture://local"
+
+        def __init__(self) -> None:
+            self.requests: list[LLMRequest] = []
+            self.responses = [
+                extraction_json(pockets=[], rejected_mentions=[]),
+                extraction_json(
+                    pockets=[pocket(residues=[residue("Lys85", "LYS", 85)])]
+                ),
+            ]
+
+        def generate(self, request: LLMRequest):
+            self.requests.append(request)
+            return FakeLLMClient([self.responses.pop(0)]).generate(request)
+
+    article_obj = article(
+        "The hydroxyl group at C-3 forms an ionic interaction with Lys85."
+    )
+    client = CapturingClient()
+
+    LiteraturePocketExtractor(
+        llm_client=client,
+        settings=LLMSettings(provider_name="fake", model_name="fake-model"),
+    ).extract(
+        requested_target="GSK3B",
+        article=article_obj,
+        relevance=relevance(),
+    )
+
+    assert len(client.requests) == 2
+    assert "Validated relevance evidence spans:" in client.requests[0].prompt
+    assert "- Lys85" in client.requests[0].prompt
+    assert "Article evidence hints:" in client.requests[1].prompt
+    assert "ionic interaction with Lys85" in client.requests[1].prompt
+    assert "Do not return empty pockets" in client.requests[1].prompt
+
+
+def test_extraction_repair_request_includes_schema_and_forbidden_summary_keys() -> None:
+    class CapturingClient:
+        model_name = "capture"
+        endpoint = "capture://local"
+
+        def __init__(self) -> None:
+            self.requests: list[LLMRequest] = []
+            self.responses = [
+                json.dumps({"title": "Pocket article", "sections": []}),
+                extraction_json(pockets=[pocket(residues=[residue("Lys85", "LYS", 85)])]),
+            ]
+
+        def generate(self, request: LLMRequest):
+            self.requests.append(request)
+            return FakeLLMClient([self.responses.pop(0)]).generate(request)
+
+    article_obj = article("GSK3B inhibitor binding involves Lys85.")
+    relevance_obj = relevance()
+    client = CapturingClient()
+
+    LiteraturePocketExtractor(
+        llm_client=client,
+        settings=LLMSettings(provider_name="fake", model_name="fake-model"),
+    ).extract(
+        requested_target="GSK3B",
+        article=article_obj,
+        relevance=relevance_obj,
+    )
+
+    assert len(client.requests) == 2
+    assert client.requests[1].response_json_schema == literature_extraction_response_schema(
+        article_obj,
+        relevance_obj,
+    )
+    assert "Required LiteratureExtractionResult JSON schema:" in client.requests[1].prompt
+    assert "Remove top-level fields such as title" in client.requests[1].prompt
+    assert "article_id must exactly equal: paper-1" in client.requests[1].prompt
+    assert "relevance must exactly equal the validated PaperRelevance object" in (
+        client.requests[1].prompt
+    )
 
 
 def test_malformed_json_after_repair_failure() -> None:

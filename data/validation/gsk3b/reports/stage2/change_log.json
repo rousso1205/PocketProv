@@ -1,0 +1,22 @@
+[
+  {
+    "change_type": "residue_added",
+    "description": "Added mention of GSK3B residue 123 in the context of the structural comparison and binding affinity.",
+    "related_id": null
+  },
+  {
+    "change_type": "pocket_rejected",
+    "description": "Pocket P1 was rejected due to insufficient evidence for the structural comparison.",
+    "related_id": null
+  },
+  {
+    "change_type": "pocket_rejected",
+    "description": "Pocket P2 was rejected due to lack of direct evidence for binding affinity measurements.",
+    "related_id": null
+  },
+  {
+    "change_type": "pocket_rejected",
+    "description": "Pocket P3 was rejected due to insufficient evidence for the discussion section.",
+    "related_id": null
+  }
+]

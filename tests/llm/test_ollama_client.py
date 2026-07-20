@@ -10,8 +10,10 @@ from pocket_platform.exceptions import (
     LLMTimeoutError,
     MalformedLLMResponseError,
 )
+from pocket_platform.literature.relevance import paper_relevance_response_schema
 from pocket_platform.llm.base import LLMRequest
 from pocket_platform.llm.ollama_client import OllamaClient
+from pocket_platform.schemas.literature import PaperMetadata, StructuredArticle, StructuredSection
 
 
 def settings(*, retry_count: int = 0, json_response_mode: bool = False) -> LLMSettings:
@@ -102,6 +104,42 @@ def test_json_schema_format_request_matches_ollama_generate_contract() -> None:
         "format": schema,
     }
     assert response.raw_text == '{"status":"ok"}'
+
+
+def test_runtime_paper_relevance_schema_is_passed_directly_to_ollama_format() -> None:
+    captured_payloads: list[dict[str, object]] = []
+    article = StructuredArticle(
+        metadata=PaperMetadata(paper_id="paper-1", title="GSK3B"),
+        sections=[
+            StructuredSection(
+                section_id="section-0007",
+                title="Results",
+                text="GSK3B inhibitor contacts Lys85.",
+            )
+        ],
+        source_artifact_id="grobid:tei:1",
+    )
+    runtime_schema = paper_relevance_response_schema(article)
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        captured_payloads.append(_request_json(request))
+        return httpx.Response(200, json={"response": '{"status":"ok"}'})
+
+    client = OllamaClient(
+        settings(json_response_mode=True),
+        http_client=httpx.Client(transport=httpx.MockTransport(handler)),
+    )
+
+    client.generate(
+        LLMRequest(
+            prompt="classify relevance",
+            response_json_schema=runtime_schema,
+        )
+    )
+
+    assert captured_payloads[0]["format"] == runtime_schema
+    assert captured_payloads[0]["stream"] is False
+    assert captured_payloads[0]["think"] is False
 
 
 def test_empty_json_object_is_rejected_when_required_structured_fields_are_expected() -> None:

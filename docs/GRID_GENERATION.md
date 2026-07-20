@@ -11,6 +11,7 @@ The grid layer accepts:
 - selected Fpocket or merged-pocket alpha spheres
 - selected pocket heavy atoms
 - complete protein heavy atoms
+- `SelectedPocketReference` describing the selected merged or unmerged source
 - configured grid spacing, default `1.5 angstrom`
 - convex-hull enablement
 - van der Waals clash-filter enablement
@@ -78,6 +79,33 @@ The audit result records:
 Approximate volume is:
 
 `final_point_count * grid_spacing^3`
+
+## Selected-Pocket Source Schema
+
+Grid outputs now use `SelectedPocketReference` for `source_pocket` rather than
+requiring a `MergedPocket`.
+
+The older `MergedPocket`-only type was scientifically incorrect because a real
+top-ranked result can be an unmerged Fpocket candidate. Representing that
+candidate as a one-component merged pocket would invent a merge decision that
+did not occur.
+
+`SelectedPocketReference` records only:
+
+- `kind`: `unmerged` or `merged`
+- selected result ID
+- source component candidate IDs
+- chain IDs
+- source files and provenance
+
+It does not store atoms or alpha spheres. Geometry still enters grid generation
+through explicit resolved geometry inputs: selected alpha spheres, pocket heavy
+atoms, and complete protein heavy atoms.
+
+Legacy serialized grid payloads with a `MergedPocket` in `source_pocket` are
+migrated to `kind="merged"` when the merged ID, component candidate IDs, chains,
+and source-file provenance can be read directly from the payload. No legacy
+fields are used to fabricate an unmerged source.
 
 ## Exports
 

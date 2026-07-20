@@ -1,0 +1,3717 @@
+{
+  "chain_audits": [
+    {
+      "accepted": true,
+      "alignment_score": 0.0,
+      "chain_coverage": 0.0,
+      "chain_id": "A",
+      "query_coverage": 0.0,
+      "reason": "direct_numbering_fallback",
+      "sequence_identity": 0.0
+    },
+    {
+      "accepted": true,
+      "alignment_score": 0.0,
+      "chain_coverage": 0.0,
+      "chain_id": "B",
+      "query_coverage": 0.0,
+      "reason": "direct_numbering_fallback",
+      "sequence_identity": 0.0
+    },
+    {
+      "accepted": true,
+      "alignment_score": 0.0,
+      "chain_coverage": 0.0,
+      "chain_id": "C",
+      "query_coverage": 0.0,
+      "reason": "direct_numbering_fallback",
+      "sequence_identity": 0.0
+    },
+    {
+      "accepted": true,
+      "alignment_score": 0.0,
+      "chain_coverage": 0.0,
+      "chain_id": "D",
+      "query_coverage": 0.0,
+      "reason": "direct_numbering_fallback",
+      "sequence_identity": 0.0
+    }
+  ],
+  "mapping_result": {
+    "alignments": [
+      {
+        "chain_id": "A",
+        "coverage": 0.0,
+        "gaps": 0,
+        "method": "direct_numbering_without_target_sequence",
+        "sequence_identity": 0.0,
+        "target_sequence_id": "Glycogen synthase kinase-3 beta"
+      },
+      {
+        "chain_id": "B",
+        "coverage": 0.0,
+        "gaps": 0,
+        "method": "direct_numbering_without_target_sequence",
+        "sequence_identity": 0.0,
+        "target_sequence_id": "Glycogen synthase kinase-3 beta"
+      },
+      {
+        "chain_id": "C",
+        "coverage": 0.0,
+        "gaps": 0,
+        "method": "direct_numbering_without_target_sequence",
+        "sequence_identity": 0.0,
+        "target_sequence_id": "Glycogen synthase kinase-3 beta"
+      },
+      {
+        "chain_id": "D",
+        "coverage": 0.0,
+        "gaps": 0,
+        "method": "direct_numbering_without_target_sequence",
+        "sequence_identity": 0.0,
+        "target_sequence_id": "Glycogen synthase kinase-3 beta"
+      }
+    ],
+    "interface_mappings": [],
+    "residue_mappings": [
+      {
+        "ambiguity_reason": "multiple compatible chain mappings",
+        "candidates": [
+          {
+            "alignment": {
+              "chain_id": "A",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "A",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "SER",
+              "residue_number": 261
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural determination and overall structure",
+                "source_id": "section-0006",
+                "start_char": null,
+                "text": "The Gly-rich loop in the nucleotide-binding site in the active site pocket was additionally lined with Ser261 and Gly262 residues from the C-lobe of the other protomer in each dimeric group (Fig. 1D)."
+              },
+              "mention_id": "candidate-0006",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "SER",
+                "residue_number": 261
+              },
+              "source_notation": "Ser261"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "B",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "B",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "SER",
+              "residue_number": 261
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural determination and overall structure",
+                "source_id": "section-0006",
+                "start_char": null,
+                "text": "The Gly-rich loop in the nucleotide-binding site in the active site pocket was additionally lined with Ser261 and Gly262 residues from the C-lobe of the other protomer in each dimeric group (Fig. 1D)."
+              },
+              "mention_id": "candidate-0006",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "SER",
+                "residue_number": 261
+              },
+              "source_notation": "Ser261"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "C",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "C",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "SER",
+              "residue_number": 261
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural determination and overall structure",
+                "source_id": "section-0006",
+                "start_char": null,
+                "text": "The Gly-rich loop in the nucleotide-binding site in the active site pocket was additionally lined with Ser261 and Gly262 residues from the C-lobe of the other protomer in each dimeric group (Fig. 1D)."
+              },
+              "mention_id": "candidate-0006",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "SER",
+                "residue_number": 261
+              },
+              "source_notation": "Ser261"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "D",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "D",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "SER",
+              "residue_number": 261
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural determination and overall structure",
+                "source_id": "section-0006",
+                "start_char": null,
+                "text": "The Gly-rich loop in the nucleotide-binding site in the active site pocket was additionally lined with Ser261 and Gly262 residues from the C-lobe of the other protomer in each dimeric group (Fig. 1D)."
+              },
+              "mention_id": "candidate-0006",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "SER",
+                "residue_number": 261
+              },
+              "source_notation": "Ser261"
+            }
+          }
+        ],
+        "is_ambiguous": true,
+        "selected_candidate": null,
+        "source_mention": {
+          "attributed_target": "Glycogen synthase kinase-3 beta",
+          "confidence": 0.5,
+          "evidence": {
+            "end_char": null,
+            "section_title": "Structural determination and overall structure",
+            "source_id": "section-0006",
+            "start_char": null,
+            "text": "The Gly-rich loop in the nucleotide-binding site in the active site pocket was additionally lined with Ser261 and Gly262 residues from the C-lobe of the other protomer in each dimeric group (Fig. 1D)."
+          },
+          "mention_id": "candidate-0006",
+          "pocket_name": "literature-supported binding site",
+          "residue": {
+            "chain_id": null,
+            "insertion_code": null,
+            "is_standard_amino_acid": true,
+            "non_standard_label": null,
+            "residue_name": "SER",
+            "residue_number": 261
+          },
+          "source_notation": "Ser261"
+        }
+      },
+      {
+        "ambiguity_reason": "multiple compatible chain mappings",
+        "candidates": [
+          {
+            "alignment": {
+              "chain_id": "A",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "A",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "GLY",
+              "residue_number": 262
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural determination and overall structure",
+                "source_id": "section-0006",
+                "start_char": null,
+                "text": "The Gly-rich loop in the nucleotide-binding site in the active site pocket was additionally lined with Ser261 and Gly262 residues from the C-lobe of the other protomer in each dimeric group (Fig. 1D)."
+              },
+              "mention_id": "candidate-0007",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "GLY",
+                "residue_number": 262
+              },
+              "source_notation": "Gly262"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "B",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "B",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "GLY",
+              "residue_number": 262
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural determination and overall structure",
+                "source_id": "section-0006",
+                "start_char": null,
+                "text": "The Gly-rich loop in the nucleotide-binding site in the active site pocket was additionally lined with Ser261 and Gly262 residues from the C-lobe of the other protomer in each dimeric group (Fig. 1D)."
+              },
+              "mention_id": "candidate-0007",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "GLY",
+                "residue_number": 262
+              },
+              "source_notation": "Gly262"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "C",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "C",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "GLY",
+              "residue_number": 262
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural determination and overall structure",
+                "source_id": "section-0006",
+                "start_char": null,
+                "text": "The Gly-rich loop in the nucleotide-binding site in the active site pocket was additionally lined with Ser261 and Gly262 residues from the C-lobe of the other protomer in each dimeric group (Fig. 1D)."
+              },
+              "mention_id": "candidate-0007",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "GLY",
+                "residue_number": 262
+              },
+              "source_notation": "Gly262"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "D",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "D",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "GLY",
+              "residue_number": 262
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural determination and overall structure",
+                "source_id": "section-0006",
+                "start_char": null,
+                "text": "The Gly-rich loop in the nucleotide-binding site in the active site pocket was additionally lined with Ser261 and Gly262 residues from the C-lobe of the other protomer in each dimeric group (Fig. 1D)."
+              },
+              "mention_id": "candidate-0007",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "GLY",
+                "residue_number": 262
+              },
+              "source_notation": "Gly262"
+            }
+          }
+        ],
+        "is_ambiguous": true,
+        "selected_candidate": null,
+        "source_mention": {
+          "attributed_target": "Glycogen synthase kinase-3 beta",
+          "confidence": 0.5,
+          "evidence": {
+            "end_char": null,
+            "section_title": "Structural determination and overall structure",
+            "source_id": "section-0006",
+            "start_char": null,
+            "text": "The Gly-rich loop in the nucleotide-binding site in the active site pocket was additionally lined with Ser261 and Gly262 residues from the C-lobe of the other protomer in each dimeric group (Fig. 1D)."
+          },
+          "mention_id": "candidate-0007",
+          "pocket_name": "literature-supported binding site",
+          "residue": {
+            "chain_id": null,
+            "insertion_code": null,
+            "is_standard_amino_acid": true,
+            "non_standard_label": null,
+            "residue_name": "GLY",
+            "residue_number": 262
+          },
+          "source_notation": "Gly262"
+        }
+      },
+      {
+        "ambiguity_reason": "multiple compatible chain mappings",
+        "candidates": [
+          {
+            "alignment": {
+              "chain_id": "A",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "A",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "VAL",
+              "residue_number": 110
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+              },
+              "mention_id": "candidate-0010",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "VAL",
+                "residue_number": 110
+              },
+              "source_notation": "Val110"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "B",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "B",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "VAL",
+              "residue_number": 110
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+              },
+              "mention_id": "candidate-0010",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "VAL",
+                "residue_number": 110
+              },
+              "source_notation": "Val110"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "C",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "C",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "VAL",
+              "residue_number": 110
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+              },
+              "mention_id": "candidate-0010",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "VAL",
+                "residue_number": 110
+              },
+              "source_notation": "Val110"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "D",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "D",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "VAL",
+              "residue_number": 110
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+              },
+              "mention_id": "candidate-0010",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "VAL",
+                "residue_number": 110
+              },
+              "source_notation": "Val110"
+            }
+          }
+        ],
+        "is_ambiguous": true,
+        "selected_candidate": null,
+        "source_mention": {
+          "attributed_target": "Glycogen synthase kinase-3 beta",
+          "confidence": 0.5,
+          "evidence": {
+            "end_char": null,
+            "section_title": "Binding of morin",
+            "source_id": "section-0007",
+            "start_char": null,
+            "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+          },
+          "mention_id": "candidate-0010",
+          "pocket_name": "literature-supported binding site",
+          "residue": {
+            "chain_id": null,
+            "insertion_code": null,
+            "is_standard_amino_acid": true,
+            "non_standard_label": null,
+            "residue_name": "VAL",
+            "residue_number": 110
+          },
+          "source_notation": "Val110"
+        }
+      },
+      {
+        "ambiguity_reason": "multiple compatible chain mappings",
+        "candidates": [
+          {
+            "alignment": {
+              "chain_id": "A",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "A",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "LEU",
+              "residue_number": 188
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+              },
+              "mention_id": "candidate-0011",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "LEU",
+                "residue_number": 188
+              },
+              "source_notation": "Leu188"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "B",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "B",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "LEU",
+              "residue_number": 188
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+              },
+              "mention_id": "candidate-0011",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "LEU",
+                "residue_number": 188
+              },
+              "source_notation": "Leu188"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "C",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "C",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "LEU",
+              "residue_number": 188
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+              },
+              "mention_id": "candidate-0011",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "LEU",
+                "residue_number": 188
+              },
+              "source_notation": "Leu188"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "D",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "D",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "LEU",
+              "residue_number": 188
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+              },
+              "mention_id": "candidate-0011",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "LEU",
+                "residue_number": 188
+              },
+              "source_notation": "Leu188"
+            }
+          }
+        ],
+        "is_ambiguous": true,
+        "selected_candidate": null,
+        "source_mention": {
+          "attributed_target": "Glycogen synthase kinase-3 beta",
+          "confidence": 0.5,
+          "evidence": {
+            "end_char": null,
+            "section_title": "Binding of morin",
+            "source_id": "section-0007",
+            "start_char": null,
+            "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+          },
+          "mention_id": "candidate-0011",
+          "pocket_name": "literature-supported binding site",
+          "residue": {
+            "chain_id": null,
+            "insertion_code": null,
+            "is_standard_amino_acid": true,
+            "non_standard_label": null,
+            "residue_name": "LEU",
+            "residue_number": 188
+          },
+          "source_notation": "Leu188"
+        }
+      },
+      {
+        "ambiguity_reason": "multiple compatible chain mappings",
+        "candidates": [
+          {
+            "alignment": {
+              "chain_id": "A",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "A",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "CYS",
+              "residue_number": 199
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+              },
+              "mention_id": "candidate-0012",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "CYS",
+                "residue_number": 199
+              },
+              "source_notation": "Cys199"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "B",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "B",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "CYS",
+              "residue_number": 199
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+              },
+              "mention_id": "candidate-0012",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "CYS",
+                "residue_number": 199
+              },
+              "source_notation": "Cys199"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "C",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "C",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "CYS",
+              "residue_number": 199
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+              },
+              "mention_id": "candidate-0012",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "CYS",
+                "residue_number": 199
+              },
+              "source_notation": "Cys199"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "D",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "D",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "CYS",
+              "residue_number": 199
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+              },
+              "mention_id": "candidate-0012",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "CYS",
+                "residue_number": 199
+              },
+              "source_notation": "Cys199"
+            }
+          }
+        ],
+        "is_ambiguous": true,
+        "selected_candidate": null,
+        "source_mention": {
+          "attributed_target": "Glycogen synthase kinase-3 beta",
+          "confidence": 0.5,
+          "evidence": {
+            "end_char": null,
+            "section_title": "Binding of morin",
+            "source_id": "section-0007",
+            "start_char": null,
+            "text": "Val110 from the connecting loop between the N-and C-lobes, Leu188 from a b-strand of the C-lobe, and Cys199 from the activation loop were involved in the hydrophobic interaction with morin A-C rings."
+          },
+          "mention_id": "candidate-0012",
+          "pocket_name": "literature-supported binding site",
+          "residue": {
+            "chain_id": null,
+            "insertion_code": null,
+            "is_standard_amino_acid": true,
+            "non_standard_label": null,
+            "residue_name": "CYS",
+            "residue_number": 199
+          },
+          "source_notation": "Cys199"
+        }
+      },
+      {
+        "ambiguity_reason": "multiple compatible chain mappings",
+        "candidates": [
+          {
+            "alignment": {
+              "chain_id": "A",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "A",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "VAL",
+              "residue_number": 135
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. 2C)."
+              },
+              "mention_id": "candidate-0014",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "VAL",
+                "residue_number": 135
+              },
+              "source_notation": "Val135"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "B",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "B",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "VAL",
+              "residue_number": 135
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. 2C)."
+              },
+              "mention_id": "candidate-0014",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "VAL",
+                "residue_number": 135
+              },
+              "source_notation": "Val135"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "C",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "C",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "VAL",
+              "residue_number": 135
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. 2C)."
+              },
+              "mention_id": "candidate-0014",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "VAL",
+                "residue_number": 135
+              },
+              "source_notation": "Val135"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "D",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "D",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "VAL",
+              "residue_number": 135
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. 2C)."
+              },
+              "mention_id": "candidate-0014",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "VAL",
+                "residue_number": 135
+              },
+              "source_notation": "Val135"
+            }
+          }
+        ],
+        "is_ambiguous": true,
+        "selected_candidate": null,
+        "source_mention": {
+          "attributed_target": "Glycogen synthase kinase-3 beta",
+          "confidence": 0.5,
+          "evidence": {
+            "end_char": null,
+            "section_title": "Binding of morin",
+            "source_id": "section-0007",
+            "start_char": null,
+            "text": "The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. 2C)."
+          },
+          "mention_id": "candidate-0014",
+          "pocket_name": "literature-supported binding site",
+          "residue": {
+            "chain_id": null,
+            "insertion_code": null,
+            "is_standard_amino_acid": true,
+            "non_standard_label": null,
+            "residue_name": "VAL",
+            "residue_number": 135
+          },
+          "source_notation": "Val135"
+        }
+      },
+      {
+        "ambiguity_reason": "multiple compatible chain mappings",
+        "candidates": [
+          {
+            "alignment": {
+              "chain_id": "A",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "A",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASP",
+              "residue_number": 133
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. 2C)."
+              },
+              "mention_id": "candidate-0015",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASP",
+                "residue_number": 133
+              },
+              "source_notation": "Asp133"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "B",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "B",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASP",
+              "residue_number": 133
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. 2C)."
+              },
+              "mention_id": "candidate-0015",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASP",
+                "residue_number": 133
+              },
+              "source_notation": "Asp133"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "C",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "C",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASP",
+              "residue_number": 133
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. 2C)."
+              },
+              "mention_id": "candidate-0015",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASP",
+                "residue_number": 133
+              },
+              "source_notation": "Asp133"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "D",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "D",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASP",
+              "residue_number": 133
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. 2C)."
+              },
+              "mention_id": "candidate-0015",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASP",
+                "residue_number": 133
+              },
+              "source_notation": "Asp133"
+            }
+          }
+        ],
+        "is_ambiguous": true,
+        "selected_candidate": null,
+        "source_mention": {
+          "attributed_target": "Glycogen synthase kinase-3 beta",
+          "confidence": 0.5,
+          "evidence": {
+            "end_char": null,
+            "section_title": "Binding of morin",
+            "source_id": "section-0007",
+            "start_char": null,
+            "text": "The hydroxyl group at C-7 of the morin A ring makes the hydrogen bonds with the Val135 backbone amide group and Asp133 backbone carbonyl group (Fig. 2C)."
+          },
+          "mention_id": "candidate-0015",
+          "pocket_name": "literature-supported binding site",
+          "residue": {
+            "chain_id": null,
+            "insertion_code": null,
+            "is_standard_amino_acid": true,
+            "non_standard_label": null,
+            "residue_name": "ASP",
+            "residue_number": 133
+          },
+          "source_notation": "Asp133"
+        }
+      },
+      {
+        "ambiguity_reason": "multiple compatible chain mappings",
+        "candidates": [
+          {
+            "alignment": {
+              "chain_id": "A",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "A",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "LYS",
+              "residue_number": 85
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "The hydroxyl group at the C-3 in the C ring makes a polar interaction with the side chain of Lys85."
+              },
+              "mention_id": "candidate-0018",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "LYS",
+                "residue_number": 85
+              },
+              "source_notation": "Lys85"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "B",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "B",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "LYS",
+              "residue_number": 85
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "The hydroxyl group at the C-3 in the C ring makes a polar interaction with the side chain of Lys85."
+              },
+              "mention_id": "candidate-0018",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "LYS",
+                "residue_number": 85
+              },
+              "source_notation": "Lys85"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "C",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "C",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "LYS",
+              "residue_number": 85
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "The hydroxyl group at the C-3 in the C ring makes a polar interaction with the side chain of Lys85."
+              },
+              "mention_id": "candidate-0018",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "LYS",
+                "residue_number": 85
+              },
+              "source_notation": "Lys85"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "D",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "D",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "LYS",
+              "residue_number": 85
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "The hydroxyl group at the C-3 in the C ring makes a polar interaction with the side chain of Lys85."
+              },
+              "mention_id": "candidate-0018",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "LYS",
+                "residue_number": 85
+              },
+              "source_notation": "Lys85"
+            }
+          }
+        ],
+        "is_ambiguous": true,
+        "selected_candidate": null,
+        "source_mention": {
+          "attributed_target": "Glycogen synthase kinase-3 beta",
+          "confidence": 0.5,
+          "evidence": {
+            "end_char": null,
+            "section_title": "Binding of morin",
+            "source_id": "section-0007",
+            "start_char": null,
+            "text": "The hydroxyl group at the C-3 in the C ring makes a polar interaction with the side chain of Lys85."
+          },
+          "mention_id": "candidate-0018",
+          "pocket_name": "literature-supported binding site",
+          "residue": {
+            "chain_id": null,
+            "insertion_code": null,
+            "is_standard_amino_acid": true,
+            "non_standard_label": null,
+            "residue_name": "LYS",
+            "residue_number": 85
+          },
+          "source_notation": "Lys85"
+        }
+      },
+      {
+        "ambiguity_reason": "multiple compatible chain mappings",
+        "candidates": [
+          {
+            "alignment": {
+              "chain_id": "A",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "A",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASN",
+              "residue_number": 64
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Only a hydrogen bond with the backbone carbonyl group of Asn64 was found in the B ring."
+              },
+              "mention_id": "candidate-0019",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASN",
+                "residue_number": 64
+              },
+              "source_notation": "Asn64"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "B",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "B",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASN",
+              "residue_number": 64
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Only a hydrogen bond with the backbone carbonyl group of Asn64 was found in the B ring."
+              },
+              "mention_id": "candidate-0019",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASN",
+                "residue_number": 64
+              },
+              "source_notation": "Asn64"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "C",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "C",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASN",
+              "residue_number": 64
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Only a hydrogen bond with the backbone carbonyl group of Asn64 was found in the B ring."
+              },
+              "mention_id": "candidate-0019",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASN",
+                "residue_number": 64
+              },
+              "source_notation": "Asn64"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "D",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "D",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASN",
+              "residue_number": 64
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Only a hydrogen bond with the backbone carbonyl group of Asn64 was found in the B ring."
+              },
+              "mention_id": "candidate-0019",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASN",
+                "residue_number": 64
+              },
+              "source_notation": "Asn64"
+            }
+          }
+        ],
+        "is_ambiguous": true,
+        "selected_candidate": null,
+        "source_mention": {
+          "attributed_target": "Glycogen synthase kinase-3 beta",
+          "confidence": 0.5,
+          "evidence": {
+            "end_char": null,
+            "section_title": "Binding of morin",
+            "source_id": "section-0007",
+            "start_char": null,
+            "text": "Only a hydrogen bond with the backbone carbonyl group of Asn64 was found in the B ring."
+          },
+          "mention_id": "candidate-0019",
+          "pocket_name": "literature-supported binding site",
+          "residue": {
+            "chain_id": null,
+            "insertion_code": null,
+            "is_standard_amino_acid": true,
+            "non_standard_label": null,
+            "residue_name": "ASN",
+            "residue_number": 64
+          },
+          "source_notation": "Asn64"
+        }
+      },
+      {
+        "ambiguity_reason": "multiple compatible chain mappings",
+        "candidates": [
+          {
+            "alignment": {
+              "chain_id": "A",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "A",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "GLY",
+              "residue_number": 262
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Interestingly, the hydroxyl group at C-4' of the B ring also formed a hydrogen bond with the backbone amide group of Gly262 in the other protomer in the dimeric unit, which appeared to reinforce the dimeric arrangement shown in the crystal structure (Fig. 2D)."
+              },
+              "mention_id": "candidate-0021",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "GLY",
+                "residue_number": 262
+              },
+              "source_notation": "Gly262"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "B",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "B",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "GLY",
+              "residue_number": 262
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Interestingly, the hydroxyl group at C-4' of the B ring also formed a hydrogen bond with the backbone amide group of Gly262 in the other protomer in the dimeric unit, which appeared to reinforce the dimeric arrangement shown in the crystal structure (Fig. 2D)."
+              },
+              "mention_id": "candidate-0021",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "GLY",
+                "residue_number": 262
+              },
+              "source_notation": "Gly262"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "C",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "C",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "GLY",
+              "residue_number": 262
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Interestingly, the hydroxyl group at C-4' of the B ring also formed a hydrogen bond with the backbone amide group of Gly262 in the other protomer in the dimeric unit, which appeared to reinforce the dimeric arrangement shown in the crystal structure (Fig. 2D)."
+              },
+              "mention_id": "candidate-0021",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "GLY",
+                "residue_number": 262
+              },
+              "source_notation": "Gly262"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "D",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "D",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "GLY",
+              "residue_number": 262
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Binding of morin",
+                "source_id": "section-0007",
+                "start_char": null,
+                "text": "Interestingly, the hydroxyl group at C-4' of the B ring also formed a hydrogen bond with the backbone amide group of Gly262 in the other protomer in the dimeric unit, which appeared to reinforce the dimeric arrangement shown in the crystal structure (Fig. 2D)."
+              },
+              "mention_id": "candidate-0021",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "GLY",
+                "residue_number": 262
+              },
+              "source_notation": "Gly262"
+            }
+          }
+        ],
+        "is_ambiguous": true,
+        "selected_candidate": null,
+        "source_mention": {
+          "attributed_target": "Glycogen synthase kinase-3 beta",
+          "confidence": 0.5,
+          "evidence": {
+            "end_char": null,
+            "section_title": "Binding of morin",
+            "source_id": "section-0007",
+            "start_char": null,
+            "text": "Interestingly, the hydroxyl group at C-4' of the B ring also formed a hydrogen bond with the backbone amide group of Gly262 in the other protomer in the dimeric unit, which appeared to reinforce the dimeric arrangement shown in the crystal structure (Fig. 2D)."
+          },
+          "mention_id": "candidate-0021",
+          "pocket_name": "literature-supported binding site",
+          "residue": {
+            "chain_id": null,
+            "insertion_code": null,
+            "is_standard_amino_acid": true,
+            "non_standard_label": null,
+            "residue_name": "GLY",
+            "residue_number": 262
+          },
+          "source_notation": "Gly262"
+        }
+      },
+      {
+        "ambiguity_reason": "multiple compatible chain mappings",
+        "candidates": [
+          {
+            "alignment": {
+              "chain_id": "A",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "A",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASP",
+              "residue_number": 133
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+              },
+              "mention_id": "candidate-0025",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASP",
+                "residue_number": 133
+              },
+              "source_notation": "Asp133"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "B",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "B",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASP",
+              "residue_number": 133
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+              },
+              "mention_id": "candidate-0025",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASP",
+                "residue_number": 133
+              },
+              "source_notation": "Asp133"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "C",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "C",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASP",
+              "residue_number": 133
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+              },
+              "mention_id": "candidate-0025",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASP",
+                "residue_number": 133
+              },
+              "source_notation": "Asp133"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "D",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "D",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASP",
+              "residue_number": 133
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+              },
+              "mention_id": "candidate-0025",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASP",
+                "residue_number": 133
+              },
+              "source_notation": "Asp133"
+            }
+          }
+        ],
+        "is_ambiguous": true,
+        "selected_candidate": null,
+        "source_mention": {
+          "attributed_target": "Glycogen synthase kinase-3 beta",
+          "confidence": 0.5,
+          "evidence": {
+            "end_char": null,
+            "section_title": "Structural comparison of morin binding",
+            "source_id": "section-0008",
+            "start_char": null,
+            "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+          },
+          "mention_id": "candidate-0025",
+          "pocket_name": "literature-supported binding site",
+          "residue": {
+            "chain_id": null,
+            "insertion_code": null,
+            "is_standard_amino_acid": true,
+            "non_standard_label": null,
+            "residue_name": "ASP",
+            "residue_number": 133
+          },
+          "source_notation": "Asp133"
+        }
+      },
+      {
+        "ambiguity_reason": "multiple compatible chain mappings",
+        "candidates": [
+          {
+            "alignment": {
+              "chain_id": "A",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "A",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "VAL",
+              "residue_number": 135
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+              },
+              "mention_id": "candidate-0026",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "VAL",
+                "residue_number": 135
+              },
+              "source_notation": "Val135"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "B",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "B",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "VAL",
+              "residue_number": 135
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+              },
+              "mention_id": "candidate-0026",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "VAL",
+                "residue_number": 135
+              },
+              "source_notation": "Val135"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "C",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "C",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "VAL",
+              "residue_number": 135
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+              },
+              "mention_id": "candidate-0026",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "VAL",
+                "residue_number": 135
+              },
+              "source_notation": "Val135"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "D",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "D",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "VAL",
+              "residue_number": 135
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+              },
+              "mention_id": "candidate-0026",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "VAL",
+                "residue_number": 135
+              },
+              "source_notation": "Val135"
+            }
+          }
+        ],
+        "is_ambiguous": true,
+        "selected_candidate": null,
+        "source_mention": {
+          "attributed_target": "Glycogen synthase kinase-3 beta",
+          "confidence": 0.5,
+          "evidence": {
+            "end_char": null,
+            "section_title": "Structural comparison of morin binding",
+            "source_id": "section-0008",
+            "start_char": null,
+            "text": "However, the amine group of N-1 in adenine and the hydroxyl group of C-7 in the morin A ring were very close and commonly interact with the backbone atoms of Asp133 and Val135 (Fig. 3A)."
+          },
+          "mention_id": "candidate-0026",
+          "pocket_name": "literature-supported binding site",
+          "residue": {
+            "chain_id": null,
+            "insertion_code": null,
+            "is_standard_amino_acid": true,
+            "non_standard_label": null,
+            "residue_name": "VAL",
+            "residue_number": 135
+          },
+          "source_notation": "Val135"
+        }
+      },
+      {
+        "ambiguity_reason": "multiple compatible chain mappings",
+        "candidates": [
+          {
+            "alignment": {
+              "chain_id": "A",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "A",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "LYS",
+              "residue_number": 85
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "The hydroxyl group at C-3 of the C ring overlaps with an oxygen atom in the a-phosphate that forms an ionic interaction with Lys85."
+              },
+              "mention_id": "candidate-0030",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "LYS",
+                "residue_number": 85
+              },
+              "source_notation": "Lys85"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "B",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "B",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "LYS",
+              "residue_number": 85
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "The hydroxyl group at C-3 of the C ring overlaps with an oxygen atom in the a-phosphate that forms an ionic interaction with Lys85."
+              },
+              "mention_id": "candidate-0030",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "LYS",
+                "residue_number": 85
+              },
+              "source_notation": "Lys85"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "C",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "C",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "LYS",
+              "residue_number": 85
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "The hydroxyl group at C-3 of the C ring overlaps with an oxygen atom in the a-phosphate that forms an ionic interaction with Lys85."
+              },
+              "mention_id": "candidate-0030",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "LYS",
+                "residue_number": 85
+              },
+              "source_notation": "Lys85"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "D",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "D",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "LYS",
+              "residue_number": 85
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "The hydroxyl group at C-3 of the C ring overlaps with an oxygen atom in the a-phosphate that forms an ionic interaction with Lys85."
+              },
+              "mention_id": "candidate-0030",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "LYS",
+                "residue_number": 85
+              },
+              "source_notation": "Lys85"
+            }
+          }
+        ],
+        "is_ambiguous": true,
+        "selected_candidate": null,
+        "source_mention": {
+          "attributed_target": "Glycogen synthase kinase-3 beta",
+          "confidence": 0.5,
+          "evidence": {
+            "end_char": null,
+            "section_title": "Structural comparison of morin binding",
+            "source_id": "section-0008",
+            "start_char": null,
+            "text": "The hydroxyl group at C-3 of the C ring overlaps with an oxygen atom in the a-phosphate that forms an ionic interaction with Lys85."
+          },
+          "mention_id": "candidate-0030",
+          "pocket_name": "literature-supported binding site",
+          "residue": {
+            "chain_id": null,
+            "insertion_code": null,
+            "is_standard_amino_acid": true,
+            "non_standard_label": null,
+            "residue_name": "LYS",
+            "residue_number": 85
+          },
+          "source_notation": "Lys85"
+        }
+      },
+      {
+        "ambiguity_reason": "multiple compatible chain mappings",
+        "candidates": [
+          {
+            "alignment": {
+              "chain_id": "A",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "A",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASN",
+              "residue_number": 64
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "The C-4' of morin bound GSK3b binds to the carboxyl group of Asn64, whereas those that bound DAPK1 bound to the \u03b52 oxygen of Glu64 and the amino group of Phe162 (Fig. 3B)."
+              },
+              "mention_id": "candidate-0033",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASN",
+                "residue_number": 64
+              },
+              "source_notation": "Asn64"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "B",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "B",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASN",
+              "residue_number": 64
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "The C-4' of morin bound GSK3b binds to the carboxyl group of Asn64, whereas those that bound DAPK1 bound to the \u03b52 oxygen of Glu64 and the amino group of Phe162 (Fig. 3B)."
+              },
+              "mention_id": "candidate-0033",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASN",
+                "residue_number": 64
+              },
+              "source_notation": "Asn64"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "C",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "C",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASN",
+              "residue_number": 64
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "The C-4' of morin bound GSK3b binds to the carboxyl group of Asn64, whereas those that bound DAPK1 bound to the \u03b52 oxygen of Glu64 and the amino group of Phe162 (Fig. 3B)."
+              },
+              "mention_id": "candidate-0033",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASN",
+                "residue_number": 64
+              },
+              "source_notation": "Asn64"
+            }
+          },
+          {
+            "alignment": {
+              "chain_id": "D",
+              "coverage": 0.0,
+              "gaps": 0,
+              "method": "direct_numbering_without_target_sequence",
+              "sequence_identity": 0.0,
+              "target_sequence_id": "Glycogen synthase kinase-3 beta"
+            },
+            "confidence": 0.5,
+            "mapped_residue": {
+              "chain_id": "D",
+              "insertion_code": null,
+              "is_standard_amino_acid": true,
+              "non_standard_label": null,
+              "residue_name": "ASN",
+              "residue_number": 64
+            },
+            "method": "direct_numbering_without_target_sequence",
+            "source_mention": {
+              "attributed_target": "Glycogen synthase kinase-3 beta",
+              "confidence": 0.5,
+              "evidence": {
+                "end_char": null,
+                "section_title": "Structural comparison of morin binding",
+                "source_id": "section-0008",
+                "start_char": null,
+                "text": "The C-4' of morin bound GSK3b binds to the carboxyl group of Asn64, whereas those that bound DAPK1 bound to the \u03b52 oxygen of Glu64 and the amino group of Phe162 (Fig. 3B)."
+              },
+              "mention_id": "candidate-0033",
+              "pocket_name": "literature-supported binding site",
+              "residue": {
+                "chain_id": null,
+                "insertion_code": null,
+                "is_standard_amino_acid": true,
+                "non_standard_label": null,
+                "residue_name": "ASN",
+                "residue_number": 64
+              },
+              "source_notation": "Asn64"
+            }
+          }
+        ],
+        "is_ambiguous": true,
+        "selected_candidate": null,
+        "source_mention": {
+          "attributed_target": "Glycogen synthase kinase-3 beta",
+          "confidence": 0.5,
+          "evidence": {
+            "end_char": null,
+            "section_title": "Structural comparison of morin binding",
+            "source_id": "section-0008",
+            "start_char": null,
+            "text": "The C-4' of morin bound GSK3b binds to the carboxyl group of Asn64, whereas those that bound DAPK1 bound to the \u03b52 oxygen of Glu64 and the amino group of Phe162 (Fig. 3B)."
+          },
+          "mention_id": "candidate-0033",
+          "pocket_name": "literature-supported binding site",
+          "residue": {
+            "chain_id": null,
+            "insertion_code": null,
+            "is_standard_amino_acid": true,
+            "non_standard_label": null,
+            "residue_name": "ASN",
+            "residue_number": 64
+          },
+          "source_notation": "Asn64"
+        }
+      }
+    ],
+    "spatial_clusters": [],
+    "warnings": [
+      {
+        "code": "target_sequence_absent",
+        "message": "target sequence absent; used direct residue numbering fallback",
+        "related_id": null,
+        "severity": "warning"
+      }
+    ]
+  },
+  "metrics": {
+    "ambiguity_fraction": 1.0,
+    "ambiguous_mapping_count": 14,
+    "chain_count": 4,
+    "literature_mention_count": 14,
+    "mapped_chain_ids": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "mapped_mention_count": 14,
+    "mapped_unique_residue_count": 9,
+    "mapping_completeness": 1.0,
+    "unique_literature_residue_count": 9,
+    "unique_residue_mapping_completeness": 1.0,
+    "unmatched_mention_count": 0
+  },
+  "residue_attempts": [
+    {
+      "chain_id": "A",
+      "mapped_residue": {
+        "chain_id": "A",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "SER",
+        "residue_number": 261
+      },
+      "mention_id": "candidate-0006",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Ser261",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "B",
+      "mapped_residue": {
+        "chain_id": "B",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "SER",
+        "residue_number": 261
+      },
+      "mention_id": "candidate-0006",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Ser261",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "C",
+      "mapped_residue": {
+        "chain_id": "C",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "SER",
+        "residue_number": 261
+      },
+      "mention_id": "candidate-0006",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Ser261",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "D",
+      "mapped_residue": {
+        "chain_id": "D",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "SER",
+        "residue_number": 261
+      },
+      "mention_id": "candidate-0006",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Ser261",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "A",
+      "mapped_residue": {
+        "chain_id": "A",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "GLY",
+        "residue_number": 262
+      },
+      "mention_id": "candidate-0007",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Gly262",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "B",
+      "mapped_residue": {
+        "chain_id": "B",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "GLY",
+        "residue_number": 262
+      },
+      "mention_id": "candidate-0007",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Gly262",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "C",
+      "mapped_residue": {
+        "chain_id": "C",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "GLY",
+        "residue_number": 262
+      },
+      "mention_id": "candidate-0007",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Gly262",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "D",
+      "mapped_residue": {
+        "chain_id": "D",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "GLY",
+        "residue_number": 262
+      },
+      "mention_id": "candidate-0007",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Gly262",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "A",
+      "mapped_residue": {
+        "chain_id": "A",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "VAL",
+        "residue_number": 110
+      },
+      "mention_id": "candidate-0010",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Val110",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "B",
+      "mapped_residue": {
+        "chain_id": "B",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "VAL",
+        "residue_number": 110
+      },
+      "mention_id": "candidate-0010",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Val110",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "C",
+      "mapped_residue": {
+        "chain_id": "C",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "VAL",
+        "residue_number": 110
+      },
+      "mention_id": "candidate-0010",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Val110",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "D",
+      "mapped_residue": {
+        "chain_id": "D",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "VAL",
+        "residue_number": 110
+      },
+      "mention_id": "candidate-0010",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Val110",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "A",
+      "mapped_residue": {
+        "chain_id": "A",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "LEU",
+        "residue_number": 188
+      },
+      "mention_id": "candidate-0011",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Leu188",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "B",
+      "mapped_residue": {
+        "chain_id": "B",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "LEU",
+        "residue_number": 188
+      },
+      "mention_id": "candidate-0011",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Leu188",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "C",
+      "mapped_residue": {
+        "chain_id": "C",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "LEU",
+        "residue_number": 188
+      },
+      "mention_id": "candidate-0011",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Leu188",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "D",
+      "mapped_residue": {
+        "chain_id": "D",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "LEU",
+        "residue_number": 188
+      },
+      "mention_id": "candidate-0011",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Leu188",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "A",
+      "mapped_residue": {
+        "chain_id": "A",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "CYS",
+        "residue_number": 199
+      },
+      "mention_id": "candidate-0012",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Cys199",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "B",
+      "mapped_residue": {
+        "chain_id": "B",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "CYS",
+        "residue_number": 199
+      },
+      "mention_id": "candidate-0012",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Cys199",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "C",
+      "mapped_residue": {
+        "chain_id": "C",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "CYS",
+        "residue_number": 199
+      },
+      "mention_id": "candidate-0012",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Cys199",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "D",
+      "mapped_residue": {
+        "chain_id": "D",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "CYS",
+        "residue_number": 199
+      },
+      "mention_id": "candidate-0012",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Cys199",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "A",
+      "mapped_residue": {
+        "chain_id": "A",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "VAL",
+        "residue_number": 135
+      },
+      "mention_id": "candidate-0014",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Val135",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "B",
+      "mapped_residue": {
+        "chain_id": "B",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "VAL",
+        "residue_number": 135
+      },
+      "mention_id": "candidate-0014",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Val135",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "C",
+      "mapped_residue": {
+        "chain_id": "C",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "VAL",
+        "residue_number": 135
+      },
+      "mention_id": "candidate-0014",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Val135",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "D",
+      "mapped_residue": {
+        "chain_id": "D",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "VAL",
+        "residue_number": 135
+      },
+      "mention_id": "candidate-0014",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Val135",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "A",
+      "mapped_residue": {
+        "chain_id": "A",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASP",
+        "residue_number": 133
+      },
+      "mention_id": "candidate-0015",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asp133",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "B",
+      "mapped_residue": {
+        "chain_id": "B",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASP",
+        "residue_number": 133
+      },
+      "mention_id": "candidate-0015",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asp133",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "C",
+      "mapped_residue": {
+        "chain_id": "C",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASP",
+        "residue_number": 133
+      },
+      "mention_id": "candidate-0015",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asp133",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "D",
+      "mapped_residue": {
+        "chain_id": "D",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASP",
+        "residue_number": 133
+      },
+      "mention_id": "candidate-0015",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asp133",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "A",
+      "mapped_residue": {
+        "chain_id": "A",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "LYS",
+        "residue_number": 85
+      },
+      "mention_id": "candidate-0018",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Lys85",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "B",
+      "mapped_residue": {
+        "chain_id": "B",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "LYS",
+        "residue_number": 85
+      },
+      "mention_id": "candidate-0018",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Lys85",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "C",
+      "mapped_residue": {
+        "chain_id": "C",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "LYS",
+        "residue_number": 85
+      },
+      "mention_id": "candidate-0018",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Lys85",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "D",
+      "mapped_residue": {
+        "chain_id": "D",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "LYS",
+        "residue_number": 85
+      },
+      "mention_id": "candidate-0018",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Lys85",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "A",
+      "mapped_residue": {
+        "chain_id": "A",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASN",
+        "residue_number": 64
+      },
+      "mention_id": "candidate-0019",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asn64",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "B",
+      "mapped_residue": {
+        "chain_id": "B",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASN",
+        "residue_number": 64
+      },
+      "mention_id": "candidate-0019",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asn64",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "C",
+      "mapped_residue": {
+        "chain_id": "C",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASN",
+        "residue_number": 64
+      },
+      "mention_id": "candidate-0019",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asn64",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "D",
+      "mapped_residue": {
+        "chain_id": "D",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASN",
+        "residue_number": 64
+      },
+      "mention_id": "candidate-0019",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asn64",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "A",
+      "mapped_residue": {
+        "chain_id": "A",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "GLY",
+        "residue_number": 262
+      },
+      "mention_id": "candidate-0021",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Gly262",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "B",
+      "mapped_residue": {
+        "chain_id": "B",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "GLY",
+        "residue_number": 262
+      },
+      "mention_id": "candidate-0021",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Gly262",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "C",
+      "mapped_residue": {
+        "chain_id": "C",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "GLY",
+        "residue_number": 262
+      },
+      "mention_id": "candidate-0021",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Gly262",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "D",
+      "mapped_residue": {
+        "chain_id": "D",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "GLY",
+        "residue_number": 262
+      },
+      "mention_id": "candidate-0021",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Gly262",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "A",
+      "mapped_residue": {
+        "chain_id": "A",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASP",
+        "residue_number": 133
+      },
+      "mention_id": "candidate-0025",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asp133",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "B",
+      "mapped_residue": {
+        "chain_id": "B",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASP",
+        "residue_number": 133
+      },
+      "mention_id": "candidate-0025",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asp133",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "C",
+      "mapped_residue": {
+        "chain_id": "C",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASP",
+        "residue_number": 133
+      },
+      "mention_id": "candidate-0025",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asp133",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "D",
+      "mapped_residue": {
+        "chain_id": "D",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASP",
+        "residue_number": 133
+      },
+      "mention_id": "candidate-0025",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asp133",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "A",
+      "mapped_residue": {
+        "chain_id": "A",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "VAL",
+        "residue_number": 135
+      },
+      "mention_id": "candidate-0026",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Val135",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "B",
+      "mapped_residue": {
+        "chain_id": "B",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "VAL",
+        "residue_number": 135
+      },
+      "mention_id": "candidate-0026",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Val135",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "C",
+      "mapped_residue": {
+        "chain_id": "C",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "VAL",
+        "residue_number": 135
+      },
+      "mention_id": "candidate-0026",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Val135",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "D",
+      "mapped_residue": {
+        "chain_id": "D",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "VAL",
+        "residue_number": 135
+      },
+      "mention_id": "candidate-0026",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Val135",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "A",
+      "mapped_residue": {
+        "chain_id": "A",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "LYS",
+        "residue_number": 85
+      },
+      "mention_id": "candidate-0030",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Lys85",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "B",
+      "mapped_residue": {
+        "chain_id": "B",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "LYS",
+        "residue_number": 85
+      },
+      "mention_id": "candidate-0030",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Lys85",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "C",
+      "mapped_residue": {
+        "chain_id": "C",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "LYS",
+        "residue_number": 85
+      },
+      "mention_id": "candidate-0030",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Lys85",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "D",
+      "mapped_residue": {
+        "chain_id": "D",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "LYS",
+        "residue_number": 85
+      },
+      "mention_id": "candidate-0030",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Lys85",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "A",
+      "mapped_residue": {
+        "chain_id": "A",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASN",
+        "residue_number": 64
+      },
+      "mention_id": "candidate-0033",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asn64",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "B",
+      "mapped_residue": {
+        "chain_id": "B",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASN",
+        "residue_number": 64
+      },
+      "mention_id": "candidate-0033",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asn64",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "C",
+      "mapped_residue": {
+        "chain_id": "C",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASN",
+        "residue_number": 64
+      },
+      "mention_id": "candidate-0033",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asn64",
+      "status": "accepted"
+    },
+    {
+      "chain_id": "D",
+      "mapped_residue": {
+        "chain_id": "D",
+        "insertion_code": null,
+        "is_standard_amino_acid": true,
+        "non_standard_label": null,
+        "residue_name": "ASN",
+        "residue_number": 64
+      },
+      "mention_id": "candidate-0033",
+      "reason": "accepted_direct_numbering_fallback",
+      "source_notation": "Asn64",
+      "status": "accepted"
+    }
+  ],
+  "structure_id": "6AE3",
+  "target": "Glycogen synthase kinase-3 beta",
+  "unmatched_mentions": [],
+  "warnings": [
+    {
+      "code": "target_sequence_absent",
+      "message": "target sequence absent; used direct residue numbering fallback",
+      "related_id": null,
+      "severity": "warning"
+    }
+  ]
+}

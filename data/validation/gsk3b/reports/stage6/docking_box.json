@@ -1,0 +1,16 @@
+{
+  "center_x": 50.709,
+  "center_y": 15.654,
+  "center_z": 11.579,
+  "final_grid_point_count": 498,
+  "grid_spacing_angstrom": 1.5,
+  "max_x": 59.709,
+  "max_y": 23.904,
+  "max_z": 21.329,
+  "min_x": 41.709,
+  "min_y": 7.404,
+  "min_z": 1.829,
+  "size_x": 18.0,
+  "size_y": 16.5,
+  "size_z": 19.5
+}

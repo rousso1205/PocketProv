@@ -1,0 +1,552 @@
+{
+  "any_centroid_inside_box": true,
+  "overall_fraction_inside_box": 0.5,
+  "per_ligand": {
+    "A:MRI:501": {
+      "atom_states": [
+        {
+          "atom": {
+            "atom_name": "OAB",
+            "element": "O",
+            "x": 32.831,
+            "y": 6.511,
+            "z": -9.193
+          },
+          "maximum_outside_distance_by_axis": 11.022,
+          "minimum_margin_to_box_face": -11.022,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAM",
+            "element": "C",
+            "x": 31.54,
+            "y": 6.771,
+            "z": -9.586
+          },
+          "maximum_outside_distance_by_axis": 11.415000000000001,
+          "minimum_margin_to_box_face": -11.415000000000001,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAN",
+            "element": "C",
+            "x": 30.689,
+            "y": 5.592,
+            "z": -9.837
+          },
+          "maximum_outside_distance_by_axis": 11.666,
+          "minimum_margin_to_box_face": -11.666,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "OAD",
+            "element": "O",
+            "x": 31.202,
+            "y": 4.442,
+            "z": -9.651
+          },
+          "maximum_outside_distance_by_axis": 11.48,
+          "minimum_margin_to_box_face": -11.48,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAI",
+            "element": "C",
+            "x": 29.287,
+            "y": 5.847,
+            "z": -10.28
+          },
+          "maximum_outside_distance_by_axis": 12.422000000000004,
+          "minimum_margin_to_box_face": -12.422000000000004,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAO",
+            "element": "C",
+            "x": 28.445,
+            "y": 4.789,
+            "z": -10.538
+          },
+          "maximum_outside_distance_by_axis": 13.264000000000003,
+          "minimum_margin_to_box_face": -13.264000000000003,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "OAC",
+            "element": "O",
+            "x": 28.938,
+            "y": 3.509,
+            "z": -10.384
+          },
+          "maximum_outside_distance_by_axis": 12.771000000000004,
+          "minimum_margin_to_box_face": -12.771000000000004,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAS",
+            "element": "C",
+            "x": 27.121,
+            "y": 5.032,
+            "z": -10.94
+          },
+          "maximum_outside_distance_by_axis": 14.588000000000005,
+          "minimum_margin_to_box_face": -14.588000000000005,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAR",
+            "element": "C",
+            "x": 26.66,
+            "y": 6.328,
+            "z": -11.093
+          },
+          "maximum_outside_distance_by_axis": 15.049000000000003,
+          "minimum_margin_to_box_face": -15.049000000000003,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "OAF",
+            "element": "O",
+            "x": 25.361,
+            "y": 6.544,
+            "z": -11.476
+          },
+          "maximum_outside_distance_by_axis": 16.348000000000003,
+          "minimum_margin_to_box_face": -16.348000000000003,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAP",
+            "element": "C",
+            "x": 27.51,
+            "y": 7.401,
+            "z": -10.831
+          },
+          "maximum_outside_distance_by_axis": 14.199000000000002,
+          "minimum_margin_to_box_face": -14.199000000000002,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAJ",
+            "element": "C",
+            "x": 28.81,
+            "y": 7.147,
+            "z": -10.427
+          },
+          "maximum_outside_distance_by_axis": 12.899000000000004,
+          "minimum_margin_to_box_face": -12.899000000000004,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "OAA",
+            "element": "O",
+            "x": 29.615,
+            "y": 8.222,
+            "z": -10.179
+          },
+          "maximum_outside_distance_by_axis": 12.094000000000005,
+          "minimum_margin_to_box_face": -12.094000000000005,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAK",
+            "element": "C",
+            "x": 30.918,
+            "y": 8.113,
+            "z": -9.737
+          },
+          "maximum_outside_distance_by_axis": 11.566,
+          "minimum_margin_to_box_face": -11.566,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAL",
+            "element": "C",
+            "x": 31.653,
+            "y": 9.398,
+            "z": -9.575
+          },
+          "maximum_outside_distance_by_axis": 11.404,
+          "minimum_margin_to_box_face": -11.404,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAT",
+            "element": "C",
+            "x": 31.124,
+            "y": 10.476,
+            "z": -10.33
+          },
+          "maximum_outside_distance_by_axis": 12.159,
+          "minimum_margin_to_box_face": -12.159,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAV",
+            "element": "C",
+            "x": 31.747,
+            "y": 11.743,
+            "z": -10.338
+          },
+          "maximum_outside_distance_by_axis": 12.167,
+          "minimum_margin_to_box_face": -12.167,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAW",
+            "element": "C",
+            "x": 32.891,
+            "y": 11.92,
+            "z": -9.589
+          },
+          "maximum_outside_distance_by_axis": 11.418000000000001,
+          "minimum_margin_to_box_face": -11.418000000000001,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "OAG",
+            "element": "O",
+            "x": 33.456,
+            "y": 13.119,
+            "z": -9.612
+          },
+          "maximum_outside_distance_by_axis": 11.441,
+          "minimum_margin_to_box_face": -11.441,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAU",
+            "element": "C",
+            "x": 33.419,
+            "y": 10.878,
+            "z": -8.81
+          },
+          "maximum_outside_distance_by_axis": 10.639000000000001,
+          "minimum_margin_to_box_face": -10.639000000000001,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAQ",
+            "element": "C",
+            "x": 32.805,
+            "y": 9.611,
+            "z": -8.809
+          },
+          "maximum_outside_distance_by_axis": 10.638,
+          "minimum_margin_to_box_face": -10.638,
+          "state": "outside"
+        },
+        {
+          "atom": {
+            "atom_name": "OAE",
+            "element": "O",
+            "x": 33.378,
+            "y": 8.639,
+            "z": -8.047
+          },
+          "maximum_outside_distance_by_axis": 9.876000000000001,
+          "minimum_margin_to_box_face": -9.876000000000001,
+          "state": "outside"
+        }
+      ],
+      "centroid_inside_box": false,
+      "fraction_inside_box": 0.0,
+      "heavy_atoms_inside_box": 0,
+      "heavy_atoms_outside_box": 22
+    },
+    "B:MRI:501": {
+      "atom_states": [
+        {
+          "atom": {
+            "atom_name": "OAB",
+            "element": "O",
+            "x": 52.532,
+            "y": 15.236,
+            "z": 6.997
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 5.168,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAM",
+            "element": "C",
+            "x": 52.826,
+            "y": 15.728,
+            "z": 8.254
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 6.425,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAN",
+            "element": "C",
+            "x": 53.87,
+            "y": 16.782,
+            "z": 8.371
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 5.839000000000006,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "OAD",
+            "element": "O",
+            "x": 54.431,
+            "y": 17.194,
+            "z": 7.303
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 5.278000000000006,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAI",
+            "element": "C",
+            "x": 54.199,
+            "y": 17.282,
+            "z": 9.747
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 5.510000000000005,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAO",
+            "element": "C",
+            "x": 55.142,
+            "y": 18.233,
+            "z": 9.867
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 4.567,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "OAC",
+            "element": "O",
+            "x": 55.69,
+            "y": 18.65,
+            "z": 8.662
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 4.0190000000000055,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAS",
+            "element": "C",
+            "x": 55.501,
+            "y": 18.736,
+            "z": 11.127
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 4.2080000000000055,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAR",
+            "element": "C",
+            "x": 54.901,
+            "y": 18.254,
+            "z": 12.265
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 4.808,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "OAF",
+            "element": "O",
+            "x": 55.217,
+            "y": 18.788,
+            "z": 13.472
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 4.492000000000004,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAP",
+            "element": "C",
+            "x": 53.913,
+            "y": 17.265,
+            "z": 12.148
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 5.7960000000000065,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAJ",
+            "element": "C",
+            "x": 53.58,
+            "y": 16.789,
+            "z": 10.867
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 6.129000000000005,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "OAA",
+            "element": "O",
+            "x": 52.622,
+            "y": 15.816,
+            "z": 10.721
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 7.087000000000003,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAK",
+            "element": "C",
+            "x": 52.2,
+            "y": 15.277,
+            "z": 9.526
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 7.509,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAL",
+            "element": "C",
+            "x": 51.216,
+            "y": 14.165,
+            "z": 9.617
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 6.760999999999999,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAT",
+            "element": "C",
+            "x": 51.282,
+            "y": 13.482,
+            "z": 10.842
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 6.077999999999999,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAV",
+            "element": "C",
+            "x": 50.489,
+            "y": 12.372,
+            "z": 11.112
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 4.968,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAW",
+            "element": "C",
+            "x": 49.64,
+            "y": 11.888,
+            "z": 10.109
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 4.484,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "OAG",
+            "element": "O",
+            "x": 48.899,
+            "y": 10.8,
+            "z": 10.401
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 3.396000000000001,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAU",
+            "element": "C",
+            "x": 49.582,
+            "y": 12.53,
+            "z": 8.862
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 5.1259999999999994,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "CAQ",
+            "element": "C",
+            "x": 50.382,
+            "y": 13.666,
+            "z": 8.594
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 6.2620000000000005,
+          "state": "inside"
+        },
+        {
+          "atom": {
+            "atom_name": "OAE",
+            "element": "O",
+            "x": 50.267,
+            "y": 14.256,
+            "z": 7.36
+          },
+          "maximum_outside_distance_by_axis": 0.0,
+          "minimum_margin_to_box_face": 5.531000000000001,
+          "state": "inside"
+        }
+      ],
+      "centroid_inside_box": true,
+      "fraction_inside_box": 1.0,
+      "heavy_atoms_inside_box": 22,
+      "heavy_atoms_outside_box": 0
+    }
+  },
+  "pooled_descriptive_only": true,
+  "pooled_label": "pooled_across_equivalent_copies_not_used_for_pass"
+}

@@ -1,0 +1,55 @@
+{
+  "alpha_sphere_count": 148,
+  "alpha_sphere_retained_count": 833,
+  "convex_hull_removed_count": 117,
+  "deterministic_output_checksum": "a9f5d922ffacc17153f4e7cd796c5860a10a49f9840d23c5322aa40ec38311d0",
+  "equivalent_chain_ambiguity": true,
+  "estimated_preallocation_grid_count": 5202,
+  "failed_checks": [],
+  "final_docking_box_center": {
+    "center_x": 50.709,
+    "center_y": 15.654,
+    "center_z": 11.579
+  },
+  "final_docking_box_dimensions": {
+    "size_x": 18.0,
+    "size_y": 16.5,
+    "size_z": 19.5
+  },
+  "final_grid_point_count": 498,
+  "grid_spacing_angstrom": 1.5,
+  "initial_allocated_point_count": 5202,
+  "initial_bounding_box_dimensions": {
+    "size_x": 24.720999999999997,
+    "size_y": 24.635,
+    "size_z": 26.468999999999998
+  },
+  "maximum_nearest_protein_atom_distance": 4.669067894130474,
+  "merged_status": "unmerged",
+  "minimum_nearest_protein_atom_distance": 1.520555490602033,
+  "pocket_heavy_atom_count": 253,
+  "ranking_score": 0.5960441888619855,
+  "represented_chains": [
+    "A",
+    "B"
+  ],
+  "runtime_seconds_by_substage": {
+    "docking_box": 0.000231,
+    "generate_grid": 0.828177,
+    "load_candidates": 0.026046,
+    "load_ranking": 0.012015,
+    "parse_structure": 0.191267,
+    "resolve_geometry": 0.001799
+  },
+  "scientific_validation_passed": true,
+  "score_label": "score_not_probability",
+  "selected_result_id": "pocket1",
+  "source_candidate_ids": [
+    "pocket1"
+  ],
+  "stage_passed": true,
+  "steric_filter_removed_count": 218,
+  "technical_execution_passed": true,
+  "warning_count": 0,
+  "warnings": []
+}

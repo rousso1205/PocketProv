@@ -1,0 +1,23 @@
+{
+  "alpha_sphere_coverage": 0.5,
+  "centroid_inside_box_any_copy": true,
+  "centroid_to_grid_centroid_distance": 16.024569006299206,
+  "copy_count": 2,
+  "fraction_within_contact_distance": 0.36363636363636365,
+  "grid_coverage_by_threshold": {
+    "1.5": 0.5,
+    "2.0": 0.5,
+    "3.0": 0.5
+  },
+  "heavy_atom_box_coverage": 0.5,
+  "heavy_atom_count": 44,
+  "label": "pooled_across_equivalent_copies_not_used_for_pass",
+  "maximum_alpha_sphere_surface_distance": 22.580090676873432,
+  "maximum_nearest_grid_distance": 24.666429190298302,
+  "mean_alpha_sphere_surface_distance": 8.782664120297484,
+  "mean_nearest_grid_distance": 10.305825591220643,
+  "mean_nearest_pocket_atom_distance": 12.477418555972122,
+  "median_nearest_grid_distance": 8.64705087280792,
+  "median_nearest_pocket_atom_distance": 10.876364584060887,
+  "minimum_ligand_to_pocket_atom_distance": 3.0086053247310445
+}

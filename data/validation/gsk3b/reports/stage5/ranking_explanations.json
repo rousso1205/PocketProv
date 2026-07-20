@@ -1,0 +1,334 @@
+[
+  {
+    "explanation": "pocket1 is a unmerged pocket with ranking score 0.596044 labelled score_not_probability; strongest evidence is literature_recall; weak evidence: candidate_precision, fpocket_score, jaccard_similarity; no evidence components are missing; mapping ambiguity remains; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket1"
+  },
+  {
+    "explanation": "pocket81 is a unmerged pocket with ranking score 0.561974 labelled score_not_probability; strongest evidence is literature_recall; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity; no evidence components are missing; mapping ambiguity remains; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket81"
+  },
+  {
+    "explanation": "pocket2 is a unmerged pocket with ranking score 0.549446 labelled score_not_probability; strongest evidence is literature_recall; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity; no evidence components are missing; mapping ambiguity remains; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket2"
+  },
+  {
+    "explanation": "pocket7 is a unmerged pocket with ranking score 0.511599 labelled score_not_probability; strongest evidence is literature_recall; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket7"
+  },
+  {
+    "explanation": "pocket15 is a unmerged pocket with ranking score 0.322340 labelled score_not_probability; strongest evidence is literature_recall; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket15"
+  },
+  {
+    "explanation": "pocket62 is a unmerged pocket with ranking score 0.313730 labelled score_not_probability; strongest evidence is literature_recall; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket62"
+  },
+  {
+    "explanation": "pocket4 is a unmerged pocket with ranking score 0.302762 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity remains; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket4"
+  },
+  {
+    "explanation": "pocket23 is a unmerged pocket with ranking score 0.292901 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket23"
+  },
+  {
+    "explanation": "pocket67 is a unmerged pocket with ranking score 0.286905 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket67"
+  },
+  {
+    "explanation": "pocket83 is a unmerged pocket with ranking score 0.285704 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity remains; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket83"
+  },
+  {
+    "explanation": "pocket82 is a unmerged pocket with ranking score 0.259674 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity remains; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket82"
+  },
+  {
+    "explanation": "pocket74 is a unmerged pocket with ranking score 0.238925 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket74"
+  },
+  {
+    "explanation": "pocket11 is a unmerged pocket with ranking score 0.238651 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket11"
+  },
+  {
+    "explanation": "pocket59 is a unmerged pocket with ranking score 0.233423 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket59"
+  },
+  {
+    "explanation": "pocket76 is a unmerged pocket with ranking score 0.233373 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket76"
+  },
+  {
+    "explanation": "pocket44 is a unmerged pocket with ranking score 0.232508 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket44"
+  },
+  {
+    "explanation": "pocket12 is a unmerged pocket with ranking score 0.216471 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket12"
+  },
+  {
+    "explanation": "pocket75 is a unmerged pocket with ranking score 0.201786 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity remains; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket75"
+  },
+  {
+    "explanation": "pocket21 is a unmerged pocket with ranking score 0.200100 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket21"
+  },
+  {
+    "explanation": "pocket45 is a unmerged pocket with ranking score 0.200050 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket45"
+  },
+  {
+    "explanation": "pocket79 is a unmerged pocket with ranking score 0.200000 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket79"
+  },
+  {
+    "explanation": "pocket8 is a unmerged pocket with ranking score 0.193207 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket8"
+  },
+  {
+    "explanation": "pocket30 is a unmerged pocket with ranking score 0.192907 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket30"
+  },
+  {
+    "explanation": "pocket9 is a unmerged pocket with ranking score 0.192907 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket9"
+  },
+  {
+    "explanation": "pocket36 is a unmerged pocket with ranking score 0.192857 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket36"
+  },
+  {
+    "explanation": "pocket57 is a unmerged pocket with ranking score 0.192857 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket57"
+  },
+  {
+    "explanation": "pocket56 is a unmerged pocket with ranking score 0.186564 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity remains; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket56"
+  },
+  {
+    "explanation": "pocket35 is a unmerged pocket with ranking score 0.185764 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket35"
+  },
+  {
+    "explanation": "pocket38 is a unmerged pocket with ranking score 0.185764 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket38"
+  },
+  {
+    "explanation": "pocket39 is a unmerged pocket with ranking score 0.185764 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket39"
+  },
+  {
+    "explanation": "pocket31 is a unmerged pocket with ranking score 0.185714 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket31"
+  },
+  {
+    "explanation": "pocket66 is a unmerged pocket with ranking score 0.185714 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket66"
+  },
+  {
+    "explanation": "pocket72 is a unmerged pocket with ranking score 0.185714 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket72"
+  },
+  {
+    "explanation": "pocket6 is a unmerged pocket with ranking score 0.181021 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket6"
+  },
+  {
+    "explanation": "pocket29 is a unmerged pocket with ranking score 0.178971 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket29"
+  },
+  {
+    "explanation": "pocket60 is a unmerged pocket with ranking score 0.178971 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket60"
+  },
+  {
+    "explanation": "pocket28 is a unmerged pocket with ranking score 0.178721 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket28"
+  },
+  {
+    "explanation": "pocket34 is a unmerged pocket with ranking score 0.178671 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket34"
+  },
+  {
+    "explanation": "pocket63 is a unmerged pocket with ranking score 0.178671 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket63"
+  },
+  {
+    "explanation": "pocket16 is a unmerged pocket with ranking score 0.178621 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket16"
+  },
+  {
+    "explanation": "pocket53 is a unmerged pocket with ranking score 0.178621 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket53"
+  },
+  {
+    "explanation": "pocket68 is a unmerged pocket with ranking score 0.178621 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket68"
+  },
+  {
+    "explanation": "pocket73 is a unmerged pocket with ranking score 0.178621 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket73"
+  },
+  {
+    "explanation": "pocket27 is a unmerged pocket with ranking score 0.178571 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket27"
+  },
+  {
+    "explanation": "pocket41 is a unmerged pocket with ranking score 0.178571 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket41"
+  },
+  {
+    "explanation": "pocket42 is a unmerged pocket with ranking score 0.178571 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket42"
+  },
+  {
+    "explanation": "pocket47 is a unmerged pocket with ranking score 0.178571 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket47"
+  },
+  {
+    "explanation": "pocket49 is a unmerged pocket with ranking score 0.178571 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket49"
+  },
+  {
+    "explanation": "pocket50 is a unmerged pocket with ranking score 0.178571 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket50"
+  },
+  {
+    "explanation": "pocket52 is a unmerged pocket with ranking score 0.178571 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket52"
+  },
+  {
+    "explanation": "pocket55 is a unmerged pocket with ranking score 0.178571 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket55"
+  },
+  {
+    "explanation": "pocket61 is a unmerged pocket with ranking score 0.178571 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket61"
+  },
+  {
+    "explanation": "pocket65 is a unmerged pocket with ranking score 0.178571 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket65"
+  },
+  {
+    "explanation": "pocket37 is a unmerged pocket with ranking score 0.171579 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket37"
+  },
+  {
+    "explanation": "pocket58 is a unmerged pocket with ranking score 0.171529 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket58"
+  },
+  {
+    "explanation": "pocket10 is a unmerged pocket with ranking score 0.171479 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket10"
+  },
+  {
+    "explanation": "pocket17 is a unmerged pocket with ranking score 0.171479 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket17"
+  },
+  {
+    "explanation": "pocket18 is a unmerged pocket with ranking score 0.171479 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket18"
+  },
+  {
+    "explanation": "pocket32 is a unmerged pocket with ranking score 0.171479 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket32"
+  },
+  {
+    "explanation": "pocket5 is a unmerged pocket with ranking score 0.171479 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket5"
+  },
+  {
+    "explanation": "pocket70 is a unmerged pocket with ranking score 0.171479 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket70"
+  },
+  {
+    "explanation": "pocket33 is a unmerged pocket with ranking score 0.171429 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket33"
+  },
+  {
+    "explanation": "pocket43 is a unmerged pocket with ranking score 0.171429 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket43"
+  },
+  {
+    "explanation": "pocket46 is a unmerged pocket with ranking score 0.171429 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket46"
+  },
+  {
+    "explanation": "pocket54 is a unmerged pocket with ranking score 0.171429 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket54"
+  },
+  {
+    "explanation": "pocket64 is a unmerged pocket with ranking score 0.171429 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket64"
+  },
+  {
+    "explanation": "pocket69 is a unmerged pocket with ranking score 0.171429 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket69"
+  },
+  {
+    "explanation": "pocket71 is a unmerged pocket with ranking score 0.171429 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket71"
+  },
+  {
+    "explanation": "pocket40 is a unmerged pocket with ranking score 0.168634 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket40"
+  },
+  {
+    "explanation": "pocket14 is a unmerged pocket with ranking score 0.165136 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket14"
+  },
+  {
+    "explanation": "pocket26 is a unmerged pocket with ranking score 0.164336 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket26"
+  },
+  {
+    "explanation": "pocket48 is a unmerged pocket with ranking score 0.164336 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket48"
+  },
+  {
+    "explanation": "pocket13 is a unmerged pocket with ranking score 0.164286 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket13"
+  },
+  {
+    "explanation": "pocket19 is a unmerged pocket with ranking score 0.164286 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket19"
+  },
+  {
+    "explanation": "pocket25 is a unmerged pocket with ranking score 0.164286 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket25"
+  },
+  {
+    "explanation": "pocket3 is a unmerged pocket with ranking score 0.162543 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket3"
+  },
+  {
+    "explanation": "pocket78 is a unmerged pocket with ranking score 0.157243 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket78"
+  },
+  {
+    "explanation": "pocket51 is a unmerged pocket with ranking score 0.157193 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket51"
+  },
+  {
+    "explanation": "pocket22 is a unmerged pocket with ranking score 0.157143 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket22"
+  },
+  {
+    "explanation": "pocket24 is a unmerged pocket with ranking score 0.157143 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket24"
+  },
+  {
+    "explanation": "pocket80 is a unmerged pocket with ranking score 0.157143 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket80"
+  },
+  {
+    "explanation": "pocket20 is a unmerged pocket with ranking score 0.150050 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket20"
+  },
+  {
+    "explanation": "pocket77 is a unmerged pocket with ranking score 0.150050 labelled score_not_probability; strongest evidence is evidence_completeness; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; no evidence components are missing; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+    "result_id": "pocket77"
+  }
+]

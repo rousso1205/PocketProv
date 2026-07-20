@@ -1,5 +1,7 @@
 services:
   grobid:
-    image: lfoppiano/grobid:0.8.0
+    image: grobid/grobid:0.9.0-crf
+    init: true
     ports:
       - "8070:8070"
+    restart: unless-stopped

@@ -1,0 +1,27 @@
+[
+  {
+    "path": "data/validation/gsk3b/reports/stage5/ranking.json",
+    "sha256": "e651022aea4a6be7a1f1a6bd3ce61b71190f0c4ea84f03a419d5c2b38633776e",
+    "size_bytes": 83952
+  },
+  {
+    "path": "data/validation/gsk3b/reports/stage6/selected_ranked_pocket.json",
+    "sha256": "a939818eadac3bc28d6d63e2d396edef6c404ea30228faf7e9bf000586ff7c2c",
+    "size_bytes": 54573
+  },
+  {
+    "path": "data/validation/gsk3b/reports/stage6/grid_generation_audit.json",
+    "sha256": "3aaae05c64a19ccd23c1b40a1f329298973c182d90cc77041a9371dc2ebced75",
+    "size_bytes": 519
+  },
+  {
+    "path": "data/validation/gsk3b/reports/stage6/docking_box.json",
+    "sha256": "82b8da9abf8702eb100a4d547aee968fcdde032c53fd6d38aed71294ef0c7321",
+    "size_bytes": 299
+  },
+  {
+    "path": "data/validation/gsk3b/reports/stage6/selected_pocket_grid.csv",
+    "sha256": "dadc4526efe7b1522ad2f273eadc4b809366d1927f7ed4b4a0f26c6698971b11",
+    "size_bytes": 25820
+  }
+]
