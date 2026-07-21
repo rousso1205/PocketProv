@@ -693,9 +693,11 @@ class AnalysisPipeline:
         candidates: list[FpocketCandidate],
     ) -> list[CandidatePocketMatchAudit]:
         audits = self._match_pockets(refined, sequence_mapping, structure, candidates)
-        if not any(audit.accepted for audit in audits):
+        self.state.match_audits = audits
+        self.state.match_results = [audit.match_result for audit in audits]
+        if not _rankable_match_audits(audits):
             raise PocketPlatformError(
-                "no matching Fpocket candidate passed literature matching criteria"
+                "no Fpocket candidate had rankable literature-residue contact evidence"
             )
         return audits
 
@@ -734,8 +736,7 @@ class AnalysisPipeline:
         ]
         ranked.extend(
             scorer.score_unmerged(audit, normalization)
-            for audit in audits
-            if audit.accepted
+            for audit in _rankable_match_audits(audits)
         )
         return scorer.score_inputs(
             [
@@ -777,8 +778,8 @@ class AnalysisPipeline:
             (
                 item
                 for item in match_audits
-                if item.accepted
-                and item.match_result.fpocket_candidate.candidate_id == selected.pocket_id
+                if item.match_result.fpocket_candidate.candidate_id == selected.pocket_id
+                and item in _rankable_match_audits(match_audits)
             ),
             None,
         )
@@ -981,6 +982,25 @@ def _reference_from_merged(merged: MergedPocket) -> SelectedPocketReference:
         ],
         provenance="selected_merged_fpocket_candidate",
     )
+
+
+def _rankable_match_audits(
+    audits: list[CandidatePocketMatchAudit],
+) -> list[CandidatePocketMatchAudit]:
+    """Return accepted plus contact-bearing threshold-failed candidate audits."""
+
+    return [audit for audit in audits if _is_rankable_match_audit(audit)]
+
+
+def _is_rankable_match_audit(audit: CandidatePocketMatchAudit) -> bool:
+    if audit.accepted:
+        return True
+    if audit.match_result.metrics.matched_literature_residue_count <= 0:
+        return False
+    return audit.rejection_reason in {
+        "jaccard_below_threshold",
+        "residue_to_pocket_distance_above_threshold",
+    }
 
 
 def _scoring_input_from_ranked(ranked: RankedPocket) -> Any:

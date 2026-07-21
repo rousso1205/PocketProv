@@ -129,6 +129,42 @@ def test_unmerged_selected_pocket_generates_grid_without_fake_merge(tmp_path: Pa
     assert source.source_component_ids == [result.state.selected_ranked_pocket.pocket_id]
 
 
+def test_threshold_failed_contact_candidates_are_preserved_and_rankable(
+    tmp_path: Path,
+) -> None:
+    deps = success_dependencies(tmp_path)
+    deps.merge_pockets = lambda candidates, audits: PocketMergingResult()
+    deps.match_pockets = diagnostic_match_pockets
+
+    result = AnalysisPipeline(deps).run(request())
+
+    assert result.report is not None
+    assert result.state.match_audits
+    assert result.state.match_audits[0].accepted is False
+    assert result.state.match_audits[0].rejection_reason == "jaccard_below_threshold"
+    assert result.state.ranking_result is not None
+    assert result.state.ranking_result.ranked_pockets[0].pocket_id == "pocket1"
+    assert result.state.grid_audit is not None
+    assert result.state.selected_ranked_pocket is not None
+    assert result.state.selected_ranked_pocket.pocket_kind == "unmerged"
+    assert deps.settings.pocket_matching.pocket_jaccard_threshold == 0.50
+
+
+def test_zero_contact_candidates_still_fail_after_preserving_rejected_audits(
+    tmp_path: Path,
+) -> None:
+    deps = success_dependencies(tmp_path)
+    deps.match_pockets = zero_contact_match_pockets
+
+    result = AnalysisPipeline(deps).run(request())
+
+    assert stage_record(result, "match_literature_pockets_to_fpocket").status == "failed"
+    assert result.state.match_audits
+    assert result.state.match_audits[0].rejection_reason == "no_matching_literature_residues"
+    assert result.state.ranking_result is None
+    assert stage_record(result, "rank_candidates").status == "skipped"
+
+
 def test_pipeline_output_is_deterministic(tmp_path: Path) -> None:
     first = AnalysisPipeline(success_dependencies(tmp_path / "a")).run(request("job-a"))
     second = AnalysisPipeline(success_dependencies(tmp_path / "b")).run(request("job-b"))
@@ -285,6 +321,48 @@ def fake_match_pockets(
     return [
         match_audit(candidates[0], pocket, "m1", ["m1", "m2"]),
         match_audit(candidates[1], pocket, "m2", ["m1", "m2"]),
+    ]
+
+
+def diagnostic_match_pockets(
+    refined: list[LiteratureRefinementResult],
+    mapping: SequenceMappingResult,
+    structure: StructureParseResult,
+    candidates: list[FpocketCandidate],
+) -> list[CandidatePocketMatchAudit]:
+    _ = (mapping, structure)
+    pocket = refined[0].literature_pockets[0]
+    return [
+        match_audit(
+            candidates[0],
+            pocket,
+            "m1",
+            ["m1", "m2"],
+            accepted=False,
+            rejection_reason="jaccard_below_threshold",
+            jaccard_similarity=0.10,
+        )
+    ]
+
+
+def zero_contact_match_pockets(
+    refined: list[LiteratureRefinementResult],
+    mapping: SequenceMappingResult,
+    structure: StructureParseResult,
+    candidates: list[FpocketCandidate],
+) -> list[CandidatePocketMatchAudit]:
+    _ = (mapping, structure)
+    pocket = refined[0].literature_pockets[0]
+    return [
+        match_audit(
+            candidates[0],
+            pocket,
+            "",
+            ["m1", "m2"],
+            accepted=False,
+            rejection_reason="no_matching_literature_residues",
+            jaccard_similarity=0.0,
+        )
     ]
 
 
@@ -451,6 +529,10 @@ def match_audit(
     pocket: ExtractedLiteraturePocket,
     matched_mention: str,
     denominator: list[str],
+    *,
+    accepted: bool = True,
+    rejection_reason: str | None = None,
+    jaccard_similarity: float = 1.0,
 ) -> CandidatePocketMatchAudit:
     residue = candidate.residues[0]
     residue_audits = [
@@ -458,13 +540,13 @@ def match_audit(
         for mention_id in denominator
     ]
     metrics = PocketMatchMetrics(
-        literature_recall=0.5,
+        literature_recall=0.0 if not matched_mention else 0.5,
         candidate_precision=1.0,
-        jaccard_similarity=1.0,
+        jaccard_similarity=jaccard_similarity,
         mean_residue_to_pocket_distance_angstrom=0.0,
         ranking_score=None,
         literature_residue_denominator=2,
-        matched_literature_residue_count=1,
+        matched_literature_residue_count=0 if not matched_mention else 1,
         denominator_basis="successfully_mapped_residues",
         denominator_source_ids=denominator,
     )
@@ -482,7 +564,8 @@ def match_audit(
     )
     return CandidatePocketMatchAudit(
         match_result=result,
-        accepted=True,
+        accepted=accepted,
+        rejection_reason=rejection_reason,
         residue_audits=residue_audits,
         evidence_completeness=1.0,
         mapping_quality=1.0,
@@ -582,3 +665,7 @@ def pdb_bytes() -> bytes:
 def job_dir(result: object) -> Path:
     assert result.state.registered_inputs is not None
     return result.state.registered_inputs.workspace.job_directory
+
+
+def stage_record(result: object, stage_name: str) -> object:
+    return next(stage for stage in result.stages if stage.stage_name == stage_name)

@@ -27,6 +27,10 @@ from pocket_platform.schemas.fpocket import (
 
 POCKET_HEADER_PATTERN = re.compile(r"^Pocket\s+(\d+)\s*:?\s*$", re.IGNORECASE)
 POCKET_FILE_PATTERN = re.compile(r"pocket(\d+)_(atm|vert)\.(pdb|pqr)$", re.IGNORECASE)
+MALFORMED_POCKET_FILE_PATTERN = re.compile(
+    r"pocket.+_(atm|vert)\.(pdb|pqr)$",
+    re.IGNORECASE,
+)
 
 
 class ParsedPocketAtom(BaseModel):
@@ -73,7 +77,11 @@ def parse_fpocket_output(
     descriptor_blocks = parse_info_file(info_path.read_text(encoding="utf-8"))
     pocket_files = _pocket_files(output_directory)
     if not pocket_files:
-        raise FpocketMissingOutputError("Fpocket output contains no pocket atom or vertex files")
+        searched = _searched_pocket_directories(output_directory, job_directory)
+        raise FpocketMissingOutputError(
+            "Fpocket output contains no pocket atom or vertex files; "
+            f"searched: {', '.join(searched)}"
+        )
 
     candidates: list[FpocketCandidate] = []
     pocket_atoms: dict[str, list[ParsedPocketAtom]] = {}
@@ -272,14 +280,47 @@ def _single_info_file(output_directory: Path) -> Path:
 
 def _pocket_files(output_directory: Path) -> dict[int, dict[str, Path]]:
     files: dict[int, dict[str, Path]] = {}
-    for path in output_directory.iterdir():
-        match = POCKET_FILE_PATTERN.fullmatch(path.name)
-        if match is None:
-            continue
-        pocket_number = int(match.group(1))
-        kind = match.group(2).lower()
-        files.setdefault(pocket_number, {})[kind] = path
+    seen: dict[tuple[int, str], Path] = {}
+    for directory in _pocket_file_directories(output_directory):
+        for path in sorted(directory.iterdir(), key=lambda item: item.name.casefold()):
+            if not path.is_file():
+                continue
+            match = POCKET_FILE_PATTERN.fullmatch(path.name)
+            if match is None:
+                if MALFORMED_POCKET_FILE_PATTERN.fullmatch(path.name):
+                    raise MalformedFpocketOutputError(
+                        f"malformed Fpocket pocket filename: {path.name}"
+                    )
+                continue
+            pocket_number = int(match.group(1))
+            kind = match.group(2).lower()
+            key = (pocket_number, kind)
+            if key in seen:
+                raise MalformedFpocketOutputError(
+                    f"duplicate Fpocket {kind} file for pocket{pocket_number}"
+                )
+            seen[key] = path
+            files.setdefault(pocket_number, {})[kind] = path
     return files
+
+
+def _pocket_file_directories(output_directory: Path) -> list[Path]:
+    """Return supported Fpocket pocket-file layouts in deterministic precedence order."""
+
+    candidates = [output_directory / "pockets", output_directory]
+    return [path for path in candidates if path.exists() and path.is_dir()]
+
+
+def _searched_pocket_directories(output_directory: Path, job_directory: Path) -> list[str]:
+    directories = [output_directory / "pockets", output_directory]
+    return [_relative_label(path, job_directory) for path in directories]
+
+
+def _relative_label(path: Path, job_directory: Path) -> str:
+    try:
+        return str(path.relative_to(job_directory))
+    except ValueError:
+        return path.name
 
 
 def _artifact_for_existing_file(

@@ -79,6 +79,37 @@ def apply_refinement_preservation_policy(
     return fallback, audit
 
 
+def apply_refinement_exception_fallback(
+    *,
+    extraction: LiteratureExtractionResult,
+    attribution: LiteratureRefinementResult,
+    refinement_stage_status: str,
+    fallback_reason: str,
+    policy_name: str,
+    fallback_source_stage: str,
+) -> tuple[LiteratureRefinementResult, RefinementFallbackAudit]:
+    """Build an explicit deterministic fallback when refinement produced no usable result."""
+
+    fallback = build_deterministic_refinement_fallback(
+        extraction=extraction,
+        attribution=attribution,
+    )
+    audit = RefinementFallbackAudit(
+        refinement_stage_status=refinement_stage_status,
+        refinement_output_usable=False,
+        fallback_policy_invoked=True,
+        fallback_policy_name=policy_name,
+        fallback_reason=fallback_reason,
+        fallback_source_stage=fallback_source_stage,
+        preserved_candidate_ids=[item.mention_id for item in fallback.accepted_mentions],
+        preserved_pocket_ids=[pocket.pocket_id for pocket in fallback.literature_pockets],
+        accepted_count_before_refinement=len(attribution.accepted_mentions),
+        accepted_count_after_refinement=len(fallback.accepted_mentions),
+        rejected_state_preserved=_same_rejected_records(fallback, attribution),
+    )
+    return fallback, audit
+
+
 def refinement_output_usable(
     refinement: LiteratureRefinementResult,
     attribution: LiteratureRefinementResult,
@@ -205,4 +236,3 @@ def _same_rejected_records(
     return [item.model_dump_json() for item in first.rejected_mentions] == [
         item.model_dump_json() for item in second.rejected_mentions
     ]
-

@@ -7,7 +7,9 @@ from types import SimpleNamespace
 
 import pytest
 
+import pocket_platform.validation.stage8 as stage8_module
 from pocket_platform.config import AppSettings, FileInputSettings, GridSettings
+from pocket_platform.exceptions import LLMTimeoutError
 from pocket_platform.jobs.artifacts import add_artifact_to_manifest, create_file_artifact
 from pocket_platform.jobs.manager import JobManager
 from pocket_platform.orchestration.pipeline import AnalysisPipelineRequest
@@ -20,12 +22,19 @@ from pocket_platform.schemas.common import (
     ResidueIdentity,
 )
 from pocket_platform.schemas.grid import GridGenerationResult, GridPoint, GridSpecification
-from pocket_platform.schemas.literature import ExtractedResidueMention, LiteratureRefinementResult
+from pocket_platform.schemas.literature import (
+    ExtractedLiteraturePocket,
+    ExtractedResidueMention,
+    LiteratureExtractionResult,
+    LiteratureRefinementResult,
+    PaperRelevance,
+)
 from pocket_platform.validation.stage8 import (
     EXPECTED_STAGE8_RESIDUES,
     Stage8PreflightCheck,
     Stage8PreflightReport,
     run_stage8_end_to_end_validation,
+    stage8_refinement_callback,
 )
 
 
@@ -49,6 +58,15 @@ def test_stage8_successful_full_orchestration_writes_required_outputs(tmp_path: 
     assert metrics["technical_success"] is True
     assert metrics["post_hoc_validation_metrics"]["label"] == "post_hoc_validation_metrics"
     assert metrics["post_hoc_validation_metrics"]["top_unique_residue_recall"] == 1.0
+    assert metrics["best_geometric_candidate_id"] == "pocket-1"
+    assert metrics["best_geometric_recall"] == 1.0
+    assert metrics["best_geometric_precision"] == 0.32
+    assert metrics["best_geometric_jaccard"] == 0.15
+    assert metrics["best_geometric_acceptance_failure_reason"] is None
+    assert metrics["strict_acceptance_passed"] is True
+    assert metrics["rankable_geometric_match_count"] == 2
+    assert metrics["geometric_validation_success"] is True
+    assert len(state["match_audits"]) == 2
     assert state["ranking_explanations"][0]["score_label"] == "score_not_probability"
     assert any(item["artifact_id"] == "grid:docking_box" for item in manifest)
     assert any(item["artifact_id"] == "grid:vina_conf" for item in manifest)
@@ -121,6 +139,52 @@ def test_stage8_records_stage2_fallback_policy(tmp_path: Path) -> None:
     assert state["fallback_policy"][0]["fallback_policy_name"] == "stage8_test_fallback"
 
 
+def test_stage8_refinement_timeout_invokes_explicit_fallback(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    class TimeoutRefinementStage:
+        def __init__(self, *args, **kwargs) -> None:
+            _ = (args, kwargs)
+
+        def refine(self, **kwargs):
+            _ = kwargs
+            raise LLMTimeoutError("LLM request timed out")
+
+    monkeypatch.setattr(stage8_module, "LiteratureRefinementStage", TimeoutRefinementStage)
+    fallback_audits = []
+    callback = stage8_refinement_callback(
+        settings=settings(tmp_path),
+        llm_client=SimpleNamespace(),
+        requested_target="GSK3B",
+        target_aliases=["GSK3B"],
+        fallback_audits=fallback_audits,
+    )
+    accepted = mention(1, "Lys85")
+    extraction = literature_extraction([accepted])
+    attribution = LiteratureRefinementResult(
+        article_id="paper1",
+        requested_target="GSK3B",
+        target_aliases=["GSK3B"],
+        accepted_mentions=[accepted],
+        rejected_mentions=[],
+        literature_pockets=[literature_pocket([accepted])],
+    )
+
+    result = callback(
+        [SimpleNamespace(article=SimpleNamespace(metadata=SimpleNamespace(paper_id="paper1")))],
+        [extraction],
+        [attribution],
+    )
+
+    assert [item.mention_id for item in result[0].accepted_mentions] == ["candidate-1"]
+    assert fallback_audits[0].refinement_stage_status == "failed_timeout"
+    assert fallback_audits[0].fallback_policy_invoked is True
+    assert fallback_audits[0].fallback_policy_name == "stage8_deterministic_refinement_fallback"
+    assert fallback_audits[0].fallback_reason == "refinement_timeout"
+    assert fallback_audits[0].fallback_source_stage == "refinement"
+
+
 @pytest.mark.parametrize(
     ("option", "failure"),
     [
@@ -150,6 +214,42 @@ def test_stage8_scientific_failures_are_separate_from_technical_failures(
     assert result.exit_code == 1
     assert metrics["technical_success"] is True
     assert failure in metrics["failed_checks"]
+
+
+def test_stage8_distinguishes_strict_acceptance_from_rankable_geometry(
+    tmp_path: Path,
+) -> None:
+    result = run_stage8_end_to_end_validation(
+        pdf_path=write_pdf(tmp_path),
+        structure_path=write_pdb(tmp_path),
+        report_directory=tmp_path / "stage8",
+        settings=settings(tmp_path),
+        preflight_runner=preflight(True),
+        pipeline_factory=fake_pipeline_factory(no_accepted_matching=True),
+    )
+
+    metrics = read_json(tmp_path / "stage8" / "stage8_metrics.json")
+    state = read_json(tmp_path / "stage8" / "pipeline_state.json")
+    summary = (tmp_path / "stage8" / "stage8_summary.md").read_text(encoding="utf-8")
+
+    assert result.exit_code == 1
+    assert metrics["technical_success"] is True
+    assert metrics["scientific_validation_passed"] is False
+    assert metrics["matching_pocket_count"] == 0
+    assert metrics["strict_acceptance_passed"] is False
+    assert metrics["rankable_geometric_match_count"] == 2
+    assert metrics["geometric_validation_success"] is True
+    assert metrics["rankable_result"] is True
+    assert metrics["selected_geometry_resolved"] is True
+    assert metrics["final_grid_point_count"] > 0
+    assert metrics["failed_checks"] == ["matching_pocket_missing"]
+    assert metrics["best_geometric_candidate_id"] == "pocket-1"
+    assert metrics["best_geometric_acceptance_failure_reason"] == "jaccard_below_threshold"
+    assert len(state["match_audits"]) == 2
+    assert state["match_audits"][0]["rejection_reason"] == "jaccard_below_threshold"
+    assert "- Strict accepted matches: 0" in summary
+    assert "- Rankable geometric matches: 2" in summary
+    assert "- Geometric validation success: yes" in summary
 
 
 @pytest.mark.parametrize("selected_kind", ["merged", "unmerged"])
@@ -230,6 +330,7 @@ def fake_pipeline_factory(
     fallback: bool = False,
     no_mapping: bool = False,
     no_matching: bool = False,
+    no_accepted_matching: bool = False,
     no_ranking: bool = False,
     empty_grid: bool = False,
     low_recall: bool = False,
@@ -258,9 +359,10 @@ def fake_pipeline_factory(
                     fpocket_execution=SimpleNamespace(
                         run_result=SimpleNamespace(candidates=[object(), object()])
                     ),
-                    match_audits=[]
-                    if no_matching
-                    else [SimpleNamespace(accepted=True), SimpleNamespace(accepted=False)],
+                    match_audits=match_audits(
+                        no_matching=no_matching,
+                        no_accepted_matching=no_accepted_matching,
+                    ),
                     ranking_result=None
                     if no_ranking
                     else SimpleNamespace(ranked_pockets=[ranked(selected_kind)]),
@@ -315,6 +417,28 @@ def fake_pipeline_factory(
 
         return factory_with_fallback
     return factory
+
+
+def match_audits(*, no_matching: bool, no_accepted_matching: bool):
+    if no_matching:
+        return []
+    first_accepted = not no_accepted_matching
+    first_rejection = None if first_accepted else "jaccard_below_threshold"
+    return [
+        stage8_match_audit(
+            "pocket-1",
+            accepted=first_accepted,
+            rejection_reason=first_rejection,
+        ),
+        stage8_match_audit(
+            "pocket-2",
+            accepted=False,
+            rejection_reason="jaccard_below_threshold",
+            recall=1.0,
+            precision=0.25,
+            jaccard=0.12,
+        ),
+    ]
 
 
 def stage_records(failed_stage: str | None) -> list[StageRecord]:
@@ -387,6 +511,30 @@ def refinements(*, low_recall: bool) -> list[LiteratureRefinementResult]:
     ]
 
 
+def literature_extraction(mentions: list[ExtractedResidueMention]) -> LiteratureExtractionResult:
+    return LiteratureExtractionResult(
+        article_id="paper1",
+        relevance=PaperRelevance(
+            paper_id="paper1",
+            is_relevant=True,
+            target_matches=True,
+            contains_residue_level_binding_evidence=True,
+            confidence=0.9,
+            evidence=[EvidenceSpan(text="Lys85 binds.", source_id="section-1")],
+        ),
+        pockets=[literature_pocket(mentions)],
+    )
+
+
+def literature_pocket(mentions: list[ExtractedResidueMention]) -> ExtractedLiteraturePocket:
+    return ExtractedLiteraturePocket(
+        pocket_id="pocket-1",
+        name="Binding pocket",
+        evidence=[EvidenceSpan(text="Lys85 binds.", source_id="section-1")],
+        residue_mentions=mentions,
+    )
+
+
 def mention(index: int, notation: str) -> ExtractedResidueMention:
     residue_name = notation[:3].upper()
     residue_number = int("".join(character for character in notation if character.isdigit()))
@@ -409,6 +557,31 @@ def ranked(kind: str) -> RankedPocket:
         components=[],
         explanation="Selected by fake Stage 8 pipeline.",
         provenance="test",
+    )
+
+
+def stage8_match_audit(
+    candidate_id: str,
+    *,
+    accepted: bool,
+    rejection_reason: str | None = None,
+    recall: float = 1.0,
+    precision: float = 0.32,
+    jaccard: float = 0.15,
+):
+    return SimpleNamespace(
+        accepted=accepted,
+        rejection_reason=rejection_reason,
+        match_result=SimpleNamespace(
+            metrics=SimpleNamespace(
+                matched_literature_residue_count=1 if recall > 0 else 0,
+                literature_recall=recall,
+                candidate_precision=precision,
+                jaccard_similarity=jaccard,
+            ),
+            fpocket_candidate=SimpleNamespace(candidate_id=candidate_id),
+            warnings=[],
+        ),
     )
 
 

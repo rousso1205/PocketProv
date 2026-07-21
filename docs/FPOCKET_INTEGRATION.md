@@ -135,6 +135,12 @@ The parser reads:
 - `pocket*_atm.pdb`
 - `pocket*_vert.pqr`
 
+Fpocket builds may place pocket atom and vertex files either directly in the
+raw output directory or under a nested `pockets/` directory, such as
+`<input>_out/pockets/pocket1_atm.pdb`. Both layouts are supported. If the same
+pocket ID and file kind appear in both locations, parsing fails with a typed
+malformed-output error rather than combining ambiguous files.
+
 The parser preserves:
 
 - Fpocket score

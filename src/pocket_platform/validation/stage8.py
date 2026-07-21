@@ -14,7 +14,7 @@ import httpx
 from pydantic import BaseModel, Field
 
 from pocket_platform.config import AppSettings
-from pocket_platform.exceptions import PocketPlatformError
+from pocket_platform.exceptions import LLMTimeoutError, PocketPlatformError
 from pocket_platform.grid.exporter import export_grid_csv, export_grid_pdb, export_grid_xyz
 from pocket_platform.jobs.artifacts import (
     add_artifact_to_manifest,
@@ -41,6 +41,7 @@ from pocket_platform.validation.grid_selection import (
 )
 from pocket_platform.validation.refinement_policy import (
     RefinementFallbackAudit,
+    apply_refinement_exception_fallback,
     apply_refinement_preservation_policy,
 )
 
@@ -104,6 +105,9 @@ class Stage8Metrics(BaseModel):
     successful_structure_mapping: bool = False
     fpocket_candidate_count: int = 0
     matching_pocket_count: int = 0
+    strict_acceptance_passed: bool = False
+    rankable_geometric_match_count: int = 0
+    geometric_validation_success: bool = False
     rankable_result: bool = False
     selected_result_id: str | None = None
     selected_pocket_kind: str | None = None
@@ -114,6 +118,11 @@ class Stage8Metrics(BaseModel):
     no_absolute_paths_in_final_reports: bool = False
     post_hoc_validation_metrics: dict[str, Any] = Field(default_factory=dict)
     fallback_policy: RefinementFallbackAudit | None = None
+    best_geometric_candidate_id: str | None = None
+    best_geometric_recall: float | None = Field(default=None, ge=0.0, le=1.0)
+    best_geometric_precision: float | None = Field(default=None, ge=0.0, le=1.0)
+    best_geometric_jaccard: float | None = Field(default=None, ge=0.0, le=1.0)
+    best_geometric_acceptance_failure_reason: str | None = None
     failed_checks: list[str] = Field(default_factory=list)
 
 
@@ -295,14 +304,27 @@ def stage8_refinement_callback(
         refined: list[LiteratureRefinementResult] = []
         for extraction in extractions:
             prior = attributed_by_article[extraction.article_id]
-            llm_refinement = stage.refine(
-                requested_target=requested_target,
-                article=articles[extraction.article_id],
-                extraction=extraction,
-                accepted_mentions=prior.accepted_mentions,
-                rejected_mentions=prior.rejected_mentions,
-                target_aliases=target_aliases,
-            )
+            try:
+                llm_refinement = stage.refine(
+                    requested_target=requested_target,
+                    article=articles[extraction.article_id],
+                    extraction=extraction,
+                    accepted_mentions=prior.accepted_mentions,
+                    rejected_mentions=prior.rejected_mentions,
+                    target_aliases=target_aliases,
+                )
+            except LLMTimeoutError:
+                selected, audit = apply_refinement_exception_fallback(
+                    extraction=extraction,
+                    attribution=prior,
+                    refinement_stage_status="failed_timeout",
+                    fallback_reason="refinement_timeout",
+                    policy_name="stage8_deterministic_refinement_fallback",
+                    fallback_source_stage="refinement",
+                )
+                fallback_audits.append(audit)
+                refined.append(selected)
+                continue
             selected, audit = apply_refinement_preservation_policy(
                 llm_refinement=llm_refinement,
                 extraction=extraction,
@@ -498,6 +520,12 @@ def _pipeline_state_payload(
         "selected_ranked_pocket": _jsonable(
             getattr(getattr(pipeline_result, "state", None), "selected_ranked_pocket", None)
         ),
+        "match_audits": _jsonable(
+            getattr(getattr(pipeline_result, "state", None), "match_audits", [])
+        ),
+        "match_results": _jsonable(
+            getattr(getattr(pipeline_result, "state", None), "match_results", [])
+        ),
         "ranking_explanations": _ranking_explanations(pipeline_result),
     }
 
@@ -569,6 +597,8 @@ def _stage8_metrics(
     )
     match_audits = getattr(state, "match_audits", [])
     accepted_matches = [audit for audit in match_audits if getattr(audit, "accepted", False)]
+    rankable_geometric_matches = _rankable_geometric_audits(match_audits)
+    best_geometric = _best_geometric_audit(match_audits)
     ranking = getattr(state, "ranking_result", None)
     ranked = list(getattr(ranking, "ranked_pockets", [])) if ranking is not None else []
     selected = getattr(state, "selected_ranked_pocket", None)
@@ -612,6 +642,15 @@ def _stage8_metrics(
         successful_structure_mapping=_mapping_successful(mapping),
         fpocket_candidate_count=len(candidates),
         matching_pocket_count=len(accepted_matches),
+        strict_acceptance_passed=bool(accepted_matches),
+        rankable_geometric_match_count=len(rankable_geometric_matches),
+        geometric_validation_success=bool(
+            rankable_geometric_matches
+            and ranked
+            and selected
+            and final_points
+            and docking_box_positive
+        ),
         rankable_result=bool(ranked),
         selected_result_id=getattr(selected, "pocket_id", None),
         selected_pocket_kind=getattr(selected, "pocket_kind", None),
@@ -622,6 +661,31 @@ def _stage8_metrics(
         no_absolute_paths_in_final_reports=no_abs_paths,
         post_hoc_validation_metrics=post_hoc,
         fallback_policy=fallback_audits[-1] if fallback_audits else None,
+        best_geometric_candidate_id=(
+            getattr(best_geometric.match_result.fpocket_candidate, "candidate_id", None)
+            if best_geometric is not None
+            else None
+        ),
+        best_geometric_recall=(
+            best_geometric.match_result.metrics.literature_recall
+            if best_geometric is not None
+            else None
+        ),
+        best_geometric_precision=(
+            best_geometric.match_result.metrics.candidate_precision
+            if best_geometric is not None
+            else None
+        ),
+        best_geometric_jaccard=(
+            best_geometric.match_result.metrics.jaccard_similarity
+            if best_geometric is not None
+            else None
+        ),
+        best_geometric_acceptance_failure_reason=(
+            None
+            if best_geometric is None or best_geometric.accepted
+            else best_geometric.rejection_reason
+        ),
         failed_checks=failed,
     )
 
@@ -683,6 +747,36 @@ def _post_hoc_metrics(accepted_mentions: list[Any]) -> dict[str, Any]:
         "top_unique_residue_recall": recall,
         "expected_residues": sorted(expected),
     }
+
+
+def _best_geometric_audit(match_audits: list[Any]) -> Any | None:
+    contact_bearing = _rankable_geometric_audits(match_audits)
+    if not contact_bearing:
+        return None
+    return sorted(
+        contact_bearing,
+        key=lambda audit: (
+            -(audit.match_result.metrics.literature_recall or 0.0),
+            -(audit.match_result.metrics.candidate_precision or 0.0),
+            -(audit.match_result.metrics.jaccard_similarity or 0.0),
+            audit.match_result.fpocket_candidate.candidate_id,
+        ),
+    )[0]
+
+
+def _rankable_geometric_audits(match_audits: list[Any]) -> list[Any]:
+    """Return candidate audits with measurable literature-residue contact evidence."""
+
+    return [
+        audit
+        for audit in match_audits
+        if getattr(
+            getattr(getattr(audit, "match_result", None), "metrics", None),
+            "matched_literature_residue_count",
+            0,
+        )
+        > 0
+    ]
 
 
 def _mapping_successful(mapping: Any) -> bool:
@@ -832,6 +926,10 @@ def _expected_outputs(report_directory: Path) -> dict[str, Path]:
     return {Path(name).stem: report_directory / name for name in REQUIRED_OUTPUT_NAMES}
 
 
+def _format_optional_metric(value: float | None) -> str:
+    return "missing" if value is None else f"{value:.3f}"
+
+
 def _summary(metrics: Stage8Metrics, pipeline_result: Any) -> str:
     lines = [
         "# GSK3B Stage 8 End-to-End Validation",
@@ -845,7 +943,21 @@ def _summary(metrics: Stage8Metrics, pipeline_result: Any) -> str:
         f"- Job ID: {getattr(pipeline_result, 'job_id', None) or 'none'}",
         f"- Relevant paper: {'yes' if metrics.relevant_paper else 'no'}",
         f"- Fpocket candidates: {metrics.fpocket_candidate_count}",
-        f"- Matching pockets: {metrics.matching_pocket_count}",
+        f"- Strict accepted matches: {metrics.matching_pocket_count}",
+        f"- Strict acceptance passed: {'yes' if metrics.strict_acceptance_passed else 'no'}",
+        f"- Rankable geometric matches: {metrics.rankable_geometric_match_count}",
+        (
+            "- Geometric validation success: "
+            f"{'yes' if metrics.geometric_validation_success else 'no'}"
+        ),
+        f"- Best geometric candidate: {metrics.best_geometric_candidate_id or 'none'}",
+        f"- Best geometric recall: {_format_optional_metric(metrics.best_geometric_recall)}",
+        f"- Best geometric precision: {_format_optional_metric(metrics.best_geometric_precision)}",
+        f"- Best geometric Jaccard: {_format_optional_metric(metrics.best_geometric_jaccard)}",
+        (
+            "- Best geometric acceptance failure: "
+            f"{metrics.best_geometric_acceptance_failure_reason or 'none'}"
+        ),
         f"- Selected result: {metrics.selected_result_id or 'none'}",
         f"- Selected kind: {metrics.selected_pocket_kind or 'none'}",
         f"- Final grid points: {metrics.final_grid_point_count}",
@@ -894,6 +1006,12 @@ def _jsonable(value: Any) -> Any:
         return [_jsonable(item) for item in value]
     if isinstance(value, dict):
         return {str(key): _jsonable(item) for key, item in value.items()}
+    if hasattr(value, "__dict__"):
+        return {
+            str(key): _jsonable(item)
+            for key, item in vars(value).items()
+            if not str(key).startswith("_")
+        }
     return value
 
 

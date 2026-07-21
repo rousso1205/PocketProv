@@ -8,6 +8,7 @@ from pocket_platform.schemas.literature import (
     RejectedResidueMention,
 )
 from pocket_platform.validation.refinement_policy import (
+    apply_refinement_exception_fallback,
     apply_refinement_preservation_policy,
     refinement_output_usable,
 )
@@ -59,6 +60,34 @@ def test_unusable_refinement_restores_candidate_backed_attribution() -> None:
     assert audit.fallback_policy_invoked is True
     assert audit.fallback_policy_name == "stage8_test_policy"
     assert audit.fallback_reason == "no_valid_candidate_assignments"
+    assert audit.rejected_state_preserved is True
+
+
+def test_exception_fallback_records_timeout_without_llm_output() -> None:
+    accepted = mention("candidate-1", "Lys85", "LYS", 85)
+    rejected = rejected_mention("comparison-candidate-2", "Glu64")
+    extraction = extraction_result([accepted])
+    attribution = refinement_result([accepted], [rejected])
+
+    result, audit = apply_refinement_exception_fallback(
+        extraction=extraction,
+        attribution=attribution,
+        refinement_stage_status="failed_timeout",
+        fallback_reason="refinement_timeout",
+        policy_name="stage8_deterministic_refinement_fallback",
+        fallback_source_stage="refinement",
+    )
+
+    assert [item.mention_id for item in result.accepted_mentions] == ["candidate-1"]
+    assert [item.model_dump_json() for item in result.rejected_mentions] == [
+        rejected.model_dump_json()
+    ]
+    assert audit.refinement_stage_status == "failed_timeout"
+    assert audit.refinement_output_usable is False
+    assert audit.fallback_policy_invoked is True
+    assert audit.fallback_policy_name == "stage8_deterministic_refinement_fallback"
+    assert audit.fallback_reason == "refinement_timeout"
+    assert audit.fallback_source_stage == "refinement"
     assert audit.rejected_state_preserved is True
 
 
@@ -159,4 +188,3 @@ def rejected_mention(mention_id: str, notation: str) -> RejectedResidueMention:
 
 def evidence(text: str) -> EvidenceSpan:
     return EvidenceSpan(text=text, source_id="section-1", section_title="Results")
-

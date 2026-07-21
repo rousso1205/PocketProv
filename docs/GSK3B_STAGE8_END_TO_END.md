@@ -23,6 +23,41 @@ Stage 8 runs:
 It does not run retrospective ligand validation by default. Bound ligand
 coordinates are not used for production ranking.
 
+## Refinement Fallback Policy
+
+The core `LiteratureRefinementStage` remains strict: malformed output and
+provider timeouts are still failures at the refinement boundary. Stage 8 adds a
+validation-runner policy that may explicitly continue with deterministic,
+target-attributed residues when refinement produces no usable result, including
+an LLM timeout. Reports record this as orchestration-owned fallback state using
+`refinement_stage_status`, `refinement_output_usable`,
+`fallback_policy_invoked`, `fallback_policy_name`, `fallback_reason`, and
+`fallback_source_stage`.
+
+## Matching Admission
+
+Stage 8 distinguishes strict accepted literature-to-Fpocket matches from
+diagnostic rankable candidates. Candidates that have measurable
+literature-residue contact evidence but fail a hard acceptance threshold, such
+as Jaccard similarity, are preserved with their rejection reason and may be
+ranked as `threshold_failed_ranked_candidates`. Candidates with zero residue
+contacts, missing alpha spheres, or a zero literature denominator remain
+non-rankable. Matching thresholds and distance calculations are unchanged.
+
+Stage 8 reports these concepts separately:
+
+- `matching_pocket_count` / `strict_acceptance_passed`: candidates that passed
+  all configured production matching criteria.
+- `rankable_geometric_match_count` / `geometric_validation_success`: candidates
+  with measurable literature-residue contact evidence that reached ranking,
+  selected-pocket resolution, and grid generation.
+
+A run may therefore have `technical_success: yes` and
+`geometric_validation_success: yes` while still reporting
+`scientific_validation_passed: no` when strict production acceptance fails, for
+example because every contact-bearing candidate is below the configured Jaccard
+threshold. This is an explicit validation result, not a threshold adjustment.
+
 ## Outputs
 
 The validation runner writes user-facing sidecars to:
