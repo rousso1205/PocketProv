@@ -1,5 +1,14 @@
 """Benchmark-only policy evaluators for matching-admission research."""
 
+from pocket_platform.evaluation.benchmark_models import (
+    AdapterFailureRecord,
+    BenchmarkPolicySummary,
+    BenchmarkRunManifest,
+    BenchmarkRunResult,
+    BenchmarkTargetDefinition,
+    CandidatePolicyComparisonRecord,
+    TargetPolicySummary,
+)
 from pocket_platform.evaluation.models import (
     CandidateState,
     DecisionTrace,
@@ -17,13 +26,20 @@ from pocket_platform.evaluation.policy import (
 )
 
 __all__ = [
+    "AdapterFailureRecord",
+    "BenchmarkPolicySummary",
+    "BenchmarkRunManifest",
+    "BenchmarkRunResult",
+    "BenchmarkTargetDefinition",
     "CandidateState",
+    "CandidatePolicyComparisonRecord",
     "DecisionTrace",
     "PolicyComparison",
     "PolicyDecision",
     "PolicyName",
     "PolicyThresholds",
     "RawMatchEvidence",
+    "TargetPolicySummary",
     "compare_policies",
     "evaluate_baseline_policy",
     "evaluate_mmef_policy",

@@ -1,0 +1,29 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "pocket-missing",
+      "candidate_residue_count": 12,
+      "chain_ambiguity": false,
+      "evidence_provenance_complete": true,
+      "existing_match_rejection_reasons": [],
+      "jaccard": 0.2,
+      "literature_pocket_id": "lit-pocket-1",
+      "mapping_provenance_complete": true,
+      "matched_unique_residue_count": 8,
+      "maximum_contact_distance": 3.0,
+      "median_contact_distance": 1.0,
+      "minimum_contact_distance": 0.0,
+      "precision": 0.3,
+      "total_unique_literature_residue_count": 8,
+      "unique_recall": null,
+      "unresolved_fatal_ambiguity": false,
+      "valid_contact_count": 8
+    }
+  ],
+  "schema_version": "stage9c-normalized-evidence-v1",
+  "target": {
+    "target_class": "allosteric",
+    "target_id": "target-missing",
+    "target_name": "Missing metric"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "stage9c-normalized-evidence-v1",
+  "target": {
+    "target_class": "unknown",
+    "target_id": "invalid",
+    "target_name": "Invalid"
+  },
+  "candidates": [
+    {
+      "candidate_id": "missing-required-fields"
+    }
+  ]
+}
