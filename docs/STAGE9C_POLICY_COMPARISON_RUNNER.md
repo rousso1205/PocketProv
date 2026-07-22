@@ -79,6 +79,7 @@ The adapter:
 - never recomputes geometry
 - never infers missing metrics
 - never fabricates counts
+- requires normalized evidence target metadata to match the benchmark manifest
 - rejects unknown schema versions
 - reports missing required fields as adapter failures
 - preserves deterministic candidate ordering
@@ -129,14 +130,16 @@ Per-target summaries include:
 - contact-bearing candidate count
 - per-policy eligible counts
 - per-policy strict acceptance counts
-- best candidate by policy using `benchmark_policy_ordering`
+- best candidate by policy using policy-specific deterministic ordering
 - best recall, precision, and Jaccard by policy
 - agreement/disagreement counts
 - indeterminate count
 - adapter failure count
 
 `benchmark_policy_ordering` is deterministic benchmark presentation order, not
-production ranking.
+production ranking. Per-policy best-candidate fields are computed with the
+corresponding policy decision first, then raw recall, precision, Jaccard, and
+candidate ID as stable tie-breakers.
 
 ## Aggregate Summaries
 
@@ -171,7 +174,11 @@ Each run writes:
 - `adapter_failures.json`
 - `run_audit.json`
 
-Writes are deterministic and atomic. Serialized outputs avoid absolute paths.
+Writes are atomic. Policy decision, summary, comparison, and CSV outputs are
+deterministic for the same inputs. `run_audit.json` includes a runtime timestamp
+for execution audit, so that one file is intentionally run-specific.
+Serialized outputs avoid absolute paths. CSV outputs retain headers even when a
+row set is empty.
 
 ## Dry Run
 

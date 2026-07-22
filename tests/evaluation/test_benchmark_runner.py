@@ -83,7 +83,20 @@ def test_non_strict_adapter_mode_preserves_failure(tmp_path: Path) -> None:
             encoding="utf-8"
         )
     )
-    assert failure_payload[0]["target_id"] == "target-0"
+    assert failure_payload[0]["target_id"] == "invalid"
+
+
+def test_manifest_target_mismatch_is_adapter_failure(tmp_path: Path) -> None:
+    manifest = write_manifest(tmp_path, ["high_low.json"])
+    payload = json.loads(manifest.read_text(encoding="utf-8"))
+    payload["targets"][0]["target_id"] = "wrong-target"
+    manifest.write_text(json.dumps(payload, indent=2, sort_keys=True), encoding="utf-8")
+
+    result = run_policy_benchmark(manifest_path=manifest, output_root=tmp_path / "out")
+
+    assert len(result.adapter_failures) == 1
+    assert "target_id" in result.adapter_failures[0].reason
+    assert result.candidate_records == []
 
 
 def test_dry_run_writes_no_files(tmp_path: Path) -> None:
@@ -125,6 +138,58 @@ def test_deterministic_json_csv_markdown_and_atomic_outputs(tmp_path: Path) -> N
         encoding="utf-8"
     )
     assert not list(out.glob("tmp*"))
+
+
+def test_empty_disagreement_csv_preserves_headers(tmp_path: Path) -> None:
+    manifest = write_manifest(tmp_path, ["strict_pass.json"])
+
+    result = run_policy_benchmark(manifest_path=manifest, output_root=tmp_path / "out")
+    out = result.output_directory
+    assert out is not None
+
+    lines = (out / "policy_disagreements.csv").read_text(encoding="utf-8").splitlines()
+
+    assert lines == [
+        (
+            "target_id,target_class,candidate_id,literature_pocket_id,valid_contact_count,"
+            "unique_recall,precision,jaccard,mapping_provenance_complete,"
+            "evidence_provenance_complete,fatal_ambiguity,baseline_state,"
+            "baseline_eligible,baseline_strict,recall_state,recall_eligible,recall_strict,"
+            "mmef_state,mmef_eligible,mmef_strict,policies_agree,disagreement_summary"
+        )
+    ]
+
+
+def test_best_candidate_uses_policy_specific_ordering(tmp_path: Path) -> None:
+    evidence = {
+        "schema_version": "stage9c-normalized-evidence-v1",
+        "target": {
+            "target_id": "target-policy-order",
+            "target_name": "Policy order",
+            "target_class": "kinase",
+        },
+        "candidates": [
+            candidate_payload(
+                candidate_id="recall-only-best",
+                unique_recall=1.0,
+                precision=0.1,
+                jaccard=0.1,
+            ),
+            candidate_payload(
+                candidate_id="mmef-best",
+                unique_recall=0.8,
+                precision=0.3,
+                jaccard=0.1,
+            ),
+        ],
+    }
+    manifest = write_manifest_payloads(tmp_path, [("policy_order.json", evidence)])
+
+    result = run_policy_benchmark(manifest_path=manifest, output_root=tmp_path / "out")
+
+    summary = result.target_summaries[0]
+    assert summary.best_candidate_by_policy["recall_driven"] == "recall-only-best"
+    assert summary.best_candidate_by_policy["mmef"] == "mmef-best"
 
 
 def test_no_absolute_paths_in_outputs(tmp_path: Path) -> None:
@@ -175,18 +240,26 @@ def test_import_boundary_enforcement() -> None:
 
 
 def write_manifest(tmp_path: Path, evidence_names: list[str]) -> Path:
+    payloads = []
+    for name in evidence_names:
+        payload = json.loads((FIXTURE_DIR / name).read_text(encoding="utf-8"))
+        payloads.append((name, payload))
+    return write_manifest_payloads(tmp_path, payloads)
+
+
+def write_manifest_payloads(tmp_path: Path, evidence_payloads: list[tuple[str, dict]]) -> Path:
     evidence_dir = tmp_path / "evidence"
     evidence_dir.mkdir()
     targets = []
-    for index, name in enumerate(evidence_names):
-        source = FIXTURE_DIR / name
+    for name, payload in evidence_payloads:
         destination = evidence_dir / name
-        destination.write_text(source.read_text(encoding="utf-8"), encoding="utf-8")
+        destination.write_text(json.dumps(payload, indent=2, sort_keys=True), encoding="utf-8")
+        target = payload["target"]
         targets.append(
             {
-                "target_id": f"target-{index}",
-                "target_name": f"Target {index}",
-                "target_class": _class_for(name),
+                "target_id": target["target_id"],
+                "target_name": target["target_name"],
+                "target_class": target["target_class"],
                 "evidence_path": f"evidence/{name}",
                 "benchmark_split": "pilot",
             }
@@ -205,16 +278,6 @@ def write_manifest(tmp_path: Path, evidence_names: list[str]) -> Path:
     return path
 
 
-def _class_for(name: str) -> str:
-    if name == "strict_pass.json":
-        return "protease"
-    if name == "zero_contact.json":
-        return "gpcr"
-    if name == "missing_metric.json":
-        return "allosteric"
-    return "kinase"
-
-
 def threshold_payload(**overrides) -> dict:
     payload = {
         "minimum_unique_recall": 0.75,
@@ -228,3 +291,31 @@ def threshold_payload(**overrides) -> dict:
     }
     payload.update(overrides)
     return payload
+
+
+def candidate_payload(
+    *,
+    candidate_id: str,
+    unique_recall: float,
+    precision: float,
+    jaccard: float,
+) -> dict:
+    return {
+        "candidate_id": candidate_id,
+        "candidate_residue_count": 20,
+        "chain_ambiguity": False,
+        "evidence_provenance_complete": True,
+        "existing_match_rejection_reasons": [],
+        "jaccard": jaccard,
+        "literature_pocket_id": "lit-pocket-1",
+        "mapping_provenance_complete": True,
+        "matched_unique_residue_count": 8,
+        "maximum_contact_distance": 3.0,
+        "median_contact_distance": 1.0,
+        "minimum_contact_distance": 0.0,
+        "precision": precision,
+        "total_unique_literature_residue_count": 8,
+        "unique_recall": unique_recall,
+        "unresolved_fatal_ambiguity": False,
+        "valid_contact_count": 8,
+    }

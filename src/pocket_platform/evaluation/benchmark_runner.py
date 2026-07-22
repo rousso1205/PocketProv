@@ -22,9 +22,11 @@ from pocket_platform.evaluation.benchmark_models import (
     BenchmarkTargetDefinition,
     CandidatePolicyComparisonRecord,
     ClassPolicySummary,
+    NormalizedEvidenceDocument,
     TargetPolicySummary,
 )
 from pocket_platform.evaluation.evidence_adapter import (
+    EvidenceAdaptationError,
     EvidenceAdapterError,
     adapt_target_evidence,
     load_normalized_evidence,
@@ -37,6 +39,49 @@ from pocket_platform.evaluation.models import (
 )
 from pocket_platform.evaluation.policy import compare_policies
 from pocket_platform.evaluation.reporting import benchmark_summary_markdown
+
+CANDIDATE_CSV_FIELDS = [
+    "target_id",
+    "target_class",
+    "candidate_id",
+    "literature_pocket_id",
+    "valid_contact_count",
+    "unique_recall",
+    "precision",
+    "jaccard",
+    "mapping_provenance_complete",
+    "evidence_provenance_complete",
+    "fatal_ambiguity",
+    "baseline_state",
+    "baseline_eligible",
+    "baseline_strict",
+    "recall_state",
+    "recall_eligible",
+    "recall_strict",
+    "mmef_state",
+    "mmef_eligible",
+    "mmef_strict",
+    "policies_agree",
+    "disagreement_summary",
+]
+
+TARGET_CSV_FIELDS = [
+    "target_id",
+    "target_name",
+    "target_class",
+    "total_candidates",
+    "contact_bearing_candidate_count",
+    "baseline_eligible_count",
+    "recall_eligible_count",
+    "mmef_eligible_count",
+    "baseline_strict_count",
+    "recall_strict_count",
+    "mmef_strict_count",
+    "policy_agreement_count",
+    "policy_disagreement_count",
+    "indeterminate_count",
+    "failed_adapter_count",
+]
 
 
 class BenchmarkRunnerError(RuntimeError):
@@ -101,6 +146,7 @@ def run_policy_benchmark(
         evidence_file = manifest_path.parent / target.evidence_path
         try:
             document = load_normalized_evidence(evidence_file)
+            _validate_target_metadata(target, document)
             raw_items = adapt_target_evidence(document)
         except EvidenceAdapterError as error:
             failure = AdapterFailureRecord(
@@ -205,6 +251,24 @@ def _validate_evidence_paths(base: Path, targets: list[BenchmarkTargetDefinition
         evidence_file = base / target.evidence_path
         if not evidence_file.exists():
             raise BenchmarkRunnerError(f"evidence file is missing: {target.evidence_path}")
+
+
+def _validate_target_metadata(
+    target: BenchmarkTargetDefinition,
+    document: NormalizedEvidenceDocument,
+) -> None:
+    mismatches = []
+    if document.target.target_id != target.target_id:
+        mismatches.append("target_id")
+    if document.target.target_name != target.target_name:
+        mismatches.append("target_name")
+    if document.target.target_class != target.target_class:
+        mismatches.append("target_class")
+    if mismatches:
+        raise EvidenceAdaptationError(
+            "evidence target metadata does not match manifest target: "
+            + ", ".join(sorted(mismatches))
+        )
 
 
 def _candidate_record(
@@ -374,10 +438,27 @@ def _best_candidate(
 ) -> str | None:
     eligible = [
         item
-        for item in _ordered_records(records)
+        for item in _ordered_records_for_policy(records, policy)
         if _decision_for(item, policy).eligible_for_ranking
     ]
     return eligible[0].candidate_id if eligible else None
+
+
+def _ordered_records_for_policy(
+    records: list[CandidatePolicyComparisonRecord],
+    policy: PolicyName,
+) -> list[CandidatePolicyComparisonRecord]:
+    return sorted(
+        records,
+        key=lambda item: (
+            not _decision_for(item, policy).eligible_for_ranking,
+            not _decision_for(item, policy).strictly_accepted,
+            -(item.raw_evidence.get("unique_recall") or 0.0),
+            -(item.raw_evidence.get("precision") or 0.0),
+            -(item.raw_evidence.get("jaccard") or 0.0),
+            item.candidate_id,
+        ),
+    )
 
 
 def _best_metric(
@@ -429,7 +510,11 @@ def _write_outputs(
         output_directory / "candidate_policy_decisions.json",
         [item.model_dump(mode="json") for item in records],
     )
-    _atomic_csv(output_directory / "candidate_policy_decisions.csv", _candidate_rows(records))
+    _atomic_csv(
+        output_directory / "candidate_policy_decisions.csv",
+        _candidate_rows(records),
+        CANDIDATE_CSV_FIELDS,
+    )
     _atomic_json(
         output_directory / "policy_comparisons.json",
         [_comparison_payload(item) for item in records],
@@ -438,7 +523,11 @@ def _write_outputs(
         output_directory / "target_policy_summaries.json",
         [item.model_dump(mode="json") for item in target_summaries],
     )
-    _atomic_csv(output_directory / "target_policy_summaries.csv", _target_rows(target_summaries))
+    _atomic_csv(
+        output_directory / "target_policy_summaries.csv",
+        _target_rows(target_summaries),
+        TARGET_CSV_FIELDS,
+    )
     _atomic_json(
         output_directory / "benchmark_policy_summary.json",
         summary.model_dump(mode="json"),
@@ -450,6 +539,7 @@ def _write_outputs(
     _atomic_csv(
         output_directory / "policy_disagreements.csv",
         [row for row in _candidate_rows(records) if row["policies_agree"] == "False"],
+        CANDIDATE_CSV_FIELDS,
     )
     _atomic_json(
         output_directory / "adapter_failures.json",
@@ -531,10 +621,7 @@ def _atomic_json(path: Path, payload: Any) -> None:
     _atomic_text(path, json.dumps(payload, indent=2, sort_keys=True) + "\n")
 
 
-def _atomic_csv(path: Path, rows: list[dict[str, str]]) -> None:
-    if not rows:
-        _atomic_text(path, "")
-        return
+def _atomic_csv(path: Path, rows: list[dict[str, str]], fieldnames: list[str]) -> None:
     with tempfile.NamedTemporaryFile(
         "w",
         encoding="utf-8",
@@ -542,7 +629,7 @@ def _atomic_csv(path: Path, rows: list[dict[str, str]]) -> None:
         dir=path.parent,
         delete=False,
     ) as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(handle, fieldnames=fieldnames)
         writer.writeheader()
         writer.writerows(rows)
         temp_name = handle.name
