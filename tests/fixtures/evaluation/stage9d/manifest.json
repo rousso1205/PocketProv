@@ -1,0 +1,40 @@
+{
+  "benchmark_id": "pilot-fixture",
+  "continue_on_target_failure": true,
+  "metadata": {
+    "purpose": "Stage 9d fixture manifest"
+  },
+  "output_root": "results",
+  "stage9c_manifest_path": "stage9c_manifest.json",
+  "strict_target_mode": false,
+  "targets": [
+    {
+      "article_path": "article.pdf",
+      "benchmark_split": "pilot",
+      "enabled": true,
+      "expected_site_type": "orthosteric",
+      "gene_symbol": "TST1",
+      "notes": "Kinase-like frozen Stage 8 fixture",
+      "preferred_ligand_resname": "ATP",
+      "retrospective_validation_path": "retrospective.json",
+      "stage8_output_path": "stage8_good",
+      "structure_path": "structure.pdb",
+      "target_class": "kinase",
+      "target_id": "target-kinase",
+      "target_name": "Fixture kinase"
+    },
+    {
+      "article_path": "article.pdf",
+      "benchmark_split": "pilot",
+      "enabled": true,
+      "expected_site_type": "cofactor",
+      "gene_symbol": "TST2",
+      "notes": "Second class shares same fixture shape",
+      "stage8_output_path": "stage8_good",
+      "structure_path": "structure.pdb",
+      "target_class": "protease",
+      "target_id": "target-protease",
+      "target_name": "Fixture protease"
+    }
+  ]
+}

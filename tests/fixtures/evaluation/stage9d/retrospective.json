@@ -1,0 +1,9 @@
+{
+  "alpha_sphere_coverage": 0.75,
+  "known_pocket_candidate_ids": [
+    "pocket81"
+  ],
+  "ligand_box_coverage": 1.0,
+  "ligand_grid_coverage": 0.8,
+  "status": "available"
+}

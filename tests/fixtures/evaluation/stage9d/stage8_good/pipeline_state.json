@@ -1,0 +1,59 @@
+{
+  "match_audits": [
+    {
+      "accepted": false,
+      "match_result": {
+        "fpocket_candidate": {
+          "candidate_id": "pocket81"
+        },
+        "literature_pocket": {
+          "pocket_id": "lit-pocket-1"
+        },
+        "metrics": {
+          "candidate_precision": 0.32,
+          "candidate_residue_count": 25,
+          "chain_ambiguity": false,
+          "evidence_provenance_complete": true,
+          "jaccard_similarity": 0.151,
+          "literature_recall": 1.0,
+          "literature_residue_denominator": 8,
+          "mapping_provenance_complete": true,
+          "matched_literature_residue_count": 8,
+          "maximum_residue_to_pocket_distance": 4.0,
+          "median_residue_to_pocket_distance": 1.2,
+          "minimum_residue_to_pocket_distance": 0.0,
+          "unresolved_fatal_ambiguity": false,
+          "valid_contact_count": 8
+        }
+      },
+      "rejection_reason": "jaccard_below_threshold"
+    },
+    {
+      "accepted": true,
+      "match_result": {
+        "fpocket_candidate": {
+          "candidate_id": "pocket1"
+        },
+        "literature_pocket": {
+          "pocket_id": "lit-pocket-1"
+        },
+        "metrics": {
+          "candidate_precision": 0.8,
+          "candidate_residue_count": 10,
+          "chain_ambiguity": false,
+          "evidence_provenance_complete": true,
+          "jaccard_similarity": 0.8,
+          "literature_recall": 1.0,
+          "literature_residue_denominator": 8,
+          "mapping_provenance_complete": true,
+          "matched_literature_residue_count": 8,
+          "maximum_residue_to_pocket_distance": 3.0,
+          "median_residue_to_pocket_distance": 1.0,
+          "minimum_residue_to_pocket_distance": 0.0,
+          "unresolved_fatal_ambiguity": false,
+          "valid_contact_count": 8
+        }
+      }
+    }
+  ]
+}

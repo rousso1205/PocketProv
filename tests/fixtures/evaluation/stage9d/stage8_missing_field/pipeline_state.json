@@ -1,0 +1,18 @@
+{
+  "match_audits": [
+    {
+      "accepted": false,
+      "match_result": {
+        "fpocket_candidate": {
+          "candidate_id": "pocket-bad"
+        },
+        "literature_pocket": {
+          "pocket_id": "lit-pocket-1"
+        },
+        "metrics": {
+          "candidate_precision": 0.1
+        }
+      }
+    }
+  ]
+}
