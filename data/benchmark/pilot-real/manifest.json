@@ -1,0 +1,63 @@
+{
+  "benchmark_id": "pilot-real-three-target-readiness",
+  "continue_on_target_failure": true,
+  "metadata": {
+    "manifest_type": "stage9e_dataset_preparation",
+    "stage9d_compatible_after_ready_targets_are_selected": false,
+    "stage9d_manifest_generation_required": true,
+    "notes": "Preparation manifest only. Do not pass directly to Stage 9d until ready targets are exported into a Stage 9d manifest."
+  },
+  "output_root": "results",
+  "require_retrospective_validation": false,
+  "strict_target_mode": false,
+  "targets": [
+    {
+      "article_metadata_path": "targets/gsk3b-6ae3/literature/article_metadata.json",
+      "article_path": "targets/gsk3b-6ae3/literature/article.pdf",
+      "dataset_status": "partially_ready",
+      "enabled": true,
+      "expected_site_type": "ATP-site small-molecule pocket",
+      "gene_symbol": "GSK3B",
+      "notes": "Local structure and article are present. Frozen Stage 8 output is not currently available in the dataset tree.",
+      "pdb_id": "6AE3",
+      "retrospective_validation_path": "targets/gsk3b-6ae3/validation/readiness.json",
+      "stage8_output_path": "targets/gsk3b-6ae3/stage8",
+      "structure_path": "targets/gsk3b-6ae3/structure/6AE3.pdb",
+      "target_class": "kinase",
+      "target_id": "gsk3b-6ae3",
+      "target_name": "Glycogen synthase kinase-3 beta"
+    },
+    {
+      "article_metadata_path": "targets/dhodh-6oc0/literature/article_metadata.json",
+      "article_path": "targets/dhodh-6oc0/literature/article.pdf",
+      "dataset_status": "missing_structure",
+      "enabled": true,
+      "expected_site_type": "enzyme small-molecule/cofactor pocket",
+      "gene_symbol": "DHODH",
+      "notes": "Target record prepared. User-supplied local structure, full-text article, and frozen Stage 8 outputs are still required.",
+      "pdb_id": "6OC0",
+      "retrospective_validation_path": "targets/dhodh-6oc0/validation/readiness.json",
+      "stage8_output_path": "targets/dhodh-6oc0/stage8",
+      "structure_path": "targets/dhodh-6oc0/structure/6OC0.pdb",
+      "target_class": "enzyme",
+      "target_id": "dhodh-6oc0",
+      "target_name": "Dihydroorotate dehydrogenase"
+    },
+    {
+      "article_metadata_path": "targets/gpcr-pending/literature/article_metadata.json",
+      "article_path": "targets/gpcr-pending/literature/article.pdf",
+      "dataset_status": "missing_structure",
+      "enabled": false,
+      "expected_site_type": "GPCR small-molecule pocket",
+      "gene_symbol": null,
+      "notes": "Placeholder record only. The user must select the GPCR, PDB ID, structure, and full-text article before Stage 9f.",
+      "pdb_id": null,
+      "retrospective_validation_path": "targets/gpcr-pending/validation/readiness.json",
+      "stage8_output_path": "targets/gpcr-pending/stage8",
+      "structure_path": "targets/gpcr-pending/structure/structure.pdb",
+      "target_class": "gpcr",
+      "target_id": "gpcr-pending",
+      "target_name": "GPCR target pending user selection"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "benchmark_residues_supplied": false,
+  "ligand_validation_supplied": false,
+  "notes": "Post-hoc validation data intentionally not supplied in Stage 9e.",
+  "post_hoc_validation_available": false
+}
