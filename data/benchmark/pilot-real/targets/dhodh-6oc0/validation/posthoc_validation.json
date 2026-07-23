@@ -1,0 +1,14 @@
+{
+  "target_id": "dhodh-6oc0",
+  "validation_mode": "post_hoc_only",
+  "known_pocket_label": "DHODH small-molecule/cofactor pocket",
+  "known_ligand_resnames": ["M4J", "ORO", "FMN"],
+  "excluded_hetero_resnames": ["HOH", "SO4"],
+  "known_site_residues": [],
+  "provenance": {
+    "structure": "6OC0.pdb HETATM records",
+    "stage8_freeze": "stage9g-dhodh-stage8-freeze-v1"
+  },
+  "scientific_use": "retrospective_validation_only",
+  "notes": "M4J, ORO, and FMN are post-hoc validation references only."
+}

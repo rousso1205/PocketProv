@@ -1,0 +1,14 @@
+{
+  "target_id": "gsk3b-6ae3",
+  "validation_mode": "post_hoc_only",
+  "known_pocket_label": "morin / ATP-site small-molecule pocket",
+  "known_ligand_resnames": ["MRI"],
+  "excluded_hetero_resnames": ["HOH", "GOL", "PTR"],
+  "known_site_residues": ["Asn64", "Lys85", "Val110", "Asp133", "Val135", "Leu188", "Cys199", "Gly262"],
+  "provenance": {
+    "structure": "6AE3.pdb HETATM records",
+    "stage8_freeze": "stage9g0-gsk3b-stage8-freeze-v1"
+  },
+  "scientific_use": "retrospective_validation_only",
+  "notes": "This file must not influence production matching, ranking, or grid generation."
+}

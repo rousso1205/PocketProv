@@ -1,0 +1,14 @@
+{
+  "target_id": "adrb2-3sn6",
+  "validation_mode": "post_hoc_only",
+  "known_pocket_label": "beta-2 adrenergic receptor bound-ligand pocket",
+  "known_ligand_resnames": ["P0G"],
+  "excluded_hetero_resnames": [],
+  "known_site_residues": [],
+  "provenance": {
+    "structure": "3SN6.pdb HETATM records",
+    "stage8_freeze": "stage9g-adrb2-stage8-freeze-v1"
+  },
+  "scientific_use": "retrospective_validation_only",
+  "notes": "P0G is used only for retrospective validation."
+}
