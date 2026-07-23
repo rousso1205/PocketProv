@@ -1,0 +1,39 @@
+{
+  "alpha_sphere_coverage": {
+    "reason": null,
+    "value": 0.5
+  },
+  "known_site_residue_recall": {
+    "reason": null,
+    "value": 1.0
+  },
+  "ligand_atom_count": 44,
+  "ligand_box_coverage": {
+    "reason": null,
+    "value": 0.5
+  },
+  "ligand_grid_coverage": {
+    "reason": null,
+    "value": 0.5
+  },
+  "ligand_resname_count": 1,
+  "limitations": [
+    "retrospective_validation_only",
+    "ligand_coordinates_do_not_influence_production_ranking",
+    "benchmark_residues_do_not_influence_production_matching"
+  ],
+  "selected_pocket_kind": "unmerged",
+  "selected_result_id": "pocket1",
+  "target_class": "kinase",
+  "target_id": "gsk3b-6ae3",
+  "target_name": "Glycogen synthase kinase-3 beta",
+  "technical_success": true,
+  "top1_known_pocket_recovery": true,
+  "top1_known_pocket_recovery_reason": null,
+  "top3_known_pocket_recovery": true,
+  "top3_known_pocket_recovery_reason": null,
+  "validation_mode": "post_hoc_only",
+  "warnings": [
+    "retrospective_only_not_used_for_policy_decisions"
+  ]
+}

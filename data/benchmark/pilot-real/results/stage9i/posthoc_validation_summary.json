@@ -1,0 +1,136 @@
+{
+  "production_impact": "none",
+  "scientific_use": "retrospective_validation_only",
+  "summary": {
+    "completed_target_count": 3,
+    "mean_ligand_box_coverage": 0.6033138401559454,
+    "mean_ligand_grid_coverage": 0.5778102664067576,
+    "target_count": 3,
+    "targets_with_ligand_validation_available": 3,
+    "top1_known_pocket_recovery_rate": 1.0,
+    "top3_known_pocket_recovery_rate": 1.0,
+    "warnings": [
+      "post_hoc_metrics_are_not_production_inputs",
+      "null_values_mean_missing_or_unavailable_not_zero"
+    ]
+  },
+  "targets": [
+    {
+      "alpha_sphere_coverage": {
+        "reason": null,
+        "value": 0.7777777777777778
+      },
+      "known_site_residue_recall": {
+        "reason": "known_site_residues_not_supplied",
+        "value": null
+      },
+      "ligand_atom_count": 27,
+      "ligand_box_coverage": {
+        "reason": null,
+        "value": 0.8888888888888888
+      },
+      "ligand_grid_coverage": {
+        "reason": null,
+        "value": 0.8518518518518519
+      },
+      "ligand_resname_count": 1,
+      "limitations": [
+        "retrospective_validation_only",
+        "ligand_coordinates_do_not_influence_production_ranking",
+        "benchmark_residues_do_not_influence_production_matching"
+      ],
+      "selected_pocket_kind": "unmerged",
+      "selected_result_id": "pocket1",
+      "target_class": "gpcr",
+      "target_id": "adrb2-3sn6",
+      "target_name": "Beta-2 adrenergic receptor",
+      "technical_success": true,
+      "top1_known_pocket_recovery": null,
+      "top1_known_pocket_recovery_reason": "known_site_residues_not_supplied",
+      "top3_known_pocket_recovery": null,
+      "top3_known_pocket_recovery_reason": "known_site_residues_not_supplied",
+      "validation_mode": "post_hoc_only",
+      "warnings": [
+        "retrospective_only_not_used_for_policy_decisions"
+      ]
+    },
+    {
+      "alpha_sphere_coverage": {
+        "reason": null,
+        "value": 0.4473684210526316
+      },
+      "known_site_residue_recall": {
+        "reason": "known_site_residues_not_supplied",
+        "value": null
+      },
+      "ligand_atom_count": 76,
+      "ligand_box_coverage": {
+        "reason": null,
+        "value": 0.42105263157894735
+      },
+      "ligand_grid_coverage": {
+        "reason": null,
+        "value": 0.3815789473684211
+      },
+      "ligand_resname_count": 3,
+      "limitations": [
+        "retrospective_validation_only",
+        "ligand_coordinates_do_not_influence_production_ranking",
+        "benchmark_residues_do_not_influence_production_matching"
+      ],
+      "selected_pocket_kind": "unmerged",
+      "selected_result_id": "pocket2",
+      "target_class": "enzyme",
+      "target_id": "dhodh-6oc0",
+      "target_name": "Dihydroorotate dehydrogenase",
+      "technical_success": true,
+      "top1_known_pocket_recovery": null,
+      "top1_known_pocket_recovery_reason": "known_site_residues_not_supplied",
+      "top3_known_pocket_recovery": null,
+      "top3_known_pocket_recovery_reason": "known_site_residues_not_supplied",
+      "validation_mode": "post_hoc_only",
+      "warnings": [
+        "retrospective_only_not_used_for_policy_decisions"
+      ]
+    },
+    {
+      "alpha_sphere_coverage": {
+        "reason": null,
+        "value": 0.5
+      },
+      "known_site_residue_recall": {
+        "reason": null,
+        "value": 1.0
+      },
+      "ligand_atom_count": 44,
+      "ligand_box_coverage": {
+        "reason": null,
+        "value": 0.5
+      },
+      "ligand_grid_coverage": {
+        "reason": null,
+        "value": 0.5
+      },
+      "ligand_resname_count": 1,
+      "limitations": [
+        "retrospective_validation_only",
+        "ligand_coordinates_do_not_influence_production_ranking",
+        "benchmark_residues_do_not_influence_production_matching"
+      ],
+      "selected_pocket_kind": "unmerged",
+      "selected_result_id": "pocket1",
+      "target_class": "kinase",
+      "target_id": "gsk3b-6ae3",
+      "target_name": "Glycogen synthase kinase-3 beta",
+      "technical_success": true,
+      "top1_known_pocket_recovery": true,
+      "top1_known_pocket_recovery_reason": null,
+      "top3_known_pocket_recovery": true,
+      "top3_known_pocket_recovery_reason": null,
+      "validation_mode": "post_hoc_only",
+      "warnings": [
+        "retrospective_only_not_used_for_policy_decisions"
+      ]
+    }
+  ]
+}

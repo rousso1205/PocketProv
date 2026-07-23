@@ -1,0 +1,39 @@
+{
+  "alpha_sphere_coverage": {
+    "reason": null,
+    "value": 0.4473684210526316
+  },
+  "known_site_residue_recall": {
+    "reason": "known_site_residues_not_supplied",
+    "value": null
+  },
+  "ligand_atom_count": 76,
+  "ligand_box_coverage": {
+    "reason": null,
+    "value": 0.42105263157894735
+  },
+  "ligand_grid_coverage": {
+    "reason": null,
+    "value": 0.3815789473684211
+  },
+  "ligand_resname_count": 3,
+  "limitations": [
+    "retrospective_validation_only",
+    "ligand_coordinates_do_not_influence_production_ranking",
+    "benchmark_residues_do_not_influence_production_matching"
+  ],
+  "selected_pocket_kind": "unmerged",
+  "selected_result_id": "pocket2",
+  "target_class": "enzyme",
+  "target_id": "dhodh-6oc0",
+  "target_name": "Dihydroorotate dehydrogenase",
+  "technical_success": true,
+  "top1_known_pocket_recovery": null,
+  "top1_known_pocket_recovery_reason": "known_site_residues_not_supplied",
+  "top3_known_pocket_recovery": null,
+  "top3_known_pocket_recovery_reason": "known_site_residues_not_supplied",
+  "validation_mode": "post_hoc_only",
+  "warnings": [
+    "retrospective_only_not_used_for_policy_decisions"
+  ]
+}
