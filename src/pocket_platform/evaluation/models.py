@@ -36,6 +36,8 @@ class RawMatchEvidence(BaseModel):
 
     candidate_id: str = Field(min_length=1)
     literature_pocket_id: str = Field(min_length=1)
+    real_literature_pocket_id: str | None = None
+    placeholder_literature_pocket_id: str | None = None
     matched_unique_residue_count: int = Field(ge=0)
     total_unique_literature_residue_count: int = Field(ge=0)
     candidate_residue_count: int = Field(ge=0)
