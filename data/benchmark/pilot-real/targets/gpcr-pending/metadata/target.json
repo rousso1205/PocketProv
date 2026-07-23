@@ -1,7 +1,9 @@
 {
+  "target_id": "gpcr-pending",
+  "target_name": "Pending GPCR target",
   "gene_symbol": null,
+  "uniprot_id": null,
   "pdb_id": null,
   "target_class": "gpcr",
-  "target_id": "gpcr-pending",
-  "target_name": "GPCR target pending user selection"
+  "target_aliases": []
 }

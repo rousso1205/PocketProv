@@ -1,7 +1,8 @@
 {
-  "article_source": "missing",
-  "created_by": "stage9e_dataset_preparation",
+  "created_by": "manual_stage9g_gpcr_preparation",
   "downloads_performed": false,
   "external_services_used": false,
-  "structure_source": "missing"
+  "article_source": null,
+  "structure_source": null,
+  "notes": "Replace pending fields after selecting the GPCR target, PDF paper, and structure."
 }

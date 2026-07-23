@@ -1,8 +1,13 @@
 {
-  "access_status": "missing",
-  "article_role": "pending_primary_article",
-  "full_text_status": "missing",
-  "legal_status": "not_supplied",
-  "notes": "User must select a GPCR target and supply a legally available full-text article.",
-  "source_file": "article.pdf"
+  "target_id": "gpcr-pending",
+  "ready_for_stage8": false,
+  "missing": [
+    "selected GPCR target",
+    "target gene symbol",
+    "UniProt ID",
+    "PDB ID",
+    "literature/article.pdf",
+    "structure PDB file"
+  ],
+  "notes": "This target is a placeholder until real GPCR benchmark inputs are selected."
 }
