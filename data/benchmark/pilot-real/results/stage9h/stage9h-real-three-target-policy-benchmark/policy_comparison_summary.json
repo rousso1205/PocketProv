@@ -1,0 +1,19 @@
+{
+  "baseline_eligible_count": 0,
+  "benchmark_id": "stage9h-real-three-target-policy-benchmark",
+  "mmef_eligible_count": 0,
+  "policy_agreement_rate": 0.9663918833227646,
+  "policy_disagreement_rate": 0.033608116677235254,
+  "recall_eligible_count": 5,
+  "statement": "benchmark_policy_ordering is not production ranking",
+  "top1_recovery_by_policy": {
+    "baseline_hard_threshold": null,
+    "mmef": null,
+    "recall_driven": null
+  },
+  "top3_recovery_by_policy": {
+    "baseline_hard_threshold": null,
+    "mmef": null,
+    "recall_driven": null
+  }
+}

@@ -1,0 +1,2 @@
+target_id,target_name,target_class,total_candidates,contact_bearing_candidate_count,baseline_eligible_count,recall_eligible_count,mmef_eligible_count,baseline_strict_count,recall_strict_count,mmef_strict_count,policy_agreement_count,policy_disagreement_count,indeterminate_count,failed_adapter_count
+gsk3b-6ae3,Glycogen synthase kinase-3 beta,kinase,83,21,0,4,0,0,0,0,79,4,0,0

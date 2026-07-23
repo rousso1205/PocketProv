@@ -1,0 +1,72 @@
+{
+  "baseline_eligible_count": 0,
+  "baseline_strict_count": 0,
+  "benchmark_id": "policy_results",
+  "benchmark_status": "technical_success",
+  "candidate_count": 83,
+  "indeterminate_rate": 0.0,
+  "mmef_eligible_count": 0,
+  "mmef_strict_count": 0,
+  "ordering_label": "benchmark_policy_ordering",
+  "per_class_summaries": [
+    {
+      "baseline_eligible_count": 0,
+      "baseline_strict_count": 0,
+      "candidate_count": 83,
+      "mmef_eligible_count": 0,
+      "mmef_strict_count": 0,
+      "recall_eligible_count": 4,
+      "recall_strict_count": 0,
+      "target_class": "kinase",
+      "target_count": 1
+    }
+  ],
+  "per_target_summaries": [
+    {
+      "baseline_eligible_count": 0,
+      "baseline_strict_count": 0,
+      "best_candidate_by_policy": {
+        "baseline_hard_threshold": null,
+        "mmef": null,
+        "recall_driven": "pocket81"
+      },
+      "best_jaccard_by_policy": {
+        "baseline_hard_threshold": null,
+        "mmef": null,
+        "recall_driven": 0.1509433962264151
+      },
+      "best_precision_by_policy": {
+        "baseline_hard_threshold": null,
+        "mmef": null,
+        "recall_driven": 0.32
+      },
+      "best_recall_by_policy": {
+        "baseline_hard_threshold": null,
+        "mmef": null,
+        "recall_driven": 1.0
+      },
+      "contact_bearing_candidate_count": 21,
+      "failed_adapter_count": 0,
+      "indeterminate_count": 0,
+      "mmef_eligible_count": 0,
+      "mmef_strict_count": 0,
+      "policy_agreement_count": 79,
+      "policy_disagreement_count": 4,
+      "recall_eligible_count": 4,
+      "recall_strict_count": 0,
+      "target_class": "kinase",
+      "target_id": "gsk3b-6ae3",
+      "target_name": "Glycogen synthase kinase-3 beta",
+      "total_candidates": 83,
+      "warnings": []
+    }
+  ],
+  "policy_agreement_rate": 0.9518072289156626,
+  "policy_disagreement_rate": 0.04819277108433735,
+  "recall_eligible_count": 4,
+  "recall_strict_count": 0,
+  "scientific_interpretation_ready": true,
+  "target_count": 1,
+  "technical_success": true,
+  "warnings": []
+}

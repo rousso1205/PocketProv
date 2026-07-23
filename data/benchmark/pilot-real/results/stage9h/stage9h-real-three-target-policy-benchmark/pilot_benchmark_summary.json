@@ -1,0 +1,159 @@
+{
+  "baseline_eligible_count": 0,
+  "baseline_strict_count": 0,
+  "benchmark_id": "stage9h-real-three-target-policy-benchmark",
+  "candidate_count": 208,
+  "completed_target_count": 3,
+  "failed_target_count": 0,
+  "failure_categories": [],
+  "ligand_coverage_summaries": {
+    "alpha_sphere_coverage": null,
+    "ligand_box_coverage": null,
+    "ligand_grid_coverage": null
+  },
+  "mmef_eligible_count": 0,
+  "mmef_strict_count": 0,
+  "per_class_summaries": [
+    {
+      "baseline_eligible_count": 0,
+      "baseline_strict_count": 0,
+      "candidate_count": 19,
+      "mmef_eligible_count": 0,
+      "mmef_strict_count": 0,
+      "recall_eligible_count": 1,
+      "recall_strict_count": 0,
+      "target_class": "enzyme",
+      "target_count": 1
+    },
+    {
+      "baseline_eligible_count": 0,
+      "baseline_strict_count": 0,
+      "candidate_count": 106,
+      "mmef_eligible_count": 0,
+      "mmef_strict_count": 0,
+      "recall_eligible_count": 0,
+      "recall_strict_count": 0,
+      "target_class": "gpcr",
+      "target_count": 1
+    },
+    {
+      "baseline_eligible_count": 0,
+      "baseline_strict_count": 0,
+      "candidate_count": 83,
+      "mmef_eligible_count": 0,
+      "mmef_strict_count": 0,
+      "recall_eligible_count": 4,
+      "recall_strict_count": 0,
+      "target_class": "kinase",
+      "target_count": 1
+    }
+  ],
+  "per_target_results": [
+    {
+      "alpha_sphere_coverage": null,
+      "baseline_eligible_count": 0,
+      "baseline_strict_count": 0,
+      "errors": [],
+      "evidence_export_status": "succeeded",
+      "fpocket_candidate_count": 106,
+      "known_pocket_top1_by_policy": {},
+      "known_pocket_top3_by_policy": {},
+      "ligand_box_coverage": null,
+      "ligand_grid_coverage": null,
+      "mmef_eligible_count": 0,
+      "mmef_strict_count": 0,
+      "normalized_candidate_count": 106,
+      "policy_agreement_rate": 1.0,
+      "policy_disagreement_rate": 0.0,
+      "recall_eligible_count": 0,
+      "recall_strict_count": 0,
+      "retrospective_validation_status": "not_requested",
+      "stage8_status": "technical_success_scientific_non_pass",
+      "stage9c_status": "succeeded",
+      "target_class": "gpcr",
+      "target_id": "adrb2-3sn6",
+      "technical_success": true,
+      "warnings": [
+        "stage8_scientific_non_pass_with_usable_evidence",
+        "missing_literature_pocket_id_placeholder_used"
+      ]
+    },
+    {
+      "alpha_sphere_coverage": null,
+      "baseline_eligible_count": 0,
+      "baseline_strict_count": 0,
+      "errors": [],
+      "evidence_export_status": "succeeded",
+      "fpocket_candidate_count": 19,
+      "known_pocket_top1_by_policy": {},
+      "known_pocket_top3_by_policy": {},
+      "ligand_box_coverage": null,
+      "ligand_grid_coverage": null,
+      "mmef_eligible_count": 0,
+      "mmef_strict_count": 0,
+      "normalized_candidate_count": 19,
+      "policy_agreement_rate": 0.9473684210526315,
+      "policy_disagreement_rate": 0.05263157894736842,
+      "recall_eligible_count": 1,
+      "recall_strict_count": 0,
+      "retrospective_validation_status": "not_requested",
+      "stage8_status": "technical_success_scientific_non_pass",
+      "stage9c_status": "succeeded",
+      "target_class": "enzyme",
+      "target_id": "dhodh-6oc0",
+      "technical_success": true,
+      "warnings": [
+        "stage8_scientific_non_pass_with_usable_evidence",
+        "missing_literature_pocket_id_placeholder_used"
+      ]
+    },
+    {
+      "alpha_sphere_coverage": null,
+      "baseline_eligible_count": 0,
+      "baseline_strict_count": 0,
+      "errors": [],
+      "evidence_export_status": "succeeded",
+      "fpocket_candidate_count": 83,
+      "known_pocket_top1_by_policy": {},
+      "known_pocket_top3_by_policy": {},
+      "ligand_box_coverage": null,
+      "ligand_grid_coverage": null,
+      "mmef_eligible_count": 0,
+      "mmef_strict_count": 0,
+      "normalized_candidate_count": 83,
+      "policy_agreement_rate": 0.9518072289156626,
+      "policy_disagreement_rate": 0.04819277108433735,
+      "recall_eligible_count": 4,
+      "recall_strict_count": 0,
+      "retrospective_validation_status": "not_requested",
+      "stage8_status": "technical_success_scientific_non_pass",
+      "stage9c_status": "succeeded",
+      "target_class": "kinase",
+      "target_id": "gsk3b-6ae3",
+      "technical_success": true,
+      "warnings": [
+        "stage8_scientific_non_pass_with_usable_evidence",
+        "missing_literature_pocket_id_placeholder_used"
+      ]
+    }
+  ],
+  "policy_agreement_rate": 0.9663918833227646,
+  "policy_disagreement_rate": 0.033608116677235254,
+  "protein_class_count": 3,
+  "recall_eligible_count": 5,
+  "recall_strict_count": 0,
+  "scientific_interpretation_ready": true,
+  "target_count": 3,
+  "technical_success": true,
+  "top1_recovery_by_policy": {
+    "baseline_hard_threshold": null,
+    "mmef": null,
+    "recall_driven": null
+  },
+  "top3_recovery_by_policy": {
+    "baseline_hard_threshold": null,
+    "mmef": null,
+    "recall_driven": null
+  },
+  "warnings": []
+}

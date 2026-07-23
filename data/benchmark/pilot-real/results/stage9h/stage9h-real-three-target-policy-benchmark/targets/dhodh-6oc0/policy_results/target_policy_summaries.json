@@ -1,0 +1,40 @@
+[
+  {
+    "baseline_eligible_count": 0,
+    "baseline_strict_count": 0,
+    "best_candidate_by_policy": {
+      "baseline_hard_threshold": null,
+      "mmef": null,
+      "recall_driven": "pocket2"
+    },
+    "best_jaccard_by_policy": {
+      "baseline_hard_threshold": null,
+      "mmef": null,
+      "recall_driven": 0.16
+    },
+    "best_precision_by_policy": {
+      "baseline_hard_threshold": null,
+      "mmef": null,
+      "recall_driven": 0.16
+    },
+    "best_recall_by_policy": {
+      "baseline_hard_threshold": null,
+      "mmef": null,
+      "recall_driven": 1.0
+    },
+    "contact_bearing_candidate_count": 4,
+    "failed_adapter_count": 0,
+    "indeterminate_count": 0,
+    "mmef_eligible_count": 0,
+    "mmef_strict_count": 0,
+    "policy_agreement_count": 18,
+    "policy_disagreement_count": 1,
+    "recall_eligible_count": 1,
+    "recall_strict_count": 0,
+    "target_class": "enzyme",
+    "target_id": "dhodh-6oc0",
+    "target_name": "Dihydroorotate dehydrogenase",
+    "total_candidates": 19,
+    "warnings": []
+  }
+]

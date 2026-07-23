@@ -1,0 +1,20 @@
+{
+  "benchmark_id": "stage9h-real-three-target-policy-benchmark",
+  "created_at": "2026-07-23T15:23:06.626542Z",
+  "dry_run": false,
+  "frozen_output_only": true,
+  "output_files": [
+    "pilot_manifest.json",
+    "target_results.json",
+    "target_results.csv",
+    "pilot_benchmark_summary.json",
+    "pilot_benchmark_summary.md",
+    "policy_comparison_summary.json",
+    "policy_disagreements.csv",
+    "evidence_export_failures.json",
+    "target_failures.json",
+    "run_audit.json"
+  ],
+  "target_count_completed": 3,
+  "target_count_planned": 3
+}

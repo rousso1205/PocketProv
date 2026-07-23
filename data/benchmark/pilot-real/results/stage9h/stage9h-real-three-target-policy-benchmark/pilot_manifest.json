@@ -1,0 +1,58 @@
+{
+  "benchmark_id": "stage9h-real-three-target-policy-benchmark",
+  "continue_on_target_failure": true,
+  "metadata": {},
+  "output_root": "results\\stage9h",
+  "stage9c_manifest_path": null,
+  "strict_target_mode": false,
+  "targets": [
+    {
+      "article_path": "targets\\gsk3b-6ae3\\literature\\article.pdf",
+      "benchmark_split": "pilot",
+      "enabled": true,
+      "expected_site_type": null,
+      "gene_symbol": "GSK3B",
+      "normalized_evidence_path": null,
+      "notes": null,
+      "preferred_ligand_resname": null,
+      "retrospective_validation_path": null,
+      "stage8_output_path": "targets\\gsk3b-6ae3\\frozen\\stage8",
+      "structure_path": "targets\\gsk3b-6ae3\\structure\\6AE3.pdb",
+      "target_class": "kinase",
+      "target_id": "gsk3b-6ae3",
+      "target_name": "Glycogen synthase kinase-3 beta"
+    },
+    {
+      "article_path": "targets\\dhodh-6oc0\\literature\\article.pdf",
+      "benchmark_split": "pilot",
+      "enabled": true,
+      "expected_site_type": null,
+      "gene_symbol": "DHODH",
+      "normalized_evidence_path": null,
+      "notes": null,
+      "preferred_ligand_resname": null,
+      "retrospective_validation_path": null,
+      "stage8_output_path": "targets\\dhodh-6oc0\\frozen\\stage8",
+      "structure_path": "targets\\dhodh-6oc0\\structure\\6OC0.pdb",
+      "target_class": "enzyme",
+      "target_id": "dhodh-6oc0",
+      "target_name": "Dihydroorotate dehydrogenase"
+    },
+    {
+      "article_path": "targets\\gpcr-pending\\literature\\article.pdf",
+      "benchmark_split": "pilot",
+      "enabled": true,
+      "expected_site_type": null,
+      "gene_symbol": "ADRB2",
+      "normalized_evidence_path": null,
+      "notes": null,
+      "preferred_ligand_resname": null,
+      "retrospective_validation_path": null,
+      "stage8_output_path": "targets\\gpcr-pending\\frozen\\stage8",
+      "structure_path": "targets\\gpcr-pending\\structure\\3SN6.pdb",
+      "target_class": "gpcr",
+      "target_id": "adrb2-3sn6",
+      "target_name": "Beta-2 adrenergic receptor"
+    }
+  ]
+}

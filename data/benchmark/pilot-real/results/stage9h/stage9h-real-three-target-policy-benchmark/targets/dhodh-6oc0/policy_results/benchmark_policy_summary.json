@@ -1,0 +1,72 @@
+{
+  "baseline_eligible_count": 0,
+  "baseline_strict_count": 0,
+  "benchmark_id": "policy_results",
+  "benchmark_status": "technical_success",
+  "candidate_count": 19,
+  "indeterminate_rate": 0.0,
+  "mmef_eligible_count": 0,
+  "mmef_strict_count": 0,
+  "ordering_label": "benchmark_policy_ordering",
+  "per_class_summaries": [
+    {
+      "baseline_eligible_count": 0,
+      "baseline_strict_count": 0,
+      "candidate_count": 19,
+      "mmef_eligible_count": 0,
+      "mmef_strict_count": 0,
+      "recall_eligible_count": 1,
+      "recall_strict_count": 0,
+      "target_class": "enzyme",
+      "target_count": 1
+    }
+  ],
+  "per_target_summaries": [
+    {
+      "baseline_eligible_count": 0,
+      "baseline_strict_count": 0,
+      "best_candidate_by_policy": {
+        "baseline_hard_threshold": null,
+        "mmef": null,
+        "recall_driven": "pocket2"
+      },
+      "best_jaccard_by_policy": {
+        "baseline_hard_threshold": null,
+        "mmef": null,
+        "recall_driven": 0.16
+      },
+      "best_precision_by_policy": {
+        "baseline_hard_threshold": null,
+        "mmef": null,
+        "recall_driven": 0.16
+      },
+      "best_recall_by_policy": {
+        "baseline_hard_threshold": null,
+        "mmef": null,
+        "recall_driven": 1.0
+      },
+      "contact_bearing_candidate_count": 4,
+      "failed_adapter_count": 0,
+      "indeterminate_count": 0,
+      "mmef_eligible_count": 0,
+      "mmef_strict_count": 0,
+      "policy_agreement_count": 18,
+      "policy_disagreement_count": 1,
+      "recall_eligible_count": 1,
+      "recall_strict_count": 0,
+      "target_class": "enzyme",
+      "target_id": "dhodh-6oc0",
+      "target_name": "Dihydroorotate dehydrogenase",
+      "total_candidates": 19,
+      "warnings": []
+    }
+  ],
+  "policy_agreement_rate": 0.9473684210526315,
+  "policy_disagreement_rate": 0.05263157894736842,
+  "recall_eligible_count": 1,
+  "recall_strict_count": 0,
+  "scientific_interpretation_ready": true,
+  "target_count": 1,
+  "technical_success": true,
+  "warnings": []
+}

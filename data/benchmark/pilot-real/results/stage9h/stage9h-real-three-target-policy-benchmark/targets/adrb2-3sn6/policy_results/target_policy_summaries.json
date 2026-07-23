@@ -1,0 +1,40 @@
+[
+  {
+    "baseline_eligible_count": 0,
+    "baseline_strict_count": 0,
+    "best_candidate_by_policy": {
+      "baseline_hard_threshold": null,
+      "mmef": null,
+      "recall_driven": null
+    },
+    "best_jaccard_by_policy": {
+      "baseline_hard_threshold": null,
+      "mmef": null,
+      "recall_driven": null
+    },
+    "best_precision_by_policy": {
+      "baseline_hard_threshold": null,
+      "mmef": null,
+      "recall_driven": null
+    },
+    "best_recall_by_policy": {
+      "baseline_hard_threshold": null,
+      "mmef": null,
+      "recall_driven": null
+    },
+    "contact_bearing_candidate_count": 22,
+    "failed_adapter_count": 0,
+    "indeterminate_count": 0,
+    "mmef_eligible_count": 0,
+    "mmef_strict_count": 0,
+    "policy_agreement_count": 106,
+    "policy_disagreement_count": 0,
+    "recall_eligible_count": 0,
+    "recall_strict_count": 0,
+    "target_class": "gpcr",
+    "target_id": "adrb2-3sn6",
+    "target_name": "Beta-2 adrenergic receptor",
+    "total_candidates": 106,
+    "warnings": []
+  }
+]

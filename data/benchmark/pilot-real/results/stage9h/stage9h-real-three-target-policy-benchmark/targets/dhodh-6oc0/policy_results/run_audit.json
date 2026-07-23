@@ -1,0 +1,22 @@
+{
+  "benchmark_id": "policy_results",
+  "candidate_count": 19,
+  "created_at": "2026-07-23T15:23:06.361027Z",
+  "dry_run": false,
+  "output_files": [
+    "benchmark_manifest.json",
+    "candidate_policy_decisions.json",
+    "candidate_policy_decisions.csv",
+    "policy_comparisons.json",
+    "target_policy_summaries.json",
+    "target_policy_summaries.csv",
+    "benchmark_policy_summary.json",
+    "benchmark_policy_summary.md",
+    "policy_disagreements.csv",
+    "adapter_failures.json",
+    "run_audit.json"
+  ],
+  "strict_adapter_mode": false,
+  "target_count_completed": 1,
+  "target_count_planned": 1
+}

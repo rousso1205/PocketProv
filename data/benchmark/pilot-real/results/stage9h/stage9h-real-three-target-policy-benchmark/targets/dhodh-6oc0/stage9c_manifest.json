@@ -1,0 +1,47 @@
+{
+  "baseline_thresholds": {
+    "maximum_contact_distance": 12.0,
+    "minimum_jaccard": 0.5,
+    "minimum_precision": 0.2,
+    "minimum_unique_recall": 0.75,
+    "minimum_valid_contact_count": 1,
+    "reject_fatal_ambiguity": true,
+    "require_evidence_provenance": true,
+    "require_mapping_provenance": true
+  },
+  "benchmark_id": "stage9h-real-three-target-policy-benchmark-dhodh-6oc0",
+  "metadata": {
+    "source": "stage9d_pilot"
+  },
+  "mmef_thresholds": {
+    "maximum_contact_distance": 12.0,
+    "minimum_jaccard": 0.5,
+    "minimum_precision": 0.2,
+    "minimum_unique_recall": 0.75,
+    "minimum_valid_contact_count": 1,
+    "reject_fatal_ambiguity": true,
+    "require_evidence_provenance": true,
+    "require_mapping_provenance": true
+  },
+  "output_root": "policy_results",
+  "recall_thresholds": {
+    "maximum_contact_distance": 12.0,
+    "minimum_jaccard": 0.5,
+    "minimum_precision": 0.0,
+    "minimum_unique_recall": 0.75,
+    "minimum_valid_contact_count": 1,
+    "reject_fatal_ambiguity": true,
+    "require_evidence_provenance": true,
+    "require_mapping_provenance": true
+  },
+  "targets": [
+    {
+      "benchmark_split": "pilot",
+      "evidence_path": "normalized_evidence.json",
+      "notes": null,
+      "target_class": "enzyme",
+      "target_id": "dhodh-6oc0",
+      "target_name": "Dihydroorotate dehydrogenase"
+    }
+  ]
+}

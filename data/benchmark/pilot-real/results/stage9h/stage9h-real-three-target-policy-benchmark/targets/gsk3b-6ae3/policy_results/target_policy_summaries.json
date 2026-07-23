@@ -1,0 +1,40 @@
+[
+  {
+    "baseline_eligible_count": 0,
+    "baseline_strict_count": 0,
+    "best_candidate_by_policy": {
+      "baseline_hard_threshold": null,
+      "mmef": null,
+      "recall_driven": "pocket81"
+    },
+    "best_jaccard_by_policy": {
+      "baseline_hard_threshold": null,
+      "mmef": null,
+      "recall_driven": 0.1509433962264151
+    },
+    "best_precision_by_policy": {
+      "baseline_hard_threshold": null,
+      "mmef": null,
+      "recall_driven": 0.32
+    },
+    "best_recall_by_policy": {
+      "baseline_hard_threshold": null,
+      "mmef": null,
+      "recall_driven": 1.0
+    },
+    "contact_bearing_candidate_count": 21,
+    "failed_adapter_count": 0,
+    "indeterminate_count": 0,
+    "mmef_eligible_count": 0,
+    "mmef_strict_count": 0,
+    "policy_agreement_count": 79,
+    "policy_disagreement_count": 4,
+    "recall_eligible_count": 4,
+    "recall_strict_count": 0,
+    "target_class": "kinase",
+    "target_id": "gsk3b-6ae3",
+    "target_name": "Glycogen synthase kinase-3 beta",
+    "total_candidates": 83,
+    "warnings": []
+  }
+]
