@@ -1,0 +1,80 @@
+﻿{
+    "freeze_id":  "dhodh-6oc0-stage8-freeze-v1",
+    "target_id":  "dhodh-6oc0",
+    "target_name":  "Dihydroorotate dehydrogenase",
+    "gene_symbol":  "DHODH",
+    "uniprot_id":  "Q02127",
+    "pdb_id":  "6OC0",
+    "source_report_directory":  "data/benchmark/pilot-real/targets/dhodh-6oc0/stage8",
+    "frozen_report_directory":  "data/benchmark/pilot-real/targets/dhodh-6oc0/frozen/stage8",
+    "frozen_at_utc":  "2026-07-23T12:57:39.0030551Z",
+    "code_commit":  "792b09b5189604248812c177763db022938ed3af",
+    "code_tag":  "stage9g0-gsk3b-stage8-freeze-v1",
+    "stage8_job_id":  "44c81db2ac534d3e818323f0164c15ae",
+    "preflight_passed":  true,
+    "technical_success":  true,
+    "scientific_validation_passed":  false,
+    "stage_passed":  false,
+    "strict_acceptance_passed":  false,
+    "geometric_validation_success":  true,
+    "failure_reasons":  [
+                            "matching_pocket_missing"
+                        ],
+    "best_geometric_candidate_id":  "pocket2",
+    "best_geometric_recall":  1.0,
+    "best_geometric_precision":  0.16,
+    "best_geometric_jaccard":  0.16,
+    "selected_result_id":  "pocket2",
+    "selected_pocket_kind":  "unmerged",
+    "final_grid_point_count":  366,
+    "post_hoc_validation_metrics":  {
+                                        "expected_residue_count":  0,
+                                        "expected_residues":  [
+
+                                                              ],
+                                        "label":  "post_hoc_validation_metrics",
+                                        "observed_expected_residue_count":  0,
+                                        "status":  "not_configured",
+                                        "top_unique_residue_recall":  null
+                                    },
+    "ligand_coordinate_use":  false,
+    "ranking_scores_are_probabilities":  false,
+    "bound_ligands_used_for_production_ranking":  false,
+    "artifact_checksums":  [
+                               {
+                                   "path":  "data/benchmark/pilot-real/targets/dhodh-6oc0/frozen/stage8/preflight.json",
+                                   "sha256":  "37247ec4a9aa6517f0f38009f371130753e488de5bf940f71c8032615f0d4b57",
+                                   "bytes":  1181
+                               },
+                               {
+                                   "path":  "data/benchmark/pilot-real/targets/dhodh-6oc0/frozen/stage8/pipeline_state.json",
+                                   "sha256":  "6ca846a6f528d1e4d2f5104792904cae0da4b43e7bfe25629c664c76403e5c43",
+                                   "bytes":  1945208
+                               },
+                               {
+                                   "path":  "data/benchmark/pilot-real/targets/dhodh-6oc0/frozen/stage8/job_manifest.json",
+                                   "sha256":  "63ef691d9e517de10ace4e8f4838734013efe28f44c8fa2dc5d1e04388eca80d",
+                                   "bytes":  18289
+                               },
+                               {
+                                   "path":  "data/benchmark/pilot-real/targets/dhodh-6oc0/frozen/stage8/stage8_metrics.json",
+                                   "sha256":  "ed074d5feaba17ae5241bce056ca30a2ddb7a84267d949f4b15b6106ecc2e212",
+                                   "bytes":  1897
+                               },
+                               {
+                                   "path":  "data/benchmark/pilot-real/targets/dhodh-6oc0/frozen/stage8/stage8_summary.md",
+                                   "sha256":  "acccabe7e91cbcef3cc548467513fe614731e68821e1e5a08486b1a7bcd83eea",
+                                   "bytes":  921
+                               },
+                               {
+                                   "path":  "data/benchmark/pilot-real/targets/dhodh-6oc0/frozen/stage8/complete_report.json",
+                                   "sha256":  "0944560fd99988cd347e454876a74b0eaa5ed67be4686ab741a391d4bb3b62e9",
+                                   "bytes":  1997532
+                               },
+                               {
+                                   "path":  "data/benchmark/pilot-real/targets/dhodh-6oc0/frozen/stage8/complete_report.md",
+                                   "sha256":  "89b1cf59d9cf3e43b14d1e2fa638e9e982fa58a651a85e6283a202882e9dd7d9",
+                                   "bytes":  379
+                               }
+                           ]
+}
