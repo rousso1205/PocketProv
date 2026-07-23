@@ -1,0 +1,87 @@
+﻿{
+    "freeze_id":  "gsk3b-6ae3-stage8-freeze-v1",
+    "target_id":  "gsk3b-6ae3",
+    "target_name":  "Glycogen synthase kinase-3 beta",
+    "gene_symbol":  "GSK3B",
+    "uniprot_id":  "P49841",
+    "pdb_id":  "6AE3",
+    "source_report_directory":  "data/validation/gsk3b/reports/stage8",
+    "frozen_report_directory":  "data/benchmark/pilot-real/targets/gsk3b-6ae3/frozen/stage8",
+    "frozen_at_utc":  "2026-07-23T04:52:22.9977004Z",
+    "code_commit":  "604306773ea7da451b2cc9b43fe0bc539fdaf5f6",
+    "code_tag":  "stage9f-parameterized-stage8-targets-v1",
+    "stage8_job_id":  "8be17e7c93f244f58d3a3896396c5d88",
+    "preflight_passed":  true,
+    "technical_success":  true,
+    "scientific_validation_passed":  false,
+    "stage_passed":  false,
+    "strict_acceptance_passed":  false,
+    "geometric_validation_success":  true,
+    "failure_reasons":  [
+                            "matching_pocket_missing"
+                        ],
+    "best_geometric_candidate_id":  "pocket81",
+    "best_geometric_recall":  1.0,
+    "best_geometric_precision":  0.32,
+    "best_geometric_jaccard":  0.1509433962264151,
+    "selected_result_id":  "pocket1",
+    "selected_pocket_kind":  "unmerged",
+    "final_grid_point_count":  498,
+    "post_hoc_validation_metrics":  {
+                                        "expected_residue_count":  8,
+                                        "expected_residues":  [
+                                                                  "Asn64",
+                                                                  "Asp133",
+                                                                  "Cys199",
+                                                                  "Gly262",
+                                                                  "Leu188",
+                                                                  "Lys85",
+                                                                  "Val110",
+                                                                  "Val135"
+                                                              ],
+                                        "label":  "post_hoc_validation_metrics",
+                                        "observed_expected_residue_count":  8,
+                                        "status":  "configured",
+                                        "top_unique_residue_recall":  1.0
+                                    },
+    "ligand_coordinate_use":  false,
+    "ranking_scores_are_probabilities":  false,
+    "bound_ligands_used_for_production_ranking":  false,
+    "artifact_checksums":  [
+                               {
+                                   "path":  "data/benchmark/pilot-real/targets/gsk3b-6ae3/frozen/stage8/preflight.json",
+                                   "sha256":  "b53857fb9dbf70bf8b714a771add9dbb1fa518f095d650a246ad7b7415134e82",
+                                   "bytes":  1181
+                               },
+                               {
+                                   "path":  "data/benchmark/pilot-real/targets/gsk3b-6ae3/frozen/stage8/pipeline_state.json",
+                                   "sha256":  "7e1f08e0d2bc73bafd59f4db599d36074949915801f343ff881143a9a04306cd",
+                                   "bytes":  15255732
+                               },
+                               {
+                                   "path":  "data/benchmark/pilot-real/targets/gsk3b-6ae3/frozen/stage8/job_manifest.json",
+                                   "sha256":  "7c37044c726b4c15a2133ce0b9fc9d8ce71e4c59866650f7c98680ce29ba9d03",
+                                   "bytes":  63675
+                               },
+                               {
+                                   "path":  "data/benchmark/pilot-real/targets/gsk3b-6ae3/frozen/stage8/stage8_metrics.json",
+                                   "sha256":  "d307759762aa77ac6e638c91a2318cac08c1c43b6752bd7c2d7aaa8afc8fc567",
+                                   "bytes":  2280
+                               },
+                               {
+                                   "path":  "data/benchmark/pilot-real/targets/gsk3b-6ae3/frozen/stage8/stage8_summary.md",
+                                   "sha256":  "085bf0173d878aa8b22a72aa24dae957142aff04e9ab9f36a3d4ea6a1fd59afa",
+                                   "bytes":  912
+                               },
+                               {
+                                   "path":  "data/benchmark/pilot-real/targets/gsk3b-6ae3/frozen/stage8/complete_report.json",
+                                   "sha256":  "1a65b7cb271b6424c86f229d3a3f851017574c5a52f3e9c96f3920d71f6d0455",
+                                   "bytes":  8520092
+                               },
+                               {
+                                   "path":  "data/benchmark/pilot-real/targets/gsk3b-6ae3/frozen/stage8/complete_report.md",
+                                   "sha256":  "05b2dd6bba6535bea70f3d38d44823cf5ab809f2dd019571d1258472ad949a18",
+                                   "bytes":  377
+                               }
+                           ]
+}
