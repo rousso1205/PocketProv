@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Any, Protocol, cast
 
 import httpx
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 from pocket_platform.config import AppSettings
 from pocket_platform.exceptions import LLMTimeoutError, PocketPlatformError
@@ -45,11 +45,11 @@ from pocket_platform.validation.refinement_policy import (
     apply_refinement_preservation_policy,
 )
 
-TARGET_NAME = "Glycogen synthase kinase-3 beta"
-GENE_SYMBOL = "GSK3B"
-UNIPROT_ACCESSION = "P49841"
-TARGET_ALIASES = ["GSK3B", "P49841", "GSK-3 beta", "GSK-3 beta", "GSK3 beta"]
-EXPECTED_STAGE8_RESIDUES = (
+DEFAULT_STAGE8_TARGET_NAME = "Glycogen synthase kinase-3 beta"
+DEFAULT_STAGE8_GENE_SYMBOL = "GSK3B"
+DEFAULT_STAGE8_UNIPROT_ACCESSION = "P49841"
+DEFAULT_STAGE8_TARGET_ALIASES = ["GSK3B", "P49841", "GSK-3 beta", "GSK-3 beta", "GSK3 beta"]
+DEFAULT_STAGE8_EXPECTED_RESIDUES = (
     "Asn64",
     "Lys85",
     "Val110",
@@ -59,6 +59,7 @@ EXPECTED_STAGE8_RESIDUES = (
     "Cys199",
     "Gly262",
 )
+EXPECTED_STAGE8_RESIDUES = DEFAULT_STAGE8_EXPECTED_RESIDUES
 REQUIRED_OUTPUT_NAMES = (
     "preflight.json",
     "pipeline_state.json",
@@ -75,6 +76,72 @@ class PipelineRunner(Protocol):
 
     def run(self, request: AnalysisPipelineRequest) -> Any:
         """Run a production-compatible analysis request."""
+
+
+class Stage8TargetConfig(BaseModel):
+    """Target identity and post-hoc benchmark metadata for a Stage 8 validation run.
+
+    Expected residues and ligand metadata are retrospective validation inputs only.
+    They must not influence production matching, ranking, or grid generation.
+    """
+
+    target_id: str | None = None
+    target_name: str = Field(min_length=1)
+    gene_symbol: str | None = None
+    uniprot_id: str | None = None
+    target_aliases: list[str] = Field(default_factory=list)
+    target_sequence: str | None = None
+    target_sequence_id: str | None = None
+    expected_residues: tuple[str, ...] = Field(default_factory=tuple)
+    retrospective_ligand_metadata: dict[str, Any] = Field(default_factory=dict)
+
+    @field_validator("target_aliases")
+    @classmethod
+    def _deduplicate_aliases(cls, value: list[str]) -> list[str]:
+        seen: set[str] = set()
+        aliases: list[str] = []
+        for alias in value:
+            cleaned = alias.strip()
+            if not cleaned:
+                continue
+            key = cleaned.casefold()
+            if key not in seen:
+                seen.add(key)
+                aliases.append(cleaned)
+        return aliases
+
+    @field_validator("expected_residues")
+    @classmethod
+    def _deduplicate_expected_residues(cls, value: tuple[str, ...]) -> tuple[str, ...]:
+        return tuple(sorted({item.strip() for item in value if item.strip()}))
+
+    @property
+    def safe_target_id(self) -> str:
+        """Return a filesystem- and artifact-safe target identifier."""
+
+        raw = self.target_id or self.gene_symbol or self.uniprot_id or self.target_name
+        safe = "".join(character.lower() if character.isalnum() else "-" for character in raw)
+        compact = "-".join(part for part in safe.split("-") if part)
+        return compact or "target"
+
+
+def gsk3b_stage8_target_config() -> Stage8TargetConfig:
+    """Return the historical GSK3B Stage 8 validation target defaults."""
+
+    return Stage8TargetConfig(
+        target_id="gsk3b",
+        target_name=DEFAULT_STAGE8_TARGET_NAME,
+        gene_symbol=DEFAULT_STAGE8_GENE_SYMBOL,
+        uniprot_id=DEFAULT_STAGE8_UNIPROT_ACCESSION,
+        target_aliases=DEFAULT_STAGE8_TARGET_ALIASES,
+        expected_residues=DEFAULT_STAGE8_EXPECTED_RESIDUES,
+    )
+
+
+def load_stage8_target_config(path: Path) -> Stage8TargetConfig:
+    """Load a generic Stage 8 target configuration from JSON."""
+
+    return Stage8TargetConfig.model_validate(json.loads(path.read_text(encoding="utf-8")))
 
 
 class Stage8PreflightCheck(BaseModel):
@@ -151,6 +218,7 @@ def run_stage8_end_to_end_validation(
     pdf_path: Path,
     structure_path: Path,
     report_directory: Path,
+    target_config: Stage8TargetConfig | None = None,
     settings: AppSettings | None = None,
     preflight_runner: Callable[[Path, Path, Path, AppSettings], Stage8PreflightReport]
     | None = None,
@@ -160,6 +228,7 @@ def run_stage8_end_to_end_validation(
     """Run Stage 8 as a thin wrapper around the production pipeline."""
 
     resolved_settings = _stage8_settings(settings or AppSettings())
+    resolved_target = target_config or gsk3b_stage8_target_config()
     _prepare_report_directory(report_directory)
     preflight = (preflight_runner or run_stage8_preflight)(
         pdf_path,
@@ -186,27 +255,29 @@ def run_stage8_end_to_end_validation(
         refine_literature=stage8_refinement_callback(
             settings=resolved_settings,
             llm_client=client,
-            requested_target=TARGET_NAME,
-            target_aliases=TARGET_ALIASES,
+            requested_target=resolved_target.target_name,
+            target_aliases=resolved_target.target_aliases,
             fallback_audits=fallback_audits,
         ),
     )
     pipeline = (pipeline_factory or (lambda dependencies: AnalysisPipeline(dependencies)))(deps)
     request = AnalysisPipelineRequest(
-        target_name=TARGET_NAME,
-        gene_symbol=GENE_SYMBOL,
-        uniprot_id=UNIPROT_ACCESSION,
-        target_aliases=TARGET_ALIASES,
+        target_name=resolved_target.target_name,
+        gene_symbol=resolved_target.gene_symbol,
+        uniprot_id=resolved_target.uniprot_id,
+        target_aliases=resolved_target.target_aliases,
+        target_sequence=resolved_target.target_sequence,
+        target_sequence_id=resolved_target.target_sequence_id,
         structure_file=InputFilePayload(
             filename=structure_path.name,
             content=structure_path.read_bytes(),
-            artifact_id="validation:gsk3b:stage8:structure",
+            artifact_id=_stage8_artifact_id(resolved_target, "structure"),
         ),
         paper_files=[
             InputFilePayload(
                 filename=pdf_path.name,
                 content=pdf_path.read_bytes(),
-                artifact_id="validation:gsk3b:stage8:paper",
+                artifact_id=_stage8_artifact_id(resolved_target, "paper"),
             )
         ],
     )
@@ -217,14 +288,16 @@ def run_stage8_end_to_end_validation(
         report_directory=report_directory,
         pipeline_result=result,
         fallback_audits=fallback_audits,
+        target_config=resolved_target,
     )
     metrics = _stage8_metrics(
         pipeline_result=result,
         report_directory=report_directory,
         fallback_audits=fallback_audits,
+        target_config=resolved_target,
     )
     _write_json(report_directory / "stage8_metrics.json", metrics.model_dump(mode="json"))
-    _write_text(report_directory / "stage8_summary.md", _summary(metrics, result))
+    _write_text(report_directory / "stage8_summary.md", _summary(metrics, result, resolved_target))
     return Stage8ValidationResult(
         exit_code=0 if metrics.stage_passed else 1,
         stage_passed=metrics.stage_passed,
@@ -278,6 +351,10 @@ def run_stage8_preflight(
         checked_at=datetime.now(UTC),
         checks=checks,
     )
+
+
+def _stage8_artifact_id(target_config: Stage8TargetConfig, artifact_kind: str) -> str:
+    return f"validation:{target_config.safe_target_id}:stage8:{artifact_kind}"
 
 
 def stage8_refinement_callback(
@@ -490,10 +567,11 @@ def _write_pipeline_outputs(
     report_directory: Path,
     pipeline_result: Any,
     fallback_audits: list[RefinementFallbackAudit],
+    target_config: Stage8TargetConfig,
 ) -> None:
     _write_json(
         report_directory / "pipeline_state.json",
-        _pipeline_state_payload(pipeline_result, fallback_audits),
+        _pipeline_state_payload(pipeline_result, fallback_audits, target_config),
     )
     _write_json(report_directory / "job_manifest.json", _manifest_payload(pipeline_result))
     _write_json(
@@ -502,16 +580,26 @@ def _write_pipeline_outputs(
     )
     _write_text(
         report_directory / "complete_report.md",
-        _complete_report_markdown(pipeline_result, fallback_audits),
+        _complete_report_markdown(pipeline_result, fallback_audits, target_config),
     )
 
 
 def _pipeline_state_payload(
     pipeline_result: Any,
     fallback_audits: list[RefinementFallbackAudit],
+    target_config: Stage8TargetConfig,
 ) -> dict[str, Any]:
     return {
         "job_id": getattr(pipeline_result, "job_id", None),
+        "target": {
+            "target_id": target_config.safe_target_id,
+            "target_name": target_config.target_name,
+            "gene_symbol": target_config.gene_symbol,
+            "uniprot_id": target_config.uniprot_id,
+            "target_aliases": target_config.target_aliases,
+            "target_sequence_id": target_config.target_sequence_id,
+            "post_hoc_expected_residue_count": len(target_config.expected_residues),
+        },
         "stages": [
             _jsonable(stage)
             for stage in getattr(pipeline_result, "stages", [])
@@ -547,13 +635,17 @@ def _complete_report_payload(pipeline_result: Any) -> Any:
 def _complete_report_markdown(
     pipeline_result: Any,
     fallback_audits: list[RefinementFallbackAudit],
+    target_config: Stage8TargetConfig,
 ) -> str:
     report = getattr(pipeline_result, "report", None)
     selected = getattr(getattr(pipeline_result, "state", None), "selected_ranked_pocket", None)
     lines = [
-        "# GSK3B Stage 8 Complete Report",
+        f"# {target_config.target_name} Stage 8 Complete Report",
         "",
         f"- Job ID: {getattr(pipeline_result, 'job_id', None) or 'none'}",
+        f"- Target ID: {target_config.safe_target_id}",
+        f"- Gene symbol: {target_config.gene_symbol or 'not provided'}",
+        f"- UniProt accession: {target_config.uniprot_id or 'not provided'}",
         f"- Complete report present: {'yes' if report is not None else 'no'}",
         f"- Selected result: {getattr(selected, 'pocket_id', None) or 'none'}",
         f"- Selected kind: {getattr(selected, 'pocket_kind', None) or 'none'}",
@@ -573,6 +665,7 @@ def _stage8_metrics(
     pipeline_result: Any,
     report_directory: Path,
     fallback_audits: list[RefinementFallbackAudit],
+    target_config: Stage8TargetConfig,
 ) -> Stage8Metrics:
     stages = list(getattr(pipeline_result, "stages", []))
     state = getattr(pipeline_result, "state", None)
@@ -605,7 +698,7 @@ def _stage8_metrics(
     grid = getattr(state, "grid_audit", None)
     final_points = list(getattr(getattr(grid, "result", None), "points", [])) if grid else []
     docking_box_positive = _docking_box_positive(final_points)
-    post_hoc = _post_hoc_metrics(accepted_mentions)
+    post_hoc = _post_hoc_metrics(accepted_mentions, target_config.expected_residues)
     no_abs_paths = not _contains_absolute_path(
         [
             _read_text_if_exists(report_directory / name)
@@ -725,7 +818,8 @@ def _failed_checks(
         failed.append("rankable_result_missing")
     if selected is None:
         failed.append("selected_result_missing")
-    if post_hoc.get("top_unique_residue_recall", 0.0) < 0.75:
+    top_recall = post_hoc.get("top_unique_residue_recall")
+    if top_recall is not None and top_recall < 0.75:
         failed.append("top_unique_residue_recall_below_0.75")
     if not final_points:
         failed.append("empty_final_grid")
@@ -736,12 +830,16 @@ def _failed_checks(
     return failed
 
 
-def _post_hoc_metrics(accepted_mentions: list[Any]) -> dict[str, Any]:
+def _post_hoc_metrics(
+    accepted_mentions: list[Any],
+    expected_residues: tuple[str, ...],
+) -> dict[str, Any]:
     observed = {getattr(mention, "source_notation", "") for mention in accepted_mentions}
-    expected = set(EXPECTED_STAGE8_RESIDUES)
-    recall = len(observed & expected) / len(expected)
+    expected = set(expected_residues)
+    recall = (len(observed & expected) / len(expected)) if expected else None
     return {
         "label": "post_hoc_validation_metrics",
+        "status": "configured" if expected else "not_configured",
         "expected_residue_count": len(expected),
         "observed_expected_residue_count": len(observed & expected),
         "top_unique_residue_recall": recall,
@@ -930,10 +1028,21 @@ def _format_optional_metric(value: float | None) -> str:
     return "missing" if value is None else f"{value:.3f}"
 
 
-def _summary(metrics: Stage8Metrics, pipeline_result: Any) -> str:
+def _summary(
+    metrics: Stage8Metrics,
+    pipeline_result: Any,
+    target_config: Stage8TargetConfig,
+) -> str:
+    post_hoc_recall = metrics.post_hoc_validation_metrics.get("top_unique_residue_recall")
+    post_hoc_recall_text = (
+        "not configured" if post_hoc_recall is None else f"{post_hoc_recall:.3f}"
+    )
     lines = [
-        "# GSK3B Stage 8 End-to-End Validation",
+        f"# {target_config.target_name} Stage 8 End-to-End Validation",
         "",
+        f"- Target ID: {target_config.safe_target_id}",
+        f"- Gene symbol: {target_config.gene_symbol or 'not provided'}",
+        f"- UniProt accession: {target_config.uniprot_id or 'not provided'}",
         f"- Technical success: {'yes' if metrics.technical_success else 'no'}",
         (
             "- Scientific validation passed: "
@@ -961,10 +1070,7 @@ def _summary(metrics: Stage8Metrics, pipeline_result: Any) -> str:
         f"- Selected result: {metrics.selected_result_id or 'none'}",
         f"- Selected kind: {metrics.selected_pocket_kind or 'none'}",
         f"- Final grid points: {metrics.final_grid_point_count}",
-        (
-            "- Top unique-residue recall: "
-            f"{metrics.post_hoc_validation_metrics.get('top_unique_residue_recall', 0.0):.3f}"
-        ),
+        f"- Top unique-residue recall: {post_hoc_recall_text}",
         f"- Ligand-coordinate use: {'yes' if metrics.ligand_coordinate_use else 'no'}",
         "",
         "## Failed Checks",

@@ -33,6 +33,8 @@ from pocket_platform.validation.stage8 import (
     EXPECTED_STAGE8_RESIDUES,
     Stage8PreflightCheck,
     Stage8PreflightReport,
+    Stage8TargetConfig,
+    load_stage8_target_config,
     run_stage8_end_to_end_validation,
     stage8_refinement_callback,
 )
@@ -70,6 +72,95 @@ def test_stage8_successful_full_orchestration_writes_required_outputs(tmp_path: 
     assert state["ranking_explanations"][0]["score_label"] == "score_not_probability"
     assert any(item["artifact_id"] == "grid:docking_box" for item in manifest)
     assert any(item["artifact_id"] == "grid:vina_conf" for item in manifest)
+
+
+def test_stage8_accepts_parameterized_target_identity(tmp_path: Path) -> None:
+    captured: list[AnalysisPipelineRequest] = []
+    target_config = Stage8TargetConfig(
+        target_id="dhodh-6oc0",
+        target_name="Dihydroorotate dehydrogenase",
+        gene_symbol="DHODH",
+        uniprot_id="Q02127",
+        target_aliases=["DHODH", "Q02127"],
+        target_sequence="MAAA",
+        target_sequence_id="Q02127-canonical",
+        expected_residues=("Arg136", "Tyr356"),
+    )
+
+    result = run_stage8_end_to_end_validation(
+        pdf_path=write_pdf(tmp_path),
+        structure_path=write_pdb(tmp_path),
+        report_directory=tmp_path / "stage8",
+        target_config=target_config,
+        settings=settings(tmp_path),
+        preflight_runner=preflight(True),
+        pipeline_factory=fake_pipeline_factory(request_sink=captured),
+    )
+
+    state = read_json(tmp_path / "stage8" / "pipeline_state.json")
+    metrics = read_json(tmp_path / "stage8" / "stage8_metrics.json")
+    request = captured[0]
+
+    assert result.exit_code == 1
+    assert request.target_name == "Dihydroorotate dehydrogenase"
+    assert request.gene_symbol == "DHODH"
+    assert request.uniprot_id == "Q02127"
+    assert request.target_aliases == ["DHODH", "Q02127"]
+    assert request.target_sequence == "MAAA"
+    assert request.target_sequence_id == "Q02127-canonical"
+    assert request.structure_file.artifact_id == "validation:dhodh-6oc0:stage8:structure"
+    assert request.paper_files[0].artifact_id == "validation:dhodh-6oc0:stage8:paper"
+    assert state["target"]["target_id"] == "dhodh-6oc0"
+    assert state["target"]["target_sequence_id"] == "Q02127-canonical"
+    assert metrics["post_hoc_validation_metrics"]["expected_residues"] == [
+        "Arg136",
+        "Tyr356",
+    ]
+    assert "top_unique_residue_recall_below_0.75" in metrics["failed_checks"]
+
+
+def test_stage8_without_expected_residues_does_not_apply_post_hoc_recall_gate(
+    tmp_path: Path,
+) -> None:
+    result = run_stage8_end_to_end_validation(
+        pdf_path=write_pdf(tmp_path),
+        structure_path=write_pdb(tmp_path),
+        report_directory=tmp_path / "stage8",
+        target_config=Stage8TargetConfig(target_name="Untuned target"),
+        settings=settings(tmp_path),
+        preflight_runner=preflight(True),
+        pipeline_factory=fake_pipeline_factory(),
+    )
+
+    metrics = read_json(tmp_path / "stage8" / "stage8_metrics.json")
+    summary = (tmp_path / "stage8" / "stage8_summary.md").read_text(encoding="utf-8")
+
+    assert result.stage_passed is True
+    assert metrics["post_hoc_validation_metrics"]["status"] == "not_configured"
+    assert metrics["post_hoc_validation_metrics"]["top_unique_residue_recall"] is None
+    assert "top_unique_residue_recall_below_0.75" not in metrics["failed_checks"]
+    assert "Top unique-residue recall: not configured" in summary
+
+
+def test_stage8_target_config_loader_deduplicates_audit_fields(tmp_path: Path) -> None:
+    path = tmp_path / "target.json"
+    path.write_text(
+        json.dumps(
+            {
+                "target_name": "Example target",
+                "gene_symbol": "EX1",
+                "target_aliases": ["EX1", "ex1", "Example"],
+                "expected_residues": ["Lys85", "Lys85", "Asp133"],
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    config = load_stage8_target_config(path)
+
+    assert config.safe_target_id == "ex1"
+    assert config.target_aliases == ["EX1", "Example"]
+    assert config.expected_residues == ("Asp133", "Lys85")
 
 
 def test_stage8_failed_preflight_creates_no_scientific_job_outputs(tmp_path: Path) -> None:
@@ -335,10 +426,13 @@ def fake_pipeline_factory(
     empty_grid: bool = False,
     low_recall: bool = False,
     selected_kind: str = "unmerged",
+    request_sink: list[AnalysisPipelineRequest] | None = None,
 ):
     def factory(deps):
         class FakePipeline:
             def run(self, request: AnalysisPipelineRequest):
+                if request_sink is not None:
+                    request_sink.append(request)
                 manager = JobManager(deps.settings)
                 workspace = manager.create_job()
                 structure = artifact(workspace, "input/6AE3.pdb", "pdb", "structure")
