@@ -162,9 +162,21 @@ def artifact_links(directory: Path) -> list[dict[str, str]]:
                     "name": path.name,
                     "relative_path": path.relative_to(directory).as_posix(),
                     "suffix": path.suffix.lower(),
+                    "artifact_type": _artifact_type(path.suffix.lower()),
                 }
             )
     return rows
+
+
+def _artifact_type(suffix: str) -> str:
+    labels = {
+        ".json": "JSON report",
+        ".md": "Markdown report",
+        ".csv": "CSV table",
+        ".pdb": "PDB structure/grid",
+        ".xyz": "XYZ grid",
+    }
+    return labels.get(suffix, "report artifact")
 
 
 def _metric_value(value: Any) -> float | None:

@@ -8,6 +8,7 @@ import streamlit as st
 
 from pocket_platform.config import AppSettings
 from pocket_platform.exceptions import PocketPlatformError
+from pocket_platform.ui.preflight import UiPreflightResult, run_ui_preflight
 from pocket_platform.ui.report_loader import (
     ReportLoadError,
     artifact_links,
@@ -100,6 +101,7 @@ def _run_local_analysis_view() -> None:
         "This MVP run surface uses the existing Stage 8 production-compatible wrapper. "
         "The current wrapper accepts one PDF and one PDB structure."
     )
+    _launch_instructions()
     left, right = st.columns([0.38, 0.62])
     with left:
         target_name = st.text_input("Target name", value="")
@@ -117,6 +119,7 @@ def _run_local_analysis_view() -> None:
             "Report directory",
             value="data/local_runs/streamlit-stage8",
         )
+        check_button = st.button("Check services only")
         run_button = st.button("Run analysis", type="primary")
     with right:
         st.markdown("### Expected outputs")
@@ -129,9 +132,9 @@ def _run_local_analysis_view() -> None:
             "- grid artifacts when generation succeeds"
         )
 
-    if not run_button:
+    if not check_button and not run_button:
         return
-    if not target_name.strip():
+    if run_button and not target_name.strip():
         st.error("Target name is required.")
         return
     if pdf_upload is None or pdb_upload is None:
@@ -139,19 +142,30 @@ def _run_local_analysis_view() -> None:
         return
 
     report_directory = (REPOSITORY_ROOT / report_directory_text).resolve()
-    target_config = Stage8TargetConfig(
-        target_name=target_name.strip(),
-        gene_symbol=gene_symbol.strip() or None,
-        uniprot_id=uniprot_id.strip() or None,
-        target_aliases=_lines(aliases_text),
-        expected_residues=tuple(_lines(expected_residues_text)),
-    )
     with tempfile.TemporaryDirectory() as tmpdir:
         temporary = Path(tmpdir)
         pdf_path = temporary / _safe_upload_name(pdf_upload.name, "input.pdf")
         pdb_path = temporary / _safe_upload_name(pdb_upload.name, "structure.pdb")
         pdf_path.write_bytes(pdf_upload.getbuffer())
         pdb_path.write_bytes(pdb_upload.getbuffer())
+        if check_button:
+            with st.spinner("Checking inputs and local services."):
+                preflight = run_ui_preflight(
+                    pdf_path=pdf_path,
+                    structure_path=pdb_path,
+                    report_directory=report_directory,
+                    settings=AppSettings(),
+                )
+            _render_preflight(preflight)
+            return
+
+        target_config = Stage8TargetConfig(
+            target_name=target_name.strip(),
+            gene_symbol=gene_symbol.strip() or None,
+            uniprot_id=uniprot_id.strip() or None,
+            target_aliases=_lines(aliases_text),
+            expected_residues=tuple(_lines(expected_residues_text)),
+        )
         with st.spinner("Running local analysis. This can take several minutes."):
             try:
                 result = run_stage8_end_to_end_validation(
@@ -165,6 +179,28 @@ def _run_local_analysis_view() -> None:
                 st.error(f"Analysis failed: {error}")
                 return
     _render_stage8_result(report_directory, result.stage_passed)
+
+
+def _launch_instructions() -> None:
+    with st.expander("Launch instructions", expanded=False):
+        st.code(
+            'cd /d "C:\\Users\\ROUSSO\\Documents\\binding pocket"\n'
+            ".\\.venv\\Scripts\\python.exe -m streamlit run app.py --server.port 8502",
+            language="cmd",
+        )
+        st.caption("Open http://localhost:8502 after Streamlit starts.")
+
+
+def _render_preflight(preflight: UiPreflightResult) -> None:
+    if preflight.passed:
+        st.success("Preflight passed. No scientific job was created.")
+    else:
+        st.error("Preflight failed. No scientific job was created.")
+    st.dataframe(
+        pd.DataFrame([row.model_dump() for row in preflight.rows]),
+        width="stretch",
+        hide_index=True,
+    )
 
 
 def _frozen_benchmark_view() -> None:
@@ -243,7 +279,7 @@ def _render_stage8_result(report_directory: Path, stage_passed: bool) -> None:
         )
     links = artifact_links(report_directory)
     if links:
-        st.markdown("### Generated artifacts")
+        st.markdown("### Report artifact browser")
         st.dataframe(pd.DataFrame(links), width="stretch", hide_index=True)
 
 

@@ -103,6 +103,7 @@ def test_artifact_links_lists_report_files(tmp_path: Path) -> None:
             "name": "report.json",
             "relative_path": "nested/report.json",
             "suffix": ".json",
+            "artifact_type": "JSON report",
         }
     ]
 
