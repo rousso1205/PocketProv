@@ -12,11 +12,13 @@ from pocket_platform.ui.preflight import UiPreflightResult, run_ui_preflight
 from pocket_platform.ui.report_loader import (
     ReportLoadError,
     artifact_links,
+    load_json,
     load_markdown,
     policy_summaries_from_stage9h,
     posthoc_summaries_from_stage9i,
     stage8_summary_from_directory,
 )
+from pocket_platform.ui.visualization import ViewerOptions, build_pocket_viewer_html
 from pocket_platform.validation.stage8 import (
     Stage8TargetConfig,
     run_stage8_end_to_end_validation,
@@ -41,16 +43,19 @@ FROZEN_TARGETS = {
         "gsk3b-6ae3",
         "kinase",
         REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "gsk3b-6ae3" / "frozen" / "stage8",
+        REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "gsk3b-6ae3" / "structure" / "6AE3.pdb",
     ),
     "DHODH / 6OC0": (
         "dhodh-6oc0",
         "enzyme",
         REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "dhodh-6oc0" / "frozen" / "stage8",
+        REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "dhodh-6oc0" / "structure" / "6OC0.pdb",
     ),
     "ADRB2 / 3SN6": (
         "adrb2-3sn6",
         "gpcr",
         REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "gpcr-pending" / "frozen" / "stage8",
+        REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "gpcr-pending" / "structure" / "3SN6.pdb",
     ),
 }
 
@@ -206,7 +211,7 @@ def _render_preflight(preflight: UiPreflightResult) -> None:
 def _frozen_benchmark_view() -> None:
     st.subheader("Frozen Three-Target Benchmark")
     rows = []
-    for label, (target_id, target_class, directory) in FROZEN_TARGETS.items():
+    for label, (target_id, target_class, directory, _) in FROZEN_TARGETS.items():
         try:
             rows.append(stage8_summary_from_directory(target_id, directory, target_class=target_class))
         except ReportLoadError as error:
@@ -229,11 +234,45 @@ def _frozen_benchmark_view() -> None:
         st.warning(str(error))
 
     selected = st.selectbox("Open frozen Stage 8 summary", list(FROZEN_TARGETS))
-    target_id, _, directory = FROZEN_TARGETS[selected]
+    target_id, _, directory, structure_path = FROZEN_TARGETS[selected]
     summary_path = directory / "stage8_summary.md"
     if summary_path.exists():
         st.markdown(load_markdown(summary_path))
     st.caption(f"Target ID: {target_id}")
+    _frozen_viewer(directory, structure_path)
+
+
+def _frozen_viewer(report_directory: Path, structure_path: Path) -> None:
+    st.markdown("### 3D selected-pocket viewer")
+    st.caption(
+        "Predicted geometry, literature evidence, and grid points are visualized as "
+        "separate layers. Retrospective ligands remain off in this MVP viewer."
+    )
+    show_viewer = st.checkbox("Show 3D viewer", value=False)
+    if not show_viewer:
+        return
+    try:
+        complete_report = load_json(report_directory / "complete_report.json")
+        pdb_text = structure_path.read_text(encoding="utf-8", errors="replace")
+        viewer = build_pocket_viewer_html(
+            pdb_text=pdb_text,
+            complete_report=complete_report,
+            options=ViewerOptions(show_retrospective_ligand=False),
+        )
+    except (OSError, ReportLoadError) as error:
+        st.warning(f"Viewer unavailable: {error}")
+        return
+    if viewer.warnings:
+        st.warning("; ".join(viewer.warnings))
+    st.caption(f"Selected result: {viewer.selected_result_id or 'unavailable'}")
+    st.dataframe(
+        pd.DataFrame(
+            [{"layer": key, "rendered_count": value} for key, value in viewer.layer_counts.items()]
+        ),
+        width="stretch",
+        hide_index=True,
+    )
+    st.iframe(viewer.html, height=590)
 
 
 def _posthoc_validation_view() -> None:
