@@ -132,6 +132,25 @@ def test_ligand_data_does_not_change_ranking_or_policy_fields() -> None:
     assert report == before
 
 
+def test_viewer_layer_toggles_can_hide_existing_layers() -> None:
+    result = build_pocket_viewer_html(
+        pdb_text=PDB_TEXT,
+        complete_report=_report(),
+        selected_result_id="pocket1",
+        options=ViewerOptions(
+            show_protein=False,
+            show_accepted_literature_residues=False,
+            show_selected_pocket_residues=False,
+            show_alpha_spheres=False,
+            show_grid_points=False,
+        ),
+    )
+
+    assert result.selected_result_id == "pocket1"
+    assert result.layer_counts == {}
+    assert "grid_points_unavailable" not in result.warnings
+
+
 def test_alpha_sphere_and_grid_limits_are_reported() -> None:
     result = build_pocket_viewer_html(
         pdb_text=PDB_TEXT,

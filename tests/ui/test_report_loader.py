@@ -7,6 +7,7 @@ import pytest
 
 from pocket_platform.ui.report_loader import (
     ReportLoadError,
+    artifact_link_groups,
     artifact_links,
     policy_summaries_from_stage9h,
     posthoc_summaries_from_stage9i,
@@ -106,6 +107,20 @@ def test_artifact_links_lists_report_files(tmp_path: Path) -> None:
             "artifact_type": "JSON report",
         }
     ]
+
+
+def test_artifact_link_groups_by_file_type(tmp_path: Path) -> None:
+    (tmp_path / "report.json").write_text("{}", encoding="utf-8")
+    (tmp_path / "summary.md").write_text("# Summary", encoding="utf-8")
+    (tmp_path / "grid.xyz").write_text("1\npoint\nX 0 0 0\n", encoding="utf-8")
+    (tmp_path / "notes.txt").write_text("ignore", encoding="utf-8")
+
+    groups = artifact_link_groups(tmp_path)
+
+    assert [row["name"] for row in groups["JSON report"]] == ["report.json"]
+    assert [row["name"] for row in groups["Markdown report"]] == ["summary.md"]
+    assert [row["name"] for row in groups["XYZ grid"]] == ["grid.xyz"]
+    assert "notes.txt" not in str(groups)
 
 
 def test_missing_json_raises_report_load_error(tmp_path: Path) -> None:

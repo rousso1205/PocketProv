@@ -11,7 +11,7 @@ from pocket_platform.exceptions import PocketPlatformError
 from pocket_platform.ui.preflight import UiPreflightResult, run_ui_preflight
 from pocket_platform.ui.report_loader import (
     ReportLoadError,
-    artifact_links,
+    artifact_link_groups,
     load_json,
     load_markdown,
     policy_summaries_from_stage9h,
@@ -244,6 +244,7 @@ def _frozen_benchmark_view() -> None:
         st.markdown(load_markdown(summary_path))
     st.caption(f"Target ID: {target_id}")
     _frozen_viewer(directory, structure_path, validation_metadata_path)
+    _render_artifact_browser(directory)
 
 
 def _frozen_viewer(
@@ -259,16 +260,13 @@ def _frozen_viewer(
     show_viewer = st.checkbox("Show 3D viewer", value=False)
     if not show_viewer:
         return
-    show_retrospective_ligand = st.checkbox(
-        "Show retrospective ligand (post-hoc only)",
-        value=False,
-    )
+    layer_options = _viewer_layer_options()
     try:
         complete_report = load_json(report_directory / "complete_report.json")
         pdb_text = structure_path.read_text(encoding="utf-8", errors="replace")
         ligand_atoms = None
         ligand_warnings: list[str] = []
-        if show_retrospective_ligand:
+        if layer_options.show_retrospective_ligand:
             try:
                 ligand_metadata = load_json(validation_metadata_path)
                 ligand_result = load_retrospective_ligand_atoms(
@@ -282,7 +280,7 @@ def _frozen_viewer(
         viewer = build_pocket_viewer_html(
             pdb_text=pdb_text,
             complete_report=complete_report,
-            options=ViewerOptions(show_retrospective_ligand=show_retrospective_ligand),
+            options=layer_options,
             retrospective_ligand_atoms=ligand_atoms,
         )
         viewer.warnings.extend(ligand_warnings)
@@ -300,6 +298,66 @@ def _frozen_viewer(
         hide_index=True,
     )
     st.iframe(viewer.html, height=590)
+
+
+def _viewer_layer_options() -> ViewerOptions:
+    st.markdown("#### Viewer layers")
+    col_a, col_b, col_c = st.columns(3)
+    with col_a:
+        show_protein = st.checkbox("Protein structure", value=True)
+        show_selected = st.checkbox("Selected pocket residues", value=True)
+    with col_b:
+        show_literature = st.checkbox("Accepted literature residues", value=True)
+        show_alpha = st.checkbox("Fpocket alpha spheres", value=True)
+    with col_c:
+        show_grid = st.checkbox("Final grid points", value=True)
+        show_ligand = st.checkbox("Retrospective ligand (post-hoc only)", value=False)
+    st.dataframe(
+        pd.DataFrame(
+            [
+                {
+                    "layer": "protein structure",
+                    "color": "light gray",
+                    "meaning": "context only",
+                },
+                {
+                    "layer": "accepted literature residues",
+                    "color": "green",
+                    "meaning": "literature-supported evidence",
+                },
+                {
+                    "layer": "selected pocket residues",
+                    "color": "cyan",
+                    "meaning": "selected Fpocket geometry",
+                },
+                {
+                    "layer": "Fpocket alpha spheres",
+                    "color": "blue",
+                    "meaning": "predicted pocket geometry",
+                },
+                {
+                    "layer": "final grid points",
+                    "color": "purple",
+                    "meaning": "exported docking grid",
+                },
+                {
+                    "layer": "retrospective ligand",
+                    "color": "orange",
+                    "meaning": "post-hoc validation only",
+                },
+            ]
+        ),
+        width="stretch",
+        hide_index=True,
+    )
+    return ViewerOptions(
+        show_protein=show_protein,
+        show_accepted_literature_residues=show_literature,
+        show_selected_pocket_residues=show_selected,
+        show_alpha_spheres=show_alpha,
+        show_grid_points=show_grid,
+        show_retrospective_ligand=show_ligand,
+    )
 
 
 def _posthoc_validation_view() -> None:
@@ -343,10 +401,18 @@ def _render_stage8_result(report_directory: Path, stage_passed: bool) -> None:
             file_name="stage8_metrics.json",
             mime="application/json",
         )
-    links = artifact_links(report_directory)
-    if links:
-        st.markdown("### Report artifact browser")
-        st.dataframe(pd.DataFrame(links), width="stretch", hide_index=True)
+    _render_artifact_browser(report_directory)
+
+
+def _render_artifact_browser(directory: Path) -> None:
+    groups = artifact_link_groups(directory)
+    if not groups:
+        return
+    st.markdown("### Report artifact browser")
+    tabs = st.tabs(list(groups))
+    for tab, (label, rows) in zip(tabs, groups.items(), strict=True):
+        with tab:
+            st.dataframe(pd.DataFrame(rows), width="stretch", hide_index=True)
 
 
 def _lines(value: str) -> list[str]:

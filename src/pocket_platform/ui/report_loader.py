@@ -168,6 +168,21 @@ def artifact_links(directory: Path) -> list[dict[str, str]]:
     return rows
 
 
+def artifact_link_groups(directory: Path) -> dict[str, list[dict[str, str]]]:
+    """Group user-relevant report artifacts by display artifact type."""
+
+    groups: dict[str, list[dict[str, str]]] = {
+        "JSON report": [],
+        "Markdown report": [],
+        "CSV table": [],
+        "PDB structure/grid": [],
+        "XYZ grid": [],
+    }
+    for row in artifact_links(directory):
+        groups.setdefault(row["artifact_type"], []).append(row)
+    return {key: value for key, value in groups.items() if value}
+
+
 def _artifact_type(suffix: str) -> str:
     labels = {
         ".json": "JSON report",
