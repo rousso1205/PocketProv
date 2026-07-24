@@ -32,12 +32,34 @@ class ViewerBuildResult(BaseModel):
     warnings: list[str] = Field(default_factory=list)
 
 
+class RetrospectiveLigandAtom(BaseModel):
+    """A post-hoc ligand atom parsed from HETATM records for visualization only."""
+
+    atom_name: str
+    resname: str
+    chain_id: str | None = None
+    residue_number: int
+    insertion_code: str | None = None
+    x: float
+    y: float
+    z: float
+    element: str | None = None
+
+
+class RetrospectiveLigandLoadResult(BaseModel):
+    """Post-hoc ligand atoms plus warnings from validation metadata loading."""
+
+    atoms: list[RetrospectiveLigandAtom] = Field(default_factory=list)
+    warnings: list[str] = Field(default_factory=list)
+
+
 def build_pocket_viewer_html(
     *,
     pdb_text: str,
     complete_report: dict[str, Any],
     selected_result_id: str | None = None,
     options: ViewerOptions | None = None,
+    retrospective_ligand_atoms: list[RetrospectiveLigandAtom] | None = None,
 ) -> ViewerBuildResult:
     """Build a py3Dmol HTML viewer from existing report artifacts.
 
@@ -111,7 +133,11 @@ def build_pocket_viewer_html(
             warnings.append("grid_points_unavailable")
 
     if resolved_options.show_retrospective_ligand:
-        warnings.append("retrospective_ligand_layer_not_available_from_complete_report")
+        if retrospective_ligand_atoms:
+            _render_retrospective_ligand(view, retrospective_ligand_atoms)
+            layer_counts["retrospective_ligand_atoms"] = len(retrospective_ligand_atoms)
+        else:
+            warnings.append("retrospective_ligand_atoms_unavailable")
 
     view.zoomTo()
     html = view._make_html()  # py3Dmol exposes HTML generation for Streamlit embedding.
@@ -121,6 +147,39 @@ def build_pocket_viewer_html(
         layer_counts=layer_counts,
         warnings=sorted(set(warnings)),
     )
+
+
+def load_retrospective_ligand_atoms(
+    *,
+    pdb_text: str,
+    metadata: dict[str, Any],
+) -> RetrospectiveLigandLoadResult:
+    """Load post-hoc ligand atoms from PDB HETATM records.
+
+    The returned atoms are for retrospective visualization only. They must not
+    influence production pocket matching, ranking, grid generation, or policy
+    decisions.
+    """
+
+    warnings: list[str] = []
+    known_resnames = _resname_set(metadata.get("known_ligand_resnames"))
+    if not known_resnames:
+        return RetrospectiveLigandLoadResult(
+            warnings=["retrospective_ligand_metadata_unavailable"]
+        )
+    excluded_resnames = _resname_set(metadata.get("excluded_hetero_resnames"))
+    atoms: list[RetrospectiveLigandAtom] = []
+    for line in pdb_text.splitlines():
+        if not line.startswith("HETATM"):
+            continue
+        atom = _parse_hetatm_ligand_atom(line, known_resnames, excluded_resnames)
+        if atom is not None:
+            atoms.append(atom)
+        elif _line_resname(line) in known_resnames:
+            warnings.append("malformed_ligand_hetatm_skipped")
+    if not atoms:
+        warnings.append("retrospective_ligand_atoms_unavailable")
+    return RetrospectiveLigandLoadResult(atoms=atoms, warnings=sorted(set(warnings)))
 
 
 def _selected_result_id(complete_report: dict[str, Any]) -> str | None:
@@ -209,6 +268,31 @@ def _style_residues(
         )
 
 
+def _render_retrospective_ligand(
+    view: Any,
+    atoms: list[RetrospectiveLigandAtom],
+) -> None:
+    for atom in atoms:
+        view.addSphere(
+            {
+                "center": {"x": atom.x, "y": atom.y, "z": atom.z},
+                "radius": 0.34,
+                "color": "orange",
+                "opacity": 0.92,
+            }
+        )
+    first_atom = atoms[0]
+    view.addLabel(
+        f"retrospective/post-hoc ligand only: {first_atom.resname}",
+        {
+            "position": {"x": first_atom.x, "y": first_atom.y, "z": first_atom.z},
+            "fontSize": 11,
+            "fontColor": "orange",
+            "backgroundOpacity": 0.42,
+        },
+    )
+
+
 def _selection(residue: dict[str, Any]) -> dict[str, Any] | None:
     residue_number = residue.get("residue_number")
     if not isinstance(residue_number, int):
@@ -292,3 +376,50 @@ def _float(value: Any) -> float | None:
     if isinstance(value, bool) or not isinstance(value, int | float):
         return None
     return float(value)
+
+
+def _resname_set(value: Any) -> set[str]:
+    if not isinstance(value, list):
+        return set()
+    return {item.strip().upper() for item in value if isinstance(item, str) and item.strip()}
+
+
+def _parse_hetatm_ligand_atom(
+    line: str,
+    known_resnames: set[str],
+    excluded_resnames: set[str],
+) -> RetrospectiveLigandAtom | None:
+    resname = _line_resname(line)
+    if resname is None or resname not in known_resnames or resname in excluded_resnames:
+        return None
+    try:
+        atom_name = line[12:16].strip()
+        chain_id = line[21:22].strip() or None
+        residue_number = int(line[22:26].strip())
+        insertion_code = line[26:27].strip() or None
+        x = float(line[30:38].strip())
+        y = float(line[38:46].strip())
+        z = float(line[46:54].strip())
+        element = line[76:78].strip() or None
+    except (IndexError, ValueError):
+        return None
+    if not atom_name:
+        return None
+    return RetrospectiveLigandAtom(
+        atom_name=atom_name,
+        resname=resname,
+        chain_id=chain_id,
+        residue_number=residue_number,
+        insertion_code=insertion_code,
+        x=x,
+        y=y,
+        z=z,
+        element=element,
+    )
+
+
+def _line_resname(line: str) -> str | None:
+    if len(line) < 20:
+        return None
+    value = line[17:20].strip()
+    return value.upper() if value else None

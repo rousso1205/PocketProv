@@ -19,6 +19,7 @@ from pocket_platform.ui.report_loader import (
     stage8_summary_from_directory,
 )
 from pocket_platform.ui.visualization import ViewerOptions, build_pocket_viewer_html
+from pocket_platform.ui.visualization import load_retrospective_ligand_atoms
 from pocket_platform.validation.stage8 import (
     Stage8TargetConfig,
     run_stage8_end_to_end_validation,
@@ -44,18 +45,21 @@ FROZEN_TARGETS = {
         "kinase",
         REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "gsk3b-6ae3" / "frozen" / "stage8",
         REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "gsk3b-6ae3" / "structure" / "6AE3.pdb",
+        REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "gsk3b-6ae3" / "validation" / "posthoc_validation.json",
     ),
     "DHODH / 6OC0": (
         "dhodh-6oc0",
         "enzyme",
         REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "dhodh-6oc0" / "frozen" / "stage8",
         REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "dhodh-6oc0" / "structure" / "6OC0.pdb",
+        REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "dhodh-6oc0" / "validation" / "posthoc_validation.json",
     ),
     "ADRB2 / 3SN6": (
         "adrb2-3sn6",
         "gpcr",
         REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "gpcr-pending" / "frozen" / "stage8",
         REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "gpcr-pending" / "structure" / "3SN6.pdb",
+        REPOSITORY_ROOT / "data" / "benchmark" / "pilot-real" / "targets" / "gpcr-pending" / "validation" / "posthoc_validation.json",
     ),
 }
 
@@ -211,7 +215,7 @@ def _render_preflight(preflight: UiPreflightResult) -> None:
 def _frozen_benchmark_view() -> None:
     st.subheader("Frozen Three-Target Benchmark")
     rows = []
-    for label, (target_id, target_class, directory, _) in FROZEN_TARGETS.items():
+    for label, (target_id, target_class, directory, _, _) in FROZEN_TARGETS.items():
         try:
             rows.append(stage8_summary_from_directory(target_id, directory, target_class=target_class))
         except ReportLoadError as error:
@@ -234,31 +238,54 @@ def _frozen_benchmark_view() -> None:
         st.warning(str(error))
 
     selected = st.selectbox("Open frozen Stage 8 summary", list(FROZEN_TARGETS))
-    target_id, _, directory, structure_path = FROZEN_TARGETS[selected]
+    target_id, _, directory, structure_path, validation_metadata_path = FROZEN_TARGETS[selected]
     summary_path = directory / "stage8_summary.md"
     if summary_path.exists():
         st.markdown(load_markdown(summary_path))
     st.caption(f"Target ID: {target_id}")
-    _frozen_viewer(directory, structure_path)
+    _frozen_viewer(directory, structure_path, validation_metadata_path)
 
 
-def _frozen_viewer(report_directory: Path, structure_path: Path) -> None:
+def _frozen_viewer(
+    report_directory: Path,
+    structure_path: Path,
+    validation_metadata_path: Path,
+) -> None:
     st.markdown("### 3D selected-pocket viewer")
     st.caption(
         "Predicted geometry, literature evidence, and grid points are visualized as "
-        "separate layers. Retrospective ligands remain off in this MVP viewer."
+        "separate layers. Retrospective ligands are optional post-hoc overlays only."
     )
     show_viewer = st.checkbox("Show 3D viewer", value=False)
     if not show_viewer:
         return
+    show_retrospective_ligand = st.checkbox(
+        "Show retrospective ligand (post-hoc only)",
+        value=False,
+    )
     try:
         complete_report = load_json(report_directory / "complete_report.json")
         pdb_text = structure_path.read_text(encoding="utf-8", errors="replace")
+        ligand_atoms = None
+        ligand_warnings: list[str] = []
+        if show_retrospective_ligand:
+            try:
+                ligand_metadata = load_json(validation_metadata_path)
+                ligand_result = load_retrospective_ligand_atoms(
+                    pdb_text=pdb_text,
+                    metadata=ligand_metadata,
+                )
+                ligand_atoms = ligand_result.atoms
+                ligand_warnings = ligand_result.warnings
+            except ReportLoadError as error:
+                ligand_warnings = [f"retrospective_ligand_metadata_unavailable: {error}"]
         viewer = build_pocket_viewer_html(
             pdb_text=pdb_text,
             complete_report=complete_report,
-            options=ViewerOptions(show_retrospective_ligand=False),
+            options=ViewerOptions(show_retrospective_ligand=show_retrospective_ligand),
+            retrospective_ligand_atoms=ligand_atoms,
         )
+        viewer.warnings.extend(ligand_warnings)
     except (OSError, ReportLoadError) as error:
         st.warning(f"Viewer unavailable: {error}")
         return

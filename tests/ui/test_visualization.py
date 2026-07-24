@@ -1,13 +1,20 @@
 from __future__ import annotations
 
-from pocket_platform.ui.visualization import ViewerOptions, build_pocket_viewer_html
+from copy import deepcopy
+from pathlib import Path
+
+from pocket_platform.ui.visualization import (
+    RetrospectiveLigandAtom,
+    ViewerOptions,
+    build_pocket_viewer_html,
+    load_retrospective_ligand_atoms,
+)
 
 PDB_TEXT = """\
 ATOM      1  CA  LYS A  85       0.000   0.000   0.000  1.00 20.00           C
 ATOM      2  CA  ASP A 133       2.000   0.000   0.000  1.00 20.00           C
 END
 """
-
 
 def test_viewer_renders_selected_layers_from_report() -> None:
     result = build_pocket_viewer_html(
@@ -21,7 +28,108 @@ def test_viewer_renders_selected_layers_from_report() -> None:
     assert result.layer_counts["accepted_literature_residues"] == 1
     assert result.layer_counts["alpha_spheres"] == 1
     assert result.layer_counts["grid_points"] == 2
+    assert "retrospective_ligand_atoms" not in result.layer_counts
     assert "3Dmol" in result.html
+
+
+def test_ligand_overlay_default_off() -> None:
+    result = build_pocket_viewer_html(
+        pdb_text=PDB_WITH_LIGAND,
+        complete_report=_report(),
+        selected_result_id="pocket1",
+        retrospective_ligand_atoms=[
+            RetrospectiveLigandAtom(
+                atom_name="C1",
+                resname="MRI",
+                chain_id="A",
+                residue_number=401,
+                x=3.0,
+                y=4.0,
+                z=5.0,
+                element="C",
+            )
+        ],
+    )
+
+    assert ViewerOptions().show_retrospective_ligand is False
+    assert "retrospective_ligand_atoms" not in result.layer_counts
+    assert "retrospective/post-hoc ligand only" not in result.html
+
+
+def test_ligand_atoms_loaded_from_pdb_hetatm() -> None:
+    result = load_retrospective_ligand_atoms(
+        pdb_text=PDB_WITH_LIGAND,
+        metadata={"known_ligand_resnames": ["MRI"], "excluded_hetero_resnames": ["HOH"]},
+    )
+
+    assert [atom.resname for atom in result.atoms] == ["MRI", "MRI"]
+    assert [atom.atom_name for atom in result.atoms] == ["C1", "O1"]
+    assert result.atoms[0].chain_id == "A"
+    assert result.atoms[0].residue_number == 401
+    assert not result.warnings
+
+
+def test_excluded_hetero_names_ignored_even_if_known() -> None:
+    result = load_retrospective_ligand_atoms(
+        pdb_text=PDB_WITH_LIGAND,
+        metadata={"known_ligand_resnames": ["MRI", "HOH"], "excluded_hetero_resnames": ["HOH"]},
+    )
+
+    assert [atom.resname for atom in result.atoms] == ["MRI", "MRI"]
+
+
+def test_missing_ligand_metadata_gives_warning() -> None:
+    result = load_retrospective_ligand_atoms(pdb_text=PDB_WITH_LIGAND, metadata={})
+
+    assert result.atoms == []
+    assert result.warnings == ["retrospective_ligand_metadata_unavailable"]
+
+
+def test_missing_ligand_atoms_gives_warning() -> None:
+    result = load_retrospective_ligand_atoms(
+        pdb_text=PDB_TEXT,
+        metadata={"known_ligand_resnames": ["MRI"], "excluded_hetero_resnames": []},
+    )
+
+    assert result.atoms == []
+    assert "retrospective_ligand_atoms_unavailable" in result.warnings
+
+
+def test_ligand_layer_labelled_retrospective_only() -> None:
+    ligand = load_retrospective_ligand_atoms(
+        pdb_text=PDB_WITH_LIGAND,
+        metadata={"known_ligand_resnames": ["MRI"], "excluded_hetero_resnames": ["HOH"]},
+    )
+    result = build_pocket_viewer_html(
+        pdb_text=PDB_WITH_LIGAND,
+        complete_report=_report(),
+        selected_result_id="pocket1",
+        options=ViewerOptions(show_retrospective_ligand=True),
+        retrospective_ligand_atoms=ligand.atoms,
+    )
+
+    assert result.layer_counts["retrospective_ligand_atoms"] == 2
+    assert "retrospective/post-hoc ligand only" in result.html
+
+
+def test_ligand_data_does_not_change_ranking_or_policy_fields() -> None:
+    report = _report()
+    before = deepcopy(report)
+    ligand = load_retrospective_ligand_atoms(
+        pdb_text=PDB_WITH_LIGAND,
+        metadata={"known_ligand_resnames": ["MRI"], "excluded_hetero_resnames": []},
+    )
+
+    result = build_pocket_viewer_html(
+        pdb_text=PDB_WITH_LIGAND,
+        complete_report=report,
+        selected_result_id="pocket1",
+        options=ViewerOptions(show_retrospective_ligand=True),
+        retrospective_ligand_atoms=ligand.atoms,
+    )
+
+    assert result.selected_result_id == "pocket1"
+    assert report == before
 
 
 def test_alpha_sphere_and_grid_limits_are_reported() -> None:
@@ -58,7 +166,7 @@ def test_retrospective_ligand_layer_is_not_available_from_production_report() ->
         options=ViewerOptions(show_retrospective_ligand=True),
     )
 
-    assert "retrospective_ligand_layer_not_available_from_complete_report" in result.warnings
+    assert "retrospective_ligand_atoms_unavailable" in result.warnings
 
 
 def test_no_fixed_radius_pocket_approximation_is_generated() -> None:
@@ -70,6 +178,13 @@ def test_no_fixed_radius_pocket_approximation_is_generated() -> None:
 
     assert "fixed-radius" not in result.html.lower()
     assert result.layer_counts["alpha_spheres"] == 1
+
+
+def test_ui_visualization_does_not_import_legacy_binding_pocket() -> None:
+    source = Path("src/pocket_platform/ui/visualization.py").read_text(encoding="utf-8")
+
+    assert "src.binding_pocket" not in source
+    assert "binding_pocket" not in source
 
 
 def _report() -> dict[str, object]:
@@ -122,3 +237,30 @@ def _report() -> dict[str, object]:
             }
         ],
     }
+
+
+def _hetatm(
+    serial: int,
+    atom_name: str,
+    resname: str,
+    chain_id: str,
+    residue_number: int,
+    x: float,
+    y: float,
+    z: float,
+    element: str,
+) -> str:
+    return (
+        f"HETATM{serial:5d} {atom_name:<4} {resname:>3} {chain_id:1}"
+        f"{residue_number:4d}    {x:8.3f}{y:8.3f}{z:8.3f}"
+        f"{1.00:6.2f}{20.00:6.2f}          {element:>2}\n"
+    )
+
+
+PDB_WITH_LIGAND = (
+    PDB_TEXT
+    + _hetatm(3, "C1", "MRI", "A", 401, 3.0, 4.0, 5.0, "C")
+    + _hetatm(4, "O1", "MRI", "A", 401, 4.0, 4.0, 5.0, "O")
+    + _hetatm(5, "O", "HOH", "A", 501, 10.0, 10.0, 10.0, "O")
+    + "END\n"
+)
