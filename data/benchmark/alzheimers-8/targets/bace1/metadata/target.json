@@ -1,0 +1,26 @@
+{
+  "benchmark_status": "ready_for_stage8",
+  "expected_validation_type": "post_hoc_only",
+  "gene_symbol": "BACE1",
+  "literature_status": "available",
+  "notes": "Real PDF and PDB supplied locally for Stage 17 readiness.",
+  "preferred_chain": null,
+  "preferred_ligand": null,
+  "preferred_pdb": null,
+  "protein_class": "aspartyl protease",
+  "source_provenance": [
+    {
+      "date_recorded": "2026-07-28",
+      "literature_source": "local_user_supplied_pdf",
+      "metadata_source": "user_supplied_metadata",
+      "recorded_by": "ROUSSO",
+      "structure_source": "user_supplied_metadata",
+      "verification_status": "user_supplied"
+    }
+  ],
+  "stage8_status": "not_started",
+  "structure_status": "available",
+  "target_id": "bace1",
+  "target_name": "Beta-secretase 1",
+  "uniprot_id": null
+}

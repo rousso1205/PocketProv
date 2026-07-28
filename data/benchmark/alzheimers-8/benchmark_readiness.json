@@ -1,0 +1,209 @@
+{
+  "benchmark_name": "alzheimers-eight-target-readiness",
+  "generated_at": "2026-07-28T15:48:56+00:00",
+  "incomplete_metadata": [],
+  "milestone": "Stage 17 \u2014 Alzheimer\u2019s Eight-Target Benchmark Framework",
+  "missing_frozen_stage8_outputs": [
+    "ache",
+    "bace1",
+    "bche",
+    "chrm1",
+    "gsk3b",
+    "hdac2",
+    "maob",
+    "sigmar1"
+  ],
+  "missing_literature": [],
+  "missing_structures": [],
+  "per_target_readiness": [
+    {
+      "frozen_stage8_output_available": false,
+      "literature_available": true,
+      "metadata_complete": false,
+      "metadata_minimally_complete": true,
+      "missing_requirements": [
+        "complete_metadata",
+        "frozen_stage8_outputs",
+        "retrospective_validation_metadata"
+      ],
+      "placeholder_only": false,
+      "readiness_warnings": [
+        "Publication readiness cannot be fully determined from repository."
+      ],
+      "ready_for_publication": false,
+      "ready_for_stage8": true,
+      "ready_for_stage9": false,
+      "structure_available": true,
+      "target_id": "ache"
+    },
+    {
+      "frozen_stage8_output_available": false,
+      "literature_available": true,
+      "metadata_complete": false,
+      "metadata_minimally_complete": true,
+      "missing_requirements": [
+        "complete_metadata",
+        "frozen_stage8_outputs",
+        "retrospective_validation_metadata"
+      ],
+      "placeholder_only": false,
+      "readiness_warnings": [
+        "Publication readiness cannot be fully determined from repository."
+      ],
+      "ready_for_publication": false,
+      "ready_for_stage8": true,
+      "ready_for_stage9": false,
+      "structure_available": true,
+      "target_id": "bace1"
+    },
+    {
+      "frozen_stage8_output_available": false,
+      "literature_available": true,
+      "metadata_complete": false,
+      "metadata_minimally_complete": true,
+      "missing_requirements": [
+        "complete_metadata",
+        "frozen_stage8_outputs",
+        "retrospective_validation_metadata"
+      ],
+      "placeholder_only": false,
+      "readiness_warnings": [
+        "Publication readiness cannot be fully determined from repository."
+      ],
+      "ready_for_publication": false,
+      "ready_for_stage8": true,
+      "ready_for_stage9": false,
+      "structure_available": true,
+      "target_id": "bche"
+    },
+    {
+      "frozen_stage8_output_available": false,
+      "literature_available": true,
+      "metadata_complete": false,
+      "metadata_minimally_complete": true,
+      "missing_requirements": [
+        "complete_metadata",
+        "frozen_stage8_outputs",
+        "retrospective_validation_metadata"
+      ],
+      "placeholder_only": false,
+      "readiness_warnings": [
+        "Publication readiness cannot be fully determined from repository."
+      ],
+      "ready_for_publication": false,
+      "ready_for_stage8": true,
+      "ready_for_stage9": false,
+      "structure_available": true,
+      "target_id": "chrm1"
+    },
+    {
+      "frozen_stage8_output_available": false,
+      "literature_available": true,
+      "metadata_complete": false,
+      "metadata_minimally_complete": true,
+      "missing_requirements": [
+        "complete_metadata",
+        "frozen_stage8_outputs",
+        "retrospective_validation_metadata"
+      ],
+      "placeholder_only": false,
+      "readiness_warnings": [
+        "Publication readiness cannot be fully determined from repository."
+      ],
+      "ready_for_publication": false,
+      "ready_for_stage8": true,
+      "ready_for_stage9": false,
+      "structure_available": true,
+      "target_id": "gsk3b"
+    },
+    {
+      "frozen_stage8_output_available": false,
+      "literature_available": true,
+      "metadata_complete": false,
+      "metadata_minimally_complete": true,
+      "missing_requirements": [
+        "complete_metadata",
+        "frozen_stage8_outputs",
+        "retrospective_validation_metadata"
+      ],
+      "placeholder_only": false,
+      "readiness_warnings": [
+        "Publication readiness cannot be fully determined from repository."
+      ],
+      "ready_for_publication": false,
+      "ready_for_stage8": true,
+      "ready_for_stage9": false,
+      "structure_available": true,
+      "target_id": "hdac2"
+    },
+    {
+      "frozen_stage8_output_available": false,
+      "literature_available": true,
+      "metadata_complete": false,
+      "metadata_minimally_complete": true,
+      "missing_requirements": [
+        "complete_metadata",
+        "frozen_stage8_outputs",
+        "retrospective_validation_metadata"
+      ],
+      "placeholder_only": false,
+      "readiness_warnings": [
+        "Publication readiness cannot be fully determined from repository."
+      ],
+      "ready_for_publication": false,
+      "ready_for_stage8": true,
+      "ready_for_stage9": false,
+      "structure_available": true,
+      "target_id": "maob"
+    },
+    {
+      "frozen_stage8_output_available": false,
+      "literature_available": true,
+      "metadata_complete": false,
+      "metadata_minimally_complete": true,
+      "missing_requirements": [
+        "complete_metadata",
+        "frozen_stage8_outputs",
+        "retrospective_validation_metadata"
+      ],
+      "placeholder_only": false,
+      "readiness_warnings": [
+        "Publication readiness cannot be fully determined from repository."
+      ],
+      "ready_for_publication": false,
+      "ready_for_stage8": true,
+      "ready_for_stage9": false,
+      "structure_available": true,
+      "target_id": "sigmar1"
+    }
+  ],
+  "placeholder_only_targets": [],
+  "readiness_summary": {
+    "complete_target_count": 0,
+    "frozen_stage8_available_count": 0,
+    "literature_available_count": 8,
+    "metadata_minimally_complete_count": 8,
+    "ready_for_publication_count": 0,
+    "ready_for_stage8_count": 8,
+    "ready_for_stage9_count": 0,
+    "structure_available_count": 8
+  },
+  "ready_for_publication_targets": [],
+  "ready_for_stage8_targets": [
+    "ache",
+    "bace1",
+    "bche",
+    "chrm1",
+    "gsk3b",
+    "hdac2",
+    "maob",
+    "sigmar1"
+  ],
+  "ready_for_stage9_targets": [],
+  "target_count": 8,
+  "warnings": [
+    "Publication readiness cannot be fully determined from repository.",
+    "existing_pilot_real_benchmark_unchanged",
+    "readiness_metadata_only_not_benchmark_results"
+  ]
+}

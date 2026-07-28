@@ -1,0 +1,26 @@
+{
+  "benchmark_status":"ready_for_stage8",
+  "expected_validation_type": null,
+  "gene_symbol": "CHRM1",
+  "literature_status": "available",
+  "notes": "Stage 17 placeholder metadata only. Real literature, structure, and validation metadata must be supplied later.",
+  "preferred_chain": null,
+  "preferred_ligand": null,
+  "preferred_pdb": null,
+  "protein_class": "GPCR",
+  "source_provenance": [
+    {
+      "date_recorded": "2026-07-28",
+      "literature_source": null,
+      "metadata_source": "stage17_placeholder_target_list",
+      "recorded_by": "pocket_platform_stage17",
+      "structure_source": "user_supplied_metadata",
+      "verification_status": "user_supplied"
+    }
+  ],
+  "stage8_status": "not_started",
+  "structure_status": "available",
+  "target_id": "chrm1",
+  "target_name": "Muscarinic_M1_Receptor",
+  "uniprot_id": null
+}

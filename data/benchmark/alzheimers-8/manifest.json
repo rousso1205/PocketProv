@@ -1,0 +1,29 @@
+{
+  "benchmark_date": "2026-07-28",
+  "benchmark_name": "alzheimers-eight-target-readiness",
+  "benchmark_version": "0.1.0-readiness",
+  "data_scope": "readiness_metadata_only",
+  "milestone": "Stage 17 — Alzheimer’s Eight-Target Benchmark Framework",
+  "notes": [
+    "This directory contains readiness metadata only.",
+    "It does not contain benchmark performance results.",
+    "The existing pilot-real benchmark remains separate and unchanged.",
+    "Frozen Stage 8 outputs must not be imported automatically from other benchmark collections."
+  ],
+  "policy_set": [
+    "baseline_hard_threshold",
+    "recall_driven",
+    "mmef"
+  ],
+  "target_count": 8,
+  "target_ids": [
+    "ache",
+    "bace1",
+    "bche",
+    "chrm1",
+    "gsk3b",
+    "hdac2",
+    "maob",
+    "sigmar1"
+  ]
+}
