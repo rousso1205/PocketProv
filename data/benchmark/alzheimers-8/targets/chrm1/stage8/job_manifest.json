@@ -1,0 +1,34 @@
+[
+  {
+    "artifact_id": "validation:chrm1:stage8:structure",
+    "artifact_type": "pdb",
+    "generated_by": "pocket_platform.jobs",
+    "path": "input\\CHRM1.pdb",
+    "provenance": "user_upload",
+    "sha256": "357ac3d87624a3bc3241b77cf50f8eebbcba9b51bbcf537ed3da686935f45efb"
+  },
+  {
+    "artifact_id": "validation:chrm1:stage8:paper",
+    "artifact_type": "pdf",
+    "generated_by": "pocket_platform.jobs",
+    "path": "input\\CHRM1_article.pdf",
+    "provenance": "user_upload",
+    "sha256": "7e361c459dca5e0ffdbb4d5cf6601565bb19dbbd1454745e19936d92a781c035"
+  },
+  {
+    "artifact_id": "grobid:tei:bb335c95a0c14f55b4053e78524f3e49",
+    "artifact_type": "tei_xml",
+    "generated_by": "pocket_platform.literature.grobid_client",
+    "path": "grobid\\CHRM1_article.tei.xml",
+    "provenance": "GROBID full-text TEI from PDF artifact validation:chrm1:stage8:paper",
+    "sha256": "c5e16fcf07172cb78bf470d71507fa4c908b83e53b1f10116578276441f9f486"
+  },
+  {
+    "artifact_id": "literature:cleaned:dd1fe9efc83f43cba959251f2c93b170",
+    "artifact_type": "cleaned_text",
+    "generated_by": "pocket_platform.literature.grobid_client",
+    "path": "literature\\CHRM1_article.cleaned.txt",
+    "provenance": "cleaned structured text derived from raw TEI artifact grobid:tei:bb335c95a0c14f55b4053e78524f3e49",
+    "sha256": "57f56fbd7e78d1c546e637db6bdd1ff37303c0ed84075af41852ad26b36ec951"
+  }
+]

@@ -1,0 +1,267 @@
+{
+  "fallback_policy": [],
+  "job_id": "71d0be6d8b1a499cbda80581c68c506a",
+  "match_audits": [],
+  "match_results": [],
+  "ranking_explanations": [],
+  "selected_ranked_pocket": null,
+  "stages": [
+    {
+      "artifacts_produced": [
+        {
+          "artifact_id": "validation:chrm1:stage8:structure",
+          "artifact_type": "pdb",
+          "generated_by": "pocket_platform.jobs",
+          "path": "input\\CHRM1.pdb",
+          "provenance": "user_upload",
+          "sha256": "357ac3d87624a3bc3241b77cf50f8eebbcba9b51bbcf537ed3da686935f45efb"
+        },
+        {
+          "artifact_id": "validation:chrm1:stage8:paper",
+          "artifact_type": "pdf",
+          "generated_by": "pocket_platform.jobs",
+          "path": "input\\CHRM1_article.pdf",
+          "provenance": "user_upload",
+          "sha256": "7e361c459dca5e0ffdbb4d5cf6601565bb19dbbd1454745e19936d92a781c035"
+        }
+      ],
+      "duration_seconds": 0.088238,
+      "ended_at": "2026-07-29T06:50:37.855495Z",
+      "errors": [],
+      "skipped_reason": null,
+      "stage_name": "validate_and_register_inputs",
+      "started_at": "2026-07-29T06:50:37.767257Z",
+      "status": "succeeded",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [
+        {
+          "artifact_id": "grobid:tei:bb335c95a0c14f55b4053e78524f3e49",
+          "artifact_type": "tei_xml",
+          "generated_by": "pocket_platform.literature.grobid_client",
+          "path": "grobid\\CHRM1_article.tei.xml",
+          "provenance": "GROBID full-text TEI from PDF artifact validation:chrm1:stage8:paper",
+          "sha256": "c5e16fcf07172cb78bf470d71507fa4c908b83e53b1f10116578276441f9f486"
+        },
+        {
+          "artifact_id": "literature:cleaned:dd1fe9efc83f43cba959251f2c93b170",
+          "artifact_type": "cleaned_text",
+          "generated_by": "pocket_platform.literature.grobid_client",
+          "path": "literature\\CHRM1_article.cleaned.txt",
+          "provenance": "cleaned structured text derived from raw TEI artifact grobid:tei:bb335c95a0c14f55b4053e78524f3e49",
+          "sha256": "57f56fbd7e78d1c546e637db6bdd1ff37303c0ed84075af41852ad26b36ec951"
+        }
+      ],
+      "duration_seconds": 49.976197,
+      "ended_at": "2026-07-29T06:51:27.850032Z",
+      "errors": [],
+      "skipped_reason": null,
+      "stage_name": "parse_pdfs_with_grobid",
+      "started_at": "2026-07-29T06:50:37.873835Z",
+      "status": "succeeded",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [
+        {
+          "artifact_id": "literature:cleaned:dd1fe9efc83f43cba959251f2c93b170",
+          "artifact_type": "cleaned_text",
+          "generated_by": "pocket_platform.literature.grobid_client",
+          "path": "literature\\CHRM1_article.cleaned.txt",
+          "provenance": "cleaned structured text derived from raw TEI artifact grobid:tei:bb335c95a0c14f55b4053e78524f3e49",
+          "sha256": "57f56fbd7e78d1c546e637db6bdd1ff37303c0ed84075af41852ad26b36ec951"
+        }
+      ],
+      "duration_seconds": 5e-06,
+      "ended_at": "2026-07-29T06:51:27.850117Z",
+      "errors": [],
+      "skipped_reason": null,
+      "stage_name": "clean_article_text",
+      "started_at": "2026-07-29T06:51:27.850112Z",
+      "status": "succeeded",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 143.435529,
+      "ended_at": "2026-07-29T06:53:51.285658Z",
+      "errors": [
+        "residue-level binding evidence requires residue notation in evidence or reason"
+      ],
+      "skipped_reason": null,
+      "stage_name": "assess_paper_relevance",
+      "started_at": "2026-07-29T06:51:27.850129Z",
+      "status": "failed",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T06:53:51.290631Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: assess_paper_relevance",
+      "stage_name": "extract_literature_pockets",
+      "started_at": "2026-07-29T06:53:51.290631Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T06:53:51.290676Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: assess_paper_relevance",
+      "stage_name": "deterministic_residue_filtering",
+      "started_at": "2026-07-29T06:53:51.290676Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T06:53:51.290719Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: assess_paper_relevance",
+      "stage_name": "clause_level_target_attribution",
+      "started_at": "2026-07-29T06:53:51.290719Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T06:53:51.290727Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: assess_paper_relevance",
+      "stage_name": "refinement",
+      "started_at": "2026-07-29T06:53:51.290727Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T06:53:51.290756Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: assess_paper_relevance",
+      "stage_name": "parse_protein_structure",
+      "started_at": "2026-07-29T06:53:51.290756Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T06:53:51.290761Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: assess_paper_relevance",
+      "stage_name": "sequence_aware_mapping",
+      "started_at": "2026-07-29T06:53:51.290761Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T06:53:51.290767Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: assess_paper_relevance",
+      "stage_name": "spatial_clustering_interface_resolution",
+      "started_at": "2026-07-29T06:53:51.290767Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T06:53:51.290771Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: assess_paper_relevance",
+      "stage_name": "run_and_parse_fpocket",
+      "started_at": "2026-07-29T06:53:51.290771Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T06:53:51.290774Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: assess_paper_relevance",
+      "stage_name": "match_literature_pockets_to_fpocket",
+      "started_at": "2026-07-29T06:53:51.290774Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T06:53:51.290777Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: assess_paper_relevance",
+      "stage_name": "evaluate_and_apply_merges",
+      "started_at": "2026-07-29T06:53:51.290777Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T06:53:51.290782Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: assess_paper_relevance",
+      "stage_name": "normalize_descriptors",
+      "started_at": "2026-07-29T06:53:51.290782Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T06:53:51.290785Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: assess_paper_relevance",
+      "stage_name": "rank_candidates",
+      "started_at": "2026-07-29T06:53:51.290785Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T06:53:51.290793Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: assess_paper_relevance",
+      "stage_name": "generate_final_grid",
+      "started_at": "2026-07-29T06:53:51.290793Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T06:53:51.290815Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: assess_paper_relevance",
+      "stage_name": "export_complete_report",
+      "started_at": "2026-07-29T06:53:51.290815Z",
+      "status": "skipped",
+      "warnings": []
+    }
+  ],
+  "target": {
+    "gene_symbol": "CHRM1",
+    "post_hoc_expected_residue_count": 0,
+    "target_aliases": [
+      "CHRM1",
+      "Muscarinic acetylcholine receptor M1",
+      "M1 muscarinic receptor",
+      "M1 receptor"
+    ],
+    "target_id": "chrm1",
+    "target_name": "Muscarinic acetylcholine receptor M1",
+    "target_sequence_id": null,
+    "uniprot_id": null
+  }
+}

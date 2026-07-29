@@ -1,0 +1,266 @@
+{
+  "fallback_policy": [],
+  "job_id": "2039fd459a5148a6814bab0e41765149",
+  "match_audits": [],
+  "match_results": [],
+  "ranking_explanations": [],
+  "selected_ranked_pocket": null,
+  "stages": [
+    {
+      "artifacts_produced": [
+        {
+          "artifact_id": "validation:hdac2:stage8:structure",
+          "artifact_type": "pdb",
+          "generated_by": "pocket_platform.jobs",
+          "path": "input\\HDAC2.pdb",
+          "provenance": "user_upload",
+          "sha256": "8f32fb58adcbf1198d1e51aeb242b312f0abf772b58d732a767d7388f4b2fdf3"
+        },
+        {
+          "artifact_id": "validation:hdac2:stage8:paper",
+          "artifact_type": "pdf",
+          "generated_by": "pocket_platform.jobs",
+          "path": "input\\HDAC2_article.pdf",
+          "provenance": "user_upload",
+          "sha256": "38eb1801b22179484f160f3184817bd32484ab84be88d011894d912ae98e678e"
+        }
+      ],
+      "duration_seconds": 0.047952,
+      "ended_at": "2026-07-29T05:32:34.755163Z",
+      "errors": [],
+      "skipped_reason": null,
+      "stage_name": "validate_and_register_inputs",
+      "started_at": "2026-07-29T05:32:34.707211Z",
+      "status": "succeeded",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [
+        {
+          "artifact_id": "grobid:tei:39e7fd5c3bbb48ea88865a3e9e3aa3c4",
+          "artifact_type": "tei_xml",
+          "generated_by": "pocket_platform.literature.grobid_client",
+          "path": "grobid\\HDAC2_article.tei.xml",
+          "provenance": "GROBID full-text TEI from PDF artifact validation:hdac2:stage8:paper",
+          "sha256": "920b27e1638f0aec7e1daf9172e82be8d6bc670b79c31f659c5e8c5c4536f932"
+        },
+        {
+          "artifact_id": "literature:cleaned:d62a0db0dae04a64aed3aeedc426b8ff",
+          "artifact_type": "cleaned_text",
+          "generated_by": "pocket_platform.literature.grobid_client",
+          "path": "literature\\HDAC2_article.cleaned.txt",
+          "provenance": "cleaned structured text derived from raw TEI artifact grobid:tei:39e7fd5c3bbb48ea88865a3e9e3aa3c4",
+          "sha256": "3ce14134b9923dec4e7f21b1c5deb67bf21f802b38831fbb9e8176b24f68420c"
+        }
+      ],
+      "duration_seconds": 33.615364,
+      "ended_at": "2026-07-29T05:33:08.371027Z",
+      "errors": [],
+      "skipped_reason": null,
+      "stage_name": "parse_pdfs_with_grobid",
+      "started_at": "2026-07-29T05:32:34.755663Z",
+      "status": "succeeded",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [
+        {
+          "artifact_id": "literature:cleaned:d62a0db0dae04a64aed3aeedc426b8ff",
+          "artifact_type": "cleaned_text",
+          "generated_by": "pocket_platform.literature.grobid_client",
+          "path": "literature\\HDAC2_article.cleaned.txt",
+          "provenance": "cleaned structured text derived from raw TEI artifact grobid:tei:39e7fd5c3bbb48ea88865a3e9e3aa3c4",
+          "sha256": "3ce14134b9923dec4e7f21b1c5deb67bf21f802b38831fbb9e8176b24f68420c"
+        }
+      ],
+      "duration_seconds": 3e-06,
+      "ended_at": "2026-07-29T05:33:08.371106Z",
+      "errors": [],
+      "skipped_reason": null,
+      "stage_name": "clean_article_text",
+      "started_at": "2026-07-29T05:33:08.371103Z",
+      "status": "succeeded",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 191.523937,
+      "ended_at": "2026-07-29T05:36:19.895055Z",
+      "errors": [],
+      "skipped_reason": null,
+      "stage_name": "assess_paper_relevance",
+      "started_at": "2026-07-29T05:33:08.371118Z",
+      "status": "succeeded",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 205.735051,
+      "ended_at": "2026-07-29T05:39:45.638164Z",
+      "errors": [],
+      "skipped_reason": null,
+      "stage_name": "extract_literature_pockets",
+      "started_at": "2026-07-29T05:36:19.903113Z",
+      "status": "succeeded",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.016117,
+      "ended_at": "2026-07-29T05:39:45.666261Z",
+      "errors": [],
+      "skipped_reason": null,
+      "stage_name": "deterministic_residue_filtering",
+      "started_at": "2026-07-29T05:39:45.650144Z",
+      "status": "succeeded",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 40.689554,
+      "ended_at": "2026-07-29T05:40:26.356496Z",
+      "errors": [],
+      "skipped_reason": null,
+      "stage_name": "clause_level_target_attribution",
+      "started_at": "2026-07-29T05:39:45.666942Z",
+      "status": "succeeded",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 578.916172,
+      "ended_at": "2026-07-29T05:50:05.273196Z",
+      "errors": [
+        "literature refinement response failed schema validation: 6 validation errors for RefinementProviderPayload\nrefinement.accepted_mentions.0.confidence\n  Input should be less than or equal to 1 [type=less_than_equal, input_value=100, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal\nrefinement.accepted_mentions.1.confidence\n  Input should be less than or equal to 1 [type=less_than_equal, input_value=100, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal\nrefinement.accepted_mentions.2.confidence\n  Input should be less than or equal to 1 [type=less_than_equal, input_value=100, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal\nrefinement.accepted_mentions.3.confidence\n  Input should be less than or equal to 1 [type=less_than_equal, input_value=100, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal\nrefinement.accepted_mentions.4.confidence\n  Input should be less than or equal to 1 [type=less_than_equal, input_value=100, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal\nrefinement.accepted_mentions.5.confidence\n  Input should be less than or equal to 1 [type=less_than_equal, input_value=100, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal"
+      ],
+      "skipped_reason": null,
+      "stage_name": "refinement",
+      "started_at": "2026-07-29T05:40:26.357024Z",
+      "status": "failed",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T05:50:05.287464Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: refinement",
+      "stage_name": "parse_protein_structure",
+      "started_at": "2026-07-29T05:50:05.287464Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T05:50:05.287695Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: refinement",
+      "stage_name": "sequence_aware_mapping",
+      "started_at": "2026-07-29T05:50:05.287695Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T05:50:05.287893Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: refinement",
+      "stage_name": "spatial_clustering_interface_resolution",
+      "started_at": "2026-07-29T05:50:05.287893Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T05:50:05.288083Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: refinement",
+      "stage_name": "run_and_parse_fpocket",
+      "started_at": "2026-07-29T05:50:05.288083Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T05:50:05.288091Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: refinement",
+      "stage_name": "match_literature_pockets_to_fpocket",
+      "started_at": "2026-07-29T05:50:05.288091Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T05:50:05.288095Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: refinement",
+      "stage_name": "evaluate_and_apply_merges",
+      "started_at": "2026-07-29T05:50:05.288095Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T05:50:05.288098Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: refinement",
+      "stage_name": "normalize_descriptors",
+      "started_at": "2026-07-29T05:50:05.288098Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T05:50:05.288116Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: refinement",
+      "stage_name": "rank_candidates",
+      "started_at": "2026-07-29T05:50:05.288116Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T05:50:05.288320Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: refinement",
+      "stage_name": "generate_final_grid",
+      "started_at": "2026-07-29T05:50:05.288320Z",
+      "status": "skipped",
+      "warnings": []
+    },
+    {
+      "artifacts_produced": [],
+      "duration_seconds": 0.0,
+      "ended_at": "2026-07-29T05:50:05.288328Z",
+      "errors": [],
+      "skipped_reason": "required upstream stage failed: refinement",
+      "stage_name": "export_complete_report",
+      "started_at": "2026-07-29T05:50:05.288328Z",
+      "status": "skipped",
+      "warnings": []
+    }
+  ],
+  "target": {
+    "gene_symbol": "HDAC2",
+    "post_hoc_expected_residue_count": 0,
+    "target_aliases": [
+      "HDAC2",
+      "Histone deacetylase 2",
+      "HDAC-2"
+    ],
+    "target_id": "hdac2",
+    "target_name": "Histone deacetylase 2",
+    "target_sequence_id": null,
+    "uniprot_id": null
+  }
+}

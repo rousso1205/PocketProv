@@ -1,0 +1,1450 @@
+[
+  {
+    "artifact_id": "validation:gsk3b:stage8:structure",
+    "artifact_type": "pdb",
+    "generated_by": "pocket_platform.jobs",
+    "path": "input\\gsk3b.pdb",
+    "provenance": "user_upload",
+    "sha256": "ddd1e5d606b09a471188a022a04ef8b234c341c4e9cb6a140c117e3b4e42e545"
+  },
+  {
+    "artifact_id": "validation:gsk3b:stage8:paper",
+    "artifact_type": "pdf",
+    "generated_by": "pocket_platform.jobs",
+    "path": "input\\gsk3b_article.pdf",
+    "provenance": "user_upload",
+    "sha256": "c789b0b302b9e6919f992fd50f47dfef507cf7b235209ab957c0a4ea02fa1bb9"
+  },
+  {
+    "artifact_id": "grobid:tei:df1ab70713b84ef4aecc7702a6c66cfc",
+    "artifact_type": "tei_xml",
+    "generated_by": "pocket_platform.literature.grobid_client",
+    "path": "grobid\\gsk3b_article.tei.xml",
+    "provenance": "GROBID full-text TEI from PDF artifact validation:gsk3b:stage8:paper",
+    "sha256": "20b7e554d1790abd0ff60dc22749447f752a35de9a361159a05c16bd2376cbf1"
+  },
+  {
+    "artifact_id": "literature:cleaned:868fb0e259104bb5abece3e86cd80bf5",
+    "artifact_type": "cleaned_text",
+    "generated_by": "pocket_platform.literature.grobid_client",
+    "path": "literature\\gsk3b_article.cleaned.txt",
+    "provenance": "cleaned structured text derived from raw TEI artifact grobid:tei:df1ab70713b84ef4aecc7702a6c66cfc",
+    "sha256": "0ecf9352310545a51469e0c07df005568f18d1cc985f697d8ff611f4a12ded37"
+  },
+  {
+    "artifact_id": "fpocket:docker:staged_input",
+    "artifact_type": "fpocket_staged_input",
+    "generated_by": "pocket_platform.fpocket.docker",
+    "path": "fpocket\\docker_work\\gsk3b.pdb",
+    "provenance": "Docker staging copy of validation:gsk3b:stage8:structure",
+    "sha256": "ddd1e5d606b09a471188a022a04ef8b234c341c4e9cb6a140c117e3b4e42e545"
+  },
+  {
+    "artifact_id": "fpocket:docker:stdout",
+    "artifact_type": "fpocket_stdout",
+    "generated_by": "pocket_platform.fpocket.docker",
+    "path": "fpocket\\docker_fpocket_stdout.txt",
+    "provenance": "Docker-backed Fpocket stdout",
+    "sha256": "20628cc571c36f7819097754697b6f1ad1ce748eb9339e7e096c93d88073ed50"
+  },
+  {
+    "artifact_id": "fpocket:docker:stderr",
+    "artifact_type": "fpocket_stderr",
+    "generated_by": "pocket_platform.fpocket.docker",
+    "path": "fpocket\\docker_fpocket_stderr.txt",
+    "provenance": "Docker-backed Fpocket stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "artifact_id": "fpocket:docker:output_directory",
+    "artifact_type": "fpocket_output_directory",
+    "generated_by": "pocket_platform.fpocket.docker",
+    "path": "fpocket\\docker_work\\gsk3b_out",
+    "provenance": "Docker-backed Fpocket raw output directory",
+    "sha256": null
+  },
+  {
+    "artifact_id": "fpocket:info",
+    "artifact_type": "fpocket_info",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\gsk3b_info.txt",
+    "provenance": "fpocket descriptor output",
+    "sha256": "c9f151a92aa667020f6489c98ca085ab12dac235c348f597ddb4db2a64c86dcd"
+  },
+  {
+    "artifact_id": "fpocket:pocket1:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket1_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "3b4d9051bb30cf1215ddc2350f3c16be73833df48f46728f92f4cc738aa9297a"
+  },
+  {
+    "artifact_id": "fpocket:pocket1:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket1_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "2d4ee7c0a13d840dd703b0d6df030434656f9663075f1eef3d030c5db48a77f2"
+  },
+  {
+    "artifact_id": "fpocket:pocket2:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket2_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "7467ae3c7601c0b332fb72619c35b0ff49d572b57238439a9c3fbbb9ffc74a8d"
+  },
+  {
+    "artifact_id": "fpocket:pocket2:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket2_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "9e13be2e443c415379313223adbe3997d5707d5f9af9adb07a3b322d801dd65f"
+  },
+  {
+    "artifact_id": "fpocket:pocket3:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket3_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "7a7802419b54115ed94571a45c4d9b181fec1cf759cc4642906b2b6d016d170d"
+  },
+  {
+    "artifact_id": "fpocket:pocket3:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket3_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "f9e0069ee2772612c6f52ad843dc9ce1a72b8aae4faad5b583f9d85390dabe9e"
+  },
+  {
+    "artifact_id": "fpocket:pocket4:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket4_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "1f9cdf62a7a72b95c24d5dd726991ff459f6197ba46018050f710480f4fae9b2"
+  },
+  {
+    "artifact_id": "fpocket:pocket4:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket4_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "df2beed853a2686d3a65dcbfb0b5d2a80898fea3a833cdfa6827aa0687d098c5"
+  },
+  {
+    "artifact_id": "fpocket:pocket5:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket5_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "ee88cd7bdf4ae015cd78c7e88d9ebf8fd59378baeb65ad7c3e2f15a26cef016e"
+  },
+  {
+    "artifact_id": "fpocket:pocket5:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket5_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "57da802965179bf259df8c28cd7ca8223ccf179c3f783750b1c14b2c74bab60b"
+  },
+  {
+    "artifact_id": "fpocket:pocket6:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket6_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "422ad131405a3cefb81d1348e7a0ac0d8a99d3f707c381f7e4f3b51d2df33ddf"
+  },
+  {
+    "artifact_id": "fpocket:pocket6:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket6_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "eea1bd3779a6d161b4776f2bf3d4db502e20b711a3349872eb163e001c57dfd3"
+  },
+  {
+    "artifact_id": "fpocket:pocket7:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket7_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "72d915c0b26f0523aee78bbb556a6e9ebc0cda2ea5ae30bdac8a61a4f17411f4"
+  },
+  {
+    "artifact_id": "fpocket:pocket7:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket7_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "1ceef48834712b3d08a966a1697288ac108502df8fe2de9fb6ca821ae5006346"
+  },
+  {
+    "artifact_id": "fpocket:pocket8:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket8_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "6c9ec052309605d01d14f1c381285369903f7e5d679998b62b59b831c15ea459"
+  },
+  {
+    "artifact_id": "fpocket:pocket8:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket8_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "3ffc4f5ea7bac2474c44f67ecee7275b2f580f205670f5c45cee9034b68bd298"
+  },
+  {
+    "artifact_id": "fpocket:pocket9:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket9_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "39a3813651d927d1af6a69d46900b93d9d2bace7fc2eaf301cb9fca569538cf7"
+  },
+  {
+    "artifact_id": "fpocket:pocket9:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket9_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "c4dac3dc754f411c328c629d9b021c6941eef55de0bda01edacae530c28831ab"
+  },
+  {
+    "artifact_id": "fpocket:pocket10:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket10_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "04353ab17d82d70df57b3e0c85f6dbd3bbbfdd892815365ef83a58a7a76fba65"
+  },
+  {
+    "artifact_id": "fpocket:pocket10:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket10_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "dd2622430f37ec0a872e7e85771c011a76cf19c6978984094a761f3179b46bfd"
+  },
+  {
+    "artifact_id": "fpocket:pocket11:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket11_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "b3424bb15d10bb37151e386b2100df6bcfde783ca12990fffdda067c17d1268b"
+  },
+  {
+    "artifact_id": "fpocket:pocket11:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket11_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "da7e11eb6f5fe1d9383e2ed59d358f0c75586b9228bdbae5cc0b3229c1d917c9"
+  },
+  {
+    "artifact_id": "fpocket:pocket12:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket12_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "4ebc4a15edd96a5f79a06fc9a95a88ee5c835fedbd8b7e6d80878366c531f67d"
+  },
+  {
+    "artifact_id": "fpocket:pocket12:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket12_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "5ed74fde195b032c8610a197d03ca5215146e16f2c5f555d92169ca513a322f4"
+  },
+  {
+    "artifact_id": "fpocket:pocket13:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket13_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "5d84e9f9a446409b4d16538593d18b13db60793dd1b2d874e52749fdf5f3ec35"
+  },
+  {
+    "artifact_id": "fpocket:pocket13:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket13_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "ccf53ae353d14a029ca325210c92244e54c8fddd1741d857e793fad8e1e9d9b4"
+  },
+  {
+    "artifact_id": "fpocket:pocket14:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket14_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "9b14c8d00b4f602fcbbd088376b6524c3ea67747442073e601313ab0f81572f8"
+  },
+  {
+    "artifact_id": "fpocket:pocket14:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket14_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "d79a869906ef41f6b3d02214e578a9d6075a7991b9802381128d222f15903233"
+  },
+  {
+    "artifact_id": "fpocket:pocket15:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket15_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "bb64f7fd06599b1a867aafabb4228d3c02d3d3b6f1b27e8b08475b6f82cad288"
+  },
+  {
+    "artifact_id": "fpocket:pocket15:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket15_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "18b76b98501ea24480dfd781d53afd7abb8f83bacc6a1bb24ffa9f3cb3c04b0b"
+  },
+  {
+    "artifact_id": "fpocket:pocket16:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket16_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "82e95f74a44ca9667211d97d2545fb848f452bad9721982c5a57d18e36fe2c8f"
+  },
+  {
+    "artifact_id": "fpocket:pocket16:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket16_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "aa459820f9783b4b23009964f08374509c146a88e1c58ca3feaf24b0618ef680"
+  },
+  {
+    "artifact_id": "fpocket:pocket17:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket17_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "ed3ea238660c92dcecdb4a7a17f6e5423f82c75c611844e998ae7dcd01df66a3"
+  },
+  {
+    "artifact_id": "fpocket:pocket17:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket17_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "bdef952cc552fb7fb56201085b3eb2ed07991275d0fe4e7583a05e78f1a0a282"
+  },
+  {
+    "artifact_id": "fpocket:pocket18:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket18_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "30ef4f53078a2dcfcc2329c9e0e18fbf3185864bc8424cd654ec04f0239d3af5"
+  },
+  {
+    "artifact_id": "fpocket:pocket18:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket18_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "e8302b2929aee891bb291e3a422dda9c5b6a5185efbad7668eb58ebd30aed614"
+  },
+  {
+    "artifact_id": "fpocket:pocket19:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket19_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "070755e5cda9c6156e3708a8f6d3a9fc56c3bea9e019a53d322b9d59b13e6f48"
+  },
+  {
+    "artifact_id": "fpocket:pocket19:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket19_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "1af88774e1241d3c36c0e823a9c8be283f8a4170d8e1401648f1f5efd54bc114"
+  },
+  {
+    "artifact_id": "fpocket:pocket20:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket20_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "a5736e80eee8b42455a6895662acae76a5c5f2cfc331b02ba16303edf8b1768b"
+  },
+  {
+    "artifact_id": "fpocket:pocket20:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket20_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "39f436420e62b78d6b2692745380ff8749b35d5949b53ccfa080d45a063666ae"
+  },
+  {
+    "artifact_id": "fpocket:pocket21:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket21_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "7427cbdd9a71cd80d47828da62092ba63ebe9c96113b9fa0bf5b8514313246ff"
+  },
+  {
+    "artifact_id": "fpocket:pocket21:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket21_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "b5a6e3fc4e6bb7b47e5cd18da3a4d9c75aa26b9a996d34749ceda508d66467e5"
+  },
+  {
+    "artifact_id": "fpocket:pocket22:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket22_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "676ba97c3e8c3788b7bbb9c18b28ecb7bf8add826bcfd24401dee7c9c9a93f73"
+  },
+  {
+    "artifact_id": "fpocket:pocket22:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket22_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "36e61138f29323899ae5faa2c3b694202eb8fc348d6ceb00b776a17d7bbf2114"
+  },
+  {
+    "artifact_id": "fpocket:pocket23:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket23_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "90ac6271c252fd45304e3bd78fff18e40cd28cb78fd1efb23f0850cf76ce2e08"
+  },
+  {
+    "artifact_id": "fpocket:pocket23:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket23_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "570b5aacb4d942f77f0a13fa8fb77bf8d07464496edf2ba4978e8f60207f9a8f"
+  },
+  {
+    "artifact_id": "fpocket:pocket24:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket24_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "0780d1de12f5ed9b40323f51c10fc07b61045dc96dc1a4fbc476b952d661f00d"
+  },
+  {
+    "artifact_id": "fpocket:pocket24:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket24_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "77082e26d4aa7acfdc1b72d38bda6d536cb31967fb322a8c60beeb62bca5a60a"
+  },
+  {
+    "artifact_id": "fpocket:pocket25:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket25_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "f57c13c4fb456db91da8cc07aea35c3b6d601d090a57ed78a4e50b524d837849"
+  },
+  {
+    "artifact_id": "fpocket:pocket25:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket25_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "00313a534831dde7df6dcaf4c6061f6d3bc80351759f35f3a20045a6e96ed983"
+  },
+  {
+    "artifact_id": "fpocket:pocket26:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket26_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "336f98fa42322bdafedcb83001d2ae007ed87f9179802686697adca17dce4675"
+  },
+  {
+    "artifact_id": "fpocket:pocket26:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket26_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "cfd3f63dec4187a679a5f89eff12f624c4c3eff6cc24de1e20d0e8f824c446c1"
+  },
+  {
+    "artifact_id": "fpocket:pocket27:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket27_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "6bdd068353c4975ae66bb92c7129ab71bd4c125e5f7b463cb85a54fcaf3f6781"
+  },
+  {
+    "artifact_id": "fpocket:pocket27:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket27_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "186a7932e7872c698194c44564f85ff5aefc7e96f66e469e49214a8fe55c48c9"
+  },
+  {
+    "artifact_id": "fpocket:pocket28:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket28_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "0b2b4203052d4097e959d096f1f995bc2e0599b0f33c4623ea4d13304ccac910"
+  },
+  {
+    "artifact_id": "fpocket:pocket28:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket28_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "585d8b65eeb7e2b9c3016da866ebdb900390d03a4e79580cf85145d103c9336c"
+  },
+  {
+    "artifact_id": "fpocket:pocket29:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket29_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "be191b09bbe570ce9b5fa4d222a22137389be47237366f84b47608339cb07c98"
+  },
+  {
+    "artifact_id": "fpocket:pocket29:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket29_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "d94c528f2dac48496e851e00f891cf647ebda5c4cebc066168574da7e0b01478"
+  },
+  {
+    "artifact_id": "fpocket:pocket30:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket30_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "5bba8a0c3445589f7dc0b3a3beca8646e4893ae67be4dc1e193f72e8b0f79e1e"
+  },
+  {
+    "artifact_id": "fpocket:pocket30:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket30_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "b294b0f62f188d70f8b3306e823fe23cc88c0c9eae83fac1250a669e5c6d6a5a"
+  },
+  {
+    "artifact_id": "fpocket:pocket31:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket31_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "fdeb2670549d218296b24ce8880290f122b74097af67fd55cb55508cea493069"
+  },
+  {
+    "artifact_id": "fpocket:pocket31:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket31_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "7fa1132c5c67a6bbcb7fe8e65a109321146c703e30cccb6712ae9f26618c5ed6"
+  },
+  {
+    "artifact_id": "fpocket:pocket32:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket32_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "757a5c1037bab4dfa478676a499664d96644cc949e608b41066a1b2676ef10dc"
+  },
+  {
+    "artifact_id": "fpocket:pocket32:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket32_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "a783a88fe6bdb32fed14e9d80041d46a0a13f9fa05f9d1624cd915d73c31979f"
+  },
+  {
+    "artifact_id": "fpocket:pocket33:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket33_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "23a00c7137a3598010184cad0ea68edbfa994559dc3cb612675afab40ddafa91"
+  },
+  {
+    "artifact_id": "fpocket:pocket33:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket33_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "c555c12f22bfac55ef204efe66f73496e1bb356c64e4e9b738acec668e362774"
+  },
+  {
+    "artifact_id": "fpocket:pocket34:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket34_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "713d03a1c25b8147bb1f9f1eede625f5c5ff27a23ee9e94113ab38c981e0e4dc"
+  },
+  {
+    "artifact_id": "fpocket:pocket34:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket34_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "0ff5e1b1dcc00931ba4669010f9630bc723b99f83b6f71846e6694010c981e12"
+  },
+  {
+    "artifact_id": "fpocket:pocket35:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket35_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "431acc8bae22303fb831ebd31cd64d0044e7697f4cef0421a6a4548b713cb036"
+  },
+  {
+    "artifact_id": "fpocket:pocket35:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket35_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "d3b61e20b6c5d550e601b04a6539e1e3b4bc594a1c6c5e016e6be4c13f128090"
+  },
+  {
+    "artifact_id": "fpocket:pocket36:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket36_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "9023ecb3647646c360cac00a119bbc1a52686db12f1c4b7ea158047294eba1e1"
+  },
+  {
+    "artifact_id": "fpocket:pocket36:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket36_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "93734b25089af1241fbca2ed45b47c4717e09a73884c3ef5474279bce4466435"
+  },
+  {
+    "artifact_id": "fpocket:pocket37:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket37_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "cad110dfa420da4223d66c2d6e13c28d8b3eb8c8f42d8e1fa390590effbecc6d"
+  },
+  {
+    "artifact_id": "fpocket:pocket37:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket37_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "f6944205e37aeea61731e514179b6065b529e62ad7e299d8c65933cb5e99e768"
+  },
+  {
+    "artifact_id": "fpocket:pocket38:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket38_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "52183cd062f170f288df2adf954a50bcb056089910ae361e5a4dcf26bf03f4f1"
+  },
+  {
+    "artifact_id": "fpocket:pocket38:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket38_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "0f3dd0dbb22287eb167701c28e932085d47c7d4599a1af2f8d51258fa09915f8"
+  },
+  {
+    "artifact_id": "fpocket:pocket39:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket39_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "20c94c772805df0bd6e80486b9362a0ef2543c7279136ce8d2cdbb3d275326dd"
+  },
+  {
+    "artifact_id": "fpocket:pocket39:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket39_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "7109961c6c31b3c28a7090673b488daaa9844c4ccb3ec3361935dca1156343c5"
+  },
+  {
+    "artifact_id": "fpocket:pocket40:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket40_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "66da17291e1c5c9236d03d684a474aaba95c7bc0f49a0c539adf3695c39dcf0d"
+  },
+  {
+    "artifact_id": "fpocket:pocket40:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket40_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "65f3b548d4c2010269fe9e2ee46b54ff5c5dee493081c1e89c8afcaba6547608"
+  },
+  {
+    "artifact_id": "fpocket:pocket41:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket41_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "f8604cf1280ce7e11b663db7e4ba713b9d1672629fd965f39eae82ee2eb00393"
+  },
+  {
+    "artifact_id": "fpocket:pocket41:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket41_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "e3218108f258aa931849fa071f933b93885dc72ea1fda63375f49c811b0ead7a"
+  },
+  {
+    "artifact_id": "fpocket:pocket42:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket42_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "147eeeb78ba10158cfd2b3b7c497f3d8c8824c780bf973c593611c5a3b297f08"
+  },
+  {
+    "artifact_id": "fpocket:pocket42:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket42_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "af1da34d780fdeb574aa680d66b8491bf90ff7154115e6864df650179291483f"
+  },
+  {
+    "artifact_id": "fpocket:pocket43:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket43_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "3448c8c04be883317f57317c9236e4777d23a6e7b81b4f6f22cda87d8fcc8383"
+  },
+  {
+    "artifact_id": "fpocket:pocket43:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket43_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "eea442c07dff2e1884f84fc61341fb803544ab03d27c145d0db9a6b73536857f"
+  },
+  {
+    "artifact_id": "fpocket:pocket44:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket44_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "ec2083ecc51829d1cc0a5b2487699d6298ddbabe5e6d4b57dc37ce380ce75477"
+  },
+  {
+    "artifact_id": "fpocket:pocket44:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket44_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "a189987023f68547690af0b7cd39c0a123cbb62dd1b0189a59947d4d15ae6752"
+  },
+  {
+    "artifact_id": "fpocket:pocket45:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket45_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "3f192987739188d7a56ea8276b2019d1eda9605d30c8be8456e6e0b65854a562"
+  },
+  {
+    "artifact_id": "fpocket:pocket45:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket45_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "8ace3a92be7684161725e7805f62af55efcd9bd43dae33bb306aed90c76786f5"
+  },
+  {
+    "artifact_id": "fpocket:pocket46:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket46_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "15de40eafe2b511be7edb8f1878c4874e43ab807cf7a9a6170e27c477e0299e1"
+  },
+  {
+    "artifact_id": "fpocket:pocket46:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket46_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "b3090a59ac8cc287c5ec8f8fde0f3120171a8fc166b04b8c27e09928cdb154a7"
+  },
+  {
+    "artifact_id": "fpocket:pocket47:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket47_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "6357bcdee83d1bc4fede79238c2bb0ad67576e324932489c0b0c60c01b92fe23"
+  },
+  {
+    "artifact_id": "fpocket:pocket47:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket47_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "8823d3cc7f42fb4da0eba4be5796209b0d37ad89cf993f914a1310bf270401d9"
+  },
+  {
+    "artifact_id": "fpocket:pocket48:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket48_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "5c4dcd735692e225616fa583fe9d82904b22e98192c52edb04f93642240659a5"
+  },
+  {
+    "artifact_id": "fpocket:pocket48:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket48_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "5449fc50656c7d057f5415c621275eafee68bf5bcf3e5394c04dc08242b90c0a"
+  },
+  {
+    "artifact_id": "fpocket:pocket49:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket49_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "87c165af8919b02712c562cb8fac5d587ba3df3fba038afeebb24ae23c1b7296"
+  },
+  {
+    "artifact_id": "fpocket:pocket49:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket49_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "ae7ee7f002a237c4e140311e4402e144c6784ac971170f4d327e94cfa64cec3b"
+  },
+  {
+    "artifact_id": "fpocket:pocket50:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket50_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "b3e4b4857ab5f3d420db6f81ec91d6b62875e50ea20040281be673920b976183"
+  },
+  {
+    "artifact_id": "fpocket:pocket50:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket50_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "95684657b96f74741850cd9122ee5f30d59cd5cf43f2ed174ec48020602d7772"
+  },
+  {
+    "artifact_id": "fpocket:pocket51:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket51_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "ca861faba7be99c5cb18be691be829e43e19a7ebf5668d2dc0b2e691a0e1457d"
+  },
+  {
+    "artifact_id": "fpocket:pocket51:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket51_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "21adfd369dcf1df3b89c6f41c758c7b30d118d54b371b43658e844013983014e"
+  },
+  {
+    "artifact_id": "fpocket:pocket52:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket52_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "27e9b541eacf171c1fff7b5a15efc914723c31750c37fa244ae650d02a1b3035"
+  },
+  {
+    "artifact_id": "fpocket:pocket52:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket52_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "ada87a958f71ccb9abf4bf82c2e2a3e594a14fab130a43534bd798c269bedb55"
+  },
+  {
+    "artifact_id": "fpocket:pocket53:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket53_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "e9274da824cd6ebacbf6c8f0f660223898d8b1b793a68f8f173cfeef1e1820bc"
+  },
+  {
+    "artifact_id": "fpocket:pocket53:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket53_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "b7d56ff93895ae169e1558fe1cd1a014b74886831c41ba16dee5b62507998604"
+  },
+  {
+    "artifact_id": "fpocket:pocket54:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket54_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "6bdbe05193be9558088b612d60f0663d7671046a7fca429b7cd8da6905957565"
+  },
+  {
+    "artifact_id": "fpocket:pocket54:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket54_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "c272e07fa3765145f2fdc28a19430abf83d068ddfa3cbe875ad1de56a260fb1f"
+  },
+  {
+    "artifact_id": "fpocket:pocket55:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket55_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "0c31efc471ba1b6352c6f39fd30906331292f2009dbc765559390f9610f6a8f0"
+  },
+  {
+    "artifact_id": "fpocket:pocket55:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket55_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "9b33062411c4f68b4fbe220145cfffdd43f4414bd955b1d24fa279f0060993bf"
+  },
+  {
+    "artifact_id": "fpocket:pocket56:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket56_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "2f5c27212063164242e8a7b8c20d3043257ac309ed932dd81beda37801a16130"
+  },
+  {
+    "artifact_id": "fpocket:pocket56:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket56_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "c856e0591c4a99387791de4dbdf3072a3befc771c0b28f86733c3e68f0a384df"
+  },
+  {
+    "artifact_id": "fpocket:pocket57:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket57_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "08bf6833bf793203f9b415c73a630a81a8e523f782209b34c62cf9906027a154"
+  },
+  {
+    "artifact_id": "fpocket:pocket57:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket57_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "9176bd4f802153c6f0e1123efaecfc484ff12c9e7ae5e655afde5de9811e7932"
+  },
+  {
+    "artifact_id": "fpocket:pocket58:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket58_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "7d64210a111fe561a2dc3d5c06fbdc8e059e63d0d34e97d0655cb9e80fb8556c"
+  },
+  {
+    "artifact_id": "fpocket:pocket58:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket58_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "563c3cf46d85a406921fd8536ad077e4492abfc95756aae3272f3841fd5ef179"
+  },
+  {
+    "artifact_id": "fpocket:pocket59:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket59_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "728d25293bbe2537068e8b74a328f208c975bb46a3ebe83b854a51edb064d52b"
+  },
+  {
+    "artifact_id": "fpocket:pocket59:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket59_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "d8459349f8002a57ba8543a21645756391be3b1c0919c14b5a609ce992c2aa14"
+  },
+  {
+    "artifact_id": "fpocket:pocket60:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket60_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "725b6b0338a0143ff78a9dbdf34801958d963c6e270490ac094f085a6e2afb72"
+  },
+  {
+    "artifact_id": "fpocket:pocket60:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket60_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "aba1f632b8bb370159436e238eff56f4d257a8c3147482a773276c0d13900ed9"
+  },
+  {
+    "artifact_id": "fpocket:pocket61:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket61_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "3f04a618b8bbdc5ca419983c963309ffe0db85949d0d60d0bcd0ea86ad9ba200"
+  },
+  {
+    "artifact_id": "fpocket:pocket61:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket61_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "dbd55ed17431ccb65f16a30c3ef0a23396396824b5cc5c170d06b72172bd70c0"
+  },
+  {
+    "artifact_id": "fpocket:pocket62:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket62_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "ee827c329c1c8d2e637b5dbc9614de34bea106557c4d29671f764deb74755a47"
+  },
+  {
+    "artifact_id": "fpocket:pocket62:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket62_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "9145b28c8ddda8137de4c63879817e04dfb53a41e2fcedd751ac9ccac8fc595e"
+  },
+  {
+    "artifact_id": "fpocket:pocket63:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket63_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "50003741af2bd4f88f229804b8296ed0c8bd6f81bdc2bf224ba5faedb0e6843e"
+  },
+  {
+    "artifact_id": "fpocket:pocket63:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket63_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "42dbe13c87bf842c2b394d777a4f74aa43bb8b5e150c8dd6dfc085986439f86c"
+  },
+  {
+    "artifact_id": "fpocket:pocket64:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket64_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "21bfc65baa56b70b2334cd6f194b5e162f18fd00f33f3d22b055c6f39a1bf50b"
+  },
+  {
+    "artifact_id": "fpocket:pocket64:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket64_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "7e35712dc11699711569e08ec0ecd61abc246d4add28e1e587ba13c535fdc094"
+  },
+  {
+    "artifact_id": "fpocket:pocket65:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket65_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "3691fa45f16e7fac4a12b89ed4d980d3502ddabe2f92a07c12a578ae9822df1b"
+  },
+  {
+    "artifact_id": "fpocket:pocket65:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket65_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "dccebe312d0d32fd6e12dd0e9c517c645451f9958a2c5d2aa66e0b5e639438f2"
+  },
+  {
+    "artifact_id": "fpocket:pocket66:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket66_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "e26ef5d70676ef043dfb5d326a74639f6649342758fed5a11c22be8c240e0fe8"
+  },
+  {
+    "artifact_id": "fpocket:pocket66:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket66_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "453e7aa9e7504c5a1e772dcad2fd4baa1bcb51a4a8ea9d8cdf1157de9dbd77ee"
+  },
+  {
+    "artifact_id": "fpocket:pocket67:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket67_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "4959b5f4b582bad4656bf22ebd6aa1377f343fde3fb9479b82d3df8039b21463"
+  },
+  {
+    "artifact_id": "fpocket:pocket67:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket67_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "48e58752aa0e455ac4cac1c8de8aeb4d9fb5645e2da990ef3f74685d4154b191"
+  },
+  {
+    "artifact_id": "fpocket:pocket68:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket68_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "b4c30d996be9d3f0ce4729012f4df444c7abbc3273dccc8803b621eb60342f9f"
+  },
+  {
+    "artifact_id": "fpocket:pocket68:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket68_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "633b86d688d7a2d0533c2b7b6979fd2b65df10cfcaf87a6a2920b5f63e9db3e0"
+  },
+  {
+    "artifact_id": "fpocket:pocket69:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket69_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "a358e7562975315abf279cd36b9f87293fa5445343e42337ba21335dd03af14e"
+  },
+  {
+    "artifact_id": "fpocket:pocket69:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket69_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "e6e2e2d788d9c75025a26453cc1c19e7fe1fda6b3807f84ca6eb48d250f40021"
+  },
+  {
+    "artifact_id": "fpocket:pocket70:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket70_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "4aac83e4ac1aad3a15902f2cf9c420d629a82aa10e1fe3b3c6290bb5d8bd803f"
+  },
+  {
+    "artifact_id": "fpocket:pocket70:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket70_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "07d896cdc49fbc2a6ed62f74f18f632defe122976ca03eb7bfede66454710cbc"
+  },
+  {
+    "artifact_id": "fpocket:pocket71:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket71_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "a7be1ba4f174365fb9018435ed11f233a5239c06adc848436ea300a52ee9152e"
+  },
+  {
+    "artifact_id": "fpocket:pocket71:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket71_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "af77ce145ff011f8311b657c23a952f87d89356b80179399bd492e82ea55fde0"
+  },
+  {
+    "artifact_id": "fpocket:pocket72:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket72_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "b1e9729f83668ccaa7d318c64ac29b9fdf96e82011d4da6af60fbf4edf7c962c"
+  },
+  {
+    "artifact_id": "fpocket:pocket72:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket72_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "e34f25b8dfec923f0bed9d8cd48657472fcbd02c19babc28c80185ecd4308247"
+  },
+  {
+    "artifact_id": "fpocket:pocket73:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket73_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "3ba5586ba453e109f87324838cc764fa1fad0d8201f3c76f10fd5e9cbb5203a6"
+  },
+  {
+    "artifact_id": "fpocket:pocket73:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket73_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "a76a9be61562be7433aee7da92d01e1c0d813b4c0e89b6f023e171fb121b6497"
+  },
+  {
+    "artifact_id": "fpocket:pocket74:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket74_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "146e0526b759e041337bd9551b98687ac9ff1cd3519a57cce74e244716f9ba6d"
+  },
+  {
+    "artifact_id": "fpocket:pocket74:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket74_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "c3bb8c56b6c48495c82847a0d02fee9ca181d5992ddc14f02428b9424bb37c24"
+  },
+  {
+    "artifact_id": "fpocket:pocket75:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket75_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "dacdf3b7a90ae3c3927120b3fbdc4f38cbe91a09acc68a88a40998b8b2f0fc38"
+  },
+  {
+    "artifact_id": "fpocket:pocket75:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket75_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "bfe25564c7afd475a35567fa52338505cda3af3b0602def43fbbf03f91e051dc"
+  },
+  {
+    "artifact_id": "fpocket:pocket76:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket76_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "283de38f06e5d93113c712fdb7f18a76d6cd3f1b7e1da8c6b78d0224caa09050"
+  },
+  {
+    "artifact_id": "fpocket:pocket76:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket76_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "009d4ed0c82949407593026cb3911509156f71f70d1f28c0564c42b5c65e9bb0"
+  },
+  {
+    "artifact_id": "fpocket:pocket77:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket77_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "da38187004ede1b151860ef2c7675413046acbf795e349419abb3e51b620754e"
+  },
+  {
+    "artifact_id": "fpocket:pocket77:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket77_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "e08e8b3beaaa407b81a65b824a84f027bcb45f07fe83f8ba5d4d0e1ca388020f"
+  },
+  {
+    "artifact_id": "fpocket:pocket78:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket78_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "d2758deca5d01ed4125bec566bee527e526204aed78d47f32ff9a6729255f8ee"
+  },
+  {
+    "artifact_id": "fpocket:pocket78:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket78_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "5397dc6bb2f911bf2c255233cdbee81b160b3bf0492b728238c62860924f0908"
+  },
+  {
+    "artifact_id": "fpocket:pocket79:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket79_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "39cc2dc8672f24e9b965e05481301e55e5aaa05bc9e3e3ce69664749f8cdf4f2"
+  },
+  {
+    "artifact_id": "fpocket:pocket79:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket79_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "80619e3b32370a1e46aad9adf11a3147b4b9fd460c7721d0f517697220c0f752"
+  },
+  {
+    "artifact_id": "fpocket:pocket80:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket80_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "ef2f40e500fbe37ba068a1ab00aefa69521e8967f552aae104b15e323a14faf8"
+  },
+  {
+    "artifact_id": "fpocket:pocket80:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket80_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "c888933cdbad36524011c19f3ccb9fcc41542a4ca9bee17ff9697ecc0beace76"
+  },
+  {
+    "artifact_id": "fpocket:pocket81:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket81_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "dbd434ade10b8b1617300b74b33924b8445d9161fa53b380fd60ce891bf4c5af"
+  },
+  {
+    "artifact_id": "fpocket:pocket81:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket81_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "69d940d32eed1baeaaa7106390b8cd3cdce22802a5f3281f2373411a115677ed"
+  },
+  {
+    "artifact_id": "fpocket:pocket82:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket82_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "e549117bd8d42e2f075a4aadae6c387401aaefdd8418be5cd1f19934fde5f19e"
+  },
+  {
+    "artifact_id": "fpocket:pocket82:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket82_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "ba0b383e57c07807bbd68f9ebba394848d5764067f44cde7ab079f2e146bcc23"
+  },
+  {
+    "artifact_id": "fpocket:pocket83:atoms",
+    "artifact_type": "fpocket_pocket_atoms",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket83_atm.pdb",
+    "provenance": "fpocket pocket atom output",
+    "sha256": "b5d479a196d952a02e4aa80eca4f7d29239eb91c7b1f83f183a1405b74991040"
+  },
+  {
+    "artifact_id": "fpocket:pocket83:vertices",
+    "artifact_type": "fpocket_alpha_spheres",
+    "generated_by": "pocket_platform.fpocket",
+    "path": "fpocket\\docker_work\\gsk3b_out\\pockets\\pocket83_vert.pqr",
+    "provenance": "fpocket alpha-sphere vertex output",
+    "sha256": "076f99bd1a80c2d460463cae18e1189f2d4fde053e77483f7464d6a768a1b7c7"
+  },
+  {
+    "artifact_id": "grid:pocket1_grid:xyz",
+    "artifact_type": "xyz",
+    "generated_by": "pocket_platform.grid",
+    "path": "grid\\pocket1_grid.xyz",
+    "provenance": "final grid XYZ export",
+    "sha256": "be5c519c6d609328e2c4fe94d210e44acc94a90b4b556dd58704a85319801a1f"
+  },
+  {
+    "artifact_id": "grid:pocket1_grid:pdb",
+    "artifact_type": "pdb",
+    "generated_by": "pocket_platform.grid",
+    "path": "grid\\pocket1_grid.pdb",
+    "provenance": "final grid PDB-like export",
+    "sha256": "56675882051153add58e3c9daae90591d7a611531707b2d02704ea6c4a6172aa"
+  },
+  {
+    "artifact_id": "grid:pocket1_grid:csv",
+    "artifact_type": "csv",
+    "generated_by": "pocket_platform.grid",
+    "path": "grid\\pocket1_grid.csv",
+    "provenance": "final grid CSV export",
+    "sha256": "334d4bf98d6bb2217eb6b9dd688f64424b80b897b586213fafc79d3e9fa8d4c3"
+  },
+  {
+    "artifact_id": "report:complete",
+    "artifact_type": "json",
+    "generated_by": "pocket_platform.orchestration",
+    "path": "report\\analysis_report.json",
+    "provenance": "complete pocket analysis report",
+    "sha256": "0b143da8ccc88aeb1b6ede69908058bc0b0d0ecc3b8d9891b4ce5882ab4bbe46"
+  },
+  {
+    "artifact_id": "grid:docking_box",
+    "artifact_type": "json",
+    "generated_by": "pocket_platform.validation.stage8",
+    "path": "grid\\docking_box.json",
+    "provenance": "Stage 8 docking box derived from frozen final grid points",
+    "sha256": "82b8da9abf8702eb100a4d547aee968fcdde032c53fd6d38aed71294ef0c7321"
+  },
+  {
+    "artifact_id": "grid:vina_conf",
+    "artifact_type": "text",
+    "generated_by": "pocket_platform.validation.stage8",
+    "path": "grid\\vina.conf",
+    "provenance": "Stage 8 Vina config derived from frozen final grid points",
+    "sha256": "4be715cc8fc1c1004d060ece0e8eaf59c83da7bf8e2917fec1d98eec9c6c9bcf"
+  }
+]

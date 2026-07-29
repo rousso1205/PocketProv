@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-07-29T03:45:36.896969Z",
+  "checks": [
+    {
+      "failure_category": null,
+      "message": null,
+      "name": "input_pdf",
+      "passed": true
+    },
+    {
+      "failure_category": null,
+      "message": null,
+      "name": "input_structure",
+      "passed": true
+    },
+    {
+      "failure_category": null,
+      "message": null,
+      "name": "writable_report_directory",
+      "passed": true
+    },
+    {
+      "failure_category": null,
+      "message": null,
+      "name": "writable_job_root",
+      "passed": true
+    },
+    {
+      "failure_category": null,
+      "message": null,
+      "name": "grobid",
+      "passed": true
+    },
+    {
+      "failure_category": null,
+      "message": null,
+      "name": "ollama_model",
+      "passed": true
+    },
+    {
+      "failure_category": null,
+      "message": null,
+      "name": "docker_cli",
+      "passed": true
+    },
+    {
+      "failure_category": null,
+      "message": null,
+      "name": "fpocket_docker_image",
+      "passed": true
+    },
+    {
+      "failure_category": null,
+      "message": null,
+      "name": "fpocket_docker_help",
+      "passed": true
+    }
+  ],
+  "passed": true
+}
