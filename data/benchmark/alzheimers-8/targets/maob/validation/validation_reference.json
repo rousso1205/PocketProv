@@ -1,0 +1,15 @@
+{
+  "target_id": "maob",
+  "validation_status": "prepared",
+  "validation_mode": "post_hoc_only",
+  "known_ligand_resnames": ["SAG"],
+  "ligand_copies": [
+    {"resname": "SAG", "chain_id": "A", "residue_number": 601},
+    {"resname": "SAG", "chain_id": "B", "residue_number": 601}
+  ],
+  "excluded_hetero_resnames": ["FAD", "HOH"],
+  "known_site_residues": [],
+  "scientific_use": "post_hoc_validation_only",
+  "production_exclusion": "must_not_influence_matching_ranking_or_grid_generation",
+  "notes": "SAG is the retrospective inhibitor ligand reference. FAD is a cofactor and is excluded from ligand-validation scoring."
+}

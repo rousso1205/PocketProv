@@ -1,0 +1,638 @@
+{
+  "production_impact": "none",
+  "scientific_use": "retrospective_validation_only",
+  "summary": {
+    "benchmark_name": "alzheimers-eight-target-readiness",
+    "evaluated_target_count": 6,
+    "failed_preflight_count": 0,
+    "mean_alpha_sphere_coverage": 0.5555555555555556,
+    "mean_ligand_box_coverage": 0.5527777777777777,
+    "mean_ligand_grid_coverage": 0.5555555555555556,
+    "preflight_passed_count": 8,
+    "prepared_but_not_evaluable_count": 2,
+    "target_count": 8,
+    "targets_with_ligand_atoms": 8,
+    "warnings": [
+      "post_hoc_metrics_are_not_production_inputs",
+      "null_values_mean_missing_or_unavailable_not_zero"
+    ]
+  },
+  "targets": [
+    {
+      "alpha_sphere_coverage": {
+        "reason": null,
+        "value": 0.5
+      },
+      "evaluation_status": "evaluated",
+      "known_site_residue_recall": {
+        "reason": "known_site_residues_not_supplied",
+        "value": null
+      },
+      "ligand_atom_count": 60,
+      "ligand_box_coverage": {
+        "reason": null,
+        "value": 0.48333333333333334
+      },
+      "ligand_copy_count": 2,
+      "ligand_grid_coverage": {
+        "reason": null,
+        "value": 0.5
+      },
+      "limitations": [
+        "post_hoc_validation_only",
+        "ligand_coordinates_do_not_influence_matching_ranking_or_grid_generation",
+        "stage19_policy_outputs_are_read_only"
+      ],
+      "preflight": {
+        "configured_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 601,
+            "resname": "H0L"
+          },
+          {
+            "chain_id": "B",
+            "insertion_code": null,
+            "residue_number": 601,
+            "resname": "H0L"
+          }
+        ],
+        "errors": [],
+        "found_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 601,
+            "resname": "H0L"
+          },
+          {
+            "chain_id": "B",
+            "insertion_code": null,
+            "residue_number": 601,
+            "resname": "H0L"
+          }
+        ],
+        "missing_ligand_copies": [],
+        "status": "pass",
+        "structure_path": "structure/ACHE.pdb",
+        "target_id": "ache",
+        "validation_reference_path": "validation/validation_reference.json",
+        "warnings": [
+          "validation_reference_is_post_hoc_only"
+        ]
+      },
+      "protein_class": "Kinase",
+      "selected_pocket_kind": "unmerged",
+      "selected_result_id": "pocket1",
+      "stage8_usable": true,
+      "target_id": "ache",
+      "target_name": "acetylcholnestrase",
+      "validation_status": "prepared",
+      "warnings": [
+        "retrospective_only_not_used_for_production_decisions",
+        "validation_reference_is_post_hoc_only"
+      ]
+    },
+    {
+      "alpha_sphere_coverage": {
+        "reason": null,
+        "value": 0.5
+      },
+      "evaluation_status": "evaluated",
+      "known_site_residue_recall": {
+        "reason": null,
+        "value": 1.0
+      },
+      "ligand_atom_count": 52,
+      "ligand_box_coverage": {
+        "reason": null,
+        "value": 0.5
+      },
+      "ligand_copy_count": 2,
+      "ligand_grid_coverage": {
+        "reason": null,
+        "value": 0.5
+      },
+      "limitations": [
+        "post_hoc_validation_only",
+        "ligand_coordinates_do_not_influence_matching_ranking_or_grid_generation",
+        "stage19_policy_outputs_are_read_only"
+      ],
+      "preflight": {
+        "configured_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 401,
+            "resname": "ZQS"
+          },
+          {
+            "chain_id": "B",
+            "insertion_code": null,
+            "residue_number": 401,
+            "resname": "ZQS"
+          }
+        ],
+        "errors": [],
+        "found_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 401,
+            "resname": "ZQS"
+          },
+          {
+            "chain_id": "B",
+            "insertion_code": null,
+            "residue_number": 401,
+            "resname": "ZQS"
+          }
+        ],
+        "missing_ligand_copies": [],
+        "status": "pass",
+        "structure_path": "structure/BACE1.pdb",
+        "target_id": "bace1",
+        "validation_reference_path": "validation/validation_reference.json",
+        "warnings": [
+          "validation_reference_is_post_hoc_only"
+        ]
+      },
+      "protein_class": "aspartyl protease",
+      "selected_pocket_kind": "unmerged",
+      "selected_result_id": "pocket2",
+      "stage8_usable": true,
+      "target_id": "bace1",
+      "target_name": "Beta-secretase 1",
+      "validation_status": "prepared",
+      "warnings": [
+        "retrospective_only_not_used_for_production_decisions",
+        "validation_reference_is_post_hoc_only"
+      ]
+    },
+    {
+      "alpha_sphere_coverage": {
+        "reason": null,
+        "value": 1.0
+      },
+      "evaluation_status": "evaluated",
+      "known_site_residue_recall": {
+        "reason": "known_site_residues_not_supplied",
+        "value": null
+      },
+      "ligand_atom_count": 15,
+      "ligand_box_coverage": {
+        "reason": null,
+        "value": 1.0
+      },
+      "ligand_copy_count": 1,
+      "ligand_grid_coverage": {
+        "reason": null,
+        "value": 1.0
+      },
+      "limitations": [
+        "post_hoc_validation_only",
+        "ligand_coordinates_do_not_influence_matching_ranking_or_grid_generation",
+        "stage19_policy_outputs_are_read_only"
+      ],
+      "preflight": {
+        "configured_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 701,
+            "resname": "THA"
+          }
+        ],
+        "errors": [],
+        "found_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 701,
+            "resname": "THA"
+          }
+        ],
+        "missing_ligand_copies": [],
+        "status": "pass",
+        "structure_path": "structure/BCHE.pdb",
+        "target_id": "bche",
+        "validation_reference_path": "validation/validation_reference.json",
+        "warnings": [
+          "validation_reference_is_post_hoc_only"
+        ]
+      },
+      "protein_class": "Protease",
+      "selected_pocket_kind": "unmerged",
+      "selected_result_id": "pocket1",
+      "stage8_usable": true,
+      "target_id": "bche",
+      "target_name": "Butyrylcholinesterase",
+      "validation_status": "prepared",
+      "warnings": [
+        "retrospective_only_not_used_for_production_decisions",
+        "validation_reference_is_post_hoc_only"
+      ]
+    },
+    {
+      "alpha_sphere_coverage": {
+        "reason": "stage8_evidence_not_usable",
+        "value": null
+      },
+      "evaluation_status": "prepared_but_not_evaluable",
+      "known_site_residue_recall": {
+        "reason": "known_site_residues_not_supplied",
+        "value": null
+      },
+      "ligand_atom_count": 21,
+      "ligand_box_coverage": {
+        "reason": "stage8_evidence_not_usable",
+        "value": null
+      },
+      "ligand_copy_count": 1,
+      "ligand_grid_coverage": {
+        "reason": "stage8_evidence_not_usable",
+        "value": null
+      },
+      "limitations": [
+        "post_hoc_validation_only",
+        "ligand_coordinates_do_not_influence_matching_ranking_or_grid_generation",
+        "stage19_policy_outputs_are_read_only"
+      ],
+      "preflight": {
+        "configured_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 506,
+            "resname": "OIN"
+          }
+        ],
+        "errors": [],
+        "found_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 506,
+            "resname": "OIN"
+          }
+        ],
+        "missing_ligand_copies": [],
+        "status": "pass",
+        "structure_path": "structure/CHRM1.pdb",
+        "target_id": "chrm1",
+        "validation_reference_path": "validation/validation_reference.json",
+        "warnings": [
+          "validation_reference_is_post_hoc_only",
+          "target_marked_prepared_but_not_evaluable"
+        ]
+      },
+      "protein_class": "GPCR",
+      "selected_pocket_kind": null,
+      "selected_result_id": null,
+      "stage8_usable": false,
+      "target_id": "chrm1",
+      "target_name": "Muscarinic_M1_Receptor",
+      "validation_status": "prepared_but_not_evaluable",
+      "warnings": [
+        "retrospective_only_not_used_for_production_decisions",
+        "stage8_evidence_not_usable",
+        "target_marked_prepared_but_not_evaluable",
+        "target_prepared_but_not_evaluable",
+        "validation_reference_is_post_hoc_only"
+      ]
+    },
+    {
+      "alpha_sphere_coverage": {
+        "reason": null,
+        "value": 0.5
+      },
+      "evaluation_status": "evaluated",
+      "known_site_residue_recall": {
+        "reason": null,
+        "value": 0.8333333333333334
+      },
+      "ligand_atom_count": 44,
+      "ligand_box_coverage": {
+        "reason": null,
+        "value": 0.5
+      },
+      "ligand_copy_count": 2,
+      "ligand_grid_coverage": {
+        "reason": null,
+        "value": 0.5
+      },
+      "limitations": [
+        "post_hoc_validation_only",
+        "ligand_coordinates_do_not_influence_matching_ranking_or_grid_generation",
+        "stage19_policy_outputs_are_read_only"
+      ],
+      "preflight": {
+        "configured_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 501,
+            "resname": "MRI"
+          },
+          {
+            "chain_id": "B",
+            "insertion_code": null,
+            "residue_number": 501,
+            "resname": "MRI"
+          }
+        ],
+        "errors": [],
+        "found_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 501,
+            "resname": "MRI"
+          },
+          {
+            "chain_id": "B",
+            "insertion_code": null,
+            "residue_number": 501,
+            "resname": "MRI"
+          }
+        ],
+        "missing_ligand_copies": [],
+        "status": "pass",
+        "structure_path": "structure/gsk3b.pdb",
+        "target_id": "gsk3b",
+        "validation_reference_path": "validation/validation_reference.json",
+        "warnings": [
+          "validation_reference_is_post_hoc_only"
+        ]
+      },
+      "protein_class": "Kinase",
+      "selected_pocket_kind": "unmerged",
+      "selected_result_id": "pocket1",
+      "stage8_usable": true,
+      "target_id": "gsk3b",
+      "target_name": "Glycogen_Synthase_Kinase_3_Beta",
+      "validation_status": "prepared",
+      "warnings": [
+        "retrospective_only_not_used_for_production_decisions",
+        "validation_reference_is_post_hoc_only"
+      ]
+    },
+    {
+      "alpha_sphere_coverage": {
+        "reason": "stage8_evidence_not_usable",
+        "value": null
+      },
+      "evaluation_status": "prepared_but_not_evaluable",
+      "known_site_residue_recall": {
+        "reason": "known_site_residues_not_supplied",
+        "value": null
+      },
+      "ligand_atom_count": 57,
+      "ligand_box_coverage": {
+        "reason": "stage8_evidence_not_usable",
+        "value": null
+      },
+      "ligand_copy_count": 3,
+      "ligand_grid_coverage": {
+        "reason": "stage8_evidence_not_usable",
+        "value": null
+      },
+      "limitations": [
+        "post_hoc_validation_only",
+        "ligand_coordinates_do_not_influence_matching_ranking_or_grid_generation",
+        "stage19_policy_outputs_are_read_only"
+      ],
+      "preflight": {
+        "configured_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 407,
+            "resname": "SHH"
+          },
+          {
+            "chain_id": "B",
+            "insertion_code": null,
+            "residue_number": 408,
+            "resname": "SHH"
+          },
+          {
+            "chain_id": "C",
+            "insertion_code": null,
+            "residue_number": 406,
+            "resname": "SHH"
+          }
+        ],
+        "errors": [],
+        "found_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 407,
+            "resname": "SHH"
+          },
+          {
+            "chain_id": "B",
+            "insertion_code": null,
+            "residue_number": 408,
+            "resname": "SHH"
+          },
+          {
+            "chain_id": "C",
+            "insertion_code": null,
+            "residue_number": 406,
+            "resname": "SHH"
+          }
+        ],
+        "missing_ligand_copies": [],
+        "status": "pass",
+        "structure_path": "structure/HDAC2.pdb",
+        "target_id": "hdac2",
+        "validation_reference_path": "validation/validation_reference.json",
+        "warnings": [
+          "validation_reference_is_post_hoc_only",
+          "target_marked_prepared_but_not_evaluable"
+        ]
+      },
+      "protein_class": "histone_deacetylase",
+      "selected_pocket_kind": null,
+      "selected_result_id": null,
+      "stage8_usable": false,
+      "target_id": "hdac2",
+      "target_name": "Histone_Deacetylase_2",
+      "validation_status": "prepared_but_not_evaluable",
+      "warnings": [
+        "retrospective_only_not_used_for_production_decisions",
+        "stage8_evidence_not_usable",
+        "target_marked_prepared_but_not_evaluable",
+        "target_prepared_but_not_evaluable",
+        "validation_reference_is_post_hoc_only"
+      ]
+    },
+    {
+      "alpha_sphere_coverage": {
+        "reason": null,
+        "value": 0.5
+      },
+      "evaluation_status": "evaluated",
+      "known_site_residue_recall": {
+        "reason": "known_site_residues_not_supplied",
+        "value": null
+      },
+      "ligand_atom_count": 44,
+      "ligand_box_coverage": {
+        "reason": null,
+        "value": 0.5
+      },
+      "ligand_copy_count": 2,
+      "ligand_grid_coverage": {
+        "reason": null,
+        "value": 0.5
+      },
+      "limitations": [
+        "post_hoc_validation_only",
+        "ligand_coordinates_do_not_influence_matching_ranking_or_grid_generation",
+        "stage19_policy_outputs_are_read_only"
+      ],
+      "preflight": {
+        "configured_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 601,
+            "resname": "SAG"
+          },
+          {
+            "chain_id": "B",
+            "insertion_code": null,
+            "residue_number": 601,
+            "resname": "SAG"
+          }
+        ],
+        "errors": [],
+        "found_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 601,
+            "resname": "SAG"
+          },
+          {
+            "chain_id": "B",
+            "insertion_code": null,
+            "residue_number": 601,
+            "resname": "SAG"
+          }
+        ],
+        "missing_ligand_copies": [],
+        "status": "pass",
+        "structure_path": "structure/MAOB.pdb",
+        "target_id": "maob",
+        "validation_reference_path": "validation/validation_reference.json",
+        "warnings": [
+          "validation_reference_is_post_hoc_only"
+        ]
+      },
+      "protein_class": "oxidoreductases",
+      "selected_pocket_kind": "unmerged",
+      "selected_result_id": "pocket2",
+      "stage8_usable": true,
+      "target_id": "maob",
+      "target_name": "Monoamine_Oxidase_B",
+      "validation_status": "prepared",
+      "warnings": [
+        "retrospective_only_not_used_for_production_decisions",
+        "validation_reference_is_post_hoc_only"
+      ]
+    },
+    {
+      "alpha_sphere_coverage": {
+        "reason": null,
+        "value": 0.3333333333333333
+      },
+      "evaluation_status": "evaluated",
+      "known_site_residue_recall": {
+        "reason": "known_site_residues_not_supplied",
+        "value": null
+      },
+      "ligand_atom_count": 63,
+      "ligand_box_coverage": {
+        "reason": null,
+        "value": 0.3333333333333333
+      },
+      "ligand_copy_count": 3,
+      "ligand_grid_coverage": {
+        "reason": null,
+        "value": 0.3333333333333333
+      },
+      "limitations": [
+        "post_hoc_validation_only",
+        "ligand_coordinates_do_not_influence_matching_ranking_or_grid_generation",
+        "stage19_policy_outputs_are_read_only"
+      ],
+      "preflight": {
+        "configured_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 301,
+            "resname": "61W"
+          },
+          {
+            "chain_id": "B",
+            "insertion_code": null,
+            "residue_number": 301,
+            "resname": "61W"
+          },
+          {
+            "chain_id": "C",
+            "insertion_code": null,
+            "residue_number": 301,
+            "resname": "61W"
+          }
+        ],
+        "errors": [],
+        "found_ligand_copies": [
+          {
+            "chain_id": "A",
+            "insertion_code": null,
+            "residue_number": 301,
+            "resname": "61W"
+          },
+          {
+            "chain_id": "B",
+            "insertion_code": null,
+            "residue_number": 301,
+            "resname": "61W"
+          },
+          {
+            "chain_id": "C",
+            "insertion_code": null,
+            "residue_number": 301,
+            "resname": "61W"
+          }
+        ],
+        "missing_ligand_copies": [],
+        "status": "pass",
+        "structure_path": "structure/SIGMAR1.pdb",
+        "target_id": "sigmar1",
+        "validation_reference_path": "validation/validation_reference.json",
+        "warnings": [
+          "validation_reference_is_post_hoc_only"
+        ]
+      },
+      "protein_class": "protease",
+      "selected_pocket_kind": "unmerged",
+      "selected_result_id": "pocket2",
+      "stage8_usable": true,
+      "target_id": "sigmar1",
+      "target_name": "Sigma_1_Receptor",
+      "validation_status": "prepared",
+      "warnings": [
+        "retrospective_only_not_used_for_production_decisions",
+        "validation_reference_is_post_hoc_only"
+      ]
+    }
+  ]
+}

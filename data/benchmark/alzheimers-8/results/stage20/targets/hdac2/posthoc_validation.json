@@ -1,0 +1,92 @@
+{
+  "alpha_sphere_coverage": {
+    "reason": "stage8_evidence_not_usable",
+    "value": null
+  },
+  "evaluation_status": "prepared_but_not_evaluable",
+  "known_site_residue_recall": {
+    "reason": "known_site_residues_not_supplied",
+    "value": null
+  },
+  "ligand_atom_count": 57,
+  "ligand_box_coverage": {
+    "reason": "stage8_evidence_not_usable",
+    "value": null
+  },
+  "ligand_copy_count": 3,
+  "ligand_grid_coverage": {
+    "reason": "stage8_evidence_not_usable",
+    "value": null
+  },
+  "limitations": [
+    "post_hoc_validation_only",
+    "ligand_coordinates_do_not_influence_matching_ranking_or_grid_generation",
+    "stage19_policy_outputs_are_read_only"
+  ],
+  "preflight": {
+    "configured_ligand_copies": [
+      {
+        "chain_id": "A",
+        "insertion_code": null,
+        "residue_number": 407,
+        "resname": "SHH"
+      },
+      {
+        "chain_id": "B",
+        "insertion_code": null,
+        "residue_number": 408,
+        "resname": "SHH"
+      },
+      {
+        "chain_id": "C",
+        "insertion_code": null,
+        "residue_number": 406,
+        "resname": "SHH"
+      }
+    ],
+    "errors": [],
+    "found_ligand_copies": [
+      {
+        "chain_id": "A",
+        "insertion_code": null,
+        "residue_number": 407,
+        "resname": "SHH"
+      },
+      {
+        "chain_id": "B",
+        "insertion_code": null,
+        "residue_number": 408,
+        "resname": "SHH"
+      },
+      {
+        "chain_id": "C",
+        "insertion_code": null,
+        "residue_number": 406,
+        "resname": "SHH"
+      }
+    ],
+    "missing_ligand_copies": [],
+    "status": "pass",
+    "structure_path": "structure/HDAC2.pdb",
+    "target_id": "hdac2",
+    "validation_reference_path": "validation/validation_reference.json",
+    "warnings": [
+      "validation_reference_is_post_hoc_only",
+      "target_marked_prepared_but_not_evaluable"
+    ]
+  },
+  "protein_class": "histone_deacetylase",
+  "selected_pocket_kind": null,
+  "selected_result_id": null,
+  "stage8_usable": false,
+  "target_id": "hdac2",
+  "target_name": "Histone_Deacetylase_2",
+  "validation_status": "prepared_but_not_evaluable",
+  "warnings": [
+    "retrospective_only_not_used_for_production_decisions",
+    "stage8_evidence_not_usable",
+    "target_marked_prepared_but_not_evaluable",
+    "target_prepared_but_not_evaluable",
+    "validation_reference_is_post_hoc_only"
+  ]
+}

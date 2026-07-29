@@ -1,0 +1,76 @@
+{
+  "alpha_sphere_coverage": {
+    "reason": null,
+    "value": 0.5
+  },
+  "evaluation_status": "evaluated",
+  "known_site_residue_recall": {
+    "reason": "known_site_residues_not_supplied",
+    "value": null
+  },
+  "ligand_atom_count": 44,
+  "ligand_box_coverage": {
+    "reason": null,
+    "value": 0.5
+  },
+  "ligand_copy_count": 2,
+  "ligand_grid_coverage": {
+    "reason": null,
+    "value": 0.5
+  },
+  "limitations": [
+    "post_hoc_validation_only",
+    "ligand_coordinates_do_not_influence_matching_ranking_or_grid_generation",
+    "stage19_policy_outputs_are_read_only"
+  ],
+  "preflight": {
+    "configured_ligand_copies": [
+      {
+        "chain_id": "A",
+        "insertion_code": null,
+        "residue_number": 601,
+        "resname": "SAG"
+      },
+      {
+        "chain_id": "B",
+        "insertion_code": null,
+        "residue_number": 601,
+        "resname": "SAG"
+      }
+    ],
+    "errors": [],
+    "found_ligand_copies": [
+      {
+        "chain_id": "A",
+        "insertion_code": null,
+        "residue_number": 601,
+        "resname": "SAG"
+      },
+      {
+        "chain_id": "B",
+        "insertion_code": null,
+        "residue_number": 601,
+        "resname": "SAG"
+      }
+    ],
+    "missing_ligand_copies": [],
+    "status": "pass",
+    "structure_path": "structure/MAOB.pdb",
+    "target_id": "maob",
+    "validation_reference_path": "validation/validation_reference.json",
+    "warnings": [
+      "validation_reference_is_post_hoc_only"
+    ]
+  },
+  "protein_class": "oxidoreductases",
+  "selected_pocket_kind": "unmerged",
+  "selected_result_id": "pocket2",
+  "stage8_usable": true,
+  "target_id": "maob",
+  "target_name": "Monoamine_Oxidase_B",
+  "validation_status": "prepared",
+  "warnings": [
+    "retrospective_only_not_used_for_production_decisions",
+    "validation_reference_is_post_hoc_only"
+  ]
+}

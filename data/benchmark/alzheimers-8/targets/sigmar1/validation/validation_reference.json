@@ -1,0 +1,16 @@
+{
+  "target_id": "sigmar1",
+  "validation_status": "prepared",
+  "validation_mode": "post_hoc_only",
+  "known_ligand_resnames": ["61W"],
+  "ligand_copies": [
+    {"resname": "61W", "chain_id": "A", "residue_number": 301},
+    {"resname": "61W", "chain_id": "B", "residue_number": 301},
+    {"resname": "61W", "chain_id": "C", "residue_number": 301}
+  ],
+  "excluded_hetero_resnames": ["SO4", "OLC", "HOH"],
+  "known_site_residues": [],
+  "scientific_use": "post_hoc_validation_only",
+  "production_exclusion": "must_not_influence_matching_ranking_or_grid_generation",
+  "notes": "61W is the retrospective ligand reference. Sulfate and OLC lipid-like hetero groups are excluded."
+}

@@ -1,0 +1,64 @@
+{
+  "alpha_sphere_coverage": {
+    "reason": null,
+    "value": 1.0
+  },
+  "evaluation_status": "evaluated",
+  "known_site_residue_recall": {
+    "reason": "known_site_residues_not_supplied",
+    "value": null
+  },
+  "ligand_atom_count": 15,
+  "ligand_box_coverage": {
+    "reason": null,
+    "value": 1.0
+  },
+  "ligand_copy_count": 1,
+  "ligand_grid_coverage": {
+    "reason": null,
+    "value": 1.0
+  },
+  "limitations": [
+    "post_hoc_validation_only",
+    "ligand_coordinates_do_not_influence_matching_ranking_or_grid_generation",
+    "stage19_policy_outputs_are_read_only"
+  ],
+  "preflight": {
+    "configured_ligand_copies": [
+      {
+        "chain_id": "A",
+        "insertion_code": null,
+        "residue_number": 701,
+        "resname": "THA"
+      }
+    ],
+    "errors": [],
+    "found_ligand_copies": [
+      {
+        "chain_id": "A",
+        "insertion_code": null,
+        "residue_number": 701,
+        "resname": "THA"
+      }
+    ],
+    "missing_ligand_copies": [],
+    "status": "pass",
+    "structure_path": "structure/BCHE.pdb",
+    "target_id": "bche",
+    "validation_reference_path": "validation/validation_reference.json",
+    "warnings": [
+      "validation_reference_is_post_hoc_only"
+    ]
+  },
+  "protein_class": "Protease",
+  "selected_pocket_kind": "unmerged",
+  "selected_result_id": "pocket1",
+  "stage8_usable": true,
+  "target_id": "bche",
+  "target_name": "Butyrylcholinesterase",
+  "validation_status": "prepared",
+  "warnings": [
+    "retrospective_only_not_used_for_production_decisions",
+    "validation_reference_is_post_hoc_only"
+  ]
+}

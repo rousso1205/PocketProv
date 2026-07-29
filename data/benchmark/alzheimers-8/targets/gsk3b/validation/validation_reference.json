@@ -1,0 +1,15 @@
+{
+  "target_id": "gsk3b",
+  "validation_status": "prepared",
+  "validation_mode": "post_hoc_only",
+  "known_ligand_resnames": ["MRI"],
+  "ligand_copies": [
+    {"resname": "MRI", "chain_id": "A", "residue_number": 501},
+    {"resname": "MRI", "chain_id": "B", "residue_number": 501}
+  ],
+  "excluded_hetero_resnames": ["PTR", "GOL", "HOH"],
+  "known_site_residues": ["Lys85", "Asp133", "Val135", "Gln185", "Leu188", "Asp200"],
+  "scientific_use": "post_hoc_validation_only",
+  "production_exclusion": "must_not_influence_matching_ranking_or_grid_generation",
+  "notes": "MRI is the retrospective ligand reference. PTR is a modified residue and is excluded as a validation ligand."
+}

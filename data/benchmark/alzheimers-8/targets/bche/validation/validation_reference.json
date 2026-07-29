@@ -1,0 +1,14 @@
+{
+  "target_id": "bche",
+  "validation_status": "prepared",
+  "validation_mode": "post_hoc_only",
+  "known_ligand_resnames": ["THA"],
+  "ligand_copies": [
+    {"resname": "THA", "chain_id": "A", "residue_number": 701}
+  ],
+  "excluded_hetero_resnames": ["NAG", "FUL", "FUC", "GOL", "SO4", "CL", "FPK", "UNX", "HOH"],
+  "known_site_residues": [],
+  "scientific_use": "post_hoc_validation_only",
+  "production_exclusion": "must_not_influence_matching_ranking_or_grid_generation",
+  "notes": "THA is the retrospective ligand reference. Sugars, solvent molecules, ions, glycerol, sulfate, and unknown atoms/ions are excluded."
+}

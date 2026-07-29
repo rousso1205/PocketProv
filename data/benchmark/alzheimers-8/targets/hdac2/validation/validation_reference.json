@@ -1,0 +1,16 @@
+{
+  "target_id": "hdac2",
+  "validation_status": "prepared_but_not_evaluable",
+  "validation_mode": "post_hoc_only",
+  "known_ligand_resnames": ["SHH"],
+  "ligand_copies": [
+    {"resname": "SHH", "chain_id": "A", "residue_number": 407},
+    {"resname": "SHH", "chain_id": "B", "residue_number": 408},
+    {"resname": "SHH", "chain_id": "C", "residue_number": 406}
+  ],
+  "excluded_hetero_resnames": ["ZN", "CA", "NA", "PG4", "NHE", "HOH"],
+  "known_site_residues": [],
+  "scientific_use": "post_hoc_validation_only",
+  "production_exclusion": "must_not_influence_matching_ranking_or_grid_generation",
+  "notes": "SHH is the retrospective ligand reference. Zinc, calcium, sodium, PEG-like molecules, buffer molecules, and waters are excluded. HDAC2 is prepared but not evaluable until Stage 8 produces usable evidence."
+}

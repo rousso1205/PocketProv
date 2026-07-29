@@ -1,0 +1,15 @@
+{
+  "target_id": "ache",
+  "validation_status": "prepared",
+  "validation_mode": "post_hoc_only",
+  "known_ligand_resnames": ["H0L"],
+  "ligand_copies": [
+    {"resname": "H0L", "chain_id": "A", "residue_number": 601},
+    {"resname": "H0L", "chain_id": "B", "residue_number": 601}
+  ],
+  "excluded_hetero_resnames": ["NAG", "FUC", "HOH"],
+  "known_site_residues": [],
+  "scientific_use": "post_hoc_validation_only",
+  "production_exclusion": "must_not_influence_matching_ranking_or_grid_generation",
+  "notes": "H0L is the retrospective ligand reference. NAG and FUC are glycosylation-related hetero groups and are excluded."
+}

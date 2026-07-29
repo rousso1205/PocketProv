@@ -1,0 +1,14 @@
+{
+  "target_id": "chrm1",
+  "validation_status": "prepared_but_not_evaluable",
+  "validation_mode": "post_hoc_only",
+  "known_ligand_resnames": ["OIN"],
+  "ligand_copies": [
+    {"resname": "OIN", "chain_id": "A", "residue_number": 506}
+  ],
+  "excluded_hetero_resnames": ["ACM", "Y01", "HOH"],
+  "known_site_residues": [],
+  "scientific_use": "post_hoc_validation_only",
+  "production_exclusion": "must_not_influence_matching_ranking_or_grid_generation",
+  "notes": "OIN is the retrospective ligand reference. Acetamide, cholesterol hemisuccinate, and waters are excluded. CHRM1 is prepared but not evaluable until Stage 8 produces usable evidence."
+}

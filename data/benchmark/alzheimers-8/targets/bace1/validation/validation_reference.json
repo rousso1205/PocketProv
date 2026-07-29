@@ -1,0 +1,15 @@
+{
+  "target_id": "bace1",
+  "validation_status": "prepared",
+  "validation_mode": "post_hoc_only",
+  "known_ligand_resnames": ["ZQS"],
+  "ligand_copies": [
+    {"resname": "ZQS", "chain_id": "A", "residue_number": 401},
+    {"resname": "ZQS", "chain_id": "B", "residue_number": 401}
+  ],
+  "excluded_hetero_resnames": ["GOL", "HOH"],
+  "known_site_residues": ["Asp32", "Asp228", "Gly230", "Tyr71", "Trp115"],
+  "scientific_use": "post_hoc_validation_only",
+  "production_exclusion": "must_not_influence_matching_ranking_or_grid_generation",
+  "notes": "ZQS is the retrospective ligand reference. Equivalent ligand copies are preserved for chains A and B."
+}
