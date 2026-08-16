@@ -1,0 +1,254 @@
+{
+  "mappings": [
+    {
+      "ambiguity_flag": true,
+      "candidate_mappings": [
+        {
+          "chain_id": "A",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ARG96",
+          "residue_name": "ARG",
+          "residue_number": 96,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "B",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ARG96",
+          "residue_name": "ARG",
+          "residue_number": 96,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "C",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ARG96",
+          "residue_name": "ARG",
+          "residue_number": 96,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "D",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ARG96",
+          "residue_name": "ARG",
+          "residue_number": 96,
+          "sequence_alignment_position": null
+        }
+      ],
+      "insertion_code": null,
+      "literature_residue_name": "ARG",
+      "literature_residue_number": 96,
+      "mapped_chain": null,
+      "mapped_normalized_label": null,
+      "mapped_pdb_residue_name": null,
+      "mapped_pdb_residue_number": null,
+      "mapping_confidence": null,
+      "mapping_method": null,
+      "mapping_status": "ambiguous",
+      "mapping_warnings": [
+        "accepted_direct_numbering_fallback",
+        "multiple compatible chain mappings"
+      ],
+      "normalized_literature_label": "ARG96",
+      "residue_identity_agreement": null,
+      "sequence_alignment_position": null,
+      "source_unique_residue": {
+        "catalytic_or_functional_support": false,
+        "computational_support": false,
+        "conflicts": [],
+        "crystallographic_support": false,
+        "evidence_record_ids": [
+          "evidence-0004-0007"
+        ],
+        "evidence_records": [
+          {
+            "article_id": "gsk3b-8vme-article-0004",
+            "article_title": "Structural and functional effects of phosphopriming and scaffolding in the kinase GSK-3\u03b2",
+            "chain_id": null,
+            "confidence": 0.9,
+            "evidence_id": "evidence-0004-0007",
+            "evidence_type": "mutagenesis",
+            "experimental_method": "mutagenesis",
+            "residue_name": "ARG",
+            "residue_number": 96,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.95,
+            "residue_owner_reason": "explicit_target_protein_residue_context",
+            "residue_raw": "Arg96",
+            "section_title": "Functional effects of mutations in the GSK-3\u03b2 phosphopriming pocket",
+            "source_filename": "gsk3b_8vme_article4.pdf",
+            "source_text": "Arg 96 is one of three positively charged residues in the priming pocket that interact with the phosphoryl group (12,13), and the R96A mutation has large detrimental effects on GSK-3\u03b2 reactions with phosphoprimed substrates (10).",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Glycogen synthase kinase-3 beta",
+            "warnings": []
+          }
+        ],
+        "evidence_types": [
+          "mutagenesis"
+        ],
+        "experimental_methods": [
+          "mutagenesis"
+        ],
+        "explicitly_reported_chains": [],
+        "ligand_or_substrate_contact_support": false,
+        "mutagenesis_support": true,
+        "normalized_label": "ARG96",
+        "regulatory_or_allosteric_support": false,
+        "residue_name": "ARG",
+        "residue_number": 96,
+        "review_support": false,
+        "source_sections": [
+          "Functional effects of mutations in the GSK-3\u03b2 phosphopriming pocket"
+        ],
+        "support_category": "primary_experimental",
+        "supporting_article_count": 1,
+        "supporting_article_ids": [
+          "gsk3b-8vme-article-0004"
+        ],
+        "target_id": "gsk3b-8vme",
+        "total_mentions": 1,
+        "unique_residue_id": "gsk3b-8vme:ARG96",
+        "warnings": []
+      },
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "unique_residue_id": "gsk3b-8vme:ARG96"
+    },
+    {
+      "ambiguity_flag": true,
+      "candidate_mappings": [
+        {
+          "chain_id": "A",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "PTR216",
+          "residue_name": "PTR",
+          "residue_number": 216,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "B",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "PTR216",
+          "residue_name": "PTR",
+          "residue_number": 216,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "C",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "PTR216",
+          "residue_name": "PTR",
+          "residue_number": 216,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "D",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "PTR216",
+          "residue_name": "PTR",
+          "residue_number": 216,
+          "sequence_alignment_position": null
+        }
+      ],
+      "insertion_code": null,
+      "literature_residue_name": "TYR",
+      "literature_residue_number": 216,
+      "mapped_chain": null,
+      "mapped_normalized_label": null,
+      "mapped_pdb_residue_name": null,
+      "mapped_pdb_residue_number": null,
+      "mapping_confidence": null,
+      "mapping_method": null,
+      "mapping_status": "ambiguous",
+      "mapping_warnings": [
+        "accepted_direct_numbering_fallback",
+        "multiple compatible chain mappings"
+      ],
+      "normalized_literature_label": "TYR216",
+      "residue_identity_agreement": null,
+      "sequence_alignment_position": null,
+      "source_unique_residue": {
+        "catalytic_or_functional_support": false,
+        "computational_support": false,
+        "conflicts": [],
+        "crystallographic_support": false,
+        "evidence_record_ids": [
+          "evidence-0001-0008"
+        ],
+        "evidence_records": [
+          {
+            "article_id": "gsk3b-8vme-article-0001",
+            "article_title": "Crystal Structure of Glycogen Synthase Kinase 3\u2424: Structural Basis for Phosphate-Primed Substrate Specificity and Autoinhibition of proliferative genes such as c-Myc, which are regulated by \u2424-catenin-dependent Tcf/Lef transcription factors (He et al., 1998). Despite their common GSK3\u2424 component, the Wnt and insulin signaling pathways are insulated from each",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0001-0008",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "TYR",
+            "residue_number": 216,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.95,
+            "residue_owner_reason": "explicit_target_protein_residue_context",
+            "residue_raw": "Tyr216",
+            "section_title": "4 Figure 4 .",
+            "source_filename": "gsk3b_8vme_article1.pdf",
+            "source_text": "Phospho-Substrate Binding Model and Tyr 216 Conformation (A) Model of substrate binding to GSK3\u2424 based on structural alignment with the structure of a phosphorylase kinase-peptide substrate complex (PDB code 2PHK).",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Glycogen synthase kinase-3 beta",
+            "warnings": []
+          }
+        ],
+        "evidence_types": [
+          "ligand_or_substrate_contact"
+        ],
+        "experimental_methods": [],
+        "explicitly_reported_chains": [],
+        "ligand_or_substrate_contact_support": true,
+        "mutagenesis_support": false,
+        "normalized_label": "TYR216",
+        "regulatory_or_allosteric_support": false,
+        "residue_name": "TYR",
+        "residue_number": 216,
+        "review_support": false,
+        "source_sections": [
+          "4 Figure 4 ."
+        ],
+        "support_category": "primary_experimental",
+        "supporting_article_count": 1,
+        "supporting_article_ids": [
+          "gsk3b-8vme-article-0001"
+        ],
+        "target_id": "gsk3b-8vme",
+        "total_mentions": 1,
+        "unique_residue_id": "gsk3b-8vme:TYR216",
+        "warnings": []
+      },
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "unique_residue_id": "gsk3b-8vme:TYR216"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "article_qc_counts": {
+    "gsk3b-8vme-article-0001": {
+      "ambiguous_unresolved_residues": 31,
+      "comparison_other_protein_residues": 2,
+      "normalized_residue_mentions": 27,
+      "raw_residue_mentions": 37,
+      "substrate_peptide_residues": 3,
+      "target_mapping_eligible_residues": 1,
+      "target_protein_residues": 1
+    },
+    "gsk3b-8vme-article-0002": {
+      "ambiguous_unresolved_residues": 28,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 0,
+      "raw_residue_mentions": 28,
+      "substrate_peptide_residues": 0,
+      "target_mapping_eligible_residues": 0,
+      "target_protein_residues": 0
+    },
+    "gsk3b-8vme-article-0003": {
+      "ambiguous_unresolved_residues": 56,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 3,
+      "raw_residue_mentions": 56,
+      "substrate_peptide_residues": 0,
+      "target_mapping_eligible_residues": 0,
+      "target_protein_residues": 0
+    },
+    "gsk3b-8vme-article-0004": {
+      "ambiguous_unresolved_residues": 49,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 14,
+      "raw_residue_mentions": 53,
+      "substrate_peptide_residues": 3,
+      "target_mapping_eligible_residues": 1,
+      "target_protein_residues": 1
+    }
+  },
+  "articles_available": 4,
+  "articles_processed": 4,
+  "articles_with_at_least_one_residue_record": 4,
+  "evidence_counts_by_article": {
+    "gsk3b-8vme-article-0001": 37,
+    "gsk3b-8vme-article-0002": 28,
+    "gsk3b-8vme-article-0003": 56,
+    "gsk3b-8vme-article-0004": 53
+  },
+  "evidence_counts_by_evidence_type": {
+    "catalytic_or_functional": 7,
+    "computational_only": 9,
+    "crystallographic_structural": 3,
+    "ligand_or_substrate_contact": 6,
+    "mutagenesis": 7,
+    "regulatory_or_allosteric": 9,
+    "uncertain": 133
+  },
+  "evidence_counts_by_experimental_method": {
+    "SPR": 1,
+    "X-ray crystallography": 19,
+    "computational modeling": 9,
+    "mutagenesis": 3
+  },
+  "generated_at": "2026-08-16T07:29:41+00:00",
+  "rejected_or_uncertain_residue_mentions": 172,
+  "successfully_normalized_residue_mentions": 44,
+  "target_attributed_evidence_records": 2,
+  "target_id": "gsk3b-8vme",
+  "total_residue_mentions": 174,
+  "warnings": []
+}

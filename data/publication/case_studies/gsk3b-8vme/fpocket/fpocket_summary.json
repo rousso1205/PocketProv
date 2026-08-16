@@ -1,0 +1,38 @@
+{
+  "duration_seconds": 14.605026799999905,
+  "errors": [],
+  "execution_command": [
+    "docker",
+    "run",
+    "--rm",
+    "-v",
+    "<absolute-path>/workdir",
+    "fpocket/fpocket:4.2.3",
+    "fpocket",
+    "-f",
+    "<absolute-path>/8VME.pdb"
+  ],
+  "execution_configuration": {
+    "docker_image": "fpocket/fpocket:4.2.3",
+    "extra_arguments": [],
+    "runner_mode": "docker",
+    "timeout_seconds": 900.0
+  },
+  "fpocket_execution_success": true,
+  "fpocket_provenance": "docker:fpocket/fpocket:4.2.3",
+  "fpocket_version": null,
+  "generated_at": "2026-08-16T07:55:33+00:00",
+  "highest_druggability_score": 0.9,
+  "highest_native_fpocket_score": 4.0,
+  "median_pocket_residue_count": 9.0,
+  "median_pocket_volume": 288.617,
+  "pocket_with_largest_volume": "pocket83",
+  "requested_pdb": "8VME",
+  "structure_checksum_sha256": "ddd1e5d606b09a471188a022a04ef8b234c341c4e9cb6a140c117e3b4e42e545",
+  "target_id": "gsk3b-8vme",
+  "total_alpha_spheres_across_all_candidates": 2748,
+  "total_parsing_failures": 0,
+  "total_pockets_detected": 83,
+  "total_pockets_parsed_successfully": 83,
+  "warnings": []
+}

@@ -1,0 +1,21 @@
+{
+  "article_ids": [
+    "gsk3b-8vme-article-0001",
+    "gsk3b-8vme-article-0002",
+    "gsk3b-8vme-article-0003",
+    "gsk3b-8vme-article-0004"
+  ],
+  "generated_at": "2026-08-16T07:18:21+00:00",
+  "grobid_success_rate": 1.0,
+  "mean_sections_per_successfully_parsed_article": 31.75,
+  "pdfs_configured": 4,
+  "pdfs_failed": 0,
+  "pdfs_found": 4,
+  "pdfs_successfully_parsed": 4,
+  "requested_structure": "8VME",
+  "target_id": "gsk3b-8vme",
+  "total_figure_captions": 52,
+  "total_parsed_sections": 127,
+  "total_table_captions": 0,
+  "warnings": []
+}

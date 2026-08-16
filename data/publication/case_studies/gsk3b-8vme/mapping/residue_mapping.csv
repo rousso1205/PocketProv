@@ -1,0 +1,3 @@
+unique_residue_id,literature_residue_name,literature_residue_number,normalized_literature_label,supporting_article_count,support_category,mapping_status,mapped_chain,mapped_pdb_residue_name,mapped_pdb_residue_number,insertion_code,mapped_normalized_label,residue_identity_agreement,mapping_method,sequence_alignment_position,mapping_confidence,ambiguity_flag,candidate_mappings,mapping_warnings
+gsk3b-8vme:ARG96,ARG,96,ARG96,1,primary_experimental,ambiguous,,,,,,,,,,true,A:ARG96;B:ARG96;C:ARG96;D:ARG96,accepted_direct_numbering_fallback;multiple compatible chain mappings
+gsk3b-8vme:TYR216,TYR,216,TYR216,1,primary_experimental,ambiguous,,,,,,,,,,true,A:PTR216;B:PTR216;C:PTR216;D:PTR216,accepted_direct_numbering_fallback;multiple compatible chain mappings

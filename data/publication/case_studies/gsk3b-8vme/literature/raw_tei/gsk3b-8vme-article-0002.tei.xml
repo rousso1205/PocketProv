@@ -1,0 +1,1270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Discovery of Potent and Highly Selective Inhibitors of GSK3b</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">W</forename><forename type="middle">Frank</forename><surname>An</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Andrew</forename><forename type="middle">R</forename><surname>Germain</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Joshua</forename><forename type="middle">A</forename><surname>Bishop</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Partha</forename><forename type="middle">P</forename><surname>Nag</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Shailesh</forename><surname>Metkar</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Joshua</forename><surname>Ketterman</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Michelle</forename><surname>Walk</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Michel</forename><surname>Weiwer</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Xiulin</forename><surname>Liu</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Debasis</forename><surname>Patnaik</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yan-Ling</forename><surname>Zhang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jennifer</forename><surname>Gale</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Wendy</forename><surname>Zhao</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Taner</forename><surname>Kaya</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Doug</forename><surname>Barker</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Florence</forename><forename type="middle">F</forename><surname>Wagner</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ed</forename><forename type="middle">B</forename><surname>Holson</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Sivaraman</forename><surname>Dandapani</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jose</forename><surname>Perez</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Benito</forename><surname>Munoz</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Michelle</forename><surname>Palmer</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jen</forename><forename type="middle">Q</forename><surname>Pan</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Stephen</forename><forename type="middle">J</forename><surname>Haggarty</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Stuart</forename><forename type="middle">L</forename><surname>Schreiber</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Screening Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep2">Stuart Schreiber Chemistry Center Name &amp; PI: Broad Institute Probe Development Center (BIPDeC)</orgName>
+								<orgName type="department" key="dep3">Stuart Schreiber Assay Submitter &amp; Institution: Jen Pan</orgName>
+								<orgName type="institution" key="instit1">Stephen Haggarty</orgName>
+								<orgName type="institution" key="instit2">Broad Institute</orgName>
+								<address>
+									<settlement>Stanley Center</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Discovery of Potent and Highly Selective Inhibitors of GSK3b</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">77099E46D4453D2D521AC76725B216DD</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-08-16T07:19+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The serine/threonine kinase glycogen synthase kinase-3 beta (GSK3b) is a known master regulator for several cellular pathways that include insulin signaling and glycogen synthesis, neurotrophic factor signaling, Wnt signaling, neurotransmitter signaling and microtubule dynamics. Consequently, this enzyme has been implicated in multiple human disorders including Alzheimer's disease, bipolar disorder, noninsulin-dependent diabetes mellitus, cardiac hypertrophy, and cancer. Precisely how GSK3b maintains its pathway specificity efficiently at the crossroads of many cellular processes is still unclear. Many inhibitors of GSK3b exist, however these compounds have been found lacking in selectivity, with CHIR 99021 considered most potent and selective. The goal for this project is to identify potent and highly selective small molecule probes to investigate GSK3b biology in cellular and ultimately in whole animal models. A library of over three hundred twenty thousand compounds was screened against human GSK3b. Among the inhibitors identified, CID 5706819 showed decent potency and excellent selectivity inhibiting only five out of over three hundred kinases at 10 µM by over fifty percent. Subsequent chemical modifications of CID 5706819, guided by a co-crystal structure with GSK3b, and a battery of biochemical and cell-based assays led to CID 56840716/ML320 that inhibits GSK3b at IC 50 between 10-30 nM. ML320 has a superior kinome-wide selectivity profile compared to CHIR99021. Further, ML320 demonstrates excellent cellular activity in inhibiting GSK3b-mediated Tau phosphorylation in SH-SY5Y neuroblastoma cells (IC 50 of 1 µM), and in relieving negative regulation by GSK3b on cellular beta-catenin degradation and TCF/LEF promoter activities with EC 50 of 5 µM in both assays. At the same time, no cellular toxicity by ML320 was observed in SH-SY5Y cells at the highest testing concentration of 30 µM. Taken together, ML320 is a potent and highly selective small molecular probe against GSK3b, allowing better investigation and interpretation of GSK3b cellular functions than the existing prior art. ML320 scaffold also holds the promise to deliver additional compounds with further • At a basic research level, since the Wnt/GSK3 signaling has been shown to play an important role in regulating mammalian neurogenesis and neurodevelopment (2,3) we anticipate that a GSK3 probe will provide a critically needed, precise tool to probe the GSK/Wnt molecular pathways both in in vitro studies with human and rodent neural progenitors, and also, after further optimization, as probes of these pathways in vivo.</p><p>• Aberrant Tau phosphorylation, including at GSK3 sites, has been implicated in the pathophysiology of a number of human neurodegenerative disorders, including Alzheimer's disease and the primary tauopathies (e.g. progressive supranuclear palsy and other frontotemporal dementias). (4,5) Decreasing Tau phosphorylation with a selective GSK3 inhibitor will provide insight into the underlying disease mechanisms and may provide a method of reversing disease symptoms.</p><p>• For efforts using patient-specific stem cell models, we anticipate being able to systematically assess whether there are differences in the response of induced pluripotent stem cells-neural progenitor cells (iPSC-NPCs) from patients with neuropsychiatric disorders to GSK3 modulators including a panel of iPSC models that we and others are developing from patients with bipolar disorder, schizophrenia, and Fragile X syndrome (6)-disorders in which there exists evidence for dysregulation of GSK3 signaling that may be causally involved in the underlying pathophysiology.</p><p>• In the specific context of on-going studies on the role of DISC1/GSK3 signaling in the pathophysiology of neuropsychiatric disorders (1), it will now be feasible to investigate whether selective GSK3 inhibition can rescue deficits caused by genetic variation in human/mouse DISC1, including in assays of in vivo neurogenesis in embryonic and adult mice.</p><p>• Most broadly, through the reversal or compensation of deficits, the modulation of postnatal and adult neurogenesis has been proposed as a potential therapeutic avenue for multiple neuropsychiatric and neurodegenerative disorders including bipolar disorder, major depression, traumatic brain injury, Alzheimer's disease, Parkinson's disease, and Huntington's disease.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Target Name IC 50 (nM) [SID, AID] Antitarget Name IC 50 (µM) [SID, AID] Fold Selective Phospho-Tau ELISA in SHSY5Y Cells (IC 50 , µM) [SID, AID] CID 56840716/ ML320 GSK3b 24 [SID 13497044, AID 623998] CDK5 8.9 [SID 13497044, AID 623999] 380 1.03 [SID 134970446, AID 624057]</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Recommendations for scientific use of the probe:</head><p>There exists significant evidence for a critical role for GSK3 signaling in the regulation of neurogenesis, neurodevelopment, and in neuroplasticity. GSK3 function is modulated by both mood stabilizers that treat bipolar disorder patients and antipsychotics for treating schizophrenia. Aberrant GSK3 signaling has further been implicated in the etiology of neuropsychiatric disorders which demonstrates a role for the inhibition of GSK3 by the schizophrenia-associated gene DISC1 <ref type="bibr" target="#b0">(1)</ref>. Accordingly, the identification of small-molecule probes that inhibit GSK3 signaling will be valuable tool compounds for probing the role of Wnt/GSK3 signaling in the pathophysiology of bipolar disorder and other neuropsychiatric disorders and eventually as candidate therapeutics for modulating human neurogenesis. A summary of potential experimental uses of the molecular probe we have defined include:</p><p>O H N O N NH F F F ML320 1 Introduction Scientific Rationale</p><p>The serine/threonine kinase glycogen synthase kinase-3 beta (GSK3b) is a known master regulator for several cellular pathways that include insulin signaling and glycogen synthesis, neurotrophic factor signaling, Wnt signaling, neurotransmitter signaling and microtubule dynamics <ref type="bibr" target="#b6">(7,</ref><ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b8">9)</ref>. Consequently, this enzyme has a critical role in metabolism, transcription, development, cell survival, and neuronal functions and has been implicated in multiple human disorders including Alzheimer's disease, bipolar disorder, noninsulin-dependent diabetes mellitus, cardiac hypertrophy, and cancer <ref type="bibr" target="#b9">(10,</ref><ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b13">14)</ref>. Precisely how GSK3b maintains its pathway specificity efficiently at the crossroads of many cellular processes is still unclear. In this light, the long-term goal of our program is to develop highly selective, potent, and brain penetrant inhibitors of GSK3b with best-in-class selectivity and efficacy toward modulating GSK3b signaling. Of particular interest is the ability to develop GSK3b inhibitors that regulate Wnt-signaling as a proxy for the pathways involved in neuroplasticity that we hypothesize are critical for regulating mood in bipolar disorder and potentially other psychotic disorders. Thus, highly selective small molecule modulators are needed to help elucidate GSK3b function and regulation in central nervous system disorders. Currently, no such small molecule exists with the correct combination of selectivity and pharmacokinetic properties to accurately perturb the role of GSK3b in established rodent models of memory and mood.</p><p>The objective of the experiments in this probe report is to identify small molecule inhibitors of GSK3b signaling that show improved potency, selectivity and physiological stability over the current prior art modulators. The final probe will have demonstrated potency (&lt;1 µM), kinase selectivity (&gt;10-fold IC 50 ), inhibition of Tau phosphorylation (IC 50 &lt;10 µM) and activation of Wnt signaling (EC 50 &lt;10 µM) with an end-point goal of translating cellular data to in vivo models. These results will uncover the absolute relevance of GSK3b signaling in CNS disorders.</p><p>In the most extensive analysis of GSK3 inhibitors reported to date, four of the most promising GSK3 inhibitors were tested head to head against a panel of 30 kinases <ref type="bibr" target="#b14">(15)</ref>. Based on this study, the compound CHIR 99021 was found to be most potent and selective with an IC 50 against GSK3b of 40 nM and an IC 50 against CDK2 of 1.4 µM without inhibiting any of the other kinases at 1 µM. Further discussion of the prior art and a comparison to the probe compound to the prior art can be found in Section 4.1.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2">Materials and Methods</head><p>See subsections for a detailed description of the materials and methods used for each assay. A summary listing of completed assays and corresponding PubChem AID numbers is provided in Appendix A (Table <ref type="table" target="#tab_0">A1</ref>). Refer to Appendix B for the detailed assay protocols.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1">Assays</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.1.">Primary HTS (AID 2097)</head><p>The GSK3b primary screen was conducted in assay ready 1536 plates (Aurora 29847) that contain 2.5 nL/well of 10 mM compound. Human GSK3b as a GST fusion expressed in baculoviral system was purchased from BPS Bioscience (San Diego, CA). The GSK3b peptide substrate was from American Peptide (Sunnyvale, CA; Cat 311153). 1 µL /well of CABPE (22.5 nM GSK3b, 8 µM peptide in AB buffer (12.5 mM DTT, 0.25 mg/mL BSA, 0.5unit/mL Heparin)), 0.5 µL /well of 125 µM of ATP, and 1 µL /well of positive control 50 µM of GW8510 (positive control) or AB (DMSO only neutral control) in respective wells according to plate design using BioRAPTR (Beckman, Brea, CA). Reactions were incubated at room temperature for 60 minutes. 2.5 µL /well of ADP-Glo (Promega, V9103) was added with BioRAPTR, and incubated at room temperature for 40 minutes followed by addition of 5 µL /well of ADP-Glo detection reagent (Promega, V9103) with Combi nL (Thermo, Waltham, MA) and incubation at room temperature for 30 minutes. The plates were read on a ViewLux (PerkinElmer, Waltham, MA) for luminescence. Data were scaled using the positive and neutral controls and fitted for IC 50 as described in AID 2097.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.2.">Confirmatory assay (AID 434954)</head><p>The confirmatory assay was a retest of active compounds in primary HTS above and along with some of their negative analogues. The assay was performed the same as the primary screen except the compounds were tested in doses.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.3.">Counter screen of ADP-Glo reagents (AID 434947)</head><p>The ADP-Glo reagent counter screen is to identify false positives due to inhibition of the ADP-Glo detection system. 2.5 µL of 5 µM of ADP were incubated directly with compounds in doses at room temperature for 60 minutes. 2.5 µL /well of ADP-Glo (Promega, V9103) was added with BioRAPTR, and incubated at room temperature for 40 minutes followed by addition of 5 µL /well of ADP-Glo Detection (Promega, V9103) with Combi nL (Thermo, Waltham, MA) and incubation at room temperature for 30 minutes. The plates were read on a ViewLux (PerkinElmer, Waltham, MA) for luminescence. Data were scaled using the positive and neutral controls and fitted for IC50 as described in AID 434947.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.4">Tau phosphorylation assay (AID 624057)</head><p>SH-SY5Y cells were maintained in DMEM supplemented with 10% heat-inactivated FBS and 1% penicillin-streptomycin (Invitrogen) unless otherwise stated. ELIZA kits for phospho-Tau (Ser199) and total Tau detection were purchased from Invitrogen (KHB0041, and KHB7041 respectively). Briefly, SH-SY5Y cells were seeded at 50,000 cells/200 µL / well in 96 well plates and after overnight incubation, treated with various doses of chemical compounds at 0.2 µL /well. The next day cells were washed with PBS twice before being lysed in 100 µL Lysis buffer/well. 50 µL of cell lysate of each sample was transferred to an ELISA vial coated with the capture antibody, and the mixture was incubated at room temperature for 2 hours, before the supernatant was aspired, and each vial washed four times. 100 µL of detection antibody was then added to each well, incubated for 1 hour, and then washed four times. The amount of phospho-Tau and total Tau was measured by adding 100 µL of anti-rabbit IgG Horseradish peroxidase working solution to each well, and absorbance of each well at 450 nM was read on EnVision (PerkinElmer, Waltham, MA). Data were scaled using the positive and neutral controls and fitted for IC50. The detailed protocol is included in Appendix B.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.5">Single Point Inhibitory Analysis of Selected Compounds (Carna Biosciences) (AID 624076)</head><p>Briefly, a selection of compounds was screened against a panel of kinases at a single concentration of 10 µM. The kinases were selected from all families of the kinome and in all represented 60% of the entire kinome for a total of 311 kinases screened. This was completed utilizing one of two assays depending on the kinase being examined IMAP Assay. A solution of 4X inhibitor, 4X substrate/ATP/Metal solution and 2X kinase solution was prepared with assay buffer (20 mM HEPES, 0.01% Tween-20, 2mM DTT, pH 7.4) and mixed/incubated in 384 well black plates for 1 hour at room temperature. A solution of IMAP binding reagent (IMAP Screening Express kit; Molecular Devices) was added to each well and incubated for 30 minutes. Level of kinase activity was then evaluated by fluorescence polarization at 485 nM (exc) and 530 nM (emm) of each well.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Off-Chip Mobility Shift Assay (MSA).</head><p>A solution of 4X inhibitor, 4X substrate/ATP-Metal solution and 2X Kinase solution was prepared with assay buffer (20 mM HEPES, 0.01% Triton X-100, 2mM DTT, pH 7.5) and mixed/incubated in 384 well plates for 1 or 5 hours depending on the kinase, at room temperature. A solution of termination buffer (QuickScout Screening assist MSA; Carna Biosciences) was added to each well. The entire reaction mixture was then applied to a LabChip3000 system (Caliper Life Science) and the product and substrate peptide peaks were separated and quantified. Evaluation of kinase activity was then determined based on ratio of calculated peak heights of product (P) and substrate (S) peptides (P/(P+S)).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.6">Dose Response IC50 Determination of Selected Compounds Against Selected Kinases (Carna Biosciences)</head><p>Briefly, a selection of compounds was screened against a selected panel of kinases based on single point inhibitory ability to determine absolute inhibitory activity, leading to selectivity measurements. The assay utilized was identical to that of the single point inhibitory activity determination (MSA) but run in dose response. A solution of 4X inhibitor, 4X substrate/ATP Metal solution and 2X Kinase solution was prepared with assay buffer (20mM HEPES, 0.01% Triton X-100, 2mM DTT, pH 7.5) and mixed/incubated in 384 well plates for 1 or 5 hours depending on the kinase, at room temperature. A solution of termination buffer (QuickScout Screening assist MSA; Carna Biosciences) was added to each well. The entire reaction mixture was then applied to a LabChip3000 system (Caliper Life Science) and the product and substrate peptide peaks were separated and quantified. Evaluation of kinase activity was then determined based on ratio of calculated peak heights of product (P) and substrate (S) peptides (P/(P+S)).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.7">Total Tau assay (AID 624057)</head><p>SH-SY5Y cells were maintained in DMEM supplemented with 10% heat-inactivated FBS and 1% penicillin-streptomycin (Invitrogen) unless otherwise stated. ELISA kits for total Tau detection were purchased from Invitrogen (KHB7041). SH-SY5Y cells were seeded at 50,000 cells/200 µL / well in 96 well plates and after overnight incubation, treated with various doses of chemical compounds at 0.2 µL /well. The next day cells were washed with PBS twice before being lysed in 100 µL Lysis buffer/well. 50 µL of cell lysate of each sample was transferred to an ELIZA vial coated with the capture antibody, and the mixture was incubated at room temperature for 2 hours, before the supernatant aspired, and each vial washed four times. 100 µL of detection antibody was then added to each well, incubated for 1 hour, and washed four times. The amount of total Tau was measured by adding 100 µL of anti-rabbit IgG Horseradish peroxidase working solution to each well, and absorbance of each well at 450 nM was read on EnVision (PerkinElmer, Waltham, MA). Deviation from neutral controls was calculated and indicated toxicity in these neuroblastoma cells. Detailed protocol is included in Appendix B.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.8">beta-Catenin Nuclear Localization Assay (AID 624086)</head><p>U2-OS cells stably expressing two complimentary β-Galactosidase fragments (one part on β-Catenin and the other constitutively expressed in the cell nucleus) were maintained in DMEM F12 supplemented with 10% FBS. When β-Catenin translocates to the nucleus, the complimentary fragments form a complete β-Galactosidase, the amount of which is then quantified by β-galactosidase activity (DiscoveRx). Cells were seeded in a 384-well CulturPlate (Perkin Elmer, Boston, MA) with 10,000 per well in 20 μL DMEM F12 containing 10% FCS, 100 U/ml penicillin and 100 μg/mL streptomycin. After overnight incubation at 37°C, cells were stimulated with 100 nL chemical compound / well and then returned to the incubator for 6 h. Cells were disrupted using 12 µL substrate-containing lysis buffer from the PathHunter Detection Kit in the formulation specified by the supplier (DiscoveRx). Plates were incubated in the dark for 1 h at room temperature before measurement of β-galactosidase activity (luminescence) on an EnVision plate reader (PerkinElmer, Waltham, MA). Detailed protocol is included in Appendix B.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.9">TCF/LEF reporter assay (AID 624088)</head><p>HEK293-pBARL cells were derived from HEK293 cells and they stably expressed a fireflyluciferase reporter gene driven by a promoter containing 12 copies of TCF/LEF binding sequences. These cells were maintained in DMEM and supplemented with 10% FBS and 1% penicillin-streptomycin (Invitrogen). Reporter gene assays were conducted in anti-biotic free media. TCF/LEF reporter gene activity was assayed as described previously (Pan et al, 2011, Neuropsychopharmacology). These cells also contained a renilla-luciferase reporter gene driven by the ubiquitous EF1α promoter as a control. HEK293-pBarl reporter cell lines were seeded into 384-well culture plates (Corning) at 6000 cells/well. 24 hours after plating, cells were treated overnight with relevant compounds and assayed using DualGlo assay kit (Promega). Luminescent intensities were read by EnVision (PerkinElmer, Waltham, MA). Firefly luciferase intensity is normalized by renilla luciferase intensity. The detailed protocol is included in Appendix B.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.10">Secondary Surface Plasmon Resonance Affinity Determination (AID 624091)</head><p>Briefly, approximately 20,000 Response Units (RU) of anti GST-antibody (GE Healthcare Life Sciences) were immobilized on Flow Cell (FC) 1 and FC2 of a new, freshly conditioned CM5 SensorChip (GE Healthcare Life Sciences) in a Biacore T100 instrument utilizing the immobilization wizard of the T100 software package. Approximately 1,200 RU of recombinant GST (GE Healthcare Life Sciences) was then captured on FC1 utilizing the capture wizard protocol of the T100 software package. FC1 is used as a reference subtraction point for this and all SPR assays. Approximately 2,500 RU of recombinant GST-GSK3β was then captured on FC2 utilizing the capture wizard protocol of the T100 software package. FC2 is used as the active flow cell for this and all SPR assays. The analyte plate is generated in dose response fashion in TBS buffer containing a final concentration of 2% DMSO, with a final analyte concentration of 10 µM to 10 nM with a 2X dilution factor. A zero value is determined by running injections of buffer containing only 2% DMSO and no analyte. All injections are run in duplicate and are reference subtracted from FC1. A method consisting of a 60 second contact time and 60 second wash time with a flow rate of 30 µL /min was developed. The internal standard curve for DMSO values was generated with seven injections of DMSO consisting of 1, 1.25, 1.5, 2, 2.25, 2.5 and 3% DMSO in TBS running buffer. Analysis of compounds was done using the 1:1 binding model and affinity measurements in the Biacore T100 evaluation software package.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2">Probe Chemical Characterization</head><p>After preparation as described in Section 2.3, the probe (ML320) was analyzed by UPLC, 1 H and 13 C NMR spectroscopy, and high-resolution mass spectrometry. The data obtained from NMR and mass spectroscopy were consistent with the structure of the probe, and UPLC indicated an isolated purity of &gt;95%. Characterization data ( 1 H, 13 C, 19 F NMR spectra and LC chromatogram) of the probe are provided in Appendix E.</p><p>The solubility of the probe (ML320) was experimentally determined to be 85 uM in phosphate buffered saline (PBS, pH 7.4, 23°C) solution. Plasma protein binding (PPB) was determined to be 93% bound in human plasma. The probe is stable in human plasma, with approximately 97% remaining after a 5-hour incubation period. The compound was found to be stable in glutathione (GSH) with 99% remaining after 48 hours.</p><p>The stability of the probe (ML320) in PBS (0.1% DMSO) was measured over 48 hours. We noticed that the concentration of the probe steadily increased over 48 hours to about 200% (data not shown). We believe that the gradual increase in concentration is the direct result of more compound dissolving in PBS over time. In other words, when we performed the PBS stability assay under the recommended conditions, we measured the kinetic solubility of the probe in PBS and not its stability. Thus, we decided to determine the total amount of the probe present in the well after the probe was treated with PBS alone for a given length of time. We added acetonitrile at various time points to wells containing the probe in PBS and measured the total amount of the probe. This result is shown in Figure <ref type="figure" target="#fig_1">1</ref>. From these results, the probe seems to be stable in PBS since more than 95% is still present after 48 hours of incubation. 0 20 40 60 80 100 0 10 20 30 40 Total Ion Count (% of probe) Hours </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3">Probe Preparation</head><p>The probe (ML320) was synthesized from 5,5-dimethylcyclohexane-1,3-dione, 2methoxybenzaldehyde and 3-(trifluoromethyl)-1H-pyrazol-5-amine in one step (see Scheme <ref type="figure" target="#fig_1">1</ref>).</p><p>Heating of 5,5-dimethylcyclohexane-1,3-dione, 2-methoxybenzaldehyde and 3-(trifluoromethyl)-1H-pyrazol-5-amine in ethanol at 150 °C in the microwave for 15 minutes provided the racemic probe 4-(2-methoxyphenyl)-7,7-dimethyl-3-(trifluoromethyl)-6,7,8,9-tetrahydro-2H-pyrazolo[3,4b]quinolin-5(4H)-one in 40% yield. The enantiomers were then separated by chiral chromatography to yield the probe (R)-4-(2-methoxyphenyl)-7,7-dimethyl-3-(trifluoromethyl)-6,7,8,9-tetrahydro-2H-pyrazolo <ref type="bibr">[3,4-b]</ref>quinolin-5(4H)-one.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Scheme 1.</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Synthesis of the Probe (ML320)</head><p>Experimental procedures for the synthesis of the probe (ML320) are provided in Appendix C. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4">Additional Analytical Analysis</head><p>The probe (ML320) was found to be 93% and 91% bound to human and mouse plasma respectively and stable in human and mouse plasma with 97% and 99% remaining after 5 hours. The hit compound, racemic probe and seven analogs were subjected to mouse microsomes for stability analysis (Table <ref type="table">2</ref>). The racemic probe was found to be unstable to mouse microsomes with &lt;1% remaining after 1 hour. All other analogs that were unsubstituted at the benzylic position had &lt;7% remaining after 1 hour, indicating that the primary metabolic liability is the benzylic position. Substitution at the benzylic position with a methyl group (Table <ref type="table">2</ref>, Entry 9) resulted in 32% compound remaining after 1 hour. Future analogs synthesized will be focused on compounds with substitution at the benzylic position to yield increased potency while maintaining this metabolic stability gain. Experimental procedures for the analytical assays are provided in Appendix D.</p><p>Table 2: Microsomal Stability of Select Compounds No. CID SID Broad ID Structure % Remaining after 1h Mouse Microsomes GSK3β ADPGlo 10µM ATP IC50 (µM) 1 5706819 135378298 A81474003 (HTS Hit) 6.0 0.31 2 56589437 134959049 A89407846 0.3 0.13 3 5928898 135378292 A93281121 3.0 0.12 4 56589399 134216531 A25071499 6.8 0.62 9 56846669 135378259 A18945128 32 0.31 All values are the average of at least two replicates</p><p>H N NH N O CH 3 H N NH N O CF 3 OCH 3 H N NH N O CH 3 OCH 3 H N NH N O CH 3 D 3 Results</p><p>Table 3. Probe attributes: Biological Characteristics Probe Attributes Target Activity: GSK3b IC 50 &lt; 0.1 µM in primary assay Selectivity: Anti-Target : CDK-5 &gt; 10X selective for GSK3b over 200 other kinases including CDK5 Biological Mode of Action Cell -based activity: Inhibits GSK3mediated Tau phosphorylation at EC 50 &lt; 10 µM MOA Refractory to 100 µM ATP with an IC 50 of &lt; 250 nM Cellular Toxicity Non-toxic to cells at &gt; 20 µM Functional Groups to be avoided 1. Chemically reactive groups 2. Metabolically labile compounds 3. pH sensitive or hydrolytically unstable compounds Chemical Solubility Criteria Soluble in assay buffer Preferred but not necessary attributes Activates Wnt signaling pathway EC 50 &lt; 10 µM Stabilizes beta-catenin EC 50 &lt; 10 µM</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1">Summary of Screening Results</head><p>Figure <ref type="figure" target="#fig_3">2</ref> displays the critical path for probe development.</p><p>A high-throughput screen of approximately 320,000 compounds was completed against human GSK3b (AID 2097) in 1536-well plate format. The screen featured an average Z' &gt; 0.8. Approximately 1,000 compounds showed more than 25% inhibition were selected as actives.</p><p>These actives, along with approximately 1,000 of their negative analogues in the library, were cherry-picked and their potencies (IC 50 ) against GSK3b assessed in a set number of dilutions in a confirmatory retest assay (AID 434954). In parallel, a counter screen to rule out false positives due to inhibition of detection reagents was also completed (AID 434947). Compounds with promising potency (IC 50 &lt; 1 µM against GSK3b at this stage) but not inhibiting detection reagents were further evaluated for structural features that are likely to render novelty, selectivity, and tractability.</p><p>The goal for this project was to obtain highly selective and potent, GSK3b inhibitors. Given that a great deal of work has been done on the GSK3b target, we focused on structural series that do not possess scaffolds common to known kinase inhibitors. The selection of the dihydropyridine scaffold (Section 2.3, Scheme <ref type="figure" target="#fig_1">1</ref>) as an initial probe starting point was based on results from ADP-Glo experiments (vide infra, Section 3.3, Table <ref type="table">5</ref>, Entry 1) that indicated a potency against GSK3b in the sub-micromolar range. This initial filter allowed for the selection of a limited number of scaffolds from the original library of more than 300,000 small molecules screened. Based on a search of PubChem, this scaffold had been analyzed in a large selection of assays (&gt;600) but was confirmed as active in only one assay other than the assays described in this report, which did not pertain to kinase inhibition. Secondly, as illustrated above in Section 2.3, Scheme <ref type="figure" target="#fig_1">1</ref>, the synthesis of this scaffold lent itself to rapid introduction of chemical diversity. This high synthetic tractability made for an attractive target from a chemistry vantage point. Last was our internally determined selectivity profile. In collaboration with Carna Biosciences, an initial selectivity analysis was done to determine the percent of the kinome inhibited by our initial HTS hit (CID 5706819). The selectivity assay described in Appendix B examined the inhibitory ability of the dihydropyridine scaffold against 311 kinases (representing 60% of the existing kinome) at a held concentration of 10 µM. Captured in Table <ref type="table">3</ref> below are the results of the only kinases inhibited greater than 50% by treatment with the dihydropyridine scaffold at 10 µM. As mentioned previously, the state of the art for GSK3b inhibition is CHIR99021. When this compound was compared for selectivity with the same criteria as the HTS hit, CHIR99021 inhibited 20 kinases greater than 50% at 10 µM (see Section 3.6 for comparison between CHIR99021 and CID 5706819). This initial selectivity analysis, combined with the ease of synthesis and excellent potency led to the conclusion that the dihydropyridine scaffold would be an excellent choice for further analysis as a probe candidate.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Surface Plasmon Resonance Examination</head><p>A direct binding assay was then utilized as a secondary analysis of compound activity. Surface Plasmon Resonance (SPR), was employed to examine a small collection of dihydropyridine derivatives synthesized as part of this probe report. Upon examination using this assay, it was discovered that substitution of the aryl ring at the 2-position led to increases in affinity of these molecules for GSK3b. The HTS hit (CID 5706819) has an experimentally determined K D of 130 nM, the best compound to come out of the SPR analysis (CID 5928898, Table <ref type="table">5</ref>, Entry 14) has an experimentally determined K D of 60 nM. A greater than 2-fold increase in affinity was achieved by a methoxy substitution at the 2-position of the aryl ring.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Separation of Enantiomers</head><p>Examination of the structure of CID 5928898 illustrates that a racemic mixture is present leading to the hypothesis that one enantiomer may be more active than the other. To test this hypothesis, separation of the two enantiomers was completed to arrive at a single compound. Illustrated in Table <ref type="table" target="#tab_0">13</ref>, Entry 2 is CID 5524264, the R-enantiomer of CID 5928898. This enantiomer was examined via SPR affinity measurements and was shown to have a K D of 24 nM, more than twice the affinity of the racemic mixture tested previously. Further testing of this enantiomer for activity against the list of kinases previously determined (Table <ref type="table" target="#tab_1">4</ref>), illustrated that CID 5524264 was selective for GSK3a/b and did not inhibit any of the CK1 family as seen when examining the racemic mixture. The absolute stereochemistry of the active enantiomer was determined through co-crystallization of CID 5524264 with GSK3b (see Figure <ref type="figure" target="#fig_5">4</ref>).</p><p>The crystal structure also confirmed that the compound binds in the ATP binding site however it binds to different residues than other known GSK3b inhibitors, lending a potential explanation for the superior selectivity displayed by this series.</p><p>From these initial results, it was determined that the dihydropyridine scaffold could lead to a suitable probe that met all predisposed criteria (Table <ref type="table">3</ref>). At this point, medicinal chemistry, biochemical and cell biology efforts were initiated to pursue this scaffold.</p><p>55 compounds were synthesized (Table <ref type="table">5</ref><ref type="table">6</ref><ref type="table">7</ref><ref type="table">8</ref><ref type="table">9</ref><ref type="table" target="#tab_0">10</ref><ref type="table" target="#tab_0">11</ref><ref type="table" target="#tab_0">12</ref><ref type="table" target="#tab_0">13</ref>). The compounds were designed to explore SAR at different chemical moieties of the dihydropyridine scaffold, enhance desired properties and decrease liabilities, including potency, selectivity, solubility, and in some instances, microsomal stability. Racemic mixtures of certain analogs were separated and activities of enantiomers were measured (Table <ref type="table" target="#tab_0">13</ref>). A detailed discussion of SAR is provided in Section 3.4 and Section 4.</p><p>Biochemical characterization of these synthesized compounds were assayed against GSK3b (AID 623998) and CDK5/p25 (AID 623999), with CDK5/p25 serving as a counter target of GSK3b selectivity. Additional biochemical characterization for potency and selectivity were also performed at Carna Biosciences (AID 624076 and 624091). We also conducted a battery of cell-based assays to assess the cellular activity of a subset of these compounds. These cellbased assays include phosphorylation of Tau in SH-SY5Y human pathophysiology cells (AID 624057), beta-catenin nuclear translocation (AID 624086), and the TCF/LEF reporter assay that monitors the Wnt signaling pathway in HEK293 cells (AID 624088). The effects of these compounds on survival of SH-SY5Y pathophysiology cells were also monitored (AID 624057). Detailed discussions of cellular activities are provided in Section 3.5. The probe compound (ML320) consistently demonstrates 10-20 nM potency against GSK3b, 150-380 fold selectivity relative to CDK5/p25 (Section 3.4 Table <ref type="table" target="#tab_0">13</ref>, and Section 3.6), superior kinome selective profile as compared to CHIR99021 (Section 3.6), and potent cellular activity (Section 3.4 Table <ref type="table" target="#tab_0">13</ref> and Section 3.5). ≥ 50% inhibition Primary Screen HTS for Inhibition of GSK3b activity using ADP-Glo, 25 µM ATP BIPDeC Confirmatory Assay Repeat of primary assay in dose BIPDeC Secondary Screen 1 Counter Screen without enzyme to eliminate false positive inhibitors BIPDeC</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Secondary Assay 6</head><p>Cell-based TCF/LEF reporter screen for Wntsignaling in HEK293 or HT-22 cells</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Stanley Center</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Secondary Screen 4</head><p>Toxicity screen on primary neuronal cells Stanley Center</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Secondary Screen 5</head><p>β-catenin nuclear Translocation</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Assay Stanley Center</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Secondary Screen 2</head><p>Phospho-Tau ELISA in SH-SY5Y</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Cells Stanley Center</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Secondary Screen 7</head><p>Direct binding of compounds to GSK3b via SPR </p><note type="other">Stanley Center</note></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3">Scaffold/Moiety Chemical Liabilities</head><p>A search of PubChem for the hit compound from the primary screen (CID 5706819, Table <ref type="table">5</ref>, Entry 1) revealed that it had been tested in 652 bioassays and was confirmed as active only in one assay other than the assays described in this report. The assay was a screen for inhibitors of hydroxysteroid (17-beta) dehydrogenase 4 (HSD17B4) with a potency of 25.1 µM. Based on this information the compound does not seem to be a promiscuous inhibitor, also the scaffold does not contain any obvious chemical liabilities.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4">SAR Analysis</head><p>Screening results are described in Tables 5-13. In Table <ref type="table">5</ref>, results for the HTS hit (Table <ref type="table">5</ref>, Entry 1) and its enantiomers are shown. The (S)-enantiomer (Table <ref type="table">5</ref>, Entry 2) was found to be the active enantiomer, though the relative dispositions of the groups around the chiral carbon are the same as CID 5524264 (see Section 3.1), the R/S designation is reversed due to a switch in the priority of the groups, as it was approximately 25-times more potent than the Ienantiomer (Table <ref type="table">5</ref>, Entry 3) in the primary assay. Aromatization of the hit compound (Table <ref type="table">5</ref>, Entry 4) resulted in a complete loss of GSK3 activity indicating that the oxidation state of the hit compound was vital for activity. Table <ref type="table">6</ref> describes the effect of replacing the phenyl group with alkyl substituents. Attempted replacement of the phenyl with a hydrogen resulted in the formation of an aromatized product (Table <ref type="table">6</ref>, Entry 2), which lost GSK3 inhibitory activity. The methyl replacement (Table <ref type="table">6</ref>, Entry 3) displayed similar activity in the primary assay, along with an increase in solubility, however no cellular activity. Substitution with either cyclopropyl (Table <ref type="table">6</ref>, Entry 4) or cyclohexyl (Table <ref type="table">6</ref>, Entry 5) resulted in a significant drop in activity.</p><p>Table <ref type="table">7</ref> illustrates the effects of various substitutions on the phenyl ring. The nature of the substituent had little effect on the potency of the compound, fluoro, chloro, trifluormethyl, methyl, methoxy, and cyano all resulted in compounds with similar potency. The position of the substituent however, had a more profound impact on the activity. Substitution at the orthoposition resulted in the most potent compounds though, in general, the lowest selectivity versus CDK5. Compounds substituted at the meta-position were slightly less potent, but displayed higher selectivity over CDK5. Compounds which were substituted at the para-position resulted in a significant drop in GSK3 activity which can be predicted based on the binding observed in the crystal structure (Figure <ref type="figure" target="#fig_5">4</ref>). The crystal structure shows that while there are pockets for substituents at the 2-and 3-position, the binding at the 4-position of the phenyl ring is too tight to tolerate groups larger than hydrogen. Compounds that were particularly interesting due to their activity in the primary assay and cell assays were the 2-fluoro compound (Table <ref type="table">7</ref>, Entry 2), 2-trifluoromethyl (Table <ref type="table">7</ref>, Entry 8), 2-methoxy (Table <ref type="table">7</ref>, Entry 14), 2-methylthio (Table <ref type="table">7</ref>, Entry 21), 3-trifluoromethyl (Table <ref type="table">7</ref>, Entry 9) and 3-cyano (Table <ref type="table">7</ref>, Entry 18).</p><p>The results from replacement of the phenyl group with heteroaromatics are shown in Table <ref type="table">8</ref>.</p><p>Replacement of the phenyl group with thiophenes (Table <ref type="table">8</ref>, Entries 2-4) resulted in a drop in potency against GSK3 and no increase in cell activity. Imidazole replacement (Table <ref type="table">8</ref>, Entry 5) also led to a drop in potency against GSK3. Replacement with a 3-pyridyl group (Table <ref type="table">8</ref>, Entry 7) resulted in a compound that was equipotent with the hit compound and increased solubility, however had no appreciable cell activity. Other pyridyl replacements (Table <ref type="table">8</ref>, Entries 6, 8, and 9) resulted in a drop in potency compared to the hit compound.</p><p>Having investigated a range of common replacements and substitutions for the phenyl group, the 2-methoxy phenyl was chosen for its potency, selectivity and physical properties to use as the base compound for further SAR studies. The results of SAR studies on the A-ring are summarized in Table <ref type="table">9</ref>. Movement of the geminal dimethyl group to the α-position of the carbonyl (Table <ref type="table">9</ref>, Entry 2), resulted in a compound that had a drop in potency in the primary assay and a loss of activity in the cell assays. Removal of the geminal dimethyl group (Table <ref type="table">9</ref>, Entry 3) resulted in a loss of activity. Replacement of the six-membered ring with a five member ring provided the aromatized compound (Table <ref type="table">9</ref>, Entry 4), which had no activity against GSK3. Removal of the A-ring (Table <ref type="table">9</ref>, Entry 5) resulted in a significant drop in activity. Replacement of the germinal dimethyl with a cyclohexyl group (Table <ref type="table">9</ref>, Entry 6) provided a compound that was similarly potent to the lead compound (Table <ref type="table">9</ref>, Entry 1), however lost activity in the cell assays.</p><p>Table <ref type="table" target="#tab_0">10</ref> contains data for which the pyrazole has been replaced or substituted at the methyl group. Removal of the methyl group from the pyrazole (Table <ref type="table" target="#tab_0">10</ref>, Entry 2) results in a compound that has comparable potency to the lead compound (Table <ref type="table" target="#tab_0">10</ref>, Entry 1) indicating that the methyl group is not vital for activity. Replacement of the methyl with larger alkyl groups, such as ethyl (Table <ref type="table" target="#tab_0">10</ref>, Entry 3), iso-propyl (Table <ref type="table" target="#tab_0">10</ref>, Entry 4), and tert-butyl (Table <ref type="table" target="#tab_0">10</ref>, Entry 5) display a trend of lowering the activity as the group increases in size. This can be explained by the crystal structure as there is a small pocket at this position that can be exploited for substitution allowing the increase in size to ethyl, however further increases result in negative interactions. The phenyl replacement (Table <ref type="table" target="#tab_0">10</ref>, Entry 6) results in a drop in potency and loses activity in the cell assays. The trifluoromethyl-containing pyrazole (Table <ref type="table" target="#tab_0">10</ref>, Entry 7), while similarly potent to the lead compound in the primary assay shows a significant improvement in the cell assays, presumably due to increase permeability. Replacement of the pyrazole with other aromatics, such as, an oxazole (Table <ref type="table" target="#tab_0">10</ref>, Entry 8) or phenyl (Table <ref type="table" target="#tab_0">10</ref>, Entry 9) provides compounds with limited activity.</p><p>As described in Section 2.4, the microsomal stability of this series is poor. Primarily the benzylic position appears to be prone to oxidation. As mentioned previously, the aromatized analog of the hit compound (Table <ref type="table">5</ref>, Entry 4) is inactive. Since our primary mode of metabolism presumably results in aromatized products we were interested in synthesizing compounds to block this site of metabolism. Table <ref type="table" target="#tab_0">11</ref> contains the data for compounds substituted at the benzylic position. To test whether P450 mediated hydroxylation of the benzylic position was key to the poor metabolic stability profile of the series a compound in which the hydrogen at the benzylic position was replaced with a deuterium was synthesized in an effort to potentially take advantage of a secondary isotope effect and provide an analog with improved metabolic stability (Table <ref type="table" target="#tab_0">11</ref>, Entry 2). The deuterium replacement provides a compound that had similar activity to the hit compound, however as shown in Table <ref type="table">2</ref>, there was no improvement in microsomal stability. The crystal structure indicated that substitution at the benzylic position with a methyl group (Table <ref type="table">8</ref>, Entry 3) may be tolerated and this compound as shown in Table <ref type="table">2</ref>, displayed improved microsomal stability (6% to 32%) and also did not result in a loss in potency against GSK3, however this compound displayed no activity in the cell assays. Future efforts will be directed towards compounds that have a methyl at the benzylic position with improved cell activity.</p><p>Based on the results from substitution of the phenyl displayed in Table <ref type="table">7</ref> and pyrazole substitution shown in Table <ref type="table" target="#tab_0">10</ref>, several hybrid compounds were synthesized, those results are shown in Table <ref type="table" target="#tab_0">12</ref>. Replacement of the methyl on the pyrazole of the hit compound (Table <ref type="table">5</ref>, Entry 1) with a trifluoromethyl (Table <ref type="table" target="#tab_0">12</ref>, Entry 2) results in an increase in potency in the primary assay and activity in the cell assays indicating that the trifluoromethyl is beneficial for cell permeability. Mono-or di-substitution of the phenyl with fluoro and trifluoromethyl groups (Table <ref type="table" target="#tab_0">12</ref>, Entries 3-5), lead to compounds that while potent in the primary assay, lose activity in the cell-based assays.</p><p>The results from Table <ref type="table">5</ref> indicated that only one enantiomer in the racemic mixtures of the compounds was responsible for the activity observed which was then explained by the binding of the active enantiomer in the crystal structure, therefore separation of the enantiomers of several compounds was carried out and the data displayed in Table <ref type="table" target="#tab_0">13</ref>. As observed previously, the enantiomer where the phenyl was down (Table <ref type="table" target="#tab_0">13</ref>, Entries 2, 5, and 8) was the enantiomer responsible for the activity in all cases. Based on this data, I-4-(2-methoxyphenyl)-7,7-dimethyl-3-(trifluoromethyl)-6,7,8,9-tetrahydro-2H-pyrazolo[3,4-b]quinolin-5(4H)-one (Table <ref type="table" target="#tab_0">13</ref>, Entry 8) was chosen as the probe due to its excellent potency and selectivity.</p><p>Table 5: Analysis of the HTS Hit Compound No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM) Protein Binding % bound Plasma Stability % remaining 1 5706819 135378298 A81474003 (HTS Hit) 0.31 51.4 NT inactive inactive 15.2 H:88.2 M:83.7 H:105.5 M:96.9 2 5523858 135378275 K53064963 0.47 28.5 NT NT 31 &gt;100 H:86.1 M:83.1 H:97.2 M:96.1 3 5523859 135378277 K48477130 12.2 inactive NT NT inactive &gt;100 H:86.1 M:83.1 H:97.2 M:96.1 4 56846674 135378250 K81801433 65.5 41.4 NT NT inactive 29.1 H:97.5 M:95.9 H:113.4 M:99.8 All compounds tested were synthesized; All values are the average of at least three replicates; NT = not tested; ATP concentration = KM a H N NH N O CH 3 H N NH N O CH 3 H N NH N O CH 3 N N H N O CH 3 Table 6: SAR of Alkyl Replacements of Phenyl Group No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM) Protein Binding % bound Plasma Stability % remaining 1 5706819 135378298 A81474003 (HTS Hit) 0.31 51.4 NT inactive inactive 15.2 H:88.2 M:83.7 H:105.5 M:96.9 2 21600856 134216530 K57760477 82.2 inactive NT inactive inactive &gt;100 H:74.9 M:84.3 H:96.4 M:86.5 3 56589407 134216535 A68720648 0.53 27.8 NT &gt;100 inactive &gt;100 H:66.3 M:57.6 H:152 M:132 4 56589416 134216529 A39560430 3.05 67.0 NT inactive inactive 60 H:77 M:78.1 H:87.4 M:101 5 56589404 134216533 A00865489 56.1 inactive NT inactive inactive 1.1 H:93.7 M:95.2 H:92.5 M:106 All compounds tested were synthesized; All values are the average of at least three replicates; NT = not tested; ATP concentration = KM a</p><p>H N NH N O CH 3 R H N NH N O CH 3 N N H N O CH 3 H H N NH N O CH 3 CH 3 H N NH N O CH 3 H N NH N O CH 3</p><p>Table 7: SAR of Mono-Substitution on the Phenyl Group No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM) Protein Binding % bound Plasma Stability % remaining 1 5706819 135378298 A81474003 (HTS Hit) 0.31 51.4 NT inactive inactive 15.2 H:88.2 M:83.7 H:105.5 M:96.9 2 5830978 135378268 A79621161 0.13 12.0 NT NT 12.7 7 H:90.1 M:83.0 H:101.8 M:85.0 3 56846672 135378290 A72805722 0.54 31.0 NT NT inactive 2.8 H:91.3 M:84.6 H:99.8 M:89.8 4 5771498 134959047 A84174319 2.96 77.0 NT NT inactive 3.2 H:91.9 M:88.2 H:96.1 M:89.3</p><p>H N NH N O CH 3 R H N NH N O CH 3 H N NH N O CH 3 F H N NH N O CH 3 F H N NH N O CH 3 F No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM)</p><p>Protein Binding % bound Plasma Stability % remaining 5 56589396 134216542 A69205554 0.30 5.10 4.49 41.1 24.0 44.9 H:94.9 M:94.4 H:83.5 M:84.2 6 5841835 135378254 A87060530 0.92 21.3 NT NT 31.3 5.9 H:96.2 M:95.0 H:108.5 M:87.3 7 6030657 135378291 A55919723 4.44 Inactive NT NT inactive 8.6 H:92.1 M:96.6 H:83.2 M:96.2 8 56589435 134216517 A06244137 0.04 0.84 4.24 12.0 9.59 63.9 H:90.3 M:94.7 H:89.3 M:96.9 9 56589400 134216536 A65149943 0.20 10.9 4.68 11.2 7.67 10.4 H:96.4 M:97.1 H:81.6 M:97.1</p><p>H N NH N O CH 3 R H N NH N O CH 3 Cl H N NH N O CH 3 Cl H N NH N O CH 3 Cl H N NH N O CH 3 CF 3 H N NH N O CH 3 CF 3 No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM)</p><p>Protein Binding % bound Plasma Stability % remaining 10 56589424 134216539 A72352862 9.29 Inactive NT inactive inactive 0.1 H:97.1 M:93.0 H:91.2 M:73.0 11 56589427 134216540 A77897948 0.46 16.5 NT &gt;100 inactive 53.9 H:92.9 M:93.8 H:79.1 M:66.6 12 56589421 134216527 A82372682 0.61 39.7 NT 77.6 inactive 5.7 H:91 M:90.6 H:93.4 M:103 13 5742470 135378257 A22268946 2.16 Inactive NT NT inactive 12.3 H:90.4 M:83.9 H:95.1 M:96.5 14 5928898 135378292 A93281121 0.12 6.00 9.15 NT 17.85 &gt;100 H:78.4 M:77.1 H:95.9 M:87.2</p><p>H N NH N O CH 3 R H N NH N O CH 3 CF 3 H N NH N O CH 3 CH 3 H N NH N O CH 3 CH 3 H N NH N O CH 3 CH 3 H N NH N O CH 3 OCH 3 No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM)</p><p>Protein Binding % bound Plasma Stability % remaining 15 6260725 134959046 A51039558 1.17 45.7 NT NT inactive &gt;100 H:81.0 M:81.2 H:99.2 M:95.1 16 5742535 134959045 A12008354 14.7 Inactive NT NT inactive 18.8 H:84.6 M:79.1 H:95.8 M:92.2 17 56846661 135378253 A46809983 0.13 4.04 NT NT 23.4 87.0 H:82.9 M:72.5 H:97.8 M:98.6 18 56846667 135378252 A68017047 0.05 6.81 2.50 12.0 5.16 49.3 H:83.9 M:82.6 H:96.4 M:99.9 19 56846675 135378280 A68415921 10.4 Inactive NT NT inactive 41.4 H:79.8 M:86.0 H:98.2 M:98.5 All compounds tested were synthesized; All values are the average of at least three replicates; NT = not tested; ATP concentration = KM a H N NH N O CH 3 R H N NH N O CH 3 OCH 3 H N NH N O CH 3 OCH 3 H N NH N O CH 3 CN H N NH N O CH 3 CN H N NH N O CH 3 CN Table 8: SAR of Heteroaromatic Replacements of Phenyl Group No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM) Protein Binding % bound Plasma Stability % remaining 1 5706819 135378298 A81474003 (HTS Hit) 0.31 51.4 NT inactive inactive 15.2 H:88.2 M:83.7 H:105.5 M:96.9 2 5908141 24817562 A81368340 0.63 32.3 NT NT inactive 6.0 H:79.6 M:78.9 H:99.4 M:95.0 3 6012776 135378295 A94249096 1.37 41.7 NT NT inactive 21.6 H:92.1 M:79.5 H:98.9 M:96.2 4 56846658 135378294 A52310989 1.14 73.4 NT NT inactive 0.4 H:70.8 M:85.7 H:86.5 M:96.8 5 56846666 135378304 A21447687 1.88 42.4 NT inactive inactive &gt;100 H:62.5 M:49.2 H:96.9 M:96.4</p><p>H N NH N O CH 3 R H N NH N O CH 3 H N NH N O CH 3 S H N NH N O CH 3 S H N NH N O CH 3 S Cl H N NH N O CH 3 N NH No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM) Protein Binding % bound Plasma Stability % remaining 6 5779597 135378260 A34667232</p><p>1.02 59.2 NT NT inactive &gt;100 H:74.9 M:43.8 H:97.7 M:99.5 7 5928899 134959044 A13580936 0.41 37.5 NT NT inactive &gt;100 H:59.2 M:52.8 H:97.2 M:97.6 8 5776323 135378265 A27573812 6.92 Inactive NT NT inactive &gt;100 H:74.6 M:53.8 H:99.7 M:98.2 9 56846664 135378285 A92494754 4.99 Inactive NT NT inactive 16.1 H:81.5 M:87.2 H:97.0 M:96.4 All compounds tested were synthesized; All values are the average of at least three replicates; NT = not tested; ATP concentration = KM a H N NH N O CH 3 R H N NH N N O CH 3 H N NH N N O CH 3 H N NH N N O CH 3 H N NH N N O CH 3 B r Table 9: SAR of the A ring No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM) Protein Binding % bound Plasma Stability % remaining 1 5928898 135378292 A93281121 0.12 6.00 9.15 NT 17.85 &gt;100 H:78.4 M:77.1 H:95.9 M:87.2 2 56589417 134216543 A17304198 0.52 10.1 NT inactive inactive 18.7 H:76.8 M:87.4 H:67.7 M:72 3 56589434 134216519 A58222361 3.42 15.1 NT inactive inactive &gt;100 H:71.4 M:69.1 H:116 M:99.1 4 56589433 134216541 K14309116 61.8 34.6 NT inactive inactive &gt;100 H:78.7 M:81.6 H:86.7 M:71.8 H N NH N R ' CH 3 OCH 3 R H N NH N O CH 3 OCH 3 H N NH N O CH 3 OCH 3 H N NH N O CH 3 OCH 3 N N H N CH 3 OCH 3 O No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM) Protein Binding % bound Plasma Stability % remaining 5 56589422 134216532 A27740005 3.00 9.55 NT inactive inactive 82.5 H: 88.5 M: 81.5 H:127 M:125 6 56589428 134216522 A58173130 0.28 5.88 NT inactive &gt;100 37.5 H:96.6 M:94.8 H:92.4 M:92.1 All compounds tested were synthesized; All values are the average of at least three replicates; NT = not tested; ATP concentration = KM a H N NH N R ' CH 3 OCH 3 R H N NH N O CH 3 OCH 3 H N NH N O CH 3 OCH 3 Table 10: SAR of the pyrazole No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM) Protein Binding % bound Plasma Stability % remaining 1 5928898 135378292 A93281121 0.12 6.00 9.15 NT 17.85 &gt;100 H:78.4 M:77.1 H:95.9 M:87.2 2 56589405 134216525 A20140771 0.12 5.82 NT 30.4 11.4 69.0 H:80.5 M:77.3 H:111 M:102 3 56589411 134216523 A83138212 0.08 2.22 NT 24.6 16.2 97.7 H:83.6 M:83.6 H:90.9 M:95.7 4 56589429 134216528 A38867463 0.42 4.84 NT 95.6 inactive &gt;100 H:90.1 M:91.6 H:96.5 M:95.4 H N O OCH 3 R ' R H N NH N O CH 3 OCH 3 H N NH N O OCH 3 H N NH N O CH 2 CH 3 OCH 3 H N NH N O OCH 3 No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM) Protein Binding % bound Plasma Stability % remaining 5 56589431 134216520 A50330863 0.83 inactive NT 82.3 inactive 94.5 H: 93.2 M: 92 H:92.2 M:90.7 6 20911996 134216524 A76161480 1.55 52.6 NT inactive inactive 2.1 H:97.6 M:97.8 H:89.4 M:97.7 7 56589437 134959049 A89407846 0.13 21.0 1.76 8.07 5.82 83.0 H:95 M:94.7 H:98.9 M:98.7 8 17601325 134216518 A49475934 148 inactive NT inactive inactive 66.8 H:84.7 M:77.5 H:68.4 M:56.3 9 56589432 134216521 A68123779 inactive inactive NT inactive inactive 53.4 H:94 M:98.6 H:93.1 M:103 All compounds tested were synthesized; All values are the average of at least three replicates; NT = not tested; ATP concentration = KM a H N O OCH 3 R ' R H N NH N O tB u OCH 3 H N NH N O Ph OCH 3 H N NH N O CF 3 OCH 3 H N N O O CH 3 OCH 3 H N O OCH 3 Table 11: SAR of the Benzylic Position No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM) Protein Binding % bound Plasma Stability % remaining 1 5706819 135378298 A81474003 (HTS Hit) 0.31 51.4 NT NT inactive 15.2 H:88.2 M:83.7 H:105.5 M:96.9 2 56589399 134216531 A25071499 0.62 56.1 NT 67.3 42.4 0.9 H:85.3 M:83.2 H:96.2 M:98.6 3 56846669 135378259 A18945128 0.31 14.5 NT inactive inactive &gt;100 H:88.9 M:84.8 H:96.8 M:99.7 All compounds tested were synthesized; All values are the average of at least three replicates; NT = not tested; ATP concentration = KM a H N NH N O CH 3 OCH 3 R H N NH N O CH 3 H N NH N O CH 3 D H N NH N O CH 3 CH 3 Table 12: SAR with the CF3-pyrazole No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM) Protein Binding % bound Plasma Stability % remaining 1 56589437 134959049 A89407846 0.13 21.0 1.76 8.07 5.82 83.0 H:95 M:94.7 H:98.9 M:98.7 2 56846668 135378282 A69208616 0.04 22.2 0.51 5.59 8.88 1.2 H:97.1 M:96.6 H:96.4 M:99.9 3 56846660 135378283 A82169570 0.18 47.3 NT NT 30.6 63.5 H:83.6 M:100 H:99.8 M:97.3 4 56846654 135378251 A64792829 0.45 47.4 NT NT inactive 53.9 H:95.8 M:94.4 H:86.5 M:99.3 5 56846680 135378276 A72180724 0.05 8.29 NT NT inactive 18.1 H:99.3 M:99.3 H:99.7 M:99.4 All compounds tested were synthesized; All values are the average of at least three replicates; NT = not tested; ATP concentration = KM a</p><p>H N NH N O CF 3 R H N NH N O CF 3 OCH 3 H N NH N O CF 3 H N NH N O CF 3 F H N NH N O CF 3 F F H N NH N O CF 3 CF 3 F H N NH N O CH 3 OCH 3 H N NH N O CH 3 OCH 3 H N NH N O CH 3 OCH 3 H N NH N O CH 3 CF 3 H N NH N O CH 3 CF 3 No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM)</p><p>Protein Binding % bound Plasma Stability % remaining 6 56840711 134970448 K95932625 5.57 83.8 inactive inactive inactive 71.6 H:95.6 M:95.0 H:79.5 M:95.3 7 56589437 134959049 A89407846 0.13 21.0 1.76 8.07 5.82 83.0 H:95 M:94.7 H:98.9 M:98.7 8 56840716 134970446 K81491172 0.02 8.94 1.03 5.28 4.8 84.7 H:93.0 M:90.7 H:96.8 M:99.3 9 56840709 134970449 K10018594 1.59 inactive inactive &gt;100 inactive 77.3 H:96.9 M:93.9 H:97.1 M:99.5 All compounds tested were synthesized; All values are the average of at least three replicates; NT = not tested; ATP concentration = KM a H N NH N O CH 3 CF 3 H N NH N O CF 3 OCH 3 H N NH N O CF 3 OCH 3 H N NH N O CF 3 OCH 3 3.5 Cellular Activity GSK3b is constitutively active and often serves as a negative regulator of cellular signaling. The inhibition of GSK3b removes this negative regulation resulting in the activation of various cellular pathways. Many proteins, including beta-catenin in the Wnt signaling pathway and Tau protein in the microtubule dynamics, are subject to GSK3b phosphorylation. Specifically, GSK3b directly phosphorylates Tau protein at Ser199 and modulates Tau's self-assembly. Hyperphosphorylation of Tau is implicated in the pathophysiology of Alzheimer's disorder. Betacatenin is phosphorylated by GSK3b in the N-terminal region and this phosphorylation marks the protein for degradation. Accumulation of beta-catenin following GSK3b inhibition translocates to the nucleus and activates TCF/LEF promoter driven genes in the canonical Wnt pathway. We chose Tau and b-catenin as two independent substrates to evaluate GSK3b inhibition in three cellular assays: 1) Assess the amount of Tau-phosphorylation (Ser199) in SH-SY5Y cells upon GSK3b inhibition (AID 624057); 2) Evaluate the amount of beta-catenin nuclear accumulation following GSK3b inhibition in OS-O2 cells (AID 624086) and subsequent activation of TCF/LEF by increased nuclear beta-catenin in HEK293 cells (AID 624088).</p><p>After it was clear that the phenyl group was important for enzymatic inhibitory effects based on the HTS hit (Table <ref type="table">5</ref>, Entry 1), mono substitution on the phenyl group was explored, and some of the enzymatically active compounds were further evaluated in cellular assays (Table <ref type="table">7</ref>). Cloro-, methoxy, and trifluoromethyl substitution at 2-position of the phenyl group (Table <ref type="table">7</ref>, Entry 5, 8, and 14) generated compounds with &lt; 1 µM IC 50 in enzymatic assays, and were active in inhibiting Tau-phosphorylation (IC 50 &lt; 10 µM) by GSK3b. A 3-substitution with a trifluoromethyl group on the phenyl ring was also active phospho-Tau assay (Table <ref type="table">7</ref>, Entry 9). These compounds were similarly active in the beta-catenin nuclear translocation assay and TCF/LEF reporter assay with EC 50 between 5 and 25 µM.</p><p>Interestingly, compounds replacing phenyl group with heteroaromatic rings reduced enzymatic potency, and lost cellular activity (Table <ref type="table">8</ref>). They were inactive in the TCF/LEF reporter assay, indicating the importance of the phenyl group in cell based assays. Similarly, changes on the A ring reduced enzymatic potency, and rendered the compounds inactive in cellular assays (Table <ref type="table">9</ref>), suggesting that cellular SAR at these two positions were sensitive to changes.</p><p>Based on the 2-methoxy on the phenyl ring (Table <ref type="table">7</ref>, Entry 14), substitutions on the pyrazole were explored (Table <ref type="table" target="#tab_0">10</ref>). Trifluoro substitution on the pyrazole (Table <ref type="table" target="#tab_0">10</ref>, Entry 7) had the best cellular activity within the series, with a submicromolar (0.48 µM) IC 50 in p-Tau ELISA, and an EC 50 in the TCF/LEF reporter assay of &lt;10 µM. Benzylic position changes, however, made the compounds largely inactive in cellular assays (Table <ref type="table" target="#tab_0">11</ref>).</p><p>Based on the results of Table <ref type="table" target="#tab_0">10</ref>, the trifluoro substitution on the pyrazole was fixed and substitution on the phenyl ring was further evaluated in enzymatic and cellular assays (Table <ref type="table" target="#tab_0">12</ref>), and 2-methoxy on the phenyl ring is found to have the superior cellular activity profile (Table <ref type="table" target="#tab_0">12</ref>).</p><p>As expected, enzymatically active enantiomers were also found to be active in cells (Table <ref type="table" target="#tab_0">10</ref>, Entries 2, 5, and 8). While the Entries 2, 5, 6 (Table <ref type="table" target="#tab_0">10</ref>) have similar enzymatic activities, Entry 5 (Table <ref type="table" target="#tab_0">10</ref>) demonstrated reduced selectivity against CDK5. Finally, Entry 8 trifluoro substitutions on the pyrazol ring displayed superior GSK3b inhibition across three cellular assays. Therefore, I-4-(2-methoxyphenyl)-7,7-dimethyl-3-(trifluoromethyl)-6,7,8,9-tetrahydro-2Hpyrazolo[3,4-b]quinolin-5(4H)-one (Table <ref type="table" target="#tab_0">10</ref>, Entry 8) was chosen as the probe due to its excellent potency and selectivity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.6">Profiling Assays</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Kinome Wide Selectivity.</head><p>A key component to generating a useful probe for determining the role of GSK3b in CNS is solidifying selectivity of action. As mentioned in Section 3.1, the HTS hit (CID5706819) was very attractive from this line of investigation. Illustrated below in Figure <ref type="figure" target="#fig_6">5</ref> are graphs that depict the percentage of the kinome that is inhibited by each compound investigated. As can be clearly seen, CHIR99021 is of very low selectivity in comparison to the dihydropyridines identified in this probe report. The HTS hit (CID5706819) shows excellent selectivity against this panel of 311 kinases, inhibiting only 5 kinases as described earlier. Two other compounds examined in this fashion (CID5524264 and ML320) showed similar impressive selectivity marks, inhibiting only 2.3 and 2.6% of the kinome respectively, with markedly improved potencies discussed in the next section. Absolute Selectivity Determination. A second delimiter utilized in arriving at the probe compound was the absolute selectivity in IC 50 of each compound against the target kinase H N NH N O CH 3 H N NH N O CH 3 OCH 3 H N NH N O CF 3 OCH 3</p><p>(GSK3b) and the next closest anti-target. In the three cases above (CID 5706819, CID 5524564 and ML320) the choice of which compound to pursue became very clear when looking at these values. Illustrated below (Table <ref type="table" target="#tab_2">14</ref>) are the IC 50 determinations for two of these compounds against selected kinases that were inhibited more than 50% at a concentration of 10 µM. Utilizing an absolute measurement instead of a general selectivity profile allows for the conclusion that ML320 is much more selective than CID 5524264 (selectivity factor of 150 compared to 23 against CDK5 the kinase inhibited by the highest % at 10 µM). The selectivity factor in this case is determined by comparing the IC 50 of the compound against GSK3b, to that against the other competing kinases. The matter of selectivity is discussed in more detail in the discussion section.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4">Discussion</head><p>Beginning from the hit from HTS (Table <ref type="table">5</ref>, Entry 1), we investigated the SAR of four regions of the molecule through the synthesis of 55 compounds (Figure <ref type="figure" target="#fig_7">6</ref>), the benzylic position, the pyrazole moiety, the phenyl ring, and the diketone derived ring on the western portion of the molecule guided by crystal structure analysis (see Figure <ref type="figure" target="#fig_5">4</ref>). Substitution at the benzylic position with a methyl group was tolerated. Oxidation of the central ring led to a loss in activity. The pyrazole moiety was required for activity, however modifications to the pyrazole were tolerated and substitution with a trifluoromethyl group was found to be optimal. Through SAR of the phenyl ring, it was found that substitution at the 2-or 3-position was optimal for activity. Substitution with heteroaromatics was tolerated, but led to a slight loss in activity. Compounds with substitution at the 4-position were found to display limited activity. Trifluoromethyl or methoxy substitution at the 2-or 3-position was found to be optimal for cell activity. The probe (ML320, Table <ref type="table" target="#tab_0">13</ref>, Entry 8) was identified as much more potent than the hit compound, especially in cellular assays in which the hit compound was inactive. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>SAR Summary</head><p>Overall, the data supports the identification of a potent (i.e., IC 50 = 0.02 µM) probe (ML320) that inhibits GSK3 and is selective against 307 other kinases with greater than 150-fold selectivity (vida infra). The probe was found to be active in three different cell assays that display the compound's ability to inhibit GSK3 in different cellular contexts in which GSK3 is implicated.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1">Comparison to Existing Art and How the New Probe is an Improvement</head><p>After searching the literature, it is clear that there are other inhibitors of GSK3b, however the compounds which have been tested against other kinases have been found lacking in selectivity. <ref type="bibr" target="#b15">(16)</ref><ref type="bibr" target="#b16">(17)</ref><ref type="bibr" target="#b17">(18)</ref><ref type="bibr" target="#b18">(19)</ref><ref type="bibr" target="#b19">(20)</ref> The kinases that the compounds most often inhibit are the cyclin-dependent kinases (CDKs), to which GSK3 is most closely related. As mentioned previously (Section 1), comparison of known GSK3 inhibitors determined CHIR 99021 (1, Figure <ref type="figure" target="#fig_8">7</ref>) to be the state or the art. It displayed an IC 50 of 40 nM against GSK3 and an IC 50 of 1.4 µM against CDK2 without inhibiting any other kinases at 1 µM. AR A014418 (2) inhibited GSK3 with an IC 50 of 140 nM, CDK2 with an IC 50 of 6.9 µM and showed little effect on the other kinases at 10 µM. SB 216763 (3) and SB 415286 (4) were potent, but less selective with IC 50 values of 100 and 200 nM respectively against GSK3, 0.6 and 0.8 µM against CDK2, and 0.8 and 0.9 µM against DRYK1a. Based on this information, the assay providers have run a screen of CHIR 99021 against &gt;300 kinases confirming that the compound inhibits CDK2 along with many other kinases including CDK5, CDK9, LIMK1, CLK1, PLK1, ERK5 at greater than 50% at 10 µM. A comparison of the activity and physical properties of ML320 and CHIR 990211 is shown in Table <ref type="table" target="#tab_3">15</ref> and a comparison of ML320 activity to the kinase profile of CHIR 990211 is shown in Table <ref type="table" target="#tab_4">16</ref>. As can been seen in the tables below, ML320 displays comparable potency to CHIR 99021 in all assays while displaying significantly greater selectivity against the kinome. Furthermore, based on the microsomal data in Table <ref type="table">2</ref>, there is promise for developing a GSK3 inhibitor of this class with microsomal stability and potency, allowing for in vivo studies that are not possible with CHIR 99021 due to its poor physical properties.  </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2">Mechanism of Action Studies</head><p>ML320 demonstrates inhibitory characteristics consistent with it being an ATP-competitive inhibitor. We measured its IC 50 s against GSK3b at two different ATP concentrations. Compared with an IC 50 of 24 nM at 7 µM ATP (AID 623998), the IC50 of ML320 at 100 µM of ATP increased to 143 nM (AID 624027), suggesting ATP-competitive inhibition.</p><p>Cellularly, inhibition of GSK3b by ML320 removes negative regulation of two important signaling pathways in microtubule dynamics and Wnt signaling. Beta-catenin in the Wnt pathway and Tau protein in the microtubule dynamics, are subject to GSK3b phosphorylation. GSK3b is constitutively active and often serves as a negative regulator of cellular signaling. Specifically, inhibition of GSK3b inhibits the phosphorylation of Tau protein, and the inhibition of beta-catenin phosphorylation prevents the b-catenin degradation, promotes its nuclear translocation and subsequently activates TCF/LEF reporter (AID 624057, AID 624086, AID 624088). As such, this probe would be an excellent tool to investigate Wnt pathway as well as probe for microtubule dynamics in cells and potentially in animals.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3">Planned Future Studies</head><p>Further medicinal chemistry efforts will be focused on improving the potency of compounds containing substitution at the benzylic position using the knowledge gained from the SAR of other parts of the molecule (Figure <ref type="figure">8</ref>). As substitution with a trifluoromethyl group on the pyrazole (Table <ref type="table" target="#tab_0">10</ref>, Entry 7) resulted in a significant increase in potency, specifically in cellular assays, the corresponding compound with a methyl at the benzylic position will be synthesized and tested for activity. Also substitution of the phenyl ring of compounds substituted with a methyl at the benzylic position will be tested as that has been shown to increase potency from the HTS hit (Table <ref type="table">7</ref>). Lastly, we will further probe the benzylic position to understand the SAR at this position.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Figure 8. Future Medicinal Chemistry Plans</head><p>The probe will be used in further cellular assays, including as a tool to probe the GSK/Wnt molecular pathways in vitro through the use of human and rodent neural progenitor cells to determine their ability to promote neurogenesis. Through the use of induced pluripotent stem cells-neural progenitor cells (iPSC-NPCs) from patients with neuropsychiatric disorders, such as bipolar disorder and schizophrenia, we plan to determine whether there are differences in response to GSK3 modulators. This would allow us to determine the role of dysregulated GSK3 signaling in the underlying pathologies. With the probe in hand, it will also be possible to determine the effect of selective GSK3 inhibition on cells which have a genetic variation in DISC1 to help understand the role of DISC1/GSK3 signaling in the pathophysiology of neuropsychiatric disorders.</p><p>We hope that with further optimization of the probe, we will be able to also test these hypotheses in vivo, as well as test the effect of selective GSK3 inhibitors on mouse models for neuropsychiatric disorders, such as the amphetamine induced hyperactivity model (AIH) for mania and the forced swim test and learned helplessness tests for depression. A standard protocol using an immunoassay kit to quantify total Tau protein and phospho-Tau (Ser199) protein in SH-SY5Y human neuroblastoma cells.</p><p>Tissue Culture: Media: DMEM 4.5g glucose, L-glut, -sodium pyruvate (Cellgro #10-017-CV) / 10% FBS (Invitrogen 10082) / 1% penicillin-streptomycin (Invitrogen 15140) Plate Type: Costar 96 well black, TC treated culture plates (8795BC), can also use white or clear Eppendorf 96 well PCR plates, colorless (951020401) Reagents: 1. Human Tau (Total) ELISA Kit from Invitrogen (#KHB0041) a. Human Tau (Total) Standard b. Standard Diluent Buffer c. Tau Antibody Coated Wells d. Human Tau (Total) Detection Antibody e. Anti-Rabbit IgG HRP f. Streptavidin-HRP Diluent g. Wash Buffer Concentrate h. Stabilized Chromogen i. Stop Solution 2. Human pTau (Ser199) ELISA Kit from Invitrogen (#KHB7041) a. Human pTau (Ser199) Standard b. Standard Diluent Buffer c. Tau Antibody Coated Wells d. Human pTau (Ser199) Detection Antibody e. Anti-Rabbit IgG HRP f. Streptavidin-HRP Diluent g. Wash Buffer Concentrate h. Stabilized Chromogen i. Stop Solution Protocol: 1. Seed 50,000 cells in 200 µL per well in cell culture media (250,000 cells/ml) 2. Incubate cells overnight @ 37 °C 3. Induce cells with appropriate doses of GSK3 inhibitors 4. Incubate for approximately 24 hrs @ 37 °C 5. Harvest cell lysate: a. Wash cells once with cold PBS b. Add 100 µL cold lysis buffer and pipette up and down vigorously c. Transfer lysate to 96 well PCR plate d. Centrifuge at 4,000rpm for 20 minutes at 4 degree C 6. Reagent Preparation: a. Reconstitute Human Tau (Total) Standard with 1300 µL Standard Diluent Buffer. i. Make serial dilutions of the standard according to the following table: Standard: Add Into 2000 pg/ml 1000 pg/ml 300 µL of 2000 pg/ml standard 300 µL Diluent Buffer 500 pg/ml 300 µL of 1000 pg/ml standard 300 µL Diluent Buffer 250 pg/ml 300 µL of 500 pg/ml standard 300 µL Diluent Buffer 125 pg/ml 300 µL of 250 pg/ml standard 300 µL Diluent Buffer 62.5 pg/ml 300 µL of 125 pg/ml standard 300 µL Diluent Buffer 32.1 pg/ml 300 µL of 62.5 pg/ml standard 300 µL Diluent Buffer 0 pg/ml 300 µL Diluent Buffer Empty Tube b. Reconstitute Human pTau (Ser199) Standard with 1730 µL of Standard Diluent Buffer. Gently mix. Allow to rest for 10 minutes i. Make serial dilutions of the standard according to the following table: Standard: Add Into 1000 pg/ml 500 pg/ml 300 µL of 1000 pg/ml standard 300 µL Diluent Buffer 250 pg/ml 300 µL of 500 pg/ml standard 300 µL Diluent Buffer 125 pg/ml 300 µL of 250 pg/ml standard 300 µL Diluent Buffer 62.5 pg/ml 300 µL of 125 pg/ml standard 300 µL Diluent Buffer 31.2 pg/ml 300 µL of 62.5 pg/ml standard 300 µL Diluent Buffer 15.6 pg/ml 300 µL of 31.2 pg/ml standard 300 µL Diluent Buffer 0 pg/ml 300 µL Diluent Buffer Empty Tube c. Dilute anti-rabbit IgG HRP for both Human Tau (Total) and Human pTau (Ser199) by allowing it to reach room temperature, then use the following table # of 8 well Strips Vol of anti-rabbit IgG HRP Vol of HRP Diluent 2 20 µL 2 ml 4 40 µL 4 ml 6 60 µL 6 ml 8 80 µL 8 ml 10 100 µL 10 ml 12 120 µL 12 ml d. Dilute wash buffer from 25X concentrate: i. Amount of wash buffer = (x)*(8)*(400)*(4)*(3), where x = number of strips of ELISA plate ii. Dilute 24 volumes with deionizer water (ie 5ml concentrate into 120ml water) 7. Warm well strips and determine how many are needed, insert them into the frame 8. Load standards: a. Load 100 µL of standard diluent buffer into ZERO wells b. Load 100 µL of each standard concentrations (both total Tau and pTau) to wells in DUPLICATE 9. Load samples: a. To each well that will be analyzed for total Tau, add 85μl standard diluent buffer + 15 µL cell lysate b. To each well that will be analyzed for pTau (Ser199) add 50 µL standard diluent buffer + 50 µL cell lysate c. BE SURE TO NOTE WHICH WELLS/PLATES WILL BE ANALYZED for total Tau versus pTau. d. Tap gently on side of plate to mix 10. Leave duplicate wells empty for chromogen blank 11. Cover and incubate plate for 2 hours at room temperature a. NOTE: Maintain same order of addition for all reagents to ensure equal incubation times for all wells 12. Aspirate wells, do not scratch the inside wall of wells 13. Wash wells 4 times: a. Add 400 µL diluted wash buffer, leave for 30 seconds, aspirate all wells b. Alternatively, use automated plate washer and program in a 30 second hold between each cycle 14. Add 100 µL of detection antibody solution to each well EXCEPT chromogen blanks a. Add anti-total Tau to wells being analyzed for total Tau b. Add anti-pTau (Ser199) to wells being analyzed for pTau (Ser199) c. Tap gently on side of plate to mix 15. Cover and incubate plate for 1 hour at room temperature 16. Aspirate and wash wells 4 times as before 17. Add 100 µL of anti-rabbit IgG HRP working solution (prepared ahead) to each well EXCEPT chromogen blanks 18. Cover plate and incubate for 30 minutes at room temperature 19. Aspirate and wash wells 4 times as before 20. Add 100 µL of stabilized chromogen to each well, the liquid will turn blue 21. Incubate for 30 minutes at room temperature in the DARK, do not cover plate with foil 22. Add 100 µL of stop solution to each well, tap gently on side of plate to mix 23. Read the absorbance of each well at 450nm (within 2 hours of adding stop solution) Carna Single Point Inhibition Determination 1. Preparation of test compound solution a. The test compound was dissolved in and diluted with dimethylsulfoxide (DMSO) to generate a 100X sample solution. This was then diluted to 4X sample solution in assay buffer to make the final test compound solution. Reference compounds for assay control were prepared similarly. 2. Assay reagents and procedures a. IMAP Assay i. The 5 µL of 4X compound solution, 5 µL of 4X substrate/ATP/Metal solution, and 10 µL of 2X kinase solution were prepared with assay buffer (20mM HEPES, 0.01% Tween-20, 2mM DTT, pH7.4) and mixed and incubated in a well of polystyrene 384 well black microplate for 1 hour at room temperature. ii. 60 µL of IMAP binding reagent (IMAP Screening Express kit; Molecular Devices) was added to the well, and incubated for 30 minutes. iii. The kinase reaction was evaluated by fluorescence polarization at 485 nM for excitation and 530nM for emission of the well. b. Off-chip Mobility Shift Assay (MSA) i. The 5 µL of 4X compound solution, 5 µL of 4X substrate/ATP/Metal solution, and 10 µL of 2X kinase solution were prepared with assay buffer (20 mM HEPES, 0.01% Triton X-100, 2mM DTT, pH 7.5) and mixed and incubated in a well of polypropylene 384 well microplate for 1 or 5 hours at room temperature depending on kinase being examined. ii. 60 µL of termination buffer (QuickScout Screening Assist MSA; Carna Biosciences) was added to the well iii. The reaction mixture was applied to LabChip3000 system (Caliper Life Science), and the product and substrate peptide peaks were separated and quantitated. iv. The kinase reaction was evaluated by the product ratio calculated from peak heights of product (P) and substrate (S) peptides (P/(P+S)) Carna IC50 determination 1. Preparation of test compound solution a. The test compounds was dissolved in and diluted with dimethylsulfoxide to a 100X solution. This solution was further diluted to a 4X compound solution plate in assay buffer. Reference compounds for assay control were prepared similarly. 2. Assay regents and procedures a. Off-chip mobility shift assay i. The 5 µL of 4X compound solution, 5 µL of 4X substrate/ATP/Metal solution, and 10 µL of 2X kinase solution were prepared with assay buffer (20mM HEPES, 0.01% Triton X-100, 2mM DTT, pH7.5) and mixed and incubated in a well of polypropylene 384 well microplate for 1 hour at room temperature. ii. 60 µL of termination buffer (QuickScout screening assist MSA; Carna</p><p>Biosciences) was added to each well. iii. The reaction mixture was applied to LabChip3000 system (Caliper Life Sciences), and the product and substrate peptide peaks were separated and quantitated. iv. The kinase reaction was evaluated by the product ratio calculated from peak heights of product (P) and substrate(S) peptides (P/(P+S)).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>beta-Catenin Nuclear translocation Assay</head><p>Outline:</p><p>A standard protocol using U2-OS cells stably expressing two complimentary β-Galactosidase fragments: one on beta-catenin and the other constitutively expressed in the cell nucleus. When beta-catenin translocates to the nucleus, the complimentary fragments form a complete beta-Galactosidase that is then quantified by a luminescent-based assay.</p><p>Reagents:</p><p>3. PathHunter Detection Kit from PathHunter (93-0001) a. Galacton Star Substrate b. Emerald II Solution c. PathHunter Cell Assay Buffer d. Cell plating reagent CP22 Plate Type: Corning 384 well white, TC treated culture plates (3707) Protocol: 24. Seed 10,000 cells in 20 µL cell plating reagent CP22 25. Incubate cells overnight @ 37 °C 26. Induce cells with appropriate doses of GSK3 inhibitors 27. Incubate for 6 hrs @ 37 °C 28. Prepare PathHunter Detection Reagent by combining 1 part Galacton Star Substrate with 5 parts Emerald II Solution and 19 Parts PathHunter Cell Assay Buffer as described in product insert a. Calculations are made by diving total volume desired for the assay by 25, then multiplying the resulting number (vol. for 1 part) by the appropriate number of parts b. Reagents are stable for 24 hrs at room temperature c. PathHunter recommends preparing 30% more reagent to account for loading waste d. Example for a single 96-well plate (7.5 ml/25 = 0.3 ml per part): i. Cell Assay Buffer-5.7 ml (19 Parts) ii. Emerald II Solution (Substrate Reagent 1)-1.5 ml (5 Parts) iii. Galacton Star Substrate (Reagent 2)-0.3 ml (1 Part) e. Example for a single 384-well plate (6 ml/25 = 0.24 ml per part): i. Cell Assay Buffer-4.56 ml (19 Parts) ii. Emerald II Solution (Substrate Reagent 1)-1.2 ml (5 Parts) iii. Galacton Star Substrate (Reagent 2)-0.24 ml (1 Part) 29. Add 12 µL PathHunter Detection Reagent per well 30. Incubate for 1 hr @ room temperature 31. Read luminescent signal on the Perkin Elmer EnVision: a. Distance between plate &amp; detector (mm) = 0.2 b. Measurement time(s) = 0.1 c. Glow (CT2) correction factor = 0 TCF/LEF Reporter Gene Assay Outline: A standard protocol for analyzing TCF/LEF gene activity in established cell lines stably expressing the TCF/LEF reporter Reagents: 4. Dual-Glo Luciferase Assay Reagent from Promega (E2940) a. Luciferase Buffer b. Luciferase Substrate c. Stop &amp; Glo Luciferase Buffer d. Stop &amp; Glo Luciferase Substrate Plate Type: Corning 384 well white, TC treated culture plates (3707) Protocol: 32. Culture cells in 384 well plates to appropriate density. a. Total plating volume should be 40 µL.  5,5-dimethylcyclohexane-1,3-dione (824 mg, 5.88 mmol), 2-methoxybenzaldehyde (800 mg, 5.88 mmol) and 3-(trifluoromethyl)-1H-pyrazol-5-amine (1199 mg, 7.93 mmol) were mixed together in a microwave vial and Ethanol (Volume: 14.700 ml, Density: 0.81 g/ml) was added to it. The reaction mixture was heated in microwave for 15 min at 150 °C. The mixture was cooled and the solvent was evaporated. The resultant mixture was then purified by column chromatography over silica gel (hexane/ethyl acetate: 100/0 to 20/80) to provide 4-(2methoxyphenyl)-7,7-dimethyl-3-(trifluoromethyl)-6,7,8,9-tetrahydro-2H-pyrazolo[3,4-b]quinolin-5(4H)-one (372 mg, 16% yield). The racemic mixture was separated by chiral HPLC to provide (R)-4-(2-methoxyphenyl)-7,7-dimethyl-3-(trifluoromethyl)-6,7,8,9-tetrahydro-2H-pyrazolo[3,4b]quinolin-5(4H)-one (ML320). 1 H NMR (300 MHz, MeOD) δ 7.19 (d, J = 7.4, 1H), 7.08 (t, J = 7.0, 1H), 6.78 (dd, J = 7.4, 13.8, 2H), 5.39 (s, 1H), 3.67 (s, 3H), 2.49 (dd, J = 16.8, 41.7, 2H), 2.14 (dd, J = 16.5, 60.4, 2H), 1.08 (s, 3H), 0.97 (s, 3H); 13 C NMR (</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Secondary Surface Plasmon Resonance Analysis</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Generation of GSK3β Surface on CM5 SensorChip</head><note type="other">75</note><p>MHz, MeOD) δ 197.40, 158.56, 155.95, 135.10, 131.52, 128.59, 120.87, 112.06, 108.93, 55.72, 51.58, 43.92, 42.51, 33.25, 29.70, 26.82.calculated [M + H] 392.151 experimental [M + H] 392.1591. F NMR Spectrum (300 MHz, CDCl 3 ) of Probe CID 56840716/ML320 UPLC-MS Chromatogram of Probe CID 56840716/ML320 HRMS of Probe CID 56840716/ML320 6 x10 0 0.025 0.05 0.075 0.1 0.125 0.15 0.175 0.2 0.225 0.25 0.275 0.3 0.325 0.35 0.375 0.4 0.425 0.45 0.475 0.5 0.525 0.55 0.575 0.6 0.625 0.65 0.675 0.7 0.725 0.75 0.775 0.8 0.825 0.85 0.875 0.9 0.925 0.95 0.975 1 1.025 Cpd 2: C20 H20 F3 N3 O2: +ESI MFE Spectrum (1.10-1.25 min) Frag=130.0V 20120330_EXM_BRD814_Germain2.d 392.1591 (M+H)+ 393.1625 (M+H)+ 394.1642 (M+H)+ 395.1678 (M+H)+ Counts vs. Mass-to-Charge (m/z) 391.2 391.4 391.6 391.8 392 392.2 392.4 392.6 392.8 393 393.2 393.4 393.6 393.8 394 394.2 394.4 394.6 394.8 395 395.2 395.4 395.6 395.8 396 </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>improved biochemical, cellular, and pharmacokinetic properties suitable for investigating in vivo roles of GSK3b in pertinent animal physiology and pathology.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1.Stability Data for the Probe (ML320) in PBS Buffer (pH 7.4, 23°C) followed by addition of acetonitrile after 48 Hours</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><figDesc>er c hi ra l c h roma t o g ra phy )</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2.Critical Path for Probe Development</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. Dose-dependent Activity of the Probe (ML320) in Target (GSK3b, left) and Anti-Target (CDK5, right). Representative curves with duplicated data (circles and triangles) are shown.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. a) Ribbon diagram depicting GSK3b and CID 5524264 in the ATP binding pocket b) Surface representation showing the binding site, binding orientation and absolute configuration of CID 5524264</figDesc><graphic coords="18,73.50,182.45,252.75,230.25" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. Percent of Kinome Inhibited by CHIR99021 and Three New Compounds</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Figure 6 .</head><label>6</label><figDesc>Figure 6.SAR Summary</figDesc><graphic coords="40,72.64,115.77,466.63,293.42" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>Figure 7 .</head><label>7</label><figDesc>Figure 7. Known Inhibitors Against GSK3</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><head>1 .</head><label>1</label><figDesc>-Arg-Arg-Ala-Ala-Val-Pro-Pro-Ser-Pro-Ser-Leu-Ser-Arg-His-Ser-Ser-Pro-His-Gln-Ser(PO3H2)-Glu-Asp-Glu-Glu-Glu ATP (in AB, Promega V9103 component): 125 µM ATP Counter screen of ADP-Glo reagents (AID 434947) Dispense 2.5 µL of 5 µM ADP or buffer AB into wells on 1536-well assay ready plates according to plate design (Aurora 29847) generated by acoustic transfer using Labcyte Echo that contain 7.5 nL/well of compound in doses. 2. Add 2.5 µL /well of ADP-Glo (Promega, V9103) with Combi nL (Thermo), incubate at room temperature for 40 minutes 3. Add 5 µL /well of ADP-Glo (Promega, V9103) with Combi nL (Thermo), incubate at room temperature for 35 minutes 4. Read on ViewLux (PerkinElmer) for luminescence Solutions: AB: 25 mM Tris/HCl pH7.5, 10 mM MgCl2 ADP: 5 µM ADP (in AB, Promega V9103 component) Human Tau and phospho-Tau (Ser199) Cell-based Immunoassay (ELISA) Outline:</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><figDesc>33. 24 hours after plating, pin cells with 100 nl compounds. 34. 24 hours after incubation with compounds (48 hours after plating), prepare assay reagents by mixing Luciferase Assay solution with Luciferase substrate and Stop &amp; Glo solution to Stop &amp; Glo substrate a. Extra reagents can be aliquoted and frozen for future use and are stable for at least one freeze/thaw cycle. 35. Add a volume of luciferase reagent equal to ¼ the volume of media to each well a. For example, in a 384-well plate with 40 µL in each well, add 10 µL. This gives a final volume of 50 µL. 36. Spin the plate down and allow 10 minutes for signal stabilization. 37. Read luciferase signal on the Perkin Elmer EnVision a. The following read parameters are used: i. Distance between plate &amp; detector (mm) = 0.2 ii. Measurement time(s) = 0.1 iii. Glow (CT2) correction factor = 0 38. Once the initial data is secure, add a volume of Stop &amp; Glo equal to each well equal to the volume of Luciferase reagent added above a. If 10 µL Luciferase Reagent was added, 10 µL Stop &amp; Glo should also be added 39. Spin the plate down and allow 10 minutes for signal stabilization. 40. Read the plate on the EnVision using the same parameters detailed in step four above. 41. Both reagents remain stable for &gt;2 hours. After that, signal may begin to drop off.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_11"><figDesc>Materials/Reagents: SensorChip (GE Healthcare Life Sciences, BR-1000-12), Glycine 2.0 buffer (GE Healthcare Life Sciences, BR-1003-55), NaOH 50 (GE Healthcare Life Sciences, BR-1003-58), Phosphate Buffered Saline running/immobilization buffer (PBS, Invitrogen, 70011-044), anti GST-antibody (GE Healthcare Life Sciences, GST Capture Kit, BR100223), Tris Buffered Saline (TBS, 10mM Tris, 150mM NaCl, pH7.35, 2%DMSO), Recombinant GST (GE Healthcare Life Sciences, GST Capture Kit, BR100223), Recombinant GST-GSK3b (BPS BioSciences, 40007). 900mL filtered DI water with 100mL 10X PBS buffer solution (Invitrogen) 2. In house TBS a. Add 1.21g Tris and 8.7g NaCl to 950mL filtered DI water b. pH using 6M HCl to 7.35 c. Fill to 1000mL mark d. Filter and collect 900mL in one bottle e. Filter and collect 100mL in second bottle f. Add 450 µL P20 detergent (GE Healthcare Life Sciences) to bottle 1 g. Add 50 µL P20 detergent to bottle 2 h. Mix thoroughly i. Transfer 18mL buffer from bottle 1 to bottle 2 to make TBS running buffer j. Add 18mL DMSO (Aldrich) to bottle 1 to make a 2% DMSO running buffer GSK3b CM5 Sensor Chip Generation 1. Conditioning New Chip a. Load PBS immobilization buffer into buffer shelf and insert buffer line A. b. Load unused CM5 sensor chip into instrument per user manual c. Prime chip with 6 minutes of buffer injection at 30 µL/min d. Initiate manual run and inject over flow cell (FC) 1 and 2 alternating injections of Lysine buffer (GE Healthcare Life Sciences) and Sodium Hydroxide buffer (GE Healthcare Life Sciences) at a flow rate of 30 µL/min for 30 seconds per injection. 2. Immobilization of anti GST antibody a. Prime chip again per step 1.c. b. Generate anti GST antibody solution by mixing 4.5 µL anti GST antibody (GE Healthcare Life Sciences, GST Capture Kit) with 95.5 µL immobilization buffer (GE Healthcare Life Sciences, GST Capture Kit). c. Put solution into 700 µL small vial and cap d. Repeat 2.b-2.c. e. Place both vials in reagent rack 1 of Biacore T100 instrument and insert into machine per user manual f. Initiate immobilization of anti GST antibody by utilizing the immobilization Wizard protocol of Biacore T100 software. g. Immobilize approximately 20,000 Response Units (RU) of anti GST antibody on FC1 and FC2 3. Capture Reference and Active Proteins on FC1 and FC2 respectively. a. Remove PBS immobilization buffer from buffer rack and replace with TBS 2% DMSO running buffer. b. Insert buffer line A c. Repeat prime procedure from 1.c. d. Generate GST protein solution by mixing 2 µL of recombinant GST (GE Healthcare Life Sciences, GST Capture Kit) with 98 µL TBS 2% DMSO buffer e. Generate GST-GSK3b protein solution by mixing 5 µL of recombinant GST-GSK3b with 95 µL TBS 2% DMSO running buffer. f. Place GST protein solution in position B1 on reagent rack 1 g. Place GST-GSK3b protein solution in position C1 on reagent rack 1 h. Initiate a manual injection run and inject for 30 seconds at 5 µL /min GST protein solution on FC1 to generate reference flow cell i. Initiate a manual injection run and inject for 30 seconds at 5 µL /min GST-GSK3b protein solution on FC2 to generate active flow cell j. Capture approximately 1000 RU GST protein on FC1 k. Capture approximately 2500 RU GST-GSK3b protein on FC2 1. Generation of analyte plate for assay a. Using a standard deep volume 384 well plate, place 100 µL of a 10 µM TBS 2% DMSO solution of the desired analyte in wells A1 and A2. b. Place 100 µL of a 5 µM TBS 2% DMSO solution of desired analyte in wells A3 and A4 c. Place 100 µL of a TBS 2% DMSO solution 2.5um solution of desired analyte in wells A5 and A6 d. Repeat steps 1.a --1.c. with serially diluted analytes to 10nM in wells A21 and A22 e. Place 100 µL of TBS 2% DMSO running buffer in wells A23 and A24 f. Repeat steps 1.a. --1.e. for subsequent analytes 2. Place analyte plate in Biacore T100 per user manual 3. Generate method that consists of the following a. Analyte injection over FC1 and FC2 with reference subtraction b. 30 µL /min flow rate of analyte c. 60 second contact time of analyte d. 60 second wash time of running buffer e. DMSO standard curve generation using 1, 1.5, 1.75, 2, 2.5, 2.75 and 3% DMSO in TBS running buffer. 4. Run analysis of compounds 5. Compounds were ranked according to K D determination utilizing the affinity measurement option in Biacore T100 software.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_12"><head>1 H</head><label>1</label></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_13"><graphic coords="61,73.50,115.24,444.40,341.80" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_14"><graphic coords="62,73.50,103.40,466.62,360.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_15"><graphic coords="63,73.50,103.40,468.01,360.80" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_16"><graphic coords="64,73.50,109.37,317.14,237.85" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_17"><graphic coords="65,73.50,110.87,466.06,362.49" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_18"><graphic coords="65,73.50,508.49,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_19"><graphic coords="67,73.50,99.37,467.17,363.76" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_20"><graphic coords="67,73.50,498.24,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_21"><graphic coords="68,73.50,99.37,467.17,362.51" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_22"><graphic coords="68,73.50,496.82,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_23"><graphic coords="69,73.50,99.37,466.09,362.51" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_24"><graphic coords="69,73.50,496.99,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_25"><graphic coords="70,73.50,109.37,466.15,330.56" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_26"><graphic coords="70,73.50,474.87,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_27"><graphic coords="71,73.50,109.37,467.70,334.34" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_28"><graphic coords="71,73.50,478.67,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_29"><graphic coords="72,73.50,109.37,467.70,339.36" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_30"><graphic coords="72,73.50,483.67,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_31"><graphic coords="73,73.50,109.37,466.62,363.16" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_32"><graphic coords="73,73.50,507.47,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_33"><graphic coords="74,73.50,109.37,467.70,339.36" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_34"><graphic coords="74,73.50,483.67,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_35"><graphic coords="75,73.50,109.37,466.12,336.86" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_36"><graphic coords="75,73.50,481.17,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_37"><graphic coords="76,73.50,132.60,467.06,360.65" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_38"><graphic coords="76,73.50,516.47,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_39"><graphic coords="77,73.50,109.37,467.71,363.76" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_40"><graphic coords="77,73.50,508.07,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_41"><graphic coords="78,73.50,109.37,467.18,363.76" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_42"><graphic coords="78,73.50,508.07,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_43"><graphic coords="79,73.50,109.37,466.10,363.75" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_44"><graphic coords="79,73.50,508.07,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_45"><graphic coords="80,73.50,109.37,466.09,362.50" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_46"><graphic coords="80,73.50,506.82,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_47"><graphic coords="81,73.50,132.60,467.69,336.85" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_48"><graphic coords="81,73.50,504.40,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_49"><graphic coords="82,73.50,109.37,467.17,338.71" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_50"><graphic coords="82,73.50,483.02,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_51"><graphic coords="83,73.50,109.37,467.17,336.85" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_52"><graphic coords="83,73.50,481.17,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_53"><graphic coords="84,73.50,109.37,467.70,338.09" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_54"><graphic coords="84,73.50,482.42,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_55"><graphic coords="85,73.50,109.37,467.71,361.26" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_56"><graphic coords="85,73.50,505.57,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_57"><graphic coords="86,73.50,109.37,466.63,355.59" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_58"><graphic coords="86,73.50,499.92,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_59"><graphic coords="87,73.50,109.37,467.15,361.90" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_60"><graphic coords="87,73.50,506.22,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_61"><graphic coords="88,73.50,109.37,467.45,336.36" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_62"><graphic coords="88,73.50,480.67,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_63"><graphic coords="89,73.50,109.37,467.16,341.20" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_64"><graphic coords="89,73.50,485.52,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_65"><graphic coords="90,73.50,109.37,467.17,336.86" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_66"><graphic coords="90,73.50,481.17,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_67"><graphic coords="91,73.50,109.37,467.70,336.84" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_68"><graphic coords="91,73.50,481.17,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_69"><graphic coords="92,73.50,109.37,467.70,341.21" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_70"><graphic coords="92,73.50,485.52,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_71"><graphic coords="93,73.50,109.37,467.70,335.60" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_72"><graphic coords="93,76.28,479.92,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_73"><graphic coords="94,73.50,109.37,466.13,336.86" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_74"><graphic coords="94,73.50,481.17,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_75"><graphic coords="95,73.50,109.37,467.17,341.21" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_76"><graphic coords="95,73.50,485.52,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_77"><graphic coords="96,73.50,109.37,466.10,355.59" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_78"><graphic coords="96,73.50,499.92,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_79"><graphic coords="97,73.50,132.60,466.59,361.79" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_80"><graphic coords="97,73.50,517.62,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_81"><graphic coords="98,73.50,109.37,467.17,361.25" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_82"><graphic coords="98,73.50,505.57,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_83"><graphic coords="99,73.50,109.37,466.63,358.10" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_84"><graphic coords="99,73.50,502.42,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_85"><graphic coords="100,73.50,109.37,466.10,335.60" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_86"><graphic coords="100,73.50,479.92,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_87"><graphic coords="101,73.50,109.37,466.64,361.25" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_88"><graphic coords="101,73.50,505.57,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_89"><graphic coords="102,73.50,109.37,467.17,359.34" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_90"><graphic coords="102,73.50,503.67,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_91"><graphic coords="103,73.50,109.37,467.17,360.66" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_92"><graphic coords="103,73.50,504.97,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_93"><graphic coords="104,73.50,109.37,466.62,363.16" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_94"><graphic coords="104,73.50,507.47,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_95"><graphic coords="105,73.50,109.37,467.16,364.40" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_96"><graphic coords="105,73.50,508.72,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_97"><graphic coords="106,73.50,109.37,466.63,337.45" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_98"><graphic coords="106,73.50,481.77,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_99"><graphic coords="107,73.50,109.37,467.71,338.11" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_100"><graphic coords="107,73.50,482.42,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_101"><graphic coords="108,73.50,109.37,466.61,358.11" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_102"><graphic coords="108,73.50,502.42,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_103"><graphic coords="109,73.50,109.37,466.62,363.16" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_104"><graphic coords="109,73.50,507.47,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_105"><graphic coords="110,73.50,109.37,467.71,364.40" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_106"><graphic coords="110,73.50,508.72,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_107"><graphic coords="111,73.50,99.37,467.15,336.86" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_108"><graphic coords="111,73.50,471.17,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_109"><graphic coords="112,73.50,109.37,467.97,360.31" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_110"><graphic coords="112,73.50,492.90,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_111"><graphic coords="113,73.50,109.37,466.03,333.70" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_112"><graphic coords="113,73.50,478.02,450.15,180.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_113"><graphic coords="114,73.50,109.37,466.04,333.11" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_114"><graphic coords="114,73.50,477.42,292.73,218.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 .</head><label>1</label><figDesc>Summary of Known Probe Properties in PubChem</figDesc><table><row><cell></cell><cell>(R)-4-(2-methoxyphenyl)-7,7-dimethyl-3-</cell></row><row><cell>IUPAC Chemical Name</cell><cell>(trifluoromethyl)-6,7,8,9-tetrahydro-2H-pyrazolo[3,4-</cell></row><row><cell></cell><cell>b]quinolin-5(4H)-one</cell></row><row><cell>PubChem CID</cell><cell>56840716</cell></row><row><cell>Molecular Weight</cell><cell>391.38691 [g/mol]</cell></row><row><cell>Molecular Formula</cell><cell>C 20 H 20 F 3 N 3 O 2</cell></row><row><cell>H-Bond Donor</cell><cell>2</cell></row><row><cell>H-Bond Acceptor</cell><cell>7</cell></row><row><cell>Rotatable Bond Count</cell><cell>2</cell></row><row><cell>Exact Mass</cell><cell>391.150762</cell></row><row><cell>Topological Polar Surface Area</cell><cell>62.7</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 4 .</head><label>4</label><figDesc>Percent Inhibition of Selected Kinases by HTS Hit (CID 5706819) at 10 µM.</figDesc><table><row><cell>Kinase</cell><cell>% Inhibition at 10 µM compound</cell></row><row><cell>GSK3a</cell><cell>100</cell></row><row><cell>GSK3b</cell><cell>100</cell></row><row><cell>CK1d</cell><cell>94.4</cell></row><row><cell>CK1a</cell><cell>57.3</cell></row><row><cell>CK1e</cell><cell>50.0</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 14 .</head><label>14</label><figDesc>Absolute Selectivity of Selected Compounds.</figDesc><table><row><cell></cell><cell>CID5524264</cell><cell>Selectivity</cell><cell></cell><cell>ML320</cell><cell>Selectivity</cell></row><row><cell>Kinase</cell><cell>IC 50 µM</cell><cell>Factor</cell><cell>Kinase</cell><cell>IC 50 µM</cell><cell>Factor</cell></row><row><cell>GSK3α</cell><cell>0.027</cell><cell>--</cell><cell>GSK3α</cell><cell>0.013</cell><cell>--</cell></row><row><cell>GSK3β</cell><cell>0.061</cell><cell>--</cell><cell>GSK3β</cell><cell>0.012</cell><cell>--</cell></row><row><cell>CDK2/CycA2</cell><cell>1.5</cell><cell>25</cell><cell>CDK2/CycA2</cell><cell>3.9</cell><cell>325</cell></row><row><cell>CDK2/CycE1</cell><cell>2.2</cell><cell>36</cell><cell>CDK2/CycE1</cell><cell>4.4</cell><cell>367</cell></row><row><cell>CDK5</cell><cell>1.4</cell><cell>23</cell><cell>CDK5</cell><cell>1.8</cell><cell>150</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 15 .</head><label>15</label><figDesc>Comparison of Activity and Physical Properties of CHIR99021 and ML320</figDesc><table><row><cell></cell><cell cols="2">CN</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>N</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>N</cell><cell>O</cell></row><row><cell>HN</cell><cell>H N</cell><cell>N</cell><cell>Cl</cell><cell></cell><cell>Cl</cell><cell cols="2">O 2 N</cell><cell>S</cell><cell>N H</cell><cell>N H</cell><cell>OCH 3</cell></row><row><cell></cell><cell>N</cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell cols="2">AR A014418 2</cell></row><row><cell></cell><cell></cell><cell></cell><cell>HN</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell cols="4">CHIR 99021 1</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell>O</cell><cell>H N</cell><cell>O</cell><cell></cell><cell></cell><cell></cell><cell>O</cell><cell>H N</cell><cell>O</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>Cl</cell><cell>HO</cell><cell></cell><cell cols="2">NH</cell><cell>NO 2</cell></row><row><cell></cell><cell></cell><cell></cell><cell>N</cell><cell></cell><cell></cell><cell></cell><cell>Cl</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell cols="3">SB216763 3</cell><cell>Cl</cell><cell></cell><cell cols="3">SB415286 4</cell></row><row><cell></cell><cell cols="4">Description</cell><cell></cell><cell cols="2">CHIR 99021</cell><cell></cell><cell></cell><cell>ML320</cell></row><row><cell></cell><cell cols="4">IC50 ADP Glo GSK3b (µM)</cell><cell></cell><cell>0.008</cell><cell></cell><cell></cell><cell></cell><cell>0.02</cell></row><row><cell></cell><cell cols="4">TCF/LEF (µM)</cell><cell></cell><cell>6.0</cell><cell></cell><cell></cell><cell></cell><cell>4.8</cell></row><row><cell></cell><cell cols="4">beta-Catenin Translocation</cell><cell></cell><cell>10.0</cell><cell></cell><cell></cell><cell></cell><cell>5.28</cell></row><row><cell></cell><cell></cell><cell cols="2">(µM)</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell cols="4">p-Tau (µM)</cell><cell></cell><cell>0.44</cell><cell></cell><cell></cell><cell></cell><cell>1.03</cell></row><row><cell></cell><cell cols="3">cLogP</cell><cell></cell><cell></cell><cell>3.57</cell><cell></cell><cell></cell><cell></cell><cell>4.34</cell></row><row><cell></cell><cell></cell><cell cols="2">tPSA</cell><cell></cell><cell></cell><cell>115</cell><cell></cell><cell></cell><cell></cell><cell>67</cell></row><row><cell></cell><cell cols="4">Log BBB (calculated)</cell><cell></cell><cell>-0.38</cell><cell></cell><cell></cell><cell></cell><cell>0.33</cell></row><row><cell></cell><cell cols="4">Microsomal Stability</cell><cell></cell><cell>M: 4%</cell><cell></cell><cell></cell><cell></cell><cell>M: 0%</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 16 .</head><label>16</label><figDesc>Comparison of CHIR 99021 Kinase profile and ML320 (% Inhibition at 10 µM)</figDesc><table><row><cell>Kinase</cell><cell cols="2">CHIR 99021 ML320</cell><cell>Kinase</cell><cell>CHIR 99021</cell><cell>ML320</cell></row><row><cell>GSK3a</cell><cell>99.9</cell><cell>99.9</cell><cell>DYKR1B</cell><cell>70.5</cell><cell>52.5</cell></row><row><cell>GSK3b</cell><cell>99.9</cell><cell>99.9</cell><cell>Erk5</cell><cell>61.3</cell><cell>0.6</cell></row><row><cell>BRAF</cell><cell>53.8</cell><cell>10.8</cell><cell>HIPK4</cell><cell>55.5</cell><cell>3.2</cell></row><row><cell>CDK2/CycA2</cell><cell>79.3</cell><cell>78.7</cell><cell>LIMK1</cell><cell>78.9</cell><cell>6.7</cell></row><row><cell>CDK2/CycE1</cell><cell>67.2</cell><cell>73.5</cell><cell>MAP2K6</cell><cell>65.3</cell><cell>0.1</cell></row><row><cell>CDK4</cell><cell>65.3</cell><cell>19</cell><cell>MELK</cell><cell>53.5</cell><cell>4.5</cell></row><row><cell>CDK5</cell><cell>51.2</cell><cell>86.7</cell><cell>MLK3</cell><cell>52.7</cell><cell>18.8</cell></row><row><cell>CDK9</cell><cell>88.1</cell><cell>20.5</cell><cell>PKR</cell><cell>57.1</cell><cell>0.1</cell></row><row><cell>CK1g1</cell><cell>85.8</cell><cell>0.5</cell><cell>PLK1</cell><cell>59.2</cell><cell>21.3</cell></row><row><cell>CK1g3</cell><cell>70.5</cell><cell>3.2</cell><cell>RSK3</cell><cell>53.6</cell><cell>0.1</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><p>13 <rs type="institution" subtype="infrastructure">C NMR Spectrum (75 MHz, CDCl 3 ) of Probe CID 56840716/ML320 1 H NMR Spectrum (300 MHz, CDCl 3 ) of CID 56846657 UPLC-MS Chromatogram of CID</rs> 56846657</p></div>
+			</div>
+			<listOrg type="infrastructure">
+				<org type="infrastructure">					<orgName type="extracted">C NMR Spectrum (75 MHz, CDCl 3 ) of Probe CID 56840716/ML320 1 H NMR Spectrum (300 MHz, CDCl 3 ) of CID 56846657 UPLC-MS Chromatogram of CID</orgName>
+				</org>
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Table 13: Potency of Enantiomers No. CID SID Broad ID Structure GSK3b ADPGlo IC50 (µM) CDK5 ADPGlo IC50 (µM) p-Tau Inhibition ELISA IC50 (µM) beta-Catenin translocation EC50 (µM) TCF/LEF EC50 (µM) Solubility (µM) Protein Binding % bound Plasma Stability % remaining 1 5928898 135378292 A93281121 0.12 6.00 9.15 NT 17.85 &gt;100 H:78.4 M:77.1 H:95.9 M:87.2 2 5524264 135378281 K01093937 0.01 4.18 5.02 NT inactive &gt;100 H:86.6 M:82.5 H:99.4 M:95.4 3 5524264 135378270 K31509421 7.37 157 NT NT inactive &gt;100 H:86.6 M:82.5 H:99.4 M:95.4 4 56589435 134216517 A06244137 0.04 0.84 4.24 12.0 9.59 63.9 H:90.3 M:94.7 H:89.3 M:96.9 5 56840724 134970447 K94990229 0.04 0.46 1.80 3.27 4.96 72.6 H:92.2 M:92.2 Appendix A: Assay Summary Table Table A1. Summary of Completed Assays and AIDs PubChem AID No. Type Target Concentration Range (µM) Samples Tested 2119 Summary NA NA NA 2097 Primary GSK3b 10 320K 434954 Confirmatory GSK3b 0.013-30 2198 434947 Secondary ADP-Glo reagents 0.013-30 2198 623998 Secondary GSK3b 0.0008-50 90 623999 Secondary CDK5/p25 0.0008-50 90 624027 Secondary GSK3b 0.0008-50 20 624057 Secondary GSK3b on Tau phosphorylation 0.005-35 33 624076 Secondary GSK3b and other kinases 10 1 624091 Secondary GSK3b and other kinases 0.0003-10 6 624057 Secondary Toxicity on SH-SY5Y cells 0.005-35 33 624088 Secondary Wnt signaling pathway 0.005-35 33 624086 Secondary Wnt signaling pathway 0.005-35 33 SPR Secondary GSK3b 0.010-10 75 NA= not applicable Appendix B: Detailed Assay Protocols Primary HTS (AID 2097) 1. Dispense 1 µL/well of CABPE, 0.5 µL of ATP, and 1 µL of positive control GW8510 or AB in respective wells according to plate design to 1536-well assay ready plates (Aurora 29847) that contain 2.5 nL/well of 10 mM compound using BioRAPTR (Beckman) to start the reaction. Incubate at room temperature for 60 minutes. 2. Add 2.5 µL /well of ADP-Glo (Promega, V9103) with BioRAPTR, incubate at room temperature for 40 minutes 3. Add 5 µL /well of ADP-Glo (Promega, V9103) with Combi nL (Thermo), incubate at room temperature for 30 minutes 4. Read on ViewLux (PerkinElmer) for luminescence Solutions: AB: 25 mM Tris7.5 10 mM MgCl2 GW8510 (in AB, Sigma G7791) 50 µM GW851 0 CABPE (in AB): 12.5 mM DTT (Sigma 43816) 0.25 mg/ml BSA (Sigma A4503) 0.5 U/ml Heparin (Baxter NDC 0641-2440-41) 8 µM Peptide (American Peptide) 22.5 nM GSK3beta (BPS Biosciences) Peptide: Tyr-Arg-Arg-Ala-Ala-Val-Pro-Pro-Ser-Pro-Ser-Leu-Ser-Arg-His-Ser-Ser-Pro-His-Gln-Ser(PO3H2)-Glu-Asp-Glu-Glu-Glu ATP (in AB, Promega V9103 component): 125 µM ATP Confirmatory assay (AID 434954) 1. Dispense 1 µL /well of CABPE, 0.5 µL of ATP, and 1 µL of positive control GW8510 or AB in respective wells according to plate design to 1536-well assay ready plates (Aurora 29847) that contain 2.5 nL/well of 10 mM compound using BioRAPTR (Beckman) to start the reaction. Incubate at room temperature for 60 minutes. 2. Add 2.5 µL /well of ADP-Glo (Promega, V9103) with BioRAPTR, incubate at room temperature for 40 minutes 3. Add 5 µL /well of ADP-Glo (Promega, V9103) with Combi nL (Thermo), incubate at room temperature for 30 minutes 4. Read on ViewLux (PerkinElmer) for luminescence</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix C: Experimental Procedures for the Synthesis of the Probe</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Chemistry Experimental Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>General details.</head><p>All oxygen and/or moisture-sensitive reactions were carried out under nitrogen (N 2 ) atmosphere in glassware that had been flame-dried under vacuum (approximately 0.5 mm Hg) and purged with N 2 prior to use. All reagents and solvents were purchased from commercial vendors and used as received, or synthesized according to methods already reported. NMR spectra were recorded on a Bruker 300 (300 MHz 1 H, 75 MHz 13 C) or Varian UNITY INOVA 500 (500 MHz 1 H, 125 MHz 13 C) spectrometer. Proton and carbon chemical shifts are reported in ppm (δ) referenced to the NMR solvent. Data are reported as follows: chemical shifts, multiplicity (br = broad, s = singlet, d = doublet, t = triplet, q = quartet, m = multiplet; coupling constant(s) in Hz).</p><p>Unless otherwise indicated, NMR data were collected at 25 °C. Flash chromatography was performed using 40-60 µm Silica Gel (60 Å mesh) on a Teledyne Isco Combiflash R f . Tandem Liquid Chromatography/Mass Spectrometry (LC/MS) was performed on a Waters 2795 separations module and 3100 mass detector. Analytical thin layer chromatography (TLC) was performed on EM Reagent 0.25 mm silica gel 60-F plates. Visualization was accomplished with ultraviolet (UV) light and aqueous potassium permanganate (KMnO 4 ) stain followed by heating.</p><p>High-resolution mass spectra were obtained at the MIT Mass Spectrometry Facility (Bruker Daltonics APEXIV 4.7 Tesla Fourier Transform Ion Cyclotron Resonance Mass Spectrometer).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix D: Experimental Procedures for Analytical Assays</head><p>Solubility. Solubility was determined in phosphate buffered saline (PBS) pH 7.4 with 1% DMSO. Each compound was prepared in duplicate at 100 µM in both 100% DMSO and PBS with 1% DMSO. Compounds were allowed to equilibrate at room temperature with a 250 rpm orbital shake for 24 hours. After equilibration, samples were analyzed by UPLC-MS (Waters, Milford, MA) with compounds detected by SIR detection on a single quadrupole mass spectrometer. The DMSO samples were used to create a two point calibration curve to which the response in PBS was fit.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>PBS Stability.</head><p>Stability was determined in the presence of PBS pH 7.4 with 0.1% DMSO. Each compound was prepared in duplicate on six separate plates and allowed to equilibrate at room temperature with a 250 rpm orbital shake for 48 hours. One plate was removed at each time point (0, 2, 4, 8, 24, and 48 hours). An aliquot was removed from each well and analyzed by UPLC-MS (Waters, Milford, MA) with compounds detected by SIR detection on a single quadrupole mass spectrometer. Additionally, to the remaining material at each time point, acetonitrile was added to force dissolution of compound (to test for recovery of compound). An aliquot of this was also analyzed by UPLC-MS.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>GSH Stability.</head><p>Stability was determined in the presence of PBS pH 7.4 µM and 50 µM glutathione with 0.1% DMSO. Each compound was prepared in duplicate on six separate plates and allowed to equilibrate at room temperature with a 250 rpm orbital shake for 48 hours. One plate was removed at each time point (0, 2, 4, 8, 24, and 48 hours). An aliquot was removed from each well and analyzed by UPLC-MS (Waters, Milford, MA) with compounds detected by SIR detection on a single quadrupole mass spectrometer. Additionally, to the remaining material at each time point, acetonitrile was added to force dissolution of compound (to test for recovery of compound). An aliquot of this was also analyzed by UPLC-MS.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Plasma Protein Binding.</head><p>Plasma protein binding was determined by equilibrium dialysis using the Rapid Equilibrium Dialysis (RED) device (Pierce Biotechnology, Rockford, IL) for both human and mouse plasma. Each compound was prepared in duplicate at 5 µM in plasma (0.95% acetonitrile, 0.05% DMSO) and added to one side of the membrane (200 µl) with PBS pH 7.4 added to the other side (350 µl). Compounds were incubated at 37º C for 5 hours with a 250 rpm orbital shake. After incubation, samples were analyzed by UPLC-MS (Waters, Milford, MA) with compounds detected by SIR detection on a single quadrupole mass spectrometer.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Plasma Stability.</head><p>Plasma stability was determined at 37º C at 5 hours in both human and mouse plasma. Each compound was prepared in duplicate at 5 µM in plasma diluted 50/50 (v/v) with PBS pH 7.4 (0.95% acetonitrile, 0.05% DMSO). Compounds were incubated at 37º C for 5 hours with a 250 rpm orbital shake with time points taken at 0 and 5 hours. Samples were analyzed by UPLC-MS (Waters, Milford, MA) with compounds detected by SIR detection on a single quadrupole mass spectrometer. Table A2. Probe and Analog Information BRD SID CID P/A MLSID ML BRD-K81491172 134970446 56840716 P MLS004256802 320 BRD-A18945128 135378259 56846669 A MLS004256803 NA BRD-A06244137 134216517 56589435 A MLS004256800 NA BRD-A65149943 134216536 56589400 A MLS004256804 NA BRD-A72352862 134216539 56589424 A MLS004256799 NA BRD-A89407846 134959049 56589437 A MLS004256801 NA A = analog; NA= not applicable; P = probe</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix E: Chemical Characterization Data for Probe and Analogs</head></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_115"><head>1 H</head><label>1</label><figDesc>NMR Spectrum (300 MHz, CDCl 3 ) of Probe CID 56840716/ML320 Appendix G: Compounds Provided to Evotec</figDesc></figure>
+			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">DISC1 regulates neural progenitor proliferation via modulation of GSK3β/β-catenin signaling</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Mao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Ge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Frank</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Madison</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Koehler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Doud</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Tassa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Berry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">L</forename><surname>Petryshen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Soda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Biechele</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">T</forename><surname>Moon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Haggarty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Tsailh</forename></persName>
+		</author>
+		<idno type="PMID">19303846</idno>
+		<idno type="PMCID">PMC2704382</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">136</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1017" to="1031" />
+			<date type="published" when="2009-03">2009 Mar</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Enhancement of hippocampal neurogenesis by lithium</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Rajkowska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Du</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Seraji-Bozorgzad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">K</forename><surname>Manji</surname></persName>
+		</author>
+		<idno type="PMID">10987856</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurochem</title>
+		<imprint>
+			<biblScope unit="volume">75</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1729" to="1734" />
+			<date type="published" when="2000-10">2000 Oct</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Lithium regulates adult hippocampal progenitor development through canonical Wnt pathway activation</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Wexler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Geschwind</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Palmer</surname></persName>
+		</author>
+		<idno type="PMID">17968353</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="285" to="292" />
+			<date type="published" when="2008-03">2008 Mar</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<monogr>
+		<title level="m" type="main">Developing therapeutic approaches to tau, selected kinases, and related neuronal protein targets. Cold Spring Harb Perspect Med</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Brunden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hutton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Q</forename><surname>Trojanowski</surname></persName>
+		</author>
+		<idno type="PMID">22229117</idno>
+		<idno type="PMCID">PMC3234455</idno>
+		<imprint>
+			<date type="published" when="2011-09">2011 Sep</date>
+			<biblScope unit="volume">1</biblScope>
+		</imprint>
+	</monogr>
+	<note>a006437</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">The GSK3 hypothesis of Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hooper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Killick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lovestone</surname></persName>
+		</author>
+		<idno type="PMID">18088381</idno>
+		<idno type="PMCID">PMC3073119</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurochem</title>
+		<imprint>
+			<biblScope unit="volume">104</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1433" to="1439" />
+			<date type="published" when="2008-03">2008 Mar</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Epigenetic characterization of the FMR1 gene and aberrant neurodevelopment in human induced pluripotent stem cell models of Fragile X syndrome</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">D</forename><surname>Sheridan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Theriault</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Reis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Madison</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Loring</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Daheron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Haggarty</surname></persName>
+		</author>
+		<idno type="PMID">22022567</idno>
+		<idno type="PMCID">PMC3192166</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PloS One</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<date type="published" when="2011">2011. 26203</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Glycogen synthase kinase 3: a key regulator of cellular fate</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Forde</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Dale</surname></persName>
+		</author>
+		<idno type="PMID">17530463</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Mol Life Sci</title>
+		<imprint>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="issue">15</biblScope>
+			<biblScope unit="page" from="1930" to="1944" />
+			<date type="published" when="2007-08">2007 Aug</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">GSK-3alpha regulates production of Alzheimer&apos;s disease amyloid-beta peptides</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Phiel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Vm-Y</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Klein</surname></persName>
+		</author>
+		<idno type="PMID">12761548</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">423</biblScope>
+			<biblScope unit="issue">6938</biblScope>
+			<biblScope unit="page" from="435" to="439" />
+			<date type="published" when="2003-05">2003 May</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">The Akt-GSK-3 signaling cascade in the actions of dopamine</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Beaulieu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">R</forename><surname>Gainetdinov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Caron</surname></persName>
+		</author>
+		<idno type="PMID">17349698</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Pharmacol Sci</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="166" to="172" />
+			<date type="published" when="2007-04">2007 Apr</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Targeting glycogen synthase kinase-3 in the CNS: implications for the development of new treatments for mood disorders</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Gould</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Picchini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Einat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Husseini</surname></persName>
+		</author>
+		<idno type="PMID">17100580</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Drug Targets</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1399" to="1409" />
+			<date type="published" when="2006-11">2006 Nov</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Distinct roles of GSK-3{alpha} and GSK-3{beta} phosphorylation in the heart under pressure overload</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Matsuda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zhai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Maejima</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Tian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Goto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Takaqi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tamamori-Adachi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kitajima</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sadoshima</surname></persName>
+		</author>
+		<idno type="PMID">19106302</idno>
+		<idno type="PMCID">PMC2634936</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="issue">52</biblScope>
+			<biblScope unit="page" from="20900" to="20905" />
+			<date type="published" when="2008-12">2008 Dec</date>
+			<pubPlace>U S A</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Assaying beta-catenin/TCF transcription with beta-catenin/TCF transcription-based reporter constructs</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">L</forename><surname>Biechele</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">T</forename><surname>Moon</surname></persName>
+		</author>
+		<idno type="PMID">19099249</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Methods Mol Biol</title>
+		<imprint>
+			<biblScope unit="volume">468</biblScope>
+			<biblScope unit="page" from="99" to="110" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Physiological roles of glycogen synthase kinase-3: potential as a therapeutic target for diabetes and other disorders</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Woodgett</surname></persName>
+		</author>
+		<idno type="PMID">14683459</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Drug Targets Immune Endocr Metabol Disord</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="281" to="290" />
+			<date type="published" when="2003-12">2003 Dec</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Role of glycogen synthase kinase-3 in cancer: regulation by Wnts and other signaling pathways</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Manoukian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Woodgett</surname></persName>
+		</author>
+		<idno type="PMID">11883528</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Adv Cancer Res</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page" from="203" to="229" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">The specificities of protein kinase inhibitors: an update</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Mclauchlan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Elliott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Cohen</surname></persName>
+		</author>
+		<idno type="PMID">12534346</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biochem J</title>
+		<imprint>
+			<biblScope unit="volume">371</biblScope>
+			<biblScope unit="page" from="199" to="204" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Indirubins inhibit glycogen synthase kinase-3 beta and CDK5/p25, two protein kinases involved in abnormal tau phosphorylation in Alzheimer&apos;s disease. A property common to most cyclin-dependent kinase inhibitors</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Leclerc</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Garnier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hoessel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Marko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Bibb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Snyder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Greengard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Biernat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Z</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Mandelkow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Eisenbrand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Meijer</surname></persName>
+		</author>
+		<idno type="PMID">11013232</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Chem</title>
+		<imprint>
+			<biblScope unit="volume">276</biblScope>
+			<biblScope unit="page" from="251" to="260" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">GSK-3-selective inhibitors derived from Tyrian purple indirubins</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Meijer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Skaltsounis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Magiatis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Polychronopoulos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Knockaert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Leost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">P</forename><surname>Ryan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Vonica</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Brivanlou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Dajani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Crovace</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Tarricone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Musacchio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Roe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Pearl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Greengard</surname></persName>
+		</author>
+		<idno type="PMID">14700633</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Chem Biol</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="1255" to="1266" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Structural basis for the synthesis of indirubins as potent and selective inhibitors of glycogen synthase kinase-3 and cyclin-dependent kinases</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Polychronopoulos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Magiatis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Skaltsounis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Myrianthopoulos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Mikros</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Tarricone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Musacchio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Roe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Pearl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Leost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Greengard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Meijer</surname></persName>
+		</author>
+		<idno type="PMID">14761195</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Med Chem</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page" from="935" to="946" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Paullones are potent inhibitors of glycogen synthase kinase-3beta and cyclin-dependent kinase 5/p25</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Leost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Schultz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Link</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Z</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Biernat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Mandelkow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Bibb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Snyder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Greengard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Zaharevitz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Gussio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Senderowicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Sausville</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kunick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Meijer</surname></persName>
+		</author>
+		<idno type="PMID">10998059</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Biochem</title>
+		<imprint>
+			<biblScope unit="volume">267</biblScope>
+			<biblScope unit="page" from="5983" to="5994" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Synthesis and application of functionally diverse 2,6,9trisubstituted purine libraries as CDK inhibitors</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">T</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Gray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">R</forename><surname>Rosania</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>Sutherlin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kwon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Norman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Sarohia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Leost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Meijer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Schultz</surname></persName>
+		</author>
+		<idno type="PMID">10375538</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Chem Biol</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="51" to="63" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

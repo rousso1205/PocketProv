@@ -1,0 +1,1888 @@
+{
+  "unique_residues": [
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0004-0007"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "gsk3b-8vme-article-0004",
+          "article_title": "Structural and functional effects of phosphopriming and scaffolding in the kinase GSK-3\u03b2",
+          "chain_id": null,
+          "confidence": 0.9,
+          "evidence_id": "evidence-0004-0007",
+          "evidence_type": "mutagenesis",
+          "experimental_method": "mutagenesis",
+          "residue_name": "ARG",
+          "residue_number": 96,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.95,
+          "residue_owner_reason": "explicit_target_protein_residue_context",
+          "residue_raw": "Arg96",
+          "section_title": "Functional effects of mutations in the GSK-3\u03b2 phosphopriming pocket",
+          "source_filename": "gsk3b_8vme_article4.pdf",
+          "source_text": "Arg 96 is one of three positively charged residues in the priming pocket that interact with the phosphoryl group (12,13), and the R96A mutation has large detrimental effects on GSK-3\u03b2 reactions with phosphoprimed substrates (10).",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Glycogen synthase kinase-3 beta",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "mutagenesis"
+      ],
+      "experimental_methods": [
+        "mutagenesis"
+      ],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": false,
+      "mutagenesis_support": true,
+      "normalized_label": "ARG96",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "ARG",
+      "residue_number": 96,
+      "review_support": false,
+      "source_sections": [
+        "Functional effects of mutations in the GSK-3\u03b2 phosphopriming pocket"
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "gsk3b-8vme-article-0004"
+      ],
+      "target_id": "gsk3b-8vme",
+      "total_mentions": 1,
+      "unique_residue_id": "gsk3b-8vme:ARG96",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0008"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "gsk3b-8vme-article-0001",
+          "article_title": "Crystal Structure of Glycogen Synthase Kinase 3\u2424: Structural Basis for Phosphate-Primed Substrate Specificity and Autoinhibition of proliferative genes such as c-Myc, which are regulated by \u2424-catenin-dependent Tcf/Lef transcription factors (He et al., 1998). Despite their common GSK3\u2424 component, the Wnt and insulin signaling pathways are insulated from each",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0008",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "TYR",
+          "residue_number": 216,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.95,
+          "residue_owner_reason": "explicit_target_protein_residue_context",
+          "residue_raw": "Tyr216",
+          "section_title": "4 Figure 4 .",
+          "source_filename": "gsk3b_8vme_article1.pdf",
+          "source_text": "Phospho-Substrate Binding Model and Tyr 216 Conformation (A) Model of substrate binding to GSK3\u2424 based on structural alignment with the structure of a phosphorylase kinase-peptide substrate complex (PDB code 2PHK).",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Glycogen synthase kinase-3 beta",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "TYR216",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "TYR",
+      "residue_number": 216,
+      "review_support": false,
+      "source_sections": [
+        "4 Figure 4 ."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "gsk3b-8vme-article-0001"
+      ],
+      "target_id": "gsk3b-8vme",
+      "total_mentions": 1,
+      "unique_residue_id": "gsk3b-8vme:TYR216",
+      "warnings": []
+    }
+  ],
+  "unresolved_records": [
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0001",
+      "residue_raw": "Ser656",
+      "source_text": "Thus, GSK3\u2424 only phosphorylates The location of this oxyanion binding site in the sub-GS once Ser 656 of GS has been phosphorylated by strate binding cleft indicates direct coupling of P\u03e94 casein kinase II (CK2).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_other_protein"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0002",
+      "residue_raw": "Ser652",
+      "source_text": "With GS thus \"primed,\" GSK3\u2424 phosphate-primed substrate binding and catalytic acwill sequentially phosphorylate Ser 652, Ser 648, Ser tivation, explains the ability of GSK3\u2424 to processively 644, and Ser 640 in a carboxy-terminal to amino-terminal hyperphosphorylate substrates with Ser/Thr pentaddirection, with each subsequent phosphorylation derepeats, and suggests a mechanism for autoinhibition pendent on prior phosphorylation of the P\u03e94 position in which the phosphorylated N terminus binds as a (Fiol et al., 1988, 1990; Wang and Roach, 1993).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_substrate_or_peptide"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0003",
+      "residue_raw": "Ser648",
+      "source_text": "With GS thus \"primed,\" GSK3\u2424 phosphate-primed substrate binding and catalytic acwill sequentially phosphorylate Ser 652, Ser 648, Ser tivation, explains the ability of GSK3\u2424 to processively 644, and Ser 640 in a carboxy-terminal to amino-terminal hyperphosphorylate substrates with Ser/Thr pentaddirection, with each subsequent phosphorylation derepeats, and suggests a mechanism for autoinhibition pendent on prior phosphorylation of the P\u03e94 position in which the phosphorylated N terminus binds as a (Fiol et al., 1988, 1990; Wang and Roach, 1993).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_substrate_or_peptide"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0004",
+      "residue_raw": "Ser640",
+      "source_text": "With GS thus \"primed,\" GSK3\u2424 phosphate-primed substrate binding and catalytic acwill sequentially phosphorylate Ser 652, Ser 648, Ser tivation, explains the ability of GSK3\u2424 to processively 644, and Ser 640 in a carboxy-terminal to amino-terminal hyperphosphorylate substrates with Ser/Thr pentaddirection, with each subsequent phosphorylation derepeats, and suggests a mechanism for autoinhibition pendent on prior phosphorylation of the P\u03e94 position in which the phosphorylated N terminus binds as a (Fiol et al., 1988, 1990; Wang and Roach, 1993).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0005",
+      "residue_raw": "Ser9",
+      "source_text": "A similar competitive pseudosubstrate with phospho-Ser 9 ocprocess of sequentially primed phosphorylation is sugcupying the P\u03e94 site.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0006",
+      "residue_raw": "Lys35",
+      "source_text": "The major differences are the absence of the second helix in the hairpin were grown from full-length human GSK3\u2424 (420 residues\u03e9protease-cleavable His-tag), clear electron density is segment from 276-293, where GSK3\u2424 more closely resembles the cyclin-dependent kinase fold (DeBondt et only evident for the 351 residues from Lys 35 to Ser 386, and the segments of polypeptide preceding 35 and al., 1993).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0007",
+      "residue_raw": "Ser386",
+      "source_text": "The major differences are the absence of the second helix in the hairpin were grown from full-length human GSK3\u2424 (420 residues\u03e9protease-cleavable His-tag), clear electron density is segment from 276-293, where GSK3\u2424 more closely resembles the cyclin-dependent kinase fold (DeBondt et only evident for the 351 residues from Lys 35 to Ser 386, and the segments of polypeptide preceding 35 and al., 1993).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0009",
+      "residue_raw": "Tyr216",
+      "source_text": "Simple rotation of the side chain of Tyr 216 in GSK3\u2424 around the C\u2423-C\u2424 bond brings it into the same position as the pTyr 185 in ERK2, and, if phosphorylated, would be stabilized in that conformation by interaction with Arg 220 and Arg 223.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "comparison_protein_residue",
+        "residue_owner_other_protein"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0010",
+      "residue_raw": "Arg220",
+      "source_text": "Simple rotation of the side chain of Tyr 216 in GSK3\u2424 around the C\u2423-C\u2424 bond brings it into the same position as the pTyr 185 in ERK2, and, if phosphorylated, would be stabilized in that conformation by interaction with Arg 220 and Arg 223.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "comparison_protein_residue",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0011",
+      "residue_raw": "Arg223",
+      "source_text": "Simple rotation of the side chain of Tyr 216 in GSK3\u2424 around the C\u2423-C\u2424 bond brings it into the same position as the pTyr 185 in ERK2, and, if phosphorylated, would be stabilized in that conformation by interaction with Arg 220 and Arg 223.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "comparison_protein_residue",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0012",
+      "residue_raw": "Ser9",
+      "source_text": "(E) Inhibition of GSK3\u2424 activity via direct competitive autoinhibition by the N terminus binding in the substrate binding site with the phosphorylated Ser 9 occupying the P(\u03e94) phospho-priming binding site.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_substrate_or_peptide"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0013",
+      "residue_raw": "Ser261",
+      "source_text": "The side chain of Ser 261 in the dimer occupies approximately the same site as the phosphorylatable serine in the substrate peptide, close to the side chains of the catalytic residues Asp 181 and Asp 200 (in red).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0014",
+      "residue_raw": "Asp181",
+      "source_text": "The side chain of Ser 261 in the dimer occupies approximately the same site as the phosphorylatable serine in the substrate peptide, close to the side chains of the catalytic residues Asp 181 and Asp 200 (in red).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0015",
+      "residue_raw": "Asp200",
+      "source_text": "The side chain of Ser 261 in the dimer occupies approximately the same site as the phosphorylatable serine in the substrate peptide, close to the side chains of the catalytic residues Asp 181 and Asp 200 (in red).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0016",
+      "residue_raw": "Ser45",
+      "source_text": "gested by the periodicity of the phosphorylation sites (Ser 45, Thr 41, Ser 37, Ser 33, and Ser 29) in the main",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0017",
+      "residue_raw": "Thr41",
+      "source_text": "gested by the periodicity of the phosphorylation sites (Ser 45, Thr 41, Ser 37, Ser 33, and Ser 29) in the main",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0018",
+      "residue_raw": "Ser37",
+      "source_text": "gested by the periodicity of the phosphorylation sites (Ser 45, Thr 41, Ser 37, Ser 33, and Ser 29) in the main",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0019",
+      "residue_raw": "Ser33",
+      "source_text": "gested by the periodicity of the phosphorylation sites (Ser 45, Thr 41, Ser 37, Ser 33, and Ser 29) in the main",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0020",
+      "residue_raw": "Ser29",
+      "source_text": "gested by the periodicity of the phosphorylation sites (Ser 45, Thr 41, Ser 37, Ser 33, and Ser 29) in the main",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0021",
+      "residue_raw": "Tyr216",
+      "source_text": "No electron density consistent with phosphorylation of Tyr 216 is visible in either map.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0022",
+      "residue_raw": "Ser644",
+      "source_text": "The modeled substrate corresponds to residues 642-648 of human glycogen synthase (-642-PPSPSLS-648), whose phosphorylation at Ser 644 by GSK3\u2424 requires a \"priming\" phosphoserine at 648.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0023",
+      "residue_raw": "Ser9",
+      "source_text": "(B) As (A), but with varying concentrations of GSK3\u2424-N(3-12) peptide in which Ser 9 is phosphorylated, resulting in clear inhibition of substrate phosphorylation.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0024",
+      "residue_raw": "Ser9",
+      "source_text": "(D) Double-reciprocal (Lineweaver-Burk) plot of reaction velocity versus substrate concentration in the presence of increasing concentrations of the Ser 9 phosphorylated GSK3\u2424-N(3-12) peptide.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0025",
+      "residue_raw": "Asp260",
+      "source_text": "(C) Comparison between the dimer interactions in the vicinity of the activation segment from one monomer (color ramped), with Asp 260, Ser 261, and Val 262 from the other monomer (LEFT), and the same region in the substrate-complex modeled on the structure of the phosphorylase kinase-substrate complex 2PHK (right).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0026",
+      "residue_raw": "Ser261",
+      "source_text": "(C) Comparison between the dimer interactions in the vicinity of the activation segment from one monomer (color ramped), with Asp 260, Ser 261, and Val 262 from the other monomer (LEFT), and the same region in the substrate-complex modeled on the structure of the phosphorylase kinase-substrate complex 2PHK (right).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0027",
+      "residue_raw": "Val262",
+      "source_text": "(C) Comparison between the dimer interactions in the vicinity of the activation segment from one monomer (color ramped), with Asp 260, Ser 261, and Val 262 from the other monomer (LEFT), and the same region in the substrate-complex modeled on the structure of the phosphorylase kinase-substrate complex 2PHK (right).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0028",
+      "residue_raw": "Glycogen",
+      "source_text": "The requirement of an active Axin-APC-Glycogen synthase kinase 3\u2424 (GSK3\u2424) plays a key role GSK3\u2424 complex for phosphorylation and consequent in insulin and Wnt signaling, phosphorylating downdegradation of \u2424-catenin confers a tumor suppression stream targets by default, and becoming inhibited folrole on this complex.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0029",
+      "residue_raw": "glycogen",
+      "source_text": "cule bridging the activation-segment and N-terminal Phosphorylation of glycogen synthase (GS) by GSK3\u2424 domain in the same way as the phosphate group of the is unusual in requiring a prior phosphorylation by anactivation-segment phospho-Ser/Thr in other kinases.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0030",
+      "residue_raw": "Thrin",
+      "source_text": "cule bridging the activation-segment and N-terminal Phosphorylation of glycogen synthase (GS) by GSK3\u2424 domain in the same way as the phosphate group of the is unusual in requiring a prior phosphorylation by anactivation-segment phospho-Ser/Thr in other kinases.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0031",
+      "residue_raw": "protein",
+      "source_text": "Wnt target \u2424-catenin (Polakis, 1999) thase and \u2424-catenin, and suggests a mechanism for (94-104) topologically equivalent to the C helix originally defined in the structure of cAMP-dependent protein ki-phosphorylation-dependent autoinhibition of GSK3\u2424 following phosphorylation by PKB/Akt.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0032",
+      "residue_raw": "glycogen",
+      "source_text": "The modeled substrate corresponds to residues 642-648 of human glycogen synthase (-642-PPSPSLS-648), whose phosphorylation at Ser 644 by GSK3\u2424 requires a \"priming\" phosphoserine at 648.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0033",
+      "residue_raw": "serine",
+      "source_text": "The position of the serine to be phosphorylated is indicated at P(0) and that of the priming phospho-serine at P(\u03e94).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0034",
+      "residue_raw": "serine",
+      "source_text": "The position of the serine to be phosphorylated is indicated at P(0) and that of the priming phospho-serine at P(\u03e94).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0035",
+      "residue_raw": "tyrosine",
+      "source_text": "(B) Comparison of the conformations of the activation segment tyrosine in GSK3\u2424 (left) and the phosphorylated equivalent tyrosine in activated ERK2.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0036",
+      "residue_raw": "tyrosine",
+      "source_text": "(B) Comparison of the conformations of the activation segment tyrosine in GSK3\u2424 (left) and the phosphorylated equivalent tyrosine in activated ERK2.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0001",
+      "evidence_id": "evidence-0001-0037",
+      "residue_raw": "progressive",
+      "source_text": "The progressive increase in slope indicates competitive inhibition, with a Ki for the peptide of \u03f7 700 M.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0001",
+      "residue_raw": "promoter",
+      "source_text": "Further, ML320 demonstrates excellent cellular activity in inhibiting GSK3b-mediated Tau phosphorylation in SH-SY5Y neuroblastoma cells (IC 50 of 1 \u00b5M), and in relieving negative regulation by GSK3b on cellular beta-catenin degradation and TCF/LEF promoter activities with EC 50 of 5 \u00b5M in both assays.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0002",
+      "residue_raw": "Metal",
+      "source_text": "A solution of 4X inhibitor, 4X substrate/ATP/Metal solution and 2X kinase solution was prepared with assay buffer (20 mM HEPES, 0.01% Tween-20, 2mM DTT, pH 7.4) and mixed/incubated in 384 well black plates for 1 hour at room temperature.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0003",
+      "residue_raw": "Metal",
+      "source_text": "A solution of 4X inhibitor, 4X substrate/ATP-Metal solution and 2X Kinase solution was prepared with assay buffer (20 mM HEPES, 0.01% Triton X-100, 2mM DTT, pH 7.5) and mixed/incubated in 384 well plates for 1 or 5 hours depending on the kinase, at room temperature.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0004",
+      "residue_raw": "product",
+      "source_text": "The entire reaction mixture was then applied to a LabChip3000 system (Caliper Life Science) and the product and substrate peptide peaks were separated and quantified.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0005",
+      "residue_raw": "product",
+      "source_text": "Evaluation of kinase activity was then determined based on ratio of calculated peak heights of product (P) and substrate (S) peptides (P/(P+S)).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0006",
+      "residue_raw": "Metal",
+      "source_text": "A solution of 4X inhibitor, 4X substrate/ATP Metal solution and 2X Kinase solution was prepared with assay buffer (20mM HEPES, 0.01% Triton X-100, 2mM DTT, pH 7.5) and mixed/incubated in 384 well plates for 1 or 5 hours depending on the kinase, at room temperature.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0007",
+      "residue_raw": "product",
+      "source_text": "The entire reaction mixture was then applied to a LabChip3000 system (Caliper Life Science) and the product and substrate peptide peaks were separated and quantified.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0008",
+      "residue_raw": "product",
+      "source_text": "Evaluation of kinase activity was then determined based on ratio of calculated peak heights of product (P) and substrate (S) peptides (P/(P+S)).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0009",
+      "residue_raw": "lysis",
+      "source_text": "Cells were disrupted using 12 \u00b5L substrate-containing lysis buffer from the PathHunter Detection Kit in the formulation specified by the supplier (DiscoveRx).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0010",
+      "residue_raw": "promoter",
+      "source_text": "HEK293-pBARL cells were derived from HEK293 cells and they stably expressed a fireflyluciferase reporter gene driven by a promoter containing 12 copies of TCF/LEF binding sequences.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0011",
+      "residue_raw": "method",
+      "source_text": "A method consisting of a 60 second contact time and 60 second wash time with a flow rate of 30 \u00b5L /min was developed.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0012",
+      "residue_raw": "probe",
+      "source_text": "The probe (ML320) was found to be 93% and 91% bound to human and mouse plasma respectively and stable in human and mouse plasma with 97% and 99% remaining after 5 hours.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0013",
+      "residue_raw": "promiscuous",
+      "source_text": "Based on this information the compound does not seem to be a promiscuous inhibitor, also the scaffold does not contain any obvious chemical liabilities.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0014",
+      "residue_raw": "phenyl",
+      "source_text": "Attempted replacement of the phenyl with a hydrogen resulted in the formation of an aromatized product (Table 6, Entry 2), which lost GSK3 inhibitory activity.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0015",
+      "residue_raw": "product",
+      "source_text": "Attempted replacement of the phenyl with a hydrogen resulted in the formation of an aromatized product (Table 6, Entry 2), which lost GSK3 inhibitory activity.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0016",
+      "residue_raw": "methyl",
+      "source_text": "The methyl replacement (Table 6, Entry 3) displayed similar activity in the primary assay, along with an increase in solubility, however no cellular activity.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0017",
+      "residue_raw": "through",
+      "source_text": "Beginning from the hit from HTS (Table 5, Entry 1), we investigated the SAR of four regions of the molecule through the synthesis of 55 compounds (Figure 6), the benzylic position, the pyrazole moiety, the phenyl ring, and the diketone derived ring on the western portion of the molecule guided by crystal structure analysis (see Figure 4).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0018",
+      "residue_raw": "phenyl",
+      "source_text": "Beginning from the hit from HTS (Table 5, Entry 1), we investigated the SAR of four regions of the molecule through the synthesis of 55 compounds (Figure 6), the benzylic position, the pyrazole moiety, the phenyl ring, and the diketone derived ring on the western portion of the molecule guided by crystal structure analysis (see Figure 4).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0019",
+      "residue_raw": "Through",
+      "source_text": "Through SAR of the phenyl ring, it was found that substitution at the 2-or 3-position was optimal for activity.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0020",
+      "residue_raw": "phenyl",
+      "source_text": "Through SAR of the phenyl ring, it was found that substitution at the 2-or 3-position was optimal for activity.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0021",
+      "residue_raw": "methoxy",
+      "source_text": "Trifluoromethyl or methoxy substitution at the 2-or 3-position was found to be optimal for cell activity.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0022",
+      "residue_raw": "properties",
+      "source_text": "A comparison of the activity and physical properties of ML320 and CHIR 990211 is shown in Table 15 and a comparison of ML320 activity to the kinase profile of CHIR 990211 is shown in Table 16.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0023",
+      "residue_raw": "profile",
+      "source_text": "A comparison of the activity and physical properties of ML320 and CHIR 990211 is shown in Table 15 and a comparison of ML320 activity to the kinase profile of CHIR 990211 is shown in Table 16.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0024",
+      "residue_raw": "promise",
+      "source_text": "Furthermore, based on the microsomal data in Table 2, there is promise for developing a GSK3 inhibitor of this class with microsomal stability and potency, allowing for in vivo studies that are not possible with CHIR 99021 due to its poor physical properties.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0025",
+      "residue_raw": "properties",
+      "source_text": "Furthermore, based on the microsomal data in Table 2, there is promise for developing a GSK3 inhibitor of this class with microsomal stability and potency, allowing for in vivo studies that are not possible with CHIR 99021 due to its poor physical properties.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0026",
+      "residue_raw": "methyl",
+      "source_text": "As substitution with a trifluoromethyl group on the pyrazole (Table 10, Entry 7) resulted in a significant increase in potency, specifically in cellular assays, the corresponding compound with a methyl at the benzylic position will be synthesized and tested for activity.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0027",
+      "residue_raw": "Probe",
+      "source_text": "Dose-dependent Activity of the Probe (ML320) in Target (GSK3b, left) and Anti-Target (CDK5, right).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0002",
+      "evidence_id": "evidence-0002-0028",
+      "residue_raw": "Properties",
+      "source_text": "Comparison of Activity and Physical Properties of CHIR99021 and ML320",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0001",
+      "residue_raw": "Thr41",
+      "source_text": "GSK3B then phosphorylates B-catenin on Thr41, Ser37, and Ser33, which allows B-TrCP to recognize B-catenin and consequently become degraded [41].",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "target_attribution_rejected",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0002",
+      "residue_raw": "Ser37",
+      "source_text": "GSK3B then phosphorylates B-catenin on Thr41, Ser37, and Ser33, which allows B-TrCP to recognize B-catenin and consequently become degraded [41].",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "target_attribution_rejected",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0003",
+      "residue_raw": "Ser33",
+      "source_text": "GSK3B then phosphorylates B-catenin on Thr41, Ser37, and Ser33, which allows B-TrCP to recognize B-catenin and consequently become degraded [41].",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "target_attribution_rejected",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0004",
+      "residue_raw": "Protein",
+      "source_text": "In this study, Sterol Regulatory Element-Binding Protein 2 (SREBP2) emerged as the primary protein target.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0005",
+      "residue_raw": "protein",
+      "source_text": "In this study, Sterol Regulatory Element-Binding Protein 2 (SREBP2) emerged as the primary protein target.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0006",
+      "residue_raw": "prospective",
+      "source_text": "Moreover, its thoroughly analyzed crystal structure allows for computer-aided screening of potential inhibitors; SREBP2 is thus selected as a prospective drug target.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0007",
+      "residue_raw": "promotes",
+      "source_text": "The addition of cholesterol to the brain promotes the activity of BACE1, secretase, and APP, which all aid in amyloid-beta production.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0008",
+      "residue_raw": "production",
+      "source_text": "The addition of cholesterol to the brain promotes the activity of BACE1, secretase, and APP, which all aid in amyloid-beta production.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0009",
+      "residue_raw": "Protein",
+      "source_text": "After a list of suitable and well-researched target genes were selected, the RCSB Protein Data Bank was used to confirm that a crystal structure existed for each protein.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0010",
+      "residue_raw": "protein",
+      "source_text": "After a list of suitable and well-researched target genes were selected, the RCSB Protein Data Bank was used to confirm that a crystal structure existed for each protein.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0011",
+      "residue_raw": "provided",
+      "source_text": "The genes and their PDB codes along with the characteristics of their crystal structures are provided in Table 1, and the network of interactions between the six target genes are illustrated below, in Figure 2.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0012",
+      "residue_raw": "protein",
+      "source_text": "GSK3B protein is a growth-signaling kinase regulated by inhibitory phosphorylation downstream of the Wnt pathway [37].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0013",
+      "residue_raw": "protein",
+      "source_text": "Studies have attributed this protein to having a role in memory and has been connected to Alzheimer's disease due to the fact that its activation can lead to tau phosphorylation and amyloid-beta plaques.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0014",
+      "residue_raw": "Through",
+      "source_text": "Through the Akt pathway, the GSK3B protein inhibits the expression of CREB, which is a binding protein that aids in cell survival and other vital functions [38].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0015",
+      "residue_raw": "protein",
+      "source_text": "Through the Akt pathway, the GSK3B protein inhibits the expression of CREB, which is a binding protein that aids in cell survival and other vital functions [38].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0016",
+      "residue_raw": "protein",
+      "source_text": "Through the Akt pathway, the GSK3B protein inhibits the expression of CREB, which is a binding protein that aids in cell survival and other vital functions [38].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0017",
+      "residue_raw": "proteins",
+      "source_text": "Next, PIP 3 -binding proteins stimulate the synthesis of PIP 3 and activate downstream signaling to promote cell growth, proliferation, and metabolism.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0018",
+      "residue_raw": "promote",
+      "source_text": "Next, PIP 3 -binding proteins stimulate the synthesis of PIP 3 and activate downstream signaling to promote cell growth, proliferation, and metabolism.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0019",
+      "residue_raw": "metabolism",
+      "source_text": "Next, PIP 3 -binding proteins stimulate the synthesis of PIP 3 and activate downstream signaling to promote cell growth, proliferation, and metabolism.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0020",
+      "residue_raw": "promoting",
+      "source_text": "Akt then phosphorylates and inhibits GSK3B, hindering its kinase activity and promoting cell survival.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0021",
+      "residue_raw": "throughout",
+      "source_text": "On the other hand, GSK3B simultaneously phosphorylates and destroys B-catenin throughout the Wnt pathway [39].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0022",
+      "residue_raw": "production",
+      "source_text": "BACE1 has been attributed as the sole initiator of amyloid-beta production, and its activity is elevated in the brains of Alzheimer's patients [51].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0023",
+      "residue_raw": "through",
+      "source_text": "Jagged-1 is a BACE1 substrate that regulates astrogenesis and neurogenesis through the Notch signaling pathway, as illustrated in Figure 4A.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0024",
+      "residue_raw": "promoter",
+      "source_text": "When this pathway is upregulated, GSK3B induces BACE1 expression by NF\u03baB/p65 nuclear translocation and BACE1 promoter site binding, which increases BACE1 levels [55] (as illustrated in Figure 4C).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0025",
+      "residue_raw": "through",
+      "source_text": "The phosphorylation of DAP12 also has a direct effect on the uptake of amyloid-beta through its involvement with SHIP1 and the SHIP1/CD2A/RIN3/BIN1 complex.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0026",
+      "residue_raw": "promotes",
+      "source_text": "As mentioned in previous sections, this pathway is activated by the binding of SCAP to SREBP2, which promotes the transcription of many genes including SREBP2 itself.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0027",
+      "residue_raw": "through",
+      "source_text": "The phosphorylation of DAP12 also has a direct effect on the uptake of amyloid-beta through its involvement with SHIP1 and the SHIP1/CD2A/RIN3/BIN1 complex.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0028",
+      "residue_raw": "tyrosine",
+      "source_text": "This interaction generates tyrosine phosphorylation of DAP12 with ITAM.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0029",
+      "residue_raw": "production",
+      "source_text": "GSK3B's involvement in the Wnt/B-catenin and Akt pathways, as well as its role in activating SREBP2, makes it an attractive target since it affects amyloid-beta production, tau phosphorylation, and choles-terol synthesis.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0030",
+      "residue_raw": "programs",
+      "source_text": "While there are various programs available for identifying small molecule inhibitors for a selected protein target, Molsoft ICM Pro outperforms other programs, such as Autodock, DOCK, FlexX, Gold, FITTED, and MOE, in its flexible docking and covalent docking [105].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0031",
+      "residue_raw": "protein",
+      "source_text": "While there are various programs available for identifying small molecule inhibitors for a selected protein target, Molsoft ICM Pro outperforms other programs, such as Autodock, DOCK, FlexX, Gold, FITTED, and MOE, in its flexible docking and covalent docking [105].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0032",
+      "residue_raw": "programs",
+      "source_text": "While there are various programs available for identifying small molecule inhibitors for a selected protein target, Molsoft ICM Pro outperforms other programs, such as Autodock, DOCK, FlexX, Gold, FITTED, and MOE, in its flexible docking and covalent docking [105].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0033",
+      "residue_raw": "prowon",
+      "source_text": "In addition, Molsoft ICM pro won the docking pose and energy prediction in drug design data resource (D3R) challenge for both 2017 and 2018 [104].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0034",
+      "residue_raw": "Prois",
+      "source_text": "Specifically, Molsoft ICM-Pro is a ligand-protein docking program that can analyze and determine the specific position and orientation of a ligand bound to the protein and, overall, will identify the binding posture between the ligand and the target protein with the lowest binding energy (i.e., the best binding affinity).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0035",
+      "residue_raw": "protein",
+      "source_text": "Specifically, Molsoft ICM-Pro is a ligand-protein docking program that can analyze and determine the specific position and orientation of a ligand bound to the protein and, overall, will identify the binding posture between the ligand and the target protein with the lowest binding energy (i.e., the best binding affinity).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0036",
+      "residue_raw": "program",
+      "source_text": "Specifically, Molsoft ICM-Pro is a ligand-protein docking program that can analyze and determine the specific position and orientation of a ligand bound to the protein and, overall, will identify the binding posture between the ligand and the target protein with the lowest binding energy (i.e., the best binding affinity).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0037",
+      "residue_raw": "protein",
+      "source_text": "Specifically, Molsoft ICM-Pro is a ligand-protein docking program that can analyze and determine the specific position and orientation of a ligand bound to the protein and, overall, will identify the binding posture between the ligand and the target protein with the lowest binding energy (i.e., the best binding affinity).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0038",
+      "residue_raw": "protein",
+      "source_text": "Specifically, Molsoft ICM-Pro is a ligand-protein docking program that can analyze and determine the specific position and orientation of a ligand bound to the protein and, overall, will identify the binding posture between the ligand and the target protein with the lowest binding energy (i.e., the best binding affinity).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0039",
+      "residue_raw": "protein",
+      "source_text": "On the basis of the crystal structure of the selected protein, which is typically downloaded from the PDB database, the program identifies the ligand binding sites while also screening virtual libraries of compounds, and lastly evaluates and ranks the drug targets based on their interactions.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0040",
+      "residue_raw": "program",
+      "source_text": "On the basis of the crystal structure of the selected protein, which is typically downloaded from the PDB database, the program identifies the ligand binding sites while also screening virtual libraries of compounds, and lastly evaluates and ranks the drug targets based on their interactions.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0041",
+      "residue_raw": "progression",
+      "source_text": "High levels of cholesterol in the brain have been attributed to the progression of Alzheimer's disease due to the connection between cholesterol synthesis and amyloid-beta plaques and tau-phosphorylation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0042",
+      "residue_raw": "prowas",
+      "source_text": "Molsoft ICM pro was recommended for virtual screening of chemical compounds with good binding affinities to the selected targets.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0043",
+      "residue_raw": "proteins",
+      "source_text": "The major pathways and interactions regulated by GSK3B: (A) Wnt/B-catenin pathway and (B)PI3K/Akt/mTor pathway.In the Wnt/B-catenin pathway, the binding of Wnt to LRP causes the GSK3B complex with other proteins to be inhibited.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0044",
+      "residue_raw": "tyrosine",
+      "source_text": "In the PI3K/Akt/mTor pathway, the binding of the growth factor to the receptor tyrosine kinase stimulates PI3K and PIP3 activity, which then stimulates Akt activity.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0045",
+      "residue_raw": "protein",
+      "source_text": "This activation leads to the phosphorylation of GSK3B, which inactivates the protein.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0046",
+      "residue_raw": "proteins",
+      "source_text": "The major pathways and interactions regulated by GSK3B: (A) Wnt/B-catenin pathway and (B)PI3K/Akt/mTor pathway.In the Wnt/B-catenin pathway, the binding of Wnt to LRP causes the GSK3B complex with other proteins to be inhibited.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0047",
+      "residue_raw": "tyrosine",
+      "source_text": "In the PI3K/Akt/mTor pathway, the binding of the growth factor to the receptor tyrosine kinase stimulates PI3K and PIP3 activity, which then stimulates Akt activity.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0048",
+      "residue_raw": "protein",
+      "source_text": "This activation leads to the phosphorylation of GSK3B, which inactivates the protein.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0049",
+      "residue_raw": "tyrosine",
+      "source_text": "In the Akt pathway, growth factors bind to receptor tyrosine kinases to activate PI3K, which then activates Akt.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0050",
+      "residue_raw": "tyrosine",
+      "source_text": "In the Akt pathway, growth factors bind to receptor tyrosine kinases to activate PI3K, which then activates Akt.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0051",
+      "residue_raw": "tyrosine",
+      "source_text": "This interaction generates tyrosine phosphorylation of DAP12 with ITAM.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0052",
+      "residue_raw": "tyrosine",
+      "source_text": "This interaction generates tyrosine phosphorylation of DAP12 with ITAM.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0053",
+      "residue_raw": "progress",
+      "source_text": "GSK3B inhibitor drugs in preclinical or clinical trials along with their progress[49].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0054",
+      "residue_raw": "progress",
+      "source_text": "BACE1 inhibitor drugs in preclinical or clinical trials along with their progress[57].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0055",
+      "residue_raw": "progress",
+      "source_text": "SREBP2 inhibitor drugs in preclinical or clinical trials along with their progress[66].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0003",
+      "evidence_id": "evidence-0003-0056",
+      "residue_raw": "progress",
+      "source_text": "TREM2 inducer and inhibitor drugs in preclinical or clinical trials along with their progress.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0001",
+      "residue_raw": "Ser45",
+      "source_text": "The first peptide was phosphoprimed at Ser 45 , the CK1 phosphorylation site, and had a T41A mutation to block sequential GSK-3\u03b2 phosphorylation at residues Thr 41 , Ser 37 , and Ser 33 .",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "target_attribution_rejected",
+        "residue_owner_substrate_or_peptide"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0002",
+      "residue_raw": "Thr41",
+      "source_text": "The first peptide was phosphoprimed at Ser 45 , the CK1 phosphorylation site, and had a T41A mutation to block sequential GSK-3\u03b2 phosphorylation at residues Thr 41 , Ser 37 , and Ser 33 .",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "target_attribution_rejected",
+        "residue_owner_substrate_or_peptide"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0003",
+      "residue_raw": "Ser37",
+      "source_text": "The first peptide was phosphoprimed at Ser 45 , the CK1 phosphorylation site, and had a T41A mutation to block sequential GSK-3\u03b2 phosphorylation at residues Thr 41 , Ser 37 , and Ser 33 .",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "target_attribution_rejected",
+        "residue_owner_substrate_or_peptide"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0004",
+      "residue_raw": "Ser33",
+      "source_text": "The first peptide was phosphoprimed at Ser 45 , the CK1 phosphorylation site, and had a T41A mutation to block sequential GSK-3\u03b2 phosphorylation at residues Thr 41 , Ser 37 , and Ser 33 .",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "target_attribution_rejected",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0005",
+      "residue_raw": "Thr41",
+      "source_text": "The second peptide retained the native Thr 41 residue and had an S45D phosphomimic mutation at the priming site.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0006",
+      "residue_raw": "Ser9",
+      "source_text": "The N-terminal tail can compete for the active site when Ser 9 is phosphorylated, but GSK-3\u03b2 and GSK-3\u03b2 1-383 have similar kinase activities in the absence of Ser 9 phosphorylation (19).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "target_attribution_rejected",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0008",
+      "residue_raw": "Ser45",
+      "source_text": "This behavior supports the model that the contacts made by phospho-Ser 45 in the priming pocket are allosterically coupled to the active site and required for effective catalysis.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0009",
+      "residue_raw": "Arg96",
+      "source_text": "Arg 96 is a priming pocket residue that interacts directly with the phosphoprimed site on a substrate.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0010",
+      "residue_raw": "Ser9",
+      "source_text": "Phosphorylated Ser 9 can occupy the priming pocket, preventing substrates from engaging.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_unresolved"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0011",
+      "residue_raw": "Ser9",
+      "source_text": "Both the N and C termini are typically not resolved in GSK-3\u03b2 crystal structures unless Ser 9 is phosphorylated (12,13,19).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "target_attribution_rejected",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0012",
+      "residue_raw": "Ser33",
+      "source_text": "GSK-3\u03b2-phosphorylated \u03b2-catenin, S45D \u03b2-catenin, pS45-\u03b2-catenin, and pS45-(S33A/S37A)-\u03b2-catenin were detected with a primary anti-phospho-\u03b2-catenin (Ser33/37/Thr41) antibody (Cell Signaling Technology #9561, RRID:AB_331729) that recognizes triply phosphorylated pS33/pS37/pT41-\u03b2-catenin.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "target_attribution_rejected",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0013",
+      "residue_raw": "Thr41",
+      "source_text": "GSK-3\u03b2-phosphorylated \u03b2-catenin, S45D \u03b2-catenin, pS45-\u03b2-catenin, and pS45-(S33A/S37A)-\u03b2-catenin were detected with a primary anti-phospho-\u03b2-catenin (Ser33/37/Thr41) antibody (Cell Signaling Technology #9561, RRID:AB_331729) that recognizes triply phosphorylated pS33/pS37/pT41-\u03b2-catenin.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "target_attribution_rejected",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0014",
+      "residue_raw": "Thr41",
+      "source_text": "Although pS45-(S33A/S37A)\u03b2-catenin is singly phosphorylated by GSK3\u03b2 at Thr 41 , there is detectable signal with the primary antibody for triply phosphorylated pS33/pS37/pT41-\u03b2-catenin (23).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "target_attribution_rejected",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0015",
+      "residue_raw": "aspartate",
+      "source_text": "An aspartate phosphomimic in the priming site of \u03b2-catenin adopted an indistinguishable structure but reacted approximately 1000-fold slower than the native phosphoprimed substrate.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0016",
+      "residue_raw": "protein",
+      "source_text": "We also obtained a structure of GSK-3\u03b2 with an extended peptide from the scaffold protein Axin that bound with greater affinity than that of previously crystallized Axin fragments.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0017",
+      "residue_raw": "produce",
+      "source_text": "This structure neither revealed new contacts that produce the higher affinity nor explained how substrate interactions in the GSK-3\u03b2 active site are modulated by remote Axin binding.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0018",
+      "residue_raw": "produce",
+      "source_text": "Together, our findings suggest that phosphopriming and scaffolding produce small conformational changes or allosteric effects, not captured in the crystal structures, that activate GSK-3\u03b2 and facilitate \u03b2-catenin phosphorylation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0019",
+      "residue_raw": "proteins",
+      "source_text": "GSK-3 uses two key features to specify activity toward \u03b2-catenin: interactions with scaffold proteins and recognition of a phosphorylated sequence motif that primes the kinase to phosphorylate a nearby site (Fig.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0020",
+      "residue_raw": "promote",
+      "source_text": "Longstanding models in the field suggest that these interactions promote GSK-3 activity and specificity by a combination of binding and positioning effects (3), but we still lack a complete understanding of the structural interactions that control GSK-3 activity.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0021",
+      "residue_raw": "protein",
+      "source_text": "In these structures, the inhibitory peptides bind to GSK-3\u03b2 similarly to how peptide substrates bind to other kinases, such as cAMP-dependent protein kinase (PKA), suggesting that GSK-3\u03b2 behaves similarly to other eukaryotic kinases in its interactions with peptide substrates.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0022",
+      "residue_raw": "values",
+      "source_text": "There was no detectable saturation at a high substrate concentration, preventing accurate values of k cat and K M from being determined.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0023",
+      "residue_raw": "Through",
+      "source_text": "Through fluorescence polarization, we observed that GSK-3\u03b2 bound to the minimal Axin 383-402 fragment with an affinity substantially less than those for Axin 383-435 and Axin 383-506 (Fig.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0024",
+      "residue_raw": "protein",
+      "source_text": "Additional contributions from other elements of the extended Axin protein are less likely based on previous work showing similar GSK-3\u03b2 binding affinities for Axin 383-518 and full-length Axin (23).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0025",
+      "residue_raw": "propagate",
+      "source_text": "Instead, GSK-3 activity is likely regulated by allosteric changes that propagate to the active site through binding interactions in the phosphopriming pocket and the Axinbinding site.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0026",
+      "residue_raw": "through",
+      "source_text": "Instead, GSK-3 activity is likely regulated by allosteric changes that propagate to the active site through binding interactions in the phosphopriming pocket and the Axinbinding site.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0027",
+      "residue_raw": "Protein",
+      "source_text": "Protein constructs for crystallization of \u03b2-catenin:GSK-3\u03b2 complexes Expression constructs for mouse GSK-3\u03b2 26-383 in pET29b(+), human GST-Axin-GBD (GSK-3 Binding Domain, residues 383 to 402) in pGEX-TEV, and the catalytic domain of mouse CK1\u03b5 in pET21 have been described previously (19).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0028",
+      "residue_raw": "threonine",
+      "source_text": "\u03b2-catenin(S45D) 35-61 -GSK-3\u03b2 26-383 was constructed by sequential site-directed mutagenesis to revert the T41A mutation back to threonine and introduce the S45D mutation with PfuUltra HotStart (Agilent).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0029",
+      "residue_raw": "lysate",
+      "source_text": "The clarified lysate was then batch-bound to 10 ml of glutathione-agarose resin equilibrated in resuspension buffer [20 mM Tris (pH 7.5), 300 mM NaCl, 5% glycerol, 0.01% Triton X-100] for 30 min at 4\u00b0C with gentle rotation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0030",
+      "residue_raw": "glutathione",
+      "source_text": "The clarified lysate was then batch-bound to 10 ml of glutathione-agarose resin equilibrated in resuspension buffer [20 mM Tris (pH 7.5), 300 mM NaCl, 5% glycerol, 0.01% Triton X-100] for 30 min at 4\u00b0C with gentle rotation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0031",
+      "residue_raw": "glycerol",
+      "source_text": "The clarified lysate was then batch-bound to 10 ml of glutathione-agarose resin equilibrated in resuspension buffer [20 mM Tris (pH 7.5), 300 mM NaCl, 5% glycerol, 0.01% Triton X-100] for 30 min at 4\u00b0C with gentle rotation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0032",
+      "residue_raw": "glycerol",
+      "source_text": "One pillar crystal grown at 22\u00b0C in 18% PEG 3,350 and cryoprotected with 22% glycerol diffracted weakly and may have been in a primitive, monoclinic spacegroup but was not collectable.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0033",
+      "residue_raw": "protein",
+      "source_text": "The single crystal used for structure determination was a hexagonal bipyramidal crystal grown from 7.5 mg/ml of protein at 25\u00b0C in 100 mM MES (pH 5.5), 1.9 M ammonium sulfate, and 200 mM NaCl, using 25% ethylene glycol as the cryoprotectant.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0034",
+      "residue_raw": "glycol",
+      "source_text": "The single crystal used for structure determination was a hexagonal bipyramidal crystal grown from 7.5 mg/ml of protein at 25\u00b0C in 100 mM MES (pH 5.5), 1.9 M ammonium sulfate, and 200 mM NaCl, using 25% ethylene glycol as the cryoprotectant.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0035",
+      "residue_raw": "glycine",
+      "source_text": "S1, A to C) is the conformation in which the glycine loop is closer to the bound peptide.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0036",
+      "residue_raw": "glycine",
+      "source_text": "As was observed for the GSK-3\u03b2 N-terminal pSer 9 peptide described previously (19), the GSK-3\u03b2 glycine loop adopts two conformations in both structures with peptides bound in the active site [\u03b2-catenin(pS45/T41A) 35-61 and \u03b2-catenin(S45D) ].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0037",
+      "residue_raw": "protein",
+      "source_text": "coli expression vectors containing an N-terminal maltose binding protein (MBP) and a C-terminal 6xHis tag.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0038",
+      "residue_raw": "produce",
+      "source_text": "GSK-3\u03b2 phosphorylation reactions with pS45-(S33A/S37A)-\u03b2-catenin produce ~10% of the signal produced with pS45-\u03b2-catenin.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0039",
+      "residue_raw": "produced",
+      "source_text": "GSK-3\u03b2 phosphorylation reactions with pS45-(S33A/S37A)-\u03b2-catenin produce ~10% of the signal produced with pS45-\u03b2-catenin.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0040",
+      "residue_raw": "product",
+      "source_text": "Concentrations of phosphorylated product in each reaction were determined by comparing Western blot signal intensities to an endpoint standard containing 50 nM product phosphorylated to completion (fig.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0041",
+      "residue_raw": "product",
+      "source_text": "Concentrations of phosphorylated product in each reaction were determined by comparing Western blot signal intensities to an endpoint standard containing 50 nM product phosphorylated to completion (fig.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0042",
+      "residue_raw": "product",
+      "source_text": "Phosphorylated product amounts from quantitative Western blots were analyzed with Image Studio Lite 5.2.5 (Li-Cor), and kinetic parameters were determined by fitting to the Michaelis-Menten equation or to a linear equation with Kaleidagraph 4.1.3 (Synergy Software).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0043",
+      "residue_raw": "lysate",
+      "source_text": "The clarified lysate was batch-bound to 15 ml of TALON resin (Takara Bio) for 1 hour at 4\u00b0C with gentle rotation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0044",
+      "residue_raw": "protein",
+      "source_text": "Axin 383-435 and Axin(L392P) 383-435 were expressed as GST fusions from pGEX-TRP (a modified pGEX-TEV vector with a tryptophan-bearing WGSGG motif inserted after the TEV cleavage site to facilitate protein tracking and quantification by A 280 and Bio-Rad stain-free gels during purification), cleaved from GST, and purified.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0045",
+      "residue_raw": "lysate",
+      "source_text": "The clarified lysate was batch-bound to 10 ml of glutathione-agarose equilibrated in cleavage buffer [25 mM HEPES (pH 8.0), 150 mM NaCl, 2 mM DTT, 1 mM EDTA, 5% glycerol, 200 \u03bcM benzamidine, 200 \u03bcM PMSF] for 30 min at 4\u00b0C with gentle rotation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0046",
+      "residue_raw": "glutathione",
+      "source_text": "The clarified lysate was batch-bound to 10 ml of glutathione-agarose equilibrated in cleavage buffer [25 mM HEPES (pH 8.0), 150 mM NaCl, 2 mM DTT, 1 mM EDTA, 5% glycerol, 200 \u03bcM benzamidine, 200 \u03bcM PMSF] for 30 min at 4\u00b0C with gentle rotation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0047",
+      "residue_raw": "glycerol",
+      "source_text": "The clarified lysate was batch-bound to 10 ml of glutathione-agarose equilibrated in cleavage buffer [25 mM HEPES (pH 8.0), 150 mM NaCl, 2 mM DTT, 1 mM EDTA, 5% glycerol, 200 \u03bcM benzamidine, 200 \u03bcM PMSF] for 30 min at 4\u00b0C with gentle rotation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0048",
+      "residue_raw": "lysate",
+      "source_text": "The clarified lysate was then batch-bound to 10 ml of glutathione-agarose (Pierce) equilibrated in resuspension buffer for 30 min at 4\u00b0C with gentle rotation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0049",
+      "residue_raw": "glutathione",
+      "source_text": "The clarified lysate was then batch-bound to 10 ml of glutathione-agarose (Pierce) equilibrated in resuspension buffer for 30 min at 4\u00b0C with gentle rotation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0050",
+      "residue_raw": "lysate",
+      "source_text": "The clarified lysate was then batch-bound to 10 ml of glutathione agarose (Pierce) equilibrated in resuspension buffer for 30 min at 4\u00b0C with gentle rotation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0051",
+      "residue_raw": "glutathione",
+      "source_text": "The clarified lysate was then batch-bound to 10 ml of glutathione agarose (Pierce) equilibrated in resuspension buffer for 30 min at 4\u00b0C with gentle rotation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0052",
+      "residue_raw": "values",
+      "source_text": "A one-site specific binding model containing the full quadratic expression was used because for the higher-affinity interactions, the condition for a simpler model ([ligand] >> K D ) could not be satisfied due to the low K D values.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "gsk3b-8vme-article-0004",
+      "evidence_id": "evidence-0004-0053",
+      "residue_raw": "values",
+      "source_text": "Binding curves were fit using a one-site specific binding model to obtain K D values.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    }
+  ]
+}

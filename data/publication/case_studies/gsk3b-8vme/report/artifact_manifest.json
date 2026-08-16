@@ -1,0 +1,18 @@
+[
+  {
+    "artifact_id": "grid:gsk3b-8vme_pocket2_grid:csv",
+    "artifact_type": "csv",
+    "generated_by": "pocket_platform.grid",
+    "path": "grid\\grid_points.csv",
+    "provenance": "final grid CSV export",
+    "sha256": "1787533c99a1815f605d2ff9507e7a7885b8cc99e7cc1b3151b0290640e56244"
+  },
+  {
+    "artifact_id": "grid:gsk3b-8vme_pocket2_grid:pdb",
+    "artifact_type": "pdb",
+    "generated_by": "pocket_platform.grid",
+    "path": "grid\\grid_points.pdb",
+    "provenance": "final grid PDB-like export",
+    "sha256": "dd765f7f2d16070053989b83f813076cf24ff300f195d0ee97dddda5f03b9a7b"
+  }
+]

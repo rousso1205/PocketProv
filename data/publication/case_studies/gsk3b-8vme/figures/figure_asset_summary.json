@@ -1,0 +1,22 @@
+{
+  "evaluable": false,
+  "generated_at": "2026-08-16T07:55:53+00:00",
+  "ligand_overlay_available": false,
+  "output_files": {
+    "README": "figures/README.md",
+    "figure_asset_summary": "figures/figure_asset_summary.json",
+    "panel_a_structure": "figures/panel_a_structure.pml",
+    "panel_b_literature_residues": "figures/panel_b_literature_residues.pml",
+    "panel_c_candidate_pockets": "figures/panel_c_candidate_pockets.pml",
+    "panel_d_selected_pocket": "figures/panel_d_selected_pocket.pml",
+    "panel_e_docking_grid": "figures/panel_e_docking_grid.pml",
+    "panel_f_retrospective_validation": "figures/panel_f_retrospective_validation.pml"
+  },
+  "panel_count": 6,
+  "requested_pdb": "8VME",
+  "selected_pocket_id": "pocket2",
+  "target_id": "gsk3b-8vme",
+  "warnings": [
+    "retrospective_ligand_reference_unavailable"
+  ]
+}

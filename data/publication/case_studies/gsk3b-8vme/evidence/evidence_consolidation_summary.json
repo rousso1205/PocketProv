@@ -1,0 +1,26 @@
+{
+  "counts_by_evidence_type": {
+    "ligand_or_substrate_contact": 1,
+    "mutagenesis": 1
+  },
+  "counts_by_support_category": {
+    "primary_experimental": 2
+  },
+  "generated_at": "2026-08-16T07:29:44+00:00",
+  "normalized_residue_mentions": 2,
+  "residues_supported_by_at_least_2_independent_articles": 0,
+  "residues_supported_by_at_least_3_independent_articles": 0,
+  "residues_supported_by_exactly_1_article": 2,
+  "residues_supported_only_by_computational_evidence": 0,
+  "residues_supported_only_by_review_background_evidence": 0,
+  "residues_with_crystallographic_support": 0,
+  "residues_with_ligand_or_substrate_contact_support": 1,
+  "residues_with_mutagenesis_support": 1,
+  "residues_with_primary_experimental_support": 2,
+  "target_id": "gsk3b-8vme",
+  "total_raw_evidence_records": 174,
+  "total_residue_mentions": 174,
+  "unique_normalized_residue_positions": 2,
+  "unresolved_or_rejected_mentions": 172,
+  "warnings": []
+}

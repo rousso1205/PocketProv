@@ -1,0 +1,1006 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Crystal Structure of Glycogen Synthase Kinase 3␤: Structural Basis for Phosphate-Primed Substrate Specificity and Autoinhibition of proliferative genes such as c-Myc, which are regulated by ␤-catenin-dependent Tcf/Lef transcription factors (He et al., 1998). Despite their common GSK3␤ component, the Wnt and insulin signaling pathways are insulated from each</title>
+				<funder ref="#_4TnrxYB">
+					<orgName type="full">unknown</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Rana</forename><surname>Dajani</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Section of Structural Biology</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Elizabeth</forename><surname>Fraser</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="laboratory">CRC Centre for Cell</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">S</forename><forename type="middle">Mark</forename><surname>Roe</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Section of Structural Biology</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Neville</forename><surname>Young</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="laboratory">CRC Centre for Cell</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Valerie</forename><surname>Good</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Section of Structural Biology</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Trevor</forename><forename type="middle">C</forename><surname>Dale</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="laboratory">CRC Centre for Cell</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Laurence</forename><forename type="middle">H</forename><surname>Pearl</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Section of Structural Biology</orgName>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Crystal Structure of Glycogen Synthase Kinase 3␤: Structural Basis for Phosphate-Primed Substrate Specificity and Autoinhibition of proliferative genes such as c-Myc, which are regulated by ␤-catenin-dependent Tcf/Lef transcription factors (He et al., 1998). Despite their common GSK3␤ component, the Wnt and insulin signaling pathways are insulated from each</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">3C29BF2A533E7D98DE512AE7EF4CF837</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-08-16T07:19+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>and Molecular Biology other by incorporation of Wnt-signaling GSK3␤ into a Institute of Cancer Research multiprotein complex involving Axin/Conductin, and the Chester Beatty Laboratories adenomatous polyposis coli-associated protein (APC) 237 Fulham Road (reviewed in Polakis, 2000). The Axin-APC complex also London SW3 6JB binds ␤-catenin, which is efficiently phosphorylated by United Kingdom GSK3␤ in the presence of the Axin-APC scaffold, but not in its absence (Ikeda et al., 1998). The Axin-APC complex may serve a dual role of enhancing access of Summary GSK3␤ to ␤-catenin, while restricting its access to non-Wnt substrates. The requirement of an active Axin-APC-Glycogen synthase kinase 3␤ (GSK3␤) plays a key role GSK3␤ complex for phosphorylation and consequent in insulin and Wnt signaling, phosphorylating downdegradation of ␤-catenin confers a tumor suppression stream targets by default, and becoming inhibited folrole on this complex. Defects in APC which prevent its lowing the extracellular signaling event. The crystal formation are associated with the most common form of structure of human GSK3␤ shows a catalytically active hereditary colorectal cancer (Groden et al., 1991; Kinzconformation in the absence of activation-segment ler et al., 1991), and somatic loss of functional APC is a phosphorylation, with the sulphonate of a buffer molefrequent occurrence in spontaneous colorectal tumors. cule bridging the activation-segment and N-terminal Phosphorylation of glycogen synthase (GS) by GSK3␤ domain in the same way as the phosphate group of the is unusual in requiring a prior phosphorylation by anactivation-segment phospho-Ser/Thr in other kinases. other protein kinase. Thus, GSK3␤ only phosphorylates The location of this oxyanion binding site in the sub-GS once Ser 656 of GS has been phosphorylated by strate binding cleft indicates direct coupling of Pϩ4 casein kinase II (CK2). With GS thus "primed," GSK3␤ phosphate-primed substrate binding and catalytic acwill sequentially phosphorylate Ser 652, Ser 648, Ser tivation, explains the ability of GSK3␤ to processively 644, and Ser 640 in a carboxy-terminal to amino-terminal hyperphosphorylate substrates with Ser/Thr pentaddirection, with each subsequent phosphorylation derepeats, and suggests a mechanism for autoinhibition pendent on prior phosphorylation of the Pϩ4 position in which the phosphorylated N terminus binds as a (Fiol et al., 1988, 1990; Wang and Roach, 1993). A similar competitive pseudosubstrate with phospho-Ser 9 ocprocess of sequentially primed phosphorylation is sugcupying the Pϩ4 site. gested by the periodicity of the phosphorylation sites (Ser 45, Thr 41, Ser 37, Ser 33, and Ser 29) in the main</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Wnt target ␤-catenin <ref type="bibr">(Polakis, 1999)</ref> thase and ␤-catenin, and suggests a mechanism for (94-104) topologically equivalent to the C helix originally defined in the structure of cAMP-dependent protein ki-phosphorylation-dependent autoinhibition of GSK3␤ following phosphorylation by PKB/Akt. nase (Knighton et al., 1991). This helix is shorter than in other kinases, consisting of only two turns. The N-terminal domain connects to the remainder of the protein via an Results and Discussion ␣ helix (138-149) extending from the end of the 7 th strand. The core of the ␣-helical domain (152-342) has a similar The structure of GSK3␤ conforms to the consensus observed for "activation-segment" protein kinases, con-topology to the equivalent region in the mitogen activated protein (MAP) kinases such as ERK2 and p38 sisting of an amino-terminal ␤-sheet domain, coupled to a carboxy-terminal ␣-helical domain. Although crystals (Wang et al., 1997; Zhang et al., 1994). The major differences are the absence of the second helix in the hairpin were grown from full-length human GSK3␤ (420 residuesϩprotease-cleavable His-tag), clear electron density is segment from 276-293, where GSK3␤ more closely resembles the cyclin-dependent kinase fold (DeBondt et only evident for the 351 residues from Lys 35 to Ser 386, and the segments of polypeptide preceding 35 and al., 1993). Beyond residue 342, GSK3␤ departs substantially from the MAPK fold, with residues 342-386 forming following 386 are disordered in these crystals. The visible N-terminal domain (35-134) of GSK3␤ consists of a a series of short helices and loops packed against the long helix (155-175) in the large domain, rather than seven-stranded ␤ sheet curved over on itself to form a closed orthogonal ␤ barrel (Figure 1). This is different snaking back to rejoin the N terminus as in the MAPKs. At the C-terminal extremity of the visible polypeptide, to the equivalent domains in related Ser/Thr kinases, and more closely resembles the N termini of protein the two molecules in the asymmetric unit make different lattice contacts and the structures diverge, with the seg-tyrosine kinases such as insulin receptor kinase (Hubbard et al., 1994) and members of the Src-kinase family ment from Pro379 to Arg383 forming a turn of helix in one molecule, while having an extended conformation (Sicheri et al., 1997; Xu et al., 1997). The 5 th and 6 th strands of the barrel are connected by a short ␣ helix in the other.</p><p>Conformation of Activation Loop phosphorylation of Thr 183 into activation. Remarkably, and Catalytic Groups in GSK3␤, the same interaction and consequent align-The catalytic activity of protein kinases depends upon ment of the catalytic apparatus is achieved by an exogethe correct juxtaposition of the catalytic groups contribnous anion, occupying an equivalent position to the uting to the transfer of the ␥-phosphate group from ATP covalently attached phosphate of activated ERK2, to a serine, threonine, or tyrosine side chain of the prowhich cross-links the activation segment to the basic tein substrate. A second factor is the accessibility and cluster by nonbonded polar interactions. The shape and correct positioning of the groups forming the substrate size of the electron density and the nature of the proxipeptide binding site, which provide affinity and specificmal groups suggest that the bound anion is a phosphate ity for the substrate (Johnson et al., 1996). In many kior sulfate. However, neither of these ions was explicitly nases, these two requirements are simultaneously conpresent in the buffers used to purify and crystallize hutingent upon the conformation of an "activation segment" man GSK3␤ (see Experimental Procedures). HEPES which contains residues that are themselves subject ([4-(2-hydroxyethyl)-1-piperazineethane sulphonate) to phosphorylation. In the dephosphorylated state, the was used in buffers throughout the purification and conformation of the activation segment disfavors kinase would be Ϸ10 mM (with a protein concentration of Ϸ activity. Phosphorylation promotes a conformation of 0.1 mM) in the crystallization experiments. HEPES posthe activation segment in which the catalytic and subsesses a sulphonate group whose chemistry is consisstrate binding sites are correctly formed, leading to a tent with the requirements of the site. Furthermore, a substantial increase (Ͼ1000-fold for MAP kinases) in second strong electron density feature is present adjaactivity. Thus, phosphorylation of the activation segcent to the oxyanion site, which corresponds well in size ment provides a means by which the activity of one and position to the piperazineethane moiety of a HEPES protein kinase can be regulated by a second protein molecule bound to the enzyme (Figure 2A). kinase, allowing the familiar signal transduction cascades. A Substrate-Coupled Activation Mechanism In the MAP kinases, two sites of phosphorylation exist In MAP kinases, cAMP-dependent kinases, and cyclinwithin the activation segment, Thr 183 and Tyr 185 in the dependent kinases, a significant component of activasequence 180-GFLTEYVATR-188 (Robbins et al., 1993). tion comes from the interaction of basic residues in the The residue corresponding to Tyr 185 in the activation N-terminal domain and catalytic loop with a phosphate segment sequence in GSK3␤ (210-GEPNVSYICSR-220), covalently attached to the activation segment (Canaga-Tyr 216, has been found to be phosphorylated in GSK3␤ rajah et al., 1997; Knighton et al., 1991; Russo et al., (Hughes et al., 1993). The residue corresponding to Thr 1996). In phosphorylase kinase (PhK), which is not acti-183 of ERK2 is Val 214 in GSK3␤ and although the adjavated by phosphorylation (Cox and Johnson, 1992), the cent residue (215) is serine, its phosphorylation has not equivalent of Thr 183 in ERK2 is glutamate, whose negabeen reported. Within the GSK3␤ crystals themselves, tive charge provides a constitutive activating interaction there is no indication of the strong electron density feawith the basic cluster (Owen et al., 1995). In some (but ture that would be expected if Tyr 216 were phosphorynot all) crystal structures of casein kinase 1 (CK1) (Longlated (Figure 2A). Despite the absence of any phosphorynecker et al., 1996; Xu et al., 1995), oxyanions were lation, the GSK3␤ activation segment has a very similar bound close to the activation segment in a similar fashconformation to the activation segment in the doubly ion to the oxyanion we observe in GSK3␤, interacting phosphorylated active form of ERK2 (Canagarajah et with two basic residues from the underlying structure. al., 1997), but is significantly different from that in the However, CK1 is not activated by phosphorylation and unphosphorylated ERK2 structure <ref type="bibr" target="#b23">(Zhang et al., 1994)</ref> only two basic residues, both from the C-terminal do-(Figure <ref type="figure" target="#fig_1">2B</ref>). Furthermore, the arrangement of residues main, interact with the anion. In contrast, in GSK3␤ (as in GSK3␤ implicated in the catalytic mechanism of phosin ERK2 and cAPK/PKA), three basic residues, including phoryl-transfer is superimposable on the arrangement one from the C helix in the N-terminal ␤ domain, conof the equivalent residues in other structures of activerge at this site. In the absence of an anion, the intense vated Ser/Thr protein kinases <ref type="bibr">(Canagarajah et al., 1997;</ref><ref type="bibr"></ref> positive potential generated by this cluster of basic side Lowe et al., 1997) (Figure <ref type="figure" target="#fig_1">2C</ref>). Taken together, these data chains could not be adequately neutralized, and most suggest that unlike MAP kinase or cAMP-dependent significantly, the interaction with Arg 96 from the N-terminal kinases, GSK3␤ can achieve a catalytically active condomain, which positions the catalytic residues in their formation in the absence of activation segment phosactive conformation, would be hard to maintain (Figure phorylation.</p><p>3).</p><p>The crystal structure of Chk1, a Ser/Thr kinase in-While there is no electron density for phosphates covolved in cell-cycle checkpoint regulation (Chen et al., valently attached to the activation segment in GSK3␤, 2000), also contained a phosphate ion bound near to we observed a very strong electron density feature in the activation segment, but this does not interact with difference Fourier maps (Ͼ 6) within hydrogen bonding the N-terminal domain and plays no role in activation distance of the peptide main chain at Asn 213 to Val segment conformation, which was unchanged in crys-214. This feature is also close to the positively charged tals grown in the absence of oxyanion. side chain head groups of Arg 96, Arg180, and Lys 205, In vivo, the site occupied by the sulphonate of HEPES which converge at this site, suggesting that this feature could be occupied by inorganic phosphate present in represents an anionic species. In activated ERK2, the the cell so that, other regulatory factors aside, GSK3␤ equivalent residues (Arg 68, Arg 146, and Arg 170) form would be constitutively present in a catalytically compethe binding site for the phosphate of pThr 183 and via that interaction, translate the signal represented by the tent state. However, the unusual substrate preference of GSK3␤ suggests an alternative and much more inter-(Lowe et al., 1997) identifies those GSK3␤ residues that constitute the binding subsites for the phosphorylatable esting role for this anion binding site. Analysis of sites phosphorylated by GSK3␤ (see</p><p>Table 2) suggests a pref-Ser/Thr in a substrate peptide (site P 0), and for adjacent substrate residues N-terminal (sites PϪn) and C-termi-erence for sequences of the type: Ser/Thr-X-X-X-Ser/ Thr, where the C-terminal serine or threonine is already nal (sites Pϩn) to that. As in PhK, the PϪ3, PϪ1, Pϩ1, and Pϩ3 substrate residues would be bound to exposed phosphorylated (Fiol et al., 1988, 1990; Wang and Roach, 1993), so that prior phosphorylation of the nϩ4 th surface sites on GSK3␤, and would exert relatively little sequence specificity. The PϪ2 binding site in GSK3␤ residue facilitates phosphorylation of the n th residue. Superposition of GSK3␤ with the PhK substrate complex (formed by Ser 219, Arg220, and Tyr 221) is more Figure 3. Oxyanion Binding Site (A) Stereo pair of solvent-accessible surface of GSK3␤ colored according to the electrostatic potential: red, negative; blue, positive. The intense positive patch generated by the basic side chains of Arg 96, Arg 180, and Lys 205 is indicated, as is the location of the catalytic aspartate 181 and Arg 220, which could interact with a phosphorylated Tyr 216. (B) Position of the bound HEPES molecule relative to the overall structure of GSK3␤. The negatively charged sulphonate group of HEPES is close to the positive patch (see [A]) generated by Arg 180 and Lys 205 from the large domain and Arg 96 on the C helix of the N-terminal domain (blue side chains). The side chains of the catalytic residues Asp 181 and Asp 200 are shown in red. (C) Detail of the hydrogen bonding network involving the sulphonate of HEPES, the side chains of Arg 96, Arg 180, and Lys 205, and the main chain of Asn 213 and Val 214 in the activation segment. crowded than the equivalent site in PhK (Thr 186, Pro interactions with a substrate. Immediately beyond the Pϩ3 binding site in GSK3␤ is the position of the strong 187, and Ser 188), and would disfavor bulky substrate side chains. The position and conformation of the phos-electron density feature, which we attribute to a HEPES molecule with its sulphonate group bound to the side phorylatable substrate serine in PhK is determined by a stretch of antiparallel ␤ sheet formed between the chains of Arg 96, Arg180, and Lys 205, and to the peptide NH of Val 214 in the activation segment. The Pϩ4 residue substrate from P0 to Pϩ3 and the activation segment of the enzyme from Val 183 to Thr 186. In GSK3␤, the of a substrate peptide, bound to GSK3␤ in a similar conformation to that seen in PhK, could be readily ac-conformation of the corresponding part of the activation segment, Tyr 216 to Ser 219, would facilitate similar commodated at this position such that the phosphate activity regardless of the state of Thr 183 (Robbins et Table 1. Crystallographic Statistics al., 1993; Zhang et al., 1995). Phosphorylation of Tyr 216 Data Collection All data (outer shell) in GSK3␤ has been described (Hughes et al., 1993), and R merge 0.074 (0.323) a requirement for tyrosine phosphorylation observed in I/(I) 8.4 (2.3) vivo (Murai et al., 1996). However, unlike MAP kinases, Completeness (%) 99.9 (99.9) GSK3␤ devoid of Tyr 216 phosphorylation is capable Multiplicity 5.6 (5.6) of achieving an activated configuration of its catalytic No. Unique Reflections 33,985 (4,883) residues and a conformation of the activation segment Structure Refinement receptive to substrate binding, suggesting that phos-No. of Atoms (Protein) 5,567 phorylation of Tyr 216 is not essential for activity. Con-No. of Atoms (All) 5,786 sistent with this, mutation of Tyr 216 to phenylalanine Resolution Range 35-2.8 A ˚did not impair GSK3␤ activity in Wnt signaling, nor signif-R cryst 0.220 icantly alter the kinase activity of GSK3␤ on myelin basic R free 0.254 protein (Itoh et al., 1995). Furthermore, saturating tyrosine phosphorylation in vitro by ZAK1, the only specific GSK3␤-tyrosine kinase so far identified (Kim et al., 1999) group of a phosphoserine or phosphothreonine could only doubled GSK3␤ kinase activity. This low level of bind in the same site as the sulphonate of HEPES (Figactivation compared to MAP kinases suggests that the ure 4A). effect of Tyr 216 phosphorylation on GSK3␤ is subtle. Although we have not observed the structure of In the conformation observed in the GSK3␤ structure, GSK3␤ in an inactive conformation, it seems likely that, the unphosphorylated Tyr 216 side-chain has a gauche as in ERK2 or cAPK, the convergence of three basic conformation, directed down toward the bottom of the residues required for the active conformation can only peptide binding cleft. In this orientation, it crowds the be achieved with the counterbalancing negative charge substrate binding site and impedes access to the putaprovided by an oxyanion. Thus, the the side chains of tive Pϩ4 phosphate binding site. At the equivalent posi-Arg 96, Arg180, Lys 205, and the peptide NH of Val tion in activated ERK2, the side chain of pTyr 185 has 214 in GSK3␤ provide a specific binding site for the an anti conformation which directs it out of the substrate phosphate groups of Pϩ4 phosphate-primed subbinding site so that the phosphate group interacts with strates, whose binding then stabilizes the active confor-Arg 189 and Arg 192. A comparable conformation for a mation of the enzyme, directly coupling substrate speci-pTyr 216 would be possible in GSK3␤, with the tyrosyl ficity to enzymatic activity. phosphate group interacting with Arg 220 and Arg 223, the topological equivalent of 189 and 192 in ERK2, and A Role for Tyrosine Phosphorylation allowing full access to the Pϩ4 binding site (Figure 4B). in Modulating GSK3␤ Activity While phosphorylation would force the "up" conforma-One important difference between GSK3␤ and PhK oction for Tyr 216, there is no inherent barrier to this conforcurs in the vicinity of the Pϩ3 substrate binding site, mation in its absence, so that although Tyr 216 phoswhich is provided by the side chain and main chain of phorylation would facilitate substrate binding, it may not Val 183 in PhK. The corresponding residues in GSK3␤ be an absolute requirement in situations where other and in ERK2 are tyrosines (Tyr 216 and Tyr 185), whose factors serve to enhance the affinity of GSK3␤ for a phosphorylation is implicated in kinase activation. In ERK2, phosphorylation of Tyr 185 is essential for kinase substrate.</p><p>Table 2. Sites Phosphorylated by GSK3␤ Protein Sequence Residues Glycogen synthase ASVPPS 639-644 Glycogen synthase PSPSLS 643-648 Glycogen synthase LSRHSS 647-652 Glycogen synthase SSPHQS 651-656 Elongation initiation factor 2B ⑀ subunit DSRAGS 539-544 cAMP-responsive element binding protein (CREB) LSRRPS 128-133 CCAAT/enhancer binding protein ␣ (C/EBP␣) P TPPPT 225-230 CCAAT/enhancer binding protein ␣ (C/EBP␣) P TPVPS 229-234 Microtubule associated protein Tau KSPVVS 395-400 Microtubule associated protein Tau VSGDTS 399-404 ␤-catenin QSYLDS 28-34 ␤-catenin DSGIHS 32-37 ␤-catenin HSGATT 36-41 ␤-catenin TTTAPS 40-45 Axin TSANDS 321-326 Axin DSEQQS 325-330 Dd-STATa SSPLPS 130-135 Dd-STATa PSSPLS 125-130 Cyclin D1 CTPTDV 285-290 The site to be phosphorylated is in bold, while the Pϩ4 residue whose phosphorylation "primes" GSK3␤ activity is underlined. All sequence numbers are for the mammalian protein except Dd-STATa which are for the Dictystelium protein. Mechanism of Inhibition by SER 9 Phosphorylation (Figure 5A); however, clear dose-dependent inhibition of GSK3␤ kinase activity was observed with the identical Insulin signaling promotes phosphorylation of Ser 9 in GSK3␤ by PKB/Akt (Cross et al., 1995), with consequent peptide when Ser 9 was phosphorylated (Figure 5B). An unrelated peptide containing a phosphoserine had no inhibition of GSK3␤. The structural basis for this has not been defined, but could involve one of two mechanisms. effect on GSK3␤ activity at comparable concentrations (Figure 5C), showing that the inhibition was not simply Phosphorylation at Ser 9 could be an allosteric effect, promoting a catalytically inactive conformation, in an mediated by a phosphate group, but dependent on the sequence context of the phospho-serine and therefore inverse version of the more commonly observed phosphorylation-dependent activation found in many protein specific. Detailed kinetic analysis (Figure 5D) clearly showed competitive inhibition by the phosphorylated N kinases. Alternatively, the phosphorylated N-terminal region might be directly autoinhibitory, blocking access (3-12) peptide, with a Ki of Ϸ 700 M. While this inhibition, although specific, is relatively weak in these inter-to the active site and/or substrate binding cleft, but only when phosphorylated. To distinguish between these molecular in vitro assays, in vivo, the peptide is covalently attached to the enzyme so that binding is an mechanisms, we analyzed GSK3␤ activity in the presence of a peptide based on its N-terminal segment intramolecular reaction with a very large effective concentration. (3-12), including the phosphorylatable Ser 9. No inhibition was observed with the unphosphorylated peptide The requirement for phosphorylation and competition  </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Structure of Human GSK3␤ (A) Stereo pair secondary structure cartoon of human glycogen synthase kinase 3␤ colored blue-red from the visible N terminus at residue 35 to the visible C terminus at residue 384. The orthogonal ␤ barrel formed by the N-terminal domain is on the left. All molecular graphics were generated using Robert Esnouf's adaptation (Bobscript) of Molscript (Kraulis, 1991) and Raster3D (Merrit and Murphy, 1994), except for Figures 3A and 6B, which were generated with GRASP (Nicholls et al., 1993). (B) As (A), but with the view rotated by 90Њ around the horizontal.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Activation Loop and Active Site Conformation (A) Stereo pair showing electron density for the activation segment from residues 212-219 and the bound HEPES buffer (HEP). Gold "chickenwire" is from a 2F o ϪF c Fourier map contoured at 1.0; blue chicken-wire is from an F o ϪF c map contoured at 3.0. In both cases, calculated amplitudes and phases are from the refined structure of the protein only. No electron density consistent with phosphorylation of Tyr 216 is visible in either map. (B) Comparison of the activation-segment conformation of GSK3␤ (blue) with the equivalent region of unphosphorylated inactive ERK2 (yellow, right) and diphosphorylated active ERK2 (red, left). (C) Stereo pair showing superposition of the side chains of the catalytic residues of activated ERK2 (yellow), phosphorylase kinase (magenta), and GSK3␤ (CPK colors). Only the secondary structure of GSK3␤ is shown.</figDesc><graphic coords="4,42.84,80.63,360.29,454.60" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. Phospho-Substrate Binding Model and Tyr 216 Conformation (A) Model of substrate binding to GSK3␤ based on structural alignment with the structure of a phosphorylase kinase-peptide substrate complex (PDB code 2PHK). The modeled substrate corresponds to residues 642-648 of human glycogen synthase (-642-PPSPSLS-648), whose phosphorylation at Ser 644 by GSK3␤ requires a "priming" phosphoserine at 648. The position of the serine to be phosphorylated is indicated at P(0) and that of the priming phospho-serine at P(ϩ4). The phosphate at P(ϩ4) occupies the same position as the sulphonate of the bound HEPES. The rotamer of Tyr 216 was changed to an anti conformation to eliminate steric clashes. (B) Comparison of the conformations of the activation segment tyrosine in GSK3␤ (left) and the phosphorylated equivalent tyrosine in activated ERK2. Simple rotation of the side chain of Tyr 216 in GSK3␤ around the C␣-C␤ bond brings it into the same position as the pTyr 185 in ERK2, and, if phosphorylated, would be stabilized in that conformation by interaction with Arg 220 and Arg 223.</figDesc><graphic coords="7,85.68,80.63,360.29,382.67" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. Competitive Inhibition by Phosphorylated N Terminus (A) Phosphorylation of GSM peptide (Km Ϸ 70 M) by GSK3␤ in vitro in the presence of a peptide derived from residues 3-12 of GSK3␤. The activity is undiminished even in the presence of 5-fold excess of GSK3␤-N(3-12) peptide. All points in (A), (B), and (C) are averages of two measurements. (B) As (A), but with varying concentrations of GSK3␤-N(3-12) peptide in which Ser 9 is phosphorylated, resulting in clear inhibition of substrate phosphorylation. (C) As (A) but with varying concentrations of an unrelated peptide containing a phosphoserine. As in (A), no inhibition of GSM phosphorylation by GSK3␤ is observed. (D) Double-reciprocal (Lineweaver-Burk) plot of reaction velocity versus substrate concentration in the presence of increasing concentrations of the Ser 9 phosphorylated GSK3␤-N(3-12) peptide. All points are means of three measurements. The progressive increase in slope indicates competitive inhibition, with a Ki for the peptide of Ϸ 700 M. (E) Inhibition of GSK3␤ activity via direct competitive autoinhibition by the N terminus binding in the substrate binding site with the phosphorylated Ser 9 occupying the P(ϩ4) phospho-priming binding site. The segment connecting the bound N terminus and the visible N terminus of GSK3␤ in the present crystal is shown as a dotted magenta line, whose detailed path is purely hypothetical.</figDesc><graphic coords="8,42.84,80.63,384.44,494.75" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 6 .</head><label>6</label><figDesc>Figure 6. GSK3␤ Dimer Interactions (A) Secondary structure cartoon of GSK3␤ crystal dimer, viewed approximately down the noncrystallographic diad axis. Monomers are colorramped blue-red from N to C terminus on the left and by chain on the right. (B) Stereo pair of solvent accessible surface for the two monomers calculated separately and colored by chain. (C) Comparison between the dimer interactions in the vicinity of the activation segment from one monomer (color ramped), with Asp 260, Ser 261, and Val 262 from the other monomer (LEFT), and the same region in the substrate-complex modeled on the structure of the phosphorylase kinase-substrate complex 2PHK (right). The side chain of Ser 261 in the dimer occupies approximately the same site as the phosphorylatable serine in the substrate peptide, close to the side chains of the catalytic residues Asp 181 and Asp 200 (in red).</figDesc><graphic coords="9,85.68,80.63,360.29,407.87" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><graphic coords="2,42.84,80.63,360.29,322.49" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><graphic coords="5,85.68,80.63,288.26,542.07" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="3" xml:id="foot_0"><p>Correspondence: laurence@icr.ac.uk</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><p>Acknowledgments Biol. 8, <rs type="grantNumber">573-581</rs>. He, T.-C., Sparks, A.B., Rago, C., Hermeking, H., Zawel, L., da Costa, We are grateful to <rs type="person">Pawel Dokurno</rs> for assistance with data collection, <rs type="person">Jackie Metcalfe</rs> for synthesis of peptides, <rs type="person">Jonathan Ryves</rs> for advice L.T., Morin, P.J., Vogelstein, B., and Kinzler, K.W. (1998). Identifica-</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_4TnrxYB">
+					<idno type="grant-number">573-581</idno>
+				</org>
+			</listOrg>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Glycogen synthase kinase-3: functions in oncogenesis 1512. and development</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Plyte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hughes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Nikolakaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Pulverer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Woodgett</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">MYC as a target of the APC pathway</title>
+		<imprint>
+			<date type="published" when="1509">1509. 1992</date>
+			<biblScope unit="volume">281</biblScope>
+			<biblScope unit="page" from="147" to="162" />
+		</imprint>
+	</monogr>
+	<note>Science</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">The oncogenic activation of ␤-catenin. Curr. Opin. tal structure of the tyrosine kinase domain of the insulin receptor</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Hubbard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ellis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">A</forename><surname>Hendrickson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genet. Dev</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="746" to="754" />
+			<date type="published" when="1994">1994. 1999</date>
+		</imprint>
+	</monogr>
+	<note>Crys-Polakis, P Nature</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Modulation of the Glycogen-Synthase Kinase-3 Family By Tyrosine Phosphorylation</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Polakis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hughes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Nikolakaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Plyte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">F</forename><surname>Totty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Woodgett</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genes Dev</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="803" to="808" />
+			<date type="published" when="1837">2000. 1837. 1851. 1993</date>
+		</imprint>
+	</monogr>
+	<note>J.R. Wnt signaling and cancer EMBO J.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Robbins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Zhen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Owaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Vanderbilt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ebert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Geppert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Cobb</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+	<note>Regulation and properties of</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">and extracellular signal-regulated protein kinases 1 and 2 in vitro</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ikeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kishida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Yamamoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Murai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Koyama</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol</title>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<monogr>
+		<title level="m" type="main">Axin, a negative regulator of the Wnt signaling Chem</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kikuchi</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1998">1998</date>
+			<biblScope unit="volume">268</biblScope>
+			<biblScope unit="page" from="5097" to="5106" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">forms a complex with GSK-3 and ␤-catenin and promotes GSK-3-dependent phosphorylation of ␤-catenin</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Ross</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Erickson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Hemati</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">A</forename><surname>Macdougald</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Cell. Biol</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="8433" to="8441" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+	<note>1384. Glycogen synthase kinase 3 is an insulin-regulated C/EBP alpha kinase EMBO J.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Structural basis gene product can be modulated by ␤-catenin and protein phosphaof cyclin-dependent kinase activation by phosphorylation. Nature tase 2A complexed with Axin</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ikeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kishida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Matsuura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Usui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kikuchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Russo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">D</forename><surname>Jeffrey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">P</forename><surname>Pavletich</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="696" to="700" />
+			<date type="published" when="1996">2000. 1996</date>
+		</imprint>
+	</monogr>
+	<note>GSK-3-dependent phosphorylation of adenomatous polyposis coli Oncogene</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">An lation of ectodermal cell cell fates in Xenopus embryos by glycogen assay for Glycogen Synthase Kinase 3 (GSK-3) for use in crude cell synthase kinase</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Itoh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">L</forename><surname>Tang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Neel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Y</forename><surname>Sokol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">J</forename><surname>Fryer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Dale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Harwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Anal. Biochem</title>
+		<imprint>
+			<biblScope unit="volume">121</biblScope>
+			<biblScope unit="page" from="124" to="137" />
+			<date type="published" when="1995">1995. 1998</date>
+		</imprint>
+	</monogr>
+	<note>Specific modu-Ryves Development</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Crystal structure of inactive protein kinases: structural basis for regulation. Cell 85, the Src family tyrosine kinase Hck</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">N</forename><surname>Johnson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E M</forename><surname>Noble</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Owen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Sicheri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Moarefi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kuriyan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">385</biblScope>
+			<biblScope unit="page" from="602" to="609" />
+			<date type="published" when="1996">1996. 1997</date>
+		</imprint>
+	</monogr>
+	<note>Active and</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">V</forename><surname>Stambolic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ruel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Woodgett</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+	<note>Lithium inhibits</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">glycogen synthase kinase-3 activity and mimics Wingless signalling Improved methods for building protein models in electron density in intact cells</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-Y</forename><surname>Zou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Cowan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kjeldgaard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="1664" to="1668" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">maps and the location of errors in these models</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Thomas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Frame</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Goedert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Nathke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Polakis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page" from="110" to="119" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<monogr>
+		<title level="m" type="main">A GSK3-binding peptide from FRAT1 selectively</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Cohen</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">The novel tyrosine kinase inhibits the GSK3-catalysed phosphorylation of Axin and ␤-catenin. ZAK1 activates GSK3 to direct cell fate specification</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Kimmel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">FEBS Lett</title>
+		<imprint>
+			<biblScope unit="volume">99</biblScope>
+			<biblScope unit="page" from="247" to="251" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+	<note>Cell</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<monogr>
+		<title level="m" type="main">Inactivation of rabbit muscle</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Roach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">W</forename><surname>Kinzler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Nilbert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">K</forename><surname>Su</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Vogelstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Bryan</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+	<note>glycogen-synthase by glycogen-synthase kinase-3-dominant role</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Identification of fap locus genes from chromosome</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Levy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Preisinger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hedge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Mckechnie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<editor>et al.</editor>
+		<imprint>
+			<biblScope unit="volume">268</biblScope>
+			<biblScope unit="page" from="23876" to="23880" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+	<note>of the phosphorylation of Ser-640 (site 3a)</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">253</biblScope>
+			<biblScope unit="page" from="661" to="665" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">C</forename><surname>Harkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Cobb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Goldsmith</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">the catalytic subunit of cyclic adenosine monophosphate-depen-Williams</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Knighton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">F</forename><surname>Ten Eyck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">A</forename><surname>Ashford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">; A N.-H</forename><surname>Xuong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Taylor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Sowadski</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">signal transduction. Trends Pharmacol. Sci</title>
+		<editor>
+			<persName><forename type="first">R</forename><forename type="middle">S B</forename><surname>Harwood</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">94</biblScope>
+			<biblScope unit="page" from="61" to="64" />
+			<date type="published" when="1991">1991. 2000</date>
+		</imprint>
+	</monogr>
+	<note>Crystal structure of resolution The structure of the mitogen-activated protein kinase p38 at 2.1 Lithium therapy and dent protein kinase Science Proc. Natl. Acad. Sci. USA</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">tailed and schematic plots of protein structures</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Kraulis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Carmel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Sweet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kuret</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Cheng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Appl. Crystallogr. Crystal structure of casein kinase-1</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="1015" to="1023" />
+			<date type="published" when="1991">1991. 1995</date>
+		</imprint>
+	</monogr>
+	<note>MOLSCRIPT-a program to produce both de- EMBO J.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Three-dimensional Laboratory of Molecular Biology). structure of the tyrosine kinase c-Src</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G W</forename><surname>Leslie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">MOSFLM Users Guide</title>
+		<editor>
+			<persName><forename type="first">W</forename><surname>Mrc Xu</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Harrison</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Eck</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Cambridge, UK</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="1995">1995. 1997</date>
+			<biblScope unit="volume">385</biblScope>
+			<biblScope unit="page" from="595" to="602" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">GBP, an inhibitor of GSK-3, is implicated in interact with DvI and GSK, bridging Dvl to GSK in Wnt-mediated Xenopus development and oncogenesis</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">D</forename><surname>Yuan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Weaver</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Mao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">H</forename><surname>Farr</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Sussman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Yost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">H</forename><surname>Farr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Pierce</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Ferkey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Jonkers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kimelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">Q</forename><surname>Kimelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Axin and Frat1</title>
+		<imprint>
+			<date type="published" when="1998">1999. 1998</date>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="page" from="4233" to="4240" />
+		</imprint>
+	</monogr>
+	<note>regulation of LEF-1 Cell</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Atomic structure of the MAP kinase ERK2 at 2.3 A ˚resolution. sional structure of mammalian casein kinase I: molecular basis for</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Strand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Robbins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Cobb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Goldsmith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Longnecker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Roach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Hurley</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Three-dimen</title>
+		<imprint>
+			<date type="published" when="1994">1996. 1994</date>
+			<biblScope unit="volume">367</biblScope>
+			<biblScope unit="page" from="704" to="711" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">phosphate recognition</title>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Biol</title>
+		<imprint>
+			<biblScope unit="volume">257</biblScope>
+			<biblScope unit="page" from="618" to="631" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ebert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Cobb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Goldsmith</surname></persName>
+		</author>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Activity of the MAP kinase ERK2 is controlled by a flexible Owen</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">D</forename><surname>Lowe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E M</forename><surname>Noble</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">T</forename><surname>Skamnaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">G</forename><surname>Oikonomakos</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Structure</title>
+		<editor>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Johnson</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">L</forename><forename type="middle">N</forename></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="299" to="307" />
+			<date type="published" when="1995">1995. 1997</date>
+		</imprint>
+	</monogr>
+	<note>The crystal structrue of a surface loop</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">phosphorylase kinase peptide substrate complex: kinase substrate recognition</title>
+	</analytic>
+	<monogr>
+		<title level="j">EMBO J</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="6646" to="6658" />
+		</imprint>
+	</monogr>
+	<note>Accession Numbers</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">The coordinates of the glycogen synthase kinase 3␤ structure re-869-873</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Merrit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E P</forename><surname>Murphy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+	<note>Raster3D version 2.0-a program for photorealistic molecular graphics ported in this paper have been deposited in the Protein Data Bank with accession code 1H8F</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Tyrosine dephosphorylation of glycogen synthase kinase-3 is involved in its extracellular Note Added in Proof signal-dependent inactivation</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Murai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Okazaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kikuchi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">FEBS Lett</title>
+		<imprint>
+			<biblScope unit="volume">392</biblScope>
+			<biblScope unit="page" from="153" to="160" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">AmoRE-an automated package for molecular A very similar explanation for specificity and autoinhibition of GSK3␤ replacement</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Navaza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bharadwaj</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Honig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr. A</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page">116</biblScope>
+			<date type="published" when="1993">1994. 1993</date>
+		</imprint>
+	</monogr>
+	<note>to that presented here has been proposed independently by Frame Nicholls, GRASP-graphical et al. (2001) (Molecular Cell, in press). representation and analysis of surface properties Biophys. J.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Two structures of the catalytic domain of phosphorylase kinase: an active protein kinase complexed with substrate analogue and product</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Owen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E M</forename><surname>Noble</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">F</forename><surname>Garman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Papageorgiou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">N</forename><surname>Johnswon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Structure</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="467" to="482" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

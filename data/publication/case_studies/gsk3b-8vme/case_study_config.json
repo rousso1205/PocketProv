@@ -1,0 +1,46 @@
+{
+  "case_study_id": "gsk3b-8vme",
+  "case_study_root": "data/publication/case_studies/gsk3b-8vme",
+  "figures_directory": "figures",
+  "frozen_benchmark_policy": "do_not_modify",
+  "input_directory": "input",
+  "literature_pdf_paths": [
+    "input/gsk3b_8vme_article1.pdf",
+    "input/gsk3b_8vme_article2.pdf",
+    "input/gsk3b_8vme_article3.pdf",
+    "input/gsk3b_8vme_article4.pdf"
+  ],
+  "literature_files": [
+    "input/gsk3b_8vme_article1.pdf",
+    "input/gsk3b_8vme_article2.pdf",
+    "input/gsk3b_8vme_article3.pdf",
+    "input/gsk3b_8vme_article4.pdf"
+  ],
+  "notes": [
+    "Isolated JBSD publication case-study configuration.",
+    "8VME inputs must be supplied manually under input/ before Stage 8 is run.",
+    "Known binding residues, if used, belong only in post-hoc validation metadata.",
+    "Frozen Alzheimer's-8 benchmark outputs must not be modified by this case study."
+  ],
+  "production_expected_residues_policy": "not_configured",
+  "requested_pdb": "8VME",
+  "stage8_output_directory": "stage8",
+  "structure_path": "input/8VME.pdb",
+  "target_config": {
+    "expected_residues": [],
+    "gene_symbol": "GSK3B",
+    "retrospective_ligand_metadata": {},
+    "target_aliases": [
+      "GSK3B",
+      "GSK-3 beta",
+      "GSK3 beta"
+    ],
+    "target_id": "gsk3b-8vme",
+    "target_name": "Glycogen synthase kinase-3 beta",
+    "target_sequence": null,
+    "target_sequence_id": null,
+    "uniprot_id": "P49841"
+  },
+  "validation_directory": "validation",
+  "validation_metadata_policy": "post_hoc_only"
+}

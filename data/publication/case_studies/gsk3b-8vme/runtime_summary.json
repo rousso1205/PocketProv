@@ -1,0 +1,82 @@
+{
+  "generated_artifact_count": 222,
+  "generated_at": "2026-08-08T13:13:47+00:00",
+  "input_pdf_count": 4,
+  "peak_memory_unavailable_reason": "not_recorded_without_invasive_instrumentation",
+  "platform": {
+    "machine": "AMD64",
+    "python": "3.13.13",
+    "release": "11",
+    "system": "Windows"
+  },
+  "stage_runtimes": [
+    {
+      "duration_seconds": 499.72168,
+      "stage_name": "literature_ingestion",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 1.838518,
+      "stage_name": "evidence_extraction",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.014389,
+      "stage_name": "evidence_consolidation",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 15.797672,
+      "stage_name": "residue_mapping",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 5.953569,
+      "stage_name": "fpocket_export",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.026975,
+      "stage_name": "evidence_geometry_matching",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.270494,
+      "stage_name": "explainable_ranking",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.268957,
+      "stage_name": "grid_generation",
+      "status": "failed",
+      "warning": "Step 9 ranking_summary.json has no selected pocket"
+    },
+    {
+      "duration_seconds": 0.004312,
+      "stage_name": "retrospective_validation",
+      "status": "failed",
+      "warning": "upstream artifacts required for leakage audit are missing: grid/grid_summary.json, grid/grid_points.json, grid/docking_box.json"
+    },
+    {
+      "duration_seconds": 0.059119,
+      "stage_name": "figure_export",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 2.362114,
+      "stage_name": "case_study_report",
+      "status": "succeeded",
+      "warning": null
+    }
+  ],
+  "target_id": "gsk3b-8vme",
+  "total_runtime_seconds": 526.427389
+}
