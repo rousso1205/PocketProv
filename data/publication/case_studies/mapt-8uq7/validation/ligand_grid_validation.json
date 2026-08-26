@@ -1,0 +1,19 @@
+{
+  "distance_definition": "nearest_grid_point_center_distance_angstrom",
+  "grid_coverage_distance_threshold": 1.5,
+  "grid_point_count": 384,
+  "ligand_atom_count": 32,
+  "ligand_atoms_inside_grid_bounds": 19,
+  "ligand_atoms_outside_grid_bounds": 13,
+  "ligand_box_coverage": {
+    "reason": null,
+    "value": 0.59375
+  },
+  "ligand_grid_spatial_coverage": {
+    "reason": null,
+    "value": 0.78125
+  },
+  "mean_ligand_to_nearest_grid_point_distance": 1.0913905771094654,
+  "median_ligand_to_nearest_grid_point_distance": 0.8534373466912725,
+  "minimum_ligand_to_grid_point_distance": 0.18900529093124532
+}

@@ -1,0 +1,38 @@
+{
+  "duration_seconds": 77.22777080000378,
+  "errors": [],
+  "execution_command": [
+    "docker",
+    "run",
+    "--rm",
+    "-v",
+    "fpocket/docker_work:/workdir",
+    "fpocket/fpocket:4.2.3",
+    "fpocket",
+    "-f",
+    "<absolute-path>/8UQ7.pdb"
+  ],
+  "execution_configuration": {
+    "docker_image": "fpocket/fpocket:4.2.3",
+    "extra_arguments": [],
+    "runner_mode": "docker",
+    "timeout_seconds": 900.0
+  },
+  "fpocket_execution_success": true,
+  "fpocket_provenance": "docker:fpocket/fpocket:4.2.3",
+  "fpocket_version": null,
+  "generated_at": "2026-08-26T02:32:19+00:00",
+  "highest_druggability_score": 0.684,
+  "highest_native_fpocket_score": 3.0,
+  "median_pocket_residue_count": 9.0,
+  "median_pocket_volume": 394.2015,
+  "pocket_with_largest_volume": "pocket6",
+  "requested_pdb": "8UQ7",
+  "structure_checksum_sha256": "092c606ffe205f58015538f1599b030dd5122be7adff8b28ebd4844ae03c6d93",
+  "target_id": "mapt-8uq7",
+  "total_alpha_spheres_across_all_candidates": 472,
+  "total_parsing_failures": 0,
+  "total_pockets_detected": 16,
+  "total_pockets_parsed_successfully": 16,
+  "warnings": []
+}

@@ -1,0 +1,29 @@
+{
+  "counts_by_evidence_type": {
+    "computational_only": 1,
+    "ligand_or_substrate_contact": 4,
+    "uncertain": 2
+  },
+  "counts_by_support_category": {
+    "computational_only": 1,
+    "primary_experimental": 4,
+    "uncertain": 2
+  },
+  "generated_at": "2026-08-26T02:32:18+00:00",
+  "normalized_residue_mentions": 13,
+  "residues_supported_by_at_least_2_independent_articles": 0,
+  "residues_supported_by_at_least_3_independent_articles": 0,
+  "residues_supported_by_exactly_1_article": 7,
+  "residues_supported_only_by_computational_evidence": 1,
+  "residues_supported_only_by_review_background_evidence": 0,
+  "residues_with_crystallographic_support": 0,
+  "residues_with_ligand_or_substrate_contact_support": 4,
+  "residues_with_mutagenesis_support": 0,
+  "residues_with_primary_experimental_support": 4,
+  "target_id": "mapt-8uq7",
+  "total_raw_evidence_records": 57,
+  "total_residue_mentions": 57,
+  "unique_normalized_residue_positions": 7,
+  "unresolved_or_rejected_mentions": 44,
+  "warnings": []
+}

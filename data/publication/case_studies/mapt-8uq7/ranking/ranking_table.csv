@@ -1,0 +1,17 @@
+pocket_id,fpocket_native_rank,geometry_score,fpocket_score,druggability_score,recall,precision,jaccard,f1,matched_article_count,rankable,accepted,rejection_reason,production_ranking_score,ranking_score_label,final_rank,selected
+pocket1,1,1.0,1.0,0.091,0.3333333333333333,0.2222222222222222,0.2222222222222222,0.26666666666666666,1,true,false,jaccard_below_threshold,0.2730486111111111,score_not_probability,1,true
+pocket2,2,1.0,1.0,0.09,0.3333333333333333,0.2222222222222222,0.2222222222222222,0.26666666666666666,1,true,false,jaccard_below_threshold,0.2729861111111111,score_not_probability,2,false
+pocket3,3,0.0,0.0,0.001,0.0,0.0,0.0,,0,false,false,no_matching_literature_residues,0.0156875,score_not_probability,,false
+pocket4,4,1.0,1.0,0.684,0.16666666666666666,0.125,0.09090909090909091,0.14285714285714288,1,true,false,jaccard_below_threshold,0.19047727272727272,score_not_probability,5,false
+pocket5,5,0.0,0.0,0.026,0.3333333333333333,0.2222222222222222,0.2222222222222222,0.26666666666666666,1,true,false,jaccard_below_threshold,0.2533611111111111,score_not_probability,3,false
+pocket6,6,0.0,0.0,0.001,0.0,0.0,0.0,,0,false,false,no_matching_literature_residues,0.0156875,score_not_probability,,false
+pocket7,7,-1.0,-1.0,0.001,0.0,0.0,0.0,,0,false,false,no_matching_literature_residues,6.25e-05,score_not_probability,,false
+pocket8,8,0.0,0.0,0.002,0.0,0.0,0.0,,0,false,false,no_matching_literature_residues,0.01575,score_not_probability,,false
+pocket9,9,1.0,1.0,0.538,0.16666666666666666,0.125,0.09090909090909091,0.14285714285714288,1,true,false,jaccard_below_threshold,0.18135227272727272,score_not_probability,6,false
+pocket10,10,2.0,2.0,0.002,0.0,0.0,0.0,,0,false,false,no_matching_literature_residues,0.04700000000000001,score_not_probability,,false
+pocket11,11,3.0,3.0,0.003,0.16666666666666666,0.125,0.07692307692307693,0.14285714285714288,1,true,false,jaccard_below_threshold,0.17566826923076923,score_not_probability,8,false
+pocket12,12,2.0,2.0,0.17,0.16666666666666666,0.14285714285714285,0.1,0.15384615384615383,1,true,false,jaccard_below_threshold,0.18071428571428572,score_not_probability,7,false
+pocket13,13,0.0,0.0,0.001,0.0,0.0,0.0,,0,false,false,no_matching_literature_residues,0.0156875,score_not_probability,,false
+pocket14,14,2.0,2.0,0.0,0.0,0.0,0.0,,0,false,false,no_matching_literature_residues,0.04687500000000001,score_not_probability,,false
+pocket15,15,0.0,0.0,0.004,0.3333333333333333,0.2222222222222222,0.2222222222222222,0.26666666666666666,1,true,false,jaccard_below_threshold,0.2519861111111111,score_not_probability,4,false
+pocket16,16,2.0,2.0,0.0,0.0,0.0,0.0,,0,false,false,no_matching_literature_residues,0.04687500000000001,score_not_probability,,false

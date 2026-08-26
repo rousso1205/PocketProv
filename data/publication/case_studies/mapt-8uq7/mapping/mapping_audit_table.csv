@@ -1,0 +1,2 @@
+target_id,requested_pdb,literature_residues,mapped,ambiguous,identity_mismatch,missing_or_unmapped,mapping_rate,mapping_rate_definition
+mapt-8uq7,8UQ7,7,0,6,0,1,0.0,mapped unique literature residues / total mappable unique literature residues

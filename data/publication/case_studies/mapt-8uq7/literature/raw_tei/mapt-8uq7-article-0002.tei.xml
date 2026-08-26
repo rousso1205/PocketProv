@@ -1,0 +1,1685 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Structure-based discovery of small molecules that disaggregate Alzheimer&apos;s disease tissue derived tau fibrils in vitro</title>
+				<funder ref="#_qmJecBn">
+					<orgName type="full">Howard Hughes Medical Institute</orgName>
+				</funder>
+				<funder ref="#_nEdGKXy #_xDSDD4u #_f8XbXJu">
+					<orgName type="full">National Institutes of Health</orgName>
+					<orgName type="abbreviated">NIH</orgName>
+				</funder>
+				<funder ref="#_yJRMVrA">
+					<orgName type="full">National Institute of Neurological Disorders and Stroke</orgName>
+				</funder>
+				<funder ref="#_dG889as">
+					<orgName type="full">National Science Foundation</orgName>
+					<orgName type="abbreviated">NSF</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">National Institute on Aging</orgName>
+				</funder>
+				<funder ref="#_SQVHGQv">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_5ENWYGt">
+					<orgName type="full">CNSI</orgName>
+				</funder>
+				<funder ref="#_H3zdTD9">
+					<orgName type="full">UCLA-Caltech</orgName>
+				</funder>
+				<funder ref="#_gFTxnqs">
+					<orgName type="full">UCLA Chemistry-Biology Interface</orgName>
+				</funder>
+				<funder ref="#_AM22ZJB">
+					<orgName type="full">BrightFocus Foundation</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">HHMI</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Paul</forename><forename type="middle">M</forename><surname>Seidler</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Chemistry and Biochemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biological Chemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution">UCLA-DOE Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Molecular Biology Institute</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="institution">Howard Hughes Medical Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department" key="dep1">Department of Pharmacology</orgName>
+								<orgName type="department" key="dep2">Pharmaceutical Sciences</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Kevin</forename><forename type="middle">A</forename><surname>Murray</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Chemistry and Biochemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biological Chemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution">UCLA-DOE Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Molecular Biology Institute</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="institution">Howard Hughes Medical Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">R</forename><surname>Boyer</surname></persName>
+							<idno type="ORCID">0000-0002-4487-0230</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Chemistry and Biochemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biological Chemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution">UCLA-DOE Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Molecular Biology Institute</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="institution">Howard Hughes Medical Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Peng</forename><surname>Ge</surname></persName>
+							<idno type="ORCID">0000-0002-2661-8226</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Chemistry and Biochemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biological Chemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution">UCLA-DOE Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Molecular Biology Institute</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="institution">Howard Hughes Medical Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Michael</forename><forename type="middle">R</forename><surname>Sawaya</surname></persName>
+							<idno type="ORCID">0000-0003-0874-9043</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Chemistry and Biochemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biological Chemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution">UCLA-DOE Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Molecular Biology Institute</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="institution">Howard Hughes Medical Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Carolyn</forename><forename type="middle">J</forename><surname>Hu</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Chemistry and Biochemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biological Chemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution">UCLA-DOE Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Molecular Biology Institute</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="institution">Howard Hughes Medical Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Xinyi</forename><surname>Cheng</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Chemistry and Biochemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biological Chemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution">UCLA-DOE Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Molecular Biology Institute</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="institution">Howard Hughes Medical Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Romany</forename><surname>Abskharon</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Chemistry and Biochemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biological Chemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution">UCLA-DOE Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Molecular Biology Institute</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="institution">Howard Hughes Medical Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Hope</forename><surname>Pan</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Chemistry and Biochemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biological Chemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution">UCLA-DOE Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Molecular Biology Institute</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="institution">Howard Hughes Medical Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Michael</forename><forename type="middle">A</forename><surname>Deture</surname></persName>
+							<affiliation key="aff6">
+								<orgName type="department">Department of Neuroscience</orgName>
+								<orgName type="institution">Mayo Clinic</orgName>
+								<address>
+									<settlement>Jacksonville</settlement>
+									<region>FL</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Christopher</forename><forename type="middle">K</forename><surname>Williams</surname></persName>
+							<affiliation key="aff7">
+								<orgName type="department" key="dep1">Department of Pathology and Laboratory Medicine</orgName>
+								<orgName type="department" key="dep2">David Geffen School of Medicine</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Dennis</forename><forename type="middle">W</forename><surname>Dickson</surname></persName>
+							<idno type="ORCID">0000-0001-7189-7917</idno>
+							<affiliation key="aff6">
+								<orgName type="department">Department of Neuroscience</orgName>
+								<orgName type="institution">Mayo Clinic</orgName>
+								<address>
+									<settlement>Jacksonville</settlement>
+									<region>FL</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Harry</forename><forename type="middle">V</forename><surname>Vinters</surname></persName>
+							<affiliation key="aff7">
+								<orgName type="department" key="dep1">Department of Pathology and Laboratory Medicine</orgName>
+								<orgName type="department" key="dep2">David Geffen School of Medicine</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff8">
+								<orgName type="department" key="dep1">Department of Neurology</orgName>
+								<orgName type="department" key="dep2">David Geffen School of Medicine</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">S</forename><surname>Eisenberg</surname></persName>
+							<idno type="ORCID">0000-0003-2432-5419</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Chemistry and Biochemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biological Chemistry</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution">UCLA-DOE Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Molecular Biology Institute</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="institution">Howard Hughes Medical Institute</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Structure-based discovery of small molecules that disaggregate Alzheimer&apos;s disease tissue derived tau fibrils in vitro</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">BB39F982274E58D9302FFA39991B8F55</idno>
+					<idno type="DOI">10.1038/s41467-022-32951-4</idno>
+					<note type="submission">Received: 26 May 2022 Accepted: 24 August 2022</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-08-26T02:29+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Alzheimer's disease (AD) is the consequence of neuronal death and brain atrophy associated with the aggregation of protein tau into fibrils. Thus disaggregation of tau fibrils could be a therapeutic approach to AD. The small molecule EGCG, abundant in green tea, has long been known to disaggregate tau and other amyloid fibrils, but EGCG has poor drug-like properties, failing to fully penetrate the brain. Here we have cryogenically trapped an intermediate of brain-extracted tau fibrils on the kinetic pathway to EGCG-induced disaggregation and have determined its cryoEM structure. The structure reveals that EGCG molecules stack in polar clefts between the paired helical protofilaments that pathologically define AD. Treating the EGCG binding position as a pharmacophore, we computationally screened thousands of drug-like compounds for compatibility for the pharmacophore, discovering several that experimentally disaggregate brain-derived tau fibrils in vitro. This work suggests the potential of structure-based, small-molecule drug discovery for amyloid diseases.</p><p>Recognizing that Alzheimer's disease (AD) is the most common neurodegenerative disease worldwide, increasingly prevalent in our aging population, scientists have sought therapeutic interventions capable of slowing disease progression. Although cognitive decline and brain atrophy correlate with tau fibril formation in AD 1-3 , finding effective therapeutics that enter the brain, enter neurons that house tau fibrils and break down the fibrils remains a challenge. Considerable efforts have been made to diminish tau aggregation in AD, including stabilizing microtubules, inhibiting tau phosphorylation or acetylation, reducing tau expression, or inhibiting fibrilization 4 . Tau aggregation inhibitors including curcumin and methylene blue/LMTX have progressed to Phase II and Phase III clinical trials, respectively, but have yet to show efficacy in treating disease 5 . Here we pursue a new approach. We introduce structure-based screening to identify small molecules capable of disaggregating tau amyloid fibrils as the first step on a new therapeutic route for Alzheimer's disease.</p><p>Despite the unusual stability of pathogenic amyloid fibrils, most robustly stable in SDS, urea, guanidinium, and at elevated temperatures, a few small molecules are known to disaggregate fibrils in aqueous conditions into smaller non-toxic species. Prominent among</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>these is epigallocatechin gallate (EGCG), a polyphenolic compound found in green tea (Fig. <ref type="figure" target="#fig_0">1a</ref>) and extensively investigated with similar compounds in some 4000 research papers <ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref> . However, EGCG has not proven an effective drug, perhaps because of limited bioavailability (particularly in the brain), promiscuous protein binding, and ready modification in bodily fluids <ref type="bibr" target="#b14">15</ref> . Unlike other small molecules that inhibit tau fibril formation, EGCG disaggregates previously formed fibrils, indicating that visualization of EGCG bound to the fibrils may be possible before disaggregation.</p><p>To illuminate the remarkable but so far unexplained mechanism of EGCG's disaggregation of tau amyloid, we have cryogenically trapped an intermediate on the pathway of EGCG-driven disaggregation of tau fibrils extracted from post-mortem brains of AD patients. The EGCG-AD-tau-fibril complex reveals what we term the EGCG pharmacophore on tau fibrils. We use this pharmacophore for in silico screening of a library of drug-like small molecule compounds with properties predictive of central nervous system penetration. We find by experiment that several of our predicted tau binders disaggregate AD-tau, suggesting the power of our structural approach to compound discovery. Tau pathology likely propagates throughout the brain by prion-like seeding, in which aggregates in one diseased cell travel to adjacent cells and induce further protein aggregation <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref> . Thus, we also characterize the cytotoxicity and prion-like seeding capacity of AD-tau fibrils after disaggregation by our lead small molecule disaggregants. Our analysis of the EGCG-AD-tau-fibril complex suggests a plausible means by which a small molecule can disassemble stable fibril architecture, informing future studies of potential therapeutics.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Structure determination of tau fibrils in complex with EGCG</head><p>We surveyed the time course of EGCG-driven tau disaggregation by incubating AD brain-derived tau fibrils with EGCG for 1, 3, 6, and 24 h at 37 °C. We monitored the reduction of AD tau aggregates over time by dot blot analysis using the monoclonal antibody GT38, which specifically recognizes AD tau fibrils (Supplementary Fig. <ref type="figure" target="#fig_0">1a</ref>) <ref type="bibr" target="#b18">19</ref> . We observed a reduction in aggregate level beginning at 1-3 h, while total hyperphosphorylated tau levels remained the same, as determined by dot blot with antibody AT8 (Supplementary Fig. <ref type="figure" target="#fig_0">1b</ref>). In agreement with these observations, negative stain electron micrographs of the 3-h fibrils appear largely intact but somewhat swollen, and at later times the fibrils disappear and are nearly gone after 24 h of incubation (Fig. <ref type="figure" target="#fig_0">1b</ref>). Thus, intermediates in fibril disassembly appear to be most abundant at time points up to 3 h, according to two lines of evidence.</p><p>To resolve the tau-EGCG interactions responsible for tau fibril disassembly, we collected and processed cryoEM images at the 1-and 3-h time points identified above as being enriched in disassembly intermediates (Supplementary Fig. <ref type="figure">2</ref>). As a negative control, we also collected and processed images of AD tau fibrils before incubation with EGCG (Supplementary Fig. <ref type="figure">2</ref>). Helical reconstructions of all three datasets revealed the Paired Helical Filament (PHF) tau polymorph, while Straight Filaments, a polymorph of tau fibrils usually found in AD at low abundance, were not present in sufficient quantities for structure determination (Fig. <ref type="figure" target="#fig_0">1c</ref>, <ref type="figure">d</ref> and Supplementary Fig. <ref type="figure" target="#fig_2">3</ref>). Supplementary Fig. <ref type="figure" target="#fig_2">3d</ref> also shows a difference map between the 0-and 3-h maps.</p><p>Three new densities alongside the PHF (Fig. <ref type="figure" target="#fig_0">1d</ref>; Sites 1-3) were revealed in cryoEM maps of PHFs incubated with EGCG for 1-and 3-h. These new densities are not present in the map of our control, lacking EGCG (Fig. <ref type="figure" target="#fig_0">1c</ref>). Reassuringly, our control map precisely matches previously published tau PHF maps (Fig. <ref type="figure" target="#fig_0">1c</ref>) <ref type="bibr" target="#b19">20,</ref><ref type="bibr" target="#b20">21</ref> . Moreover, the density attributed to tau exhibits the same backbone path at all time points (Fig. <ref type="figure" target="#fig_0">1c</ref>, <ref type="figure">d</ref> and Supplementary Fig. <ref type="figure" target="#fig_2">3a-c</ref>). Consequently, conformational changes among our refined atomic models of the PHFs are minor (Supplementary Fig. <ref type="figure" target="#fig_3">4a</ref>, <ref type="figure">b</ref>), and our discussion of EGCG's interaction with tau fibrils focuses on Sites 1-3 in the 3-h structure, where EGCG density appears most strongly.</p><p>The density at Site 1 is the most prominent of the three sites. It lies in a cleft formed by the junction of two tau protofilaments bordered by the polar residues Asn327, His329, Glu338, and Lys340. It has three distinct lobes, which resemble the three aromatic branches of EGCG, leading us to attribute it to EGCG (Fig. <ref type="figure" target="#fig_0">1d</ref>, <ref type="figure">f</ref>). Sites 2 and 3 are located alongside the β-helix region of the fibril core, adjacent to Lys321 and Lys317, respectively. Densities at Sites 2 and 3 are smaller than Site 1 and do not have the characteristic three-lobe shape of EGCG. Moreover, an atomic model of EGCG bound to Site 1 buries a much greater area on the PHF surface than does EGCG modeled at Sites 2 and 3 (227 Å 2 vs. 34 Å 2 and 38 Å 2 , respectively) (Supplementary Fig. <ref type="figure">5</ref>). Therefore, we focus on Site 1 as the main EGCG pharmacophore.</p><p>Our atomic model shows EGCG molecules stacking in two helical columns that span the fibril length: one column at each of the two symmetry-related inter-protofilament clefts. A view perpendicular to the PHF fibril axis shows that Site 1 density repeats every 4.8 Å, in register with the spacing between tau molecules (Fig. <ref type="figure" target="#fig_0">1e-g</ref>). To model EGCG molecules in such closely spaced densities, we adjusted the EGCG conformation to be nearly planar, thus avoiding a steric clash with neighboring EGCG molecules in the stack. EGCG stacking has been observed previously in EGCG crystal form IV <ref type="bibr" target="#b21">22</ref> . However, the stacking distance in the crystal structure is nearly 1 Å greater than the 4.8 Å amyloid spacing-a difference accommodated by a greater tilting of the EGCG molecular plane away from the stacking axis' normal plane. It is clear that EGCG complexed with tau does not stack at the crystallographic distance. If that were the case, enforcement of helical symmetry during the cryoEM refinement would have produced continuous density across layers. The clean 4.8 Å separation of Site 1 densities suggests that EGCG molecules form a 1:1 complex with tau molecules in the fibril.</p><p>To establish the most likely binding pose of EGCG in the 3-h map, we assessed 6 different conformations (A-F) using numerous metrics, including the fit of the model to the density, the buried surface area, and the number of hydrogen bonds formed. Conformation C (Supplementary Fig. <ref type="figure">6</ref> and Supplementary Table <ref type="table">2</ref>) scored moderately better than the others and features multiple stabilizing interactions with the protein side chains. In this pose, the 4′ hydroxyl of the EGCG D-ring hydrogen bonds with His329 and Glu338, and the 3′ and 4′ hydroxyl from the monocyclic B-ring hydrogen bonds with Asn327 (Fig. <ref type="figure" target="#fig_0">1f</ref>). A fourth hydrogen bond is made between Lys340 and a hydroxyl from the A ring moiety of EGCG. Partial π-π stacking adheres EGCG ring D to the aromatic side chain of His329 (Supplementary Fig. <ref type="figure">6c</ref>).</p><p>In summary, EGCG disaggregates AD-tau PHFs over the course of 24 h, and by structure determination of fibrils after 3 h of EGCG incubation, we trap an intermediate on the disassembly pathway. This structure reveals EGCG molecules stacked in the two symmetrically related clefts formed at the junction of the two protofilaments. We consider the EGCG binding site on AD-tau fibrils as an EGCG pharmacophore.</p><p>Screening for tau disaggregants using the EGCG pharmacophore EGCG itself is a poor therapeutic candidate owing to its polyphenolic molecular structure, which results in unfavorable drug-like properties and restricts brain penetration. Fortunately, our structure provides clues for discovering new disaggregant molecules with more desirable drug characteristics. We hypothesized that effective disaggregants can be identified by computationally selecting molecules complementary in shape to the pharmacophore defined by the trapped EGCG-AD-tau.</p><p>For in silico docking, we selected two small molecule libraries: (1) currently FDA-approved small molecule drugs (~1700 compounds), and (2) ChemBridge CNS-set, a ~60,000 compound library containing drug-like compounds that have characteristics favoring brainpenetration and oral bioavailability (following the Lipinski rule of five, low polar surface area, etc.). EGCG was included as a positive control in both in silico docking libraries. We used two docking methods; AutoDock Vina <ref type="bibr" target="#b22">23</ref> and RosettaLigand <ref type="bibr" target="#b23">24</ref> to identify compounds that could bind favorably in EGCG binding Site 1 (Fig. <ref type="figure">2a</ref>). Both docking methods ranked EGCG among the top scoring compounds, with predicted binding energies &gt;2 standard deviations stronger than the average compound (Fig. <ref type="figure">2c</ref>, <ref type="figure">b</ref>). This result indicates that both docking methods successfully recognize EGCG as a ligand of AD tau fibrils.</p><p>From the in silico screen, compounds were ranked and 46 were selected for further experimental validation based on the total binding energy of the ligand/fibril complex. The experimental assessment consisted of direct measures of fibril disassembly (Fig. <ref type="figure">2d</ref>, e and Supplementary Table <ref type="table">3</ref>) and assessment of the seeding capability of the products of disassembled AD tau fibrils in a biosensor cell assay <ref type="bibr" target="#b24">25</ref> . Disaggregating molecules that produce active seeds are undesirable for therapy and are excluded from further study. HEK293T cells expressing CFP-or YFP-fused tau are transduced with exogenous AD tau fibrils. Externally applied AD-tau fibrils then induce the aggregation of the endogenous fluorescent tau, resulting in the formation of FRETpositive intracellular aggregates, visible as bright puncta by fluorescence microscopy (Fig. <ref type="figure">2f</ref>). Automated image analysis of visible puncta provides an objective quantification of seeded aggregation. When ADtau fibrils are pre-treated with compounds capable of disaggregation, the fibrils no longer seed the aggregation of the intracellular tau, and the cells remain diffusely fluorescent, with no visible puncta. Although biosensors may be limited in reporting structural characteristics of fibril progeny <ref type="bibr" target="#b25">26</ref> , they offer exquisitely sensitive measures of tau seeding activity-the ability for fibrils to recruit monomeric protein into fibrillar form, which is thought to be the mechanism for tau spreading in AD.</p><p>We identified 11 compounds that inhibit the seeding efficiency of crude AD brain extracts by at least 50%; 8 compounds from the CNS-Set library and 3 from the FDA-approved library (Fig. <ref type="figure">2e</ref>). The top hit, FDA-A4 (Temoporfin), was an effective inhibitor but was toxic to biosensor cells under the assayed conditions. The activity of FDA-R20 (Phenylbutazone) was modest, so instead we focused our subsequent efforts on FDA-A2 (Lomitapide) and the remaining 8 best CNS-Set compounds by measuring dose-dependent inhibition of seeding by brain-purified AD-tau fibrils. As shown in Supplementary Fig. <ref type="figure">7</ref>, dose-dependent inhibition of seeding is observed for 7 of these 9 compounds.</p><p>From the biosensor experiments, 4 of the CNS-Set compounds (CNS-11, 17, 2, and 12) inhibited seeding efficiency with IC 50 values &lt;5 µM. These four lead compounds represent a relatively diverse chemical space, with a limited similarity between each compound or EGCG (Fig. <ref type="figure" target="#fig_2">3a</ref>), and all with favorable drug-like qualities (Supplementary Table <ref type="table">4</ref>). Electron microscopy of tau fibrils treated with each compound reveals a qualitative reduction in fibrils, particularly for CNS-11 and CNS-12 (Fig. <ref type="figure" target="#fig_2">3b</ref>). We then scrutinized the four CNS-Set inhibitors by quantitative EM (qEM) imaging (Fig. <ref type="figure" target="#fig_2">3c</ref>, <ref type="figure">see "Methods"</ref>). Inhibitor CNS-11 stands out as having disaggregation activity approaching that of EGCG. CNS-12 also exhibited a reduction in AD-tau fibrils, although with a lower efficacy. As additional confirmation, we quantified the abundance of insoluble tau after treating AD-tau fibrils with disaggregating compounds using Western blot analysis (Fig. <ref type="figure" target="#fig_2">3d</ref>, <ref type="figure">e</ref>). The results mirror qEM data with reductions in insoluble tau by CNS-11 and CNS-12. CNS-17 also showed a reduction in insoluble tau species, although a corresponding reduction in fibril density was not seen by qEM. The differences may reflect added shear forces that are exerted by SDS-PAGE/Western analysis, which disrupts fibrils that are chemically weakened, but not entirely disaggregated by bound disaggregants. By comparison, qEM is a gentler approach that is more reflective of the isolated effects of disaggregant binding. Lastly, using an MTT assay with Neuro 2a (N2a) cells, we assessed the neuronal cytotoxicity of each compound alone and after incubation with AD-tau fibrils (Fig. <ref type="figure" target="#fig_2">3f</ref>). Apart from CNS-11, no significant cytotoxicity for EGCG or the other lead compounds was detected. Importantly, no significant changes in cytotoxicity are observed for the samples after incubation with AD-tau fibrils, implying the disaggregated fibrils do not gain cytotoxicity.</p><p>The reduction of fibrils following EGCG treatment shown by negative-stain EM in Fig. <ref type="figure" target="#fig_2">3b</ref> also rules out a possible alternative explanation for decreased detection of GT38 positive tau aggregation in the dot blot of Supplementary Fig. <ref type="figure" target="#fig_0">1</ref>-namely interference of EGCG binding by antibody GT38. That is, the observed reduction of fibrils is produced by the disaggregating action of EGCG, not by the interference of EGCG with antibody GT38. Also supporting the action of EGCG as the cause of fibril disaggregation are the data of Fig. <ref type="figure">2e</ref>, showing that EGCG treatment reduces seeding in biosensor cells.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Molecular dynamics and energetics of compound-fibril complexes</head><p>To further understand how bound EGCG and lead compounds from the in silico screen may be destabilizing the tau PHF structure, we performed molecular dynamics (MD) simulations of each compound/ fibril complex. Without a compound bound, the 4.8 Å spacing between layers of the fibril remains stable over the 100 ns duration of the MD simulation (Supplementary Fig. <ref type="figure">8a</ref>). Docking a single EGCG molecule in the Site 1 binding cleft leads to an increase in separation between tau molecules to ~9 Å, which persists over the duration of MD simulation (Supplementary Fig. <ref type="figure">8b</ref>). Inter-layer spacing was chiefly perturbed by EGCG at the segment spanning residues Lys340-Lys343 of AD-tau, particularly at Glu342 and Lys343. EGCG appears to rapidly form a hydrogen bond with the backbone amide of Ser341, disrupting the hydrogen-bond network between the fibril layers (Supplementary Fig. <ref type="figure">8g</ref>, <ref type="figure">h</ref>). CNS-11 also destabilizes inter-layer spacing by MD, although the major perturbations are centered on Lys340 with additional perturbations seen at Ser341 and Glu342. None of the other CNS-set compounds perturbed the fibril in our simulation, consistent with our experimental results of CNS-11 and EGCG being the most effective disaggregants. These MD experiments suggest that an early contribution to tau fibril disaggregation by effective disaggregants is their competition for hydrogen bonds that bind adjacent tau molecules into tau fibrils.</p><p>The role of EGCG in disaggregating AD-tau is further highlighted by calculations of solvation-free energies of the unliganded and 3-h EGCG structures. Our estimates are based on free energies calculated using coordinates of the control and 3-h structures (Fig. <ref type="figure" target="#fig_3">4a</ref>, <ref type="figure">b</ref>). The results show that each tau molecule in the fibril is less stable after 3-h EGCG incubation (-28.1 kcal/mol/chain) compared to the no-EGCG structure (-34.9 kcal/mol/chain). To identify which tau residues are most destabilized by EGCG binding, we subtracted the free energies for each atom of the control structure (more stable) from the 3-h structure with EGCG present (less stable). The resulting difference energy map reveals 2.5 kcal/mol decreased stability on Lys340, located within the EGCG binding site (Fig. <ref type="figure" target="#fig_3">4c</ref>). This decrease is likely due to the burial of the positively charged Lys340 by EGCG. Subtle destabilization is evident in other residues lining the EGCG binding cleft (Fig. <ref type="figure" target="#fig_3">4c</ref>). Together, these calculations demonstrate that the PHF structure captured after 3 h of EGCG incubation is overall less stable, with specific residues in the binding cleft contributing most strongly to the destabilization. Further detailed energetic analysis can be found in Supplementary Fig. <ref type="figure">9</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>Our cryogenically trapped structures of AD brain-extracted tau fibrils raise two questions related to the development of drugs for AD. The first is whether the tried-and-true structure-based methods of smallmolecule drug discovery that have accelerated treatments for cancer and metabolic diseases can be effectively applied to Alzheimer's disease. The petty pace of drug development for Alzheimer's disease is rooted in part in the stable, traditionally intractable targets, amyloid fibrils. Amyloid fibrils lack the obvious concave active sites of enzymes and mobile helix interaction sites of GPCRs that offer binding cavities for drugs. Also frustrating progress has been the paucity of high-resolution amyloid structures so helpful for drug discovery.</p><p>Whereas our structure of 3-h EGCG-treated AD tau fibrils successfully identifies the useful EGCG pharmacophore, its 3.8 Å resolution falls short of atomic resolution, for several reasons. Chief among these is that we capture the EGCG pharmacophore during the kinetic course of its destruction. We may be averaging tau-EGCG particles that are at different stages of disassembly, leading to blurring in the final reconstruction. The consequent disorder hinders the cryoEM image alignment process. In fact, we were able to determine the less disturbed control and 1-h samples to 3.4 and 3.3 Å resolutions. Additionally, the occupancy of EGCG at Site 1 is only 66%, indicating that some fibril particles lack EGCG or are at less than full occupancy. This finding is similar to a recent study of PET ligands bound to AD tau having occupancies ranging from ~40-70% <ref type="bibr" target="#b26">27</ref> . Yet despite the limited resolution, the wider implication of the EGCG-AD-tau structure is that structure-based drug discovery is possible for amyloid diseases, as it has been for other medical conditions.</p><p>In order for structure-based drug discovery efforts for AD to be as successful as efforts in other diseases, disaggregants identified as drug leads must be free of toxicity at effective concentrations and must produce products of disaggregation that are not toxic and which do not seed monomeric tau into amyloid fibrils. The natural cellular machinery including the chaperone <ref type="bibr" target="#b27">28</ref> and ubiquitin ligase systems <ref type="bibr" target="#b28">29</ref> evolved to disassemble aggregated proteins. Aids are needed since these systems are quickly overrun as aggregate burden increases and may also exacerbate tau aggregation in the process <ref type="bibr" target="#b29">30,</ref><ref type="bibr" target="#b30">31</ref> . We use tau biosensor seeding as a screening assay to identify compounds that produce non-seeding competent products. We note this assay is not definitive because presently available tau biosensor cells, although sensitive to seeding by a range of tau structures, produce tau aggregates that probably differ in polymorphic form from AD-tau. Absolute assurance that the disaggregated products of AD-tau are not seeding competent in the brain awaits further experimentation.</p><p>The other major question raised by our structures is how a small molecule can dismantle extraordinarily stable pathogenic amyloid fibrils. Our structure of EGCG bound to AD-tau suggests two possible mechanisms, which may operate in concert. The first we term the charge-pairing mechanism. It is based on favorable EGCG-tau interactions that destabilize stacked tau molecules. The second we term the EGCG curvature mechanism based on favorable EGCG-EGCG interactions that pry apart the fibril.</p><p>Charge-pairing is a well-known stabilizing feature of amyloid fibrils, and its disruption can lead to charge repulsion by like charges stacked in adjacent fibril layers <ref type="bibr" target="#b31">32</ref> . Examination of the 3-h structure shows that EGCG H-bonds to side chains of tau in the two clefts (Fig. <ref type="figure" target="#fig_0">1d</ref> and Supplementary Fig. <ref type="figure" target="#fig_0">10</ref>). This can block Lys340 from charge pairing with neighboring Glu338 and Glu342. Once the positive charge of Lys340 no longer compensates the negative charges on the Glu residues, the Glu residues will repel the Glu residues in adjacent layers of tau molecules, weakening the fibril. Our energy difference maps support that EGCG destabilizes the fibril as they show a large increase in the energy of Lys340 and the surrounding residues of the EGCG pharmacophore. Tau destabilization may also occur at EGCG Sites 2 and 3, as both sites are adjacent to complementary lysine/ aspartic acid charge pairs that may be similarly disrupted by EGCG binding. The disruption of charge pairing may be an early stage of fibril disassembly as it creates repulsion between layers of the fibril, potentially setting the stage for tau molecules to begin separating. As adjacent tau molecules begin to separate, our MD simulations demonstrate that destabilization between tau molecules is energetically compensated by hydrogen bonds between EGCG and the backbone amide of Ser341 (Supplementary Fig. <ref type="figure">8</ref>). One of the most effective EGCG analogs that we discovered in our screen, CNS-11, is calculated to interact with AD-tau by many of the same hydrogenbonding interactions as EGCG, including potential interactions with Lys340 and Glu342 (Fig. <ref type="figure" target="#fig_2">3g</ref>).</p><p>In our second proposed mechanism, interactions between stacked EGCG molecules destabilize fibril integrity. Our structure of EGCG bound to AD-tau reveals EGCG molecules stacked 4.8 Å apart, which permits each EGCG molecule to hydrogen-bond with individual stacked molecules of tau (Fig. <ref type="figure" target="#fig_3">4d</ref>). However, this 4.8 Å spacing incurs unfavorable voids between EGCG rings A, C, and D of neighboring molecules in the stacks (gaps between space-filling atoms in Fig. <ref type="figure" target="#fig_3">4d</ref>). The stack of EGCG molecules can be stabilized by compressing the distance between the solvent-facing aromatic rings to about 3.5 Å, which achieves van der Waals contact. This compression incurs curvature of the stack and widens the spacing on the fibrilfacing surface (Fig. <ref type="figure" target="#fig_3">4e</ref>). This curving effect is also observed in an MD simulation of a 5-layer stack of EGCG molecules (Supplementary Fig. <ref type="figure" target="#fig_0">11</ref>), and is reminiscent of the tilted interaction between EGCG molecules in the form IV EGCG crystal structure <ref type="bibr" target="#b21">22</ref> . Asn327 and His329 can maintain favorable interactions with the curved stack of EGCG molecules only if the tau molecules separate. This separation could allow water to solvate the separated tau molecules and enable other EGCG molecules to invade as seen in our MD simulation. By this mechanism, the binding energy between stacked EGCG molecules is converted to a conformational change that pries apart stacked tau molecules (Fig. <ref type="figure" target="#fig_3">4f</ref>).</p><p>The molecular events described by these two disaggregation mechanisms can be unified in a reaction coordinate diagram (Fig. <ref type="figure" target="#fig_3">4g</ref>). First, EGCG binds to the fibril, incurring entropy loss due to its ordering along the fibril surface (Fig. <ref type="figure" target="#fig_3">4g</ref>, <ref type="figure">step B</ref>). Next, a quasi-stable intermediate state evolves, represented by the 3-h structure (Fig. <ref type="figure" target="#fig_3">4g</ref>, step C). The intermediate is stabilized by stacking interactions between EGCG molecules and hydrogen bonds between EGCG and the binding cleft. Importantly, the energy well is not inescapably deep, owing to destabilization incurred by EGCG disruption of chargepairing and the trapping of small voids created between stacked EGCG molecules. Next, tau molecules are pried apart by charge repulsion incurred by EGCG, and curvature induced by the elimination of voids between stacked EGCG molecules (Fig. <ref type="figure" target="#fig_3">4g</ref>, step D). Lastly, solvent and additional EGCG molecules invade the gaps between tau molecules, completing the disaggregation of tau (Fig. <ref type="figure" target="#fig_3">4g</ref>, step E). Thus, our structure offers insight into how a small molecule can dismantle an extraordinarily stable pathogenic amyloid fibril.</p><p>We note that the kinetics of disaggregation are relatively slow, particularly for a process that involves high-affinity binding of EGCG and breaking of hydrogen bonds. We attribute slow kinetics to our proposed mechanism of disaggregation (Fig. <ref type="figure" target="#fig_3">4d</ref>), in which cumulative binding of EGCG causes a concerted conformation change in stacked  <ref type="figure">2</ref> | In silico and in vitro screening of tau disaggregants using EGCG pharmacophore. a To identify novel compounds capable of fibril disaggregation, we performed an in silico screen using the EGCG binding site to the tau PHF (red circle). Two libraries of compounds were docked to the site using two computational methods (AutoDock and Rosetta), and hits were ranked and selected for experimental characterization. b, c Distribution of in silico docking scores of compound libraries using AutoDock (b) and Rosetta (c). For both methods, more negative scores indicate stronger compound binding. EGCG was a control for each method. As shown, both methods identify EGCG as a strong binder to the site on the tau PHF. d Top hits from the computational screen were selected for experimental characterization. Compounds were initially screened using an in vitro biosensor cell assay. Brain-derived tau fibrils were incubated with and without an inhibitor compound. Fibrils were then dissolved in liposomes and transduced into HEK293T cells overexpressing fluorescently labeled tau. When fibrils are transfected into the cells, the exogenous seeds initiate the aggregation of the endogenous tau, resulting in the formation of intracellular fluorescent puncta. If fibrils are effectively disaggregated by an inhibitor compound, the exogenous fibril seeds will be dissolved, and the intracellular tau will remain soluble, with no puncta formed. e Quantification of hit compounds in tau biosensor cell assay. For fibrils treated with DMSO vehicle control (turquoise bar), many fluorescent aggregates are seen. Without the addition of fibrils, ("no seed"), no intracellular aggregation occurs. Incubation of fibrils with EGCG also prevents the formation of any seeds. The dashed line indicates a 50% reduction in the number of aggregates. Yellow bars indicate any compound that produces a &gt;50% reduction in aggregate formation. Error bars represent ±SD, all experiments were performed with n = 3 experimental replicates. f Fluorescent microscopy images of biosensor cells without fibril seeds added (top), with seeds and DMSO control (middle), and with seeds and EGCG (bottom). Numerous bright intracellular puncta are seen in the DMSO control, which are eliminated with the addition of EGCG.</p><p>columns of EGCG, forcing tau layers apart. We suggest this process of conformation equilibrium where forces required to remodel the fibril are counterbalanced by the physiochemical properties of EGCG is a kinetically slow process.</p><p>Our proposed mechanism of EGCG-mediated AD tau fibril disaggregation is not necessarily specific to tau fibrils. EGCG is known to disassemble fibrils composed of many different amyloid proteins <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b10">11</ref> ; its effects are not sequence specific, but are instead specific to the amyloid scaffold itself. The hydroxyl-rich EGCG molecule likely seeks out a charge-rich region of any given amyloid fibril, burying charge and stacking planarly alongside it to produce conformational stress that eventually disassembles the fibril. The promiscuity of EGCG highlights the need in the future to not only identify analogs with better drug-like properties, as we have focused on here, but also to make analogs that are amyloid-specific in order to avoid disaggregating amyloids that form as part of normal biological processes <ref type="bibr" target="#b32">33</ref> . Here we have determined the intermediate structure of AD tau fibrils on the pathway to EGCG-driven disaggregation. Considering the EGCG binding site a pharmacophore for disaggregating compounds, we identified several tau-disaggregating molecules with physiochemical drug-like properties superior to those of EGCG. Further screening or optimization of these compounds may result in a new generation of AD drug leads capable of entering neurons and effectively disaggregating tau fibrils into inert products. Our approach may be applicable to amyloid proteins involved in other amyloid-based degenerative conditions such as Parkinson's disease and systemic amyloidosis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Preparation of crude and purified brain-derived tau seeds</head><p>Human autopsy samples were obtained by the Mayo Clinic Brain Bank and UCLA Pathology Department according to HHS regulations from patients consenting to autopsy. Samples were provided to the researchers of this study as anonymized tissues. For purification of paired helical filaments (PHFs) and straight filaments (SFs) from AD brain tissue, extractions were performed according to the previously published protocol without any modifications <ref type="bibr" target="#b20">21</ref> . Prior to cryoEM grid preparation, AD brain-purified tau fibrils were pre-incubated at 37 °C with 0.5 mM EGCG that was dissolved in PBS in a buffer comprised of 20 mM Tris-HCl pH 7.4, 100 mM NaCl. Control fibrils from the same brain donor were treated identically except for the addition of EGCG. For biosensor seeding assays with crude AD brain extracts, freshfrozen tissue from neuropathologically confirmed AD cases was thawed and cut into a 0.2-0.3 g sections. Tissue was manually homogenized in a 15 ml disposable tube in 1 ml of 50 mM Tris, pH 7.4 with 150 mM NaCl, and then aliquoted to PCR tubes and sonicated in a cuphorn bath for 120 min under 30% power at 4 °C in a recirculating ice water bath, according to reference <ref type="bibr" target="#b16">17</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CryoEM data collection and helical reconstruction</head><p>AD brain purified tau fibrils were applied to glow-discharged Quantifoil 1.2/1.3 electron microscope grids (2.6 µl for 1 min), and subsequently plunge-frozen in liquid ethane on a Vitrobot Mark IV (FEI). Data were collected on a Titan Krios (FEI) microscope (operated with 300 kV acceleration voltage and a slit width of 20 eV); the 3-h EGCG preincubation dataset was collected with a Gatan Quantum LS/K2 Summit direct electron detection camera. Control and 1-h EGCG pre-incubation datasets were collected using the Gatan K3 BioQuantum direct electron detection camera. Counting mode movies were obtained with a nominal physical pixel size of 1.07 Å per pixel with a dose per frame 0.63 e -/Å 2 (K2 data set) with a total of 30 frames at a frame rate of 5 Hz, resulting in a final dose 19 e -/Å 2 per image. For K3 datasets, the physical pixel size was 0.549 Å per pixel. The dose per frame for the control data set was 1.66 e -/Å 2 with a total of 48 frames at a frame rate of 20 Hz resulting in a final dose 80 e -/Å 2 per image, and for the 3-h EGCG preincubation dataset the dose per frame was 1.2 e -/Å 2 at a frame rate of 20 Hz resulting in a final dose 56 e -/Å 2 per image. Automated data collection was driven by the Leginon 3.3 automation software package <ref type="bibr" target="#b33">34</ref> .</p><p>All datasets were pre-processed using Unblur 1.00 <ref type="bibr" target="#b34">35</ref> and CTFFIND 4.1.8 <ref type="bibr" target="#b35">36</ref> . The 3-h EGCG data set was corrected for magnification anisotropy using Unblur using anisotropy parameters generated from mag_distortion_estimate 0.0.0 <ref type="bibr" target="#b36">37</ref> performed on crystalline ice images. Helical tubes were picked manually using EMAN2.2 e2helixboxer.py <ref type="bibr" target="#b37">38</ref> .</p><p>For the control data set, particles were extracted with a 320-pixel box size and 10% interbox distance. 2D and 3D classification as well as goldstandard refinement were performed using Relion 3.1 <ref type="bibr" target="#b38">39</ref> . A featureless cylinder was used as an initial 3D model. For the 1-and 3-h data sets, the following data processing strategy was employed. Initial particles were extracted using a 686-pixel box size with a 10% inter-box distance and downscaled by 2. After 2D and 3D classification using a featureless cylinder as an initial model, particles were re-extracted using a 432pixel box size for the 3-h data set and 320-pixel box size for the 1-h data set without downscaling and refined to high resolution using further rounds of 3D classification and gold-standard refinement. The no EGCG and 3-h reconstructions were sharpened adhoc using RELION postprocess while the 1-h structure was auto-sharpened using phenix.auto_sharpen (Phenix 1.2) <ref type="bibr" target="#b39">40</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Occupancy analysis</head><p>To calculate the occupancy of EGCG density relative to the fibril, we applied three masks over the solvent, over residues 345-352 of the protein backbone, and EGCG Site 1 density. Using the voxel values within the three masks, the EGCG occupancy was calculated according to the following formula: Occupancy = ðmax EGCG ð ÞÀavgðsolventÞÞ = ðmax 345 À 352 ð Þ À avgðsolventÞÞ:</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Atomic model building</head><p>The highest-resolution structure of an AD-brain derived tau PHF (PDB 6HRE) was used as a starting model for atomic model building. 6HRE coordinates were first docked in the 3.8 Å density map of the 3-h reconstruction as a rigid body, and subsequent manual refinement was performed in COOT 0.9.8.2 <ref type="bibr" target="#b40">41</ref> . EGCG was modeled into the density by first rigid body docking molecule KDH 911 of PDB 4AWM and subsequent real-space refinement. Five fibril layers were added according to the symmetry of the helical reconstruction to maintain local contacts between chains in the fibril during structure refinement. We performed automated structure refinement using phenix.real_spa-ce_refine (Phenix 1.2) <ref type="bibr" target="#b41">42</ref> . A similar process was performed for the no EGCG control structure, omitting EGCG. The no EGCG fibril structure was rigid body fit into the 1-h density to achieve the 1-h structure. Additional poses of EGCG were considered by manually placing six plausible alternate conformations of EGCG in binding Site 1. After manual and automatic refinement using phenix.real_space_refine, poses were evaluated using: model validation statistics, buried surface area, shape complementarity, and free energy <ref type="bibr" target="#b42">43</ref> . . Red residues are more stable; blue residues are less stable. The most stable residues seen across both structures are hydrophobic and buried within the fibril core, and less stable residues are typically on the solvent-exposed surface. At 3-h incubation, the structure is less stable (-28.1 kcal/ mol/chain) than without EGCG (-34.9 kcal/mol/chain). c To understand the localized effects in fibril stability, energy difference maps were calculated. Subtraction of the no-EGCG model from the 3-h EGCG model shows a large increase in free energy of Lys340 at the EGCG binding site, indicating the presence of EGCG significantly destabilizes Lys340. d The 3-h PHF-EGCG structure reveals EGCG molecules stacked 4.8 Å apart, permitting each EGCG molecule to H-bond with individual stacked molecules of tau (dashed yellow lines connecting EGCG to tau side chains Asn327 and His329). The 4.8 Å spacing between tau molecules is characteristic of the intermolecular β-sheet hydrogen bonding distance (dashed yellow lines connecting tau molecules). However, this 4.8 Å spacing incurs unfavorable voids between EGCG rings A, C, and D (as indicated by gaps between space-filling atoms). e The voids between stacked aromatic groups can be filled by compressing the distance between these A, C, and D aromatic rings that face the solvent. In so doing, the EGCG stack curves, widening the spacing on the fibril-facing surface. Asn327 and His329 can maintain favorable hydrogen bonding with the curved stack of EGCG molecules only if the tau molecules separate wider than 4.8 Å. This separation would allow water to solvate the separated tau molecules. The curvature of the EGCG stack fills the unfavorable voids between EGCG aromatic rings and further widens the separation between tau molecules. By this mechanism, the binding energy between stacked EGCG molecules is converted to a conformational change that pries apart stacked tau molecules. f Alternate view showing a tau PHF protofilament being disrupted by the curvature of stacked EGCG molecules. g Reaction coordinate diagram describing the possible mechanism of tau disaggregation by EGCG. Tau PHFs in solution with EGCG (coordinate A) are bound by repeating stacks of EGCG molecules (coordinate B). Once EGCG is bound, local charge-mediated effects begin to destabilize the fibril (coordinate C). These effects include unfavorable burying of charged residues (e.g. Lys340) and disruption of pairing between charged side chains. These repulsive forces, in addition to possible backbone H-bonding between tau and EGCG, weaken the β-sheet H-bond network of the fibril. Lastly, conformational changes induced by EGCG π-π stacking (described in d-f) may further disrupt the fibril architecture (coordinate D), leading to the disaggregated EGCG-bound tau end product (coordinate E).</p><p>CryoEM data and model refinement statistics are presented in Supplementary Table <ref type="table">1</ref>. Half-map/half-map FSC and model/map FSC curves are shown in Supplementary Fig. <ref type="figure" target="#fig_0">12</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Negative stain grid preparation</head><p>Negatively stained EM Grids were prepared by depositing 6 µl of sample on formvar/carbon-coated copper grids (400 mesh) for 3 min. The sample was rapidly wicked using filter paper without drying the grid and stained with 1% uranyl acetate for 2 min. For quantitative EM image (qEM), Negative-stain EM grids of each sample were screened at a magnification of ×11,500, collecting images in 5-micron increments. Fibrils were counted from collections of 33 micrographs (in triplicate) for each experimental condition.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Solvation-free energy calculations</head><p>Solvation free energy calculations were performed as recently described <ref type="bibr" target="#b42">43</ref> . Briefly, the solvent accessible surface area (SASA) for each atom on a central strand within an amyloid fibril was determined (folded state). Next, the SASA for each atom of the isolated extended strand was determined (reference state), and the difference between both states was calculated (SASA Ref -SASA Fold ). This value was then multiplied by the Atomic Solvation Parameter (ASP) specific to each atom, as determined previously by the authors in ref. 44. An entropic term is also included to take into consideration the degrees of freedom lost in going from a disordered to an ordered state <ref type="bibr" target="#b44">45</ref> . The energies of all atoms were then summed to generate the solvation energy for each structure. Difference energy maps were generated by subtracting solvation-free energies pairwise for each atom in the two structures being compared.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>In silico docking</head><p>Docking calculations were performed using two separate methodologies, AutoDock Vina 23 and RosettaLigand <ref type="bibr" target="#b23">24</ref> . The two compound libraries used for docking were the FDA-approved and CNS-Set from Chembridge. Two-dimensional compound coordinates were downloaded and converted to 3D using Open Babel <ref type="bibr" target="#b45">46</ref> . For AutoDock Vina, version 1.1.2 was used, and all parameters were kept at default values. A region at the EGCG Site 1 of the tau PHF was defined as the docking site using a 20 Å × 16 Å × 12 Å box. Compounds were ranked by binding energy. For RosettaLigand, once three-dimensional ligand structures were generated using Open Babel, we generated a ligand perturbation ensemble using our previously described method <ref type="bibr" target="#b46">47</ref> . For each rotatable bond of the ligand, a torsion angle deviation of ±5°was applied, generating 100 conformations for each ligand. Ligand docking was performed using the HighResDocker mover in the Rosetta Scripts modality (Rosetta version 3.10), using the Ref2015 energy function. A 7 Å box centered at the EGCG Site 1 binding site on the tau PHF was used as the docking site. Cycles of side chain repacking were coupled with small ligand perturbations every third cycle. Ligand poses were ranked based on the lowest binding energy, and interface energies were calculated using the InterfaceScoreCalculator mover.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Molecular dynamics simulations</head><p>MD simulations were performed using GROMACS version 2018 <ref type="bibr" target="#b47">48</ref> and the CHARMM27 <ref type="bibr" target="#b48">49</ref> all-atom forcefield. The 3-h tau fibril EGCG complex structure with 10 protein monomers was solvated in a cubic water box using periodic boundary conditions with counter ions added. Systems were energy minimized then temperature and pressure equilibrated for 100 ps. Production runs were carried out for 100 ns. Calculations of non-bonded interactions were gpu accelerated. Calculations were performed with and without bound small molecules. Small molecules were placed into the EGCG Site 1 binding site, with their initial conformations determined by the output from the AutoDock Vina binding (see above). Ligand topologies were calculated using the CHARMM General Force Field server (CgenFF), and hydrogens were added to ligands using Avagadro.</p><p>Inhibitor screening in tau biosensor cells HEK293T cell lines stably expressing tau-K18 P301S-eYFP were obtained from Marc Diamond <ref type="bibr" target="#b24">25</ref> and used without further characterization or authentication. Cells were maintained in DMEM (Life Technologies, cat. 11965092) supplemented with 10% (vol/vol) FBS (Life Technologies, cat. A3160401), 1% penicillin/streptomycin (Life Technologies, cat. 15140122), and 1% Glutamax (Life Technologies, cat. 35050061) at 37 °C, 5% CO 2 in a humidified incubator. Fibrils and patient-derived crude brain extracts were incubated for 16-18 h at 4 °C with indicated inhibitor to yield a final inhibitor concentration of 10 μM (on the biosensor cells), except for IC50 determinations, which instead used adjustments to achieve the final indicated inhibitor concentration. Inhibitors were dissolved in DMSO. For seeding, inhibitor-treated seeds were sonicated in a cuphorn water bath for 3 min, and then mixed with 1 volume of Lipofectamine 3000 (Life Technologies, cat. 11668027) prepared by diluting 1 µl of Lipofectamine in 19 µl of OptiMEM. After twenty minutes, 10 µl of fibrils were added to 90 µl of tau biosensor cells. The number of seeded aggregates was determined by imaging the entire well of a 96-well plate in triplicate using a Celigo Image Cytometer (Nexcelom) in the YFP channel. The number of aggregates in a given image was determined using an ImageJ 2.3.0 <ref type="bibr" target="#b49">50</ref> script, which subtracts the background fluorescence from unseeded cells, and then counts the number of aggregates as peaks with fluorescence above the background using the built-in Particle Analyzer. The number of aggregates was normalized to the confluence of each well, and dose-response plots were generated by calculating the average and standard deviations from triplicate measurements.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MTT cytotoxicity assay</head><p>In all, 90 µL of Neuro2a cells were plated on clear 96 well plates (Falcon  353072) at 6000 cells per well and given 24 h to adhere to the plate. Subsequent treatment consisted of PHF samples that were coincubated with or without 100 µM of small molecules for 48 h at 37 °C, with 10 µl applied per well for a final small molecule concentration of 10 µM. After another 24-h incubation at 37 °C, 20 µl of Thiazolyl Blue Tetrazolium Bromide MTT dye (Sigma; 5 mg/ml stock in DPBS) was added to each well and further incubated for 3.5 h at 37 °C. The assay was arrested by replacement of all media with 100% DMSO and transferred to a SpectraMax MF reader. Background 700 nm readings were subtracted from the absorbance readings at 570 nm. Cells treated with 100% DMSO were designated as 0% viable and those treated only with vehicle were designated as 100% viable. Other well readings were normalized to these values.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Western blot analysis</head><p>AD brain-derived tau fibrils were incubated with compounds for 72 h at 37 °C in PBS. Compounds were centrifuged at 21,130 × g for 60 min to separate soluble and insoluble fractions. Samples were loaded onto gels (NuPAGE 12% Bis-Tris pre-cast) and ran at 200 V for 40 min. Proteins were transferred from gel to nitrocellulose membrane using an iBLOT2 system. The membrane was blocked for 1 h in TBST with 5% milk and washed with TBST three times. The membrane was then incubated with primary antibody (anti-tau A0024 (Dako), 1:4000 dilution in 2% milk/TBST solution) for 1 h, washed three times with TBST, incubated with horseradish peroxidaseconjugated secondary antibody (goat anti-mouse IgG H and L (HRP); 1:5000 Dilution in 2% milk/TBST), and washed three times in TBST. Signal was detected with Pierce ECL Plus Western Blotting Substrate (Cat # 32132), and the blot was imaged with a Pharos FX Plus Molecular Imager.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Dot blot analysis</head><p>Brain-derived tau PHFs were incubated with 80 µM EGCG at 37 °C in PBS for various lengths of time. Samples were spotted onto nitrocellulose membrane, 20 µl were spotted for each condition, spotting 2 µl at a time and allowing to dry in between. The membrane was blocked for 1 h in TBST with 5% milk and washed with TBST three times. The membrane was then incubated with primary antibody (either anti-tau GT38 (obtained from Virginia Lee lab at UPenn) or anti-phospho-tau AT8 (cat # MN1020, lot # UL2906281Z), 1:4000 dilution in 2% milk/TBST solution) for 1 h, washed three times with TBST, incubated with horseradish peroxidase-conjugated secondary antibody (goat anti-mouse IgG H and L (HRP); 1:5000 Dilution in 2% milk/TBST), and washed three times in TBST. Signal was detected with Pierce ECL Plus Western Blotting Substrate (cat # 32132), and the blot was imaged with a Pharos FX Plus Molecular Imager.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 |</head><label>1</label><figDesc>Fig. 1 | CryoEM structure of AD-tau PHF in complex with EGCG. a Epigallocatechin gallate (EGCG) is the most abundant polyphenol in green tea. It includes a benzenediol ring (A) adjoined to a tetrahydropyran moiety (C), which are connected to a galloyl ring (D) and pyrogallol ring (B). The 8 hydroxyl groups allow EGCG to engage in hydrogen bonding and other polar interactions with numerous biomolecules. b Electron micrographs of brain-derived PHFs over the course of EGCG incubation. Without EGCG (top), numerous fibrils are observed (representative image from n = 15). After 3-h incubation at 37 °C (middle), subtle changes in the fibril morphology are present, with a widening of the fibril fuzzy coat (representative image from n = 15). Far fewer fibrils are seen at this time point. After overnight EGCG incubation (bottom), the rare remaining fibrils appear swollen and disturbed (representative image from n = 8). c Cross-sectional view of the AD patient brainderived tau PHF cryoEM structure before the addition of EGCG. d Tau PHF structure following 3-h incubation with EGCG. Three new regions of density become apparent with the addition of EGCG (Sites 1-3). Site 1 is located in the polar cleft at the intersection of the two protofilaments composing the PHF. Sites 2 and 3 of new density are observed adjacent to K343 and K347 near the β-helix of the fibril. Both Sites 2 and 3 display weaker density than Site 1. e Tilted view of the 3-h structure with EGCG bound at Site 1. f Close up top-and side-views of EGCG in Site 1. This region borders N327, H329, E338, and K340 of the fibril, with EGCG making polar and hydrogen-bond contacts with these residues. EGCG adopts a primarily planar conformation when bound to the fibril, stabilized by π-π interactions of the stacked aromatic rings of EGCG. When viewed from the side of the fibril axis, the EGCG density is seen stacking with the same period as the fibril layers. g Side-view of a single EGCG molecule buried by the fibril and other copies of EGCG.</figDesc><graphic coords="3,60.40,52.25,480.28,557.77" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig.</head><figDesc>Fig.2| In silico and in vitro screening of tau disaggregants using EGCG pharmacophore. a To identify novel compounds capable of fibril disaggregation, we performed an in silico screen using the EGCG binding site to the tau PHF (red circle). Two libraries of compounds were docked to the site using two computational methods (AutoDock and Rosetta), and hits were ranked and selected for experimental characterization. b, c Distribution of in silico docking scores of compound libraries using AutoDock (b) and Rosetta (c). For both methods, more negative scores indicate stronger compound binding. EGCG was a control for each method. As shown, both methods identify EGCG as a strong binder to the site on the tau PHF. d Top hits from the computational screen were selected for experimental characterization. Compounds were initially screened using an in vitro biosensor cell assay. Brain-derived tau fibrils were incubated with and without an inhibitor compound. Fibrils were then dissolved in liposomes and transduced into HEK293T cells overexpressing fluorescently labeled tau. When fibrils are transfected into the cells, the exogenous seeds initiate the aggregation of the</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 |</head><label>3</label><figDesc>Fig. 3 | Characterization of tau disaggregation by lead compounds. a Top hits from the in silico and biosensor cell screens were selected for further experimental characterization. Four compounds were selected, CNS-11, CNS-17, CNS-2, and CNS-12. b Electron micrographs of brain-derived tau fibrils after incubation with each compound, with EGCG as control. Few fibrils are observed with EGCG treatment, as well as with CNS-11 and CNS-12. Scale bars represent 250 nm. c Quantitation of fibril number present on EM images with and without compound treatment. N = 33 images were taken from random points on the EM grid, and fibrils were counted. Error bars represent the standard deviation of triplicate technical measurements. A large reduction in visible fibrils is seen for CNS-11. d Brain-derived tau fibrils were treated with compound and the insoluble fraction was analyzed by Western blot, staining for total tau. e Quantitation of insoluble tau abundance in the Western blot. Similarly, both EGCG and the lead compounds substantially reduce the amount of insoluble tau in the fraction. N = 3 experimental replicates were performed for each treatment condition. f MTT cytotoxicity assay in Neuro2a cell model. Brain-derived tau PHFs with and without vehicle control (PBS) show no toxicity (blue bars). Compounds alone show varied toxicities (dark orange bars). Compounds incubated with tau fibrils (light orange bars) do not show additional toxicity. All error bars represent ±SD. N = 3 experimental replicates were performed for each g Model of CNS-11 docked to the EGCG binding site on the tau PHF. CNS-11 is within the hydrogen bonding distance of both H329 and K340. For c, e, f *p &lt; 0.05, **p &lt; 0.01, ***p &lt; 0.001 using a one-way ANOVA.</figDesc><graphic coords="7,63.94,48.74,476.53,475.12" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4 |</head><label>4</label><figDesc>Fig.4| Structure-informed mechanism for EGCG-driven disaggregation of ADtau PHF. Solvation energy calculations of tau PHF structures without EGCG (a) and with EGCG after 3-h incubation (b). Red residues are more stable; blue residues are less stable. The most stable residues seen across both structures are hydrophobic and buried within the fibril core, and less stable residues are typically on the solvent-exposed surface. At 3-h incubation, the structure is less stable (-28.1 kcal/ mol/chain) than without EGCG (-34.9 kcal/mol/chain). c To understand the localized effects in fibril stability, energy difference maps were calculated. Subtraction of the no-EGCG model from the 3-h EGCG model shows a large increase in free energy of Lys340 at the EGCG binding site, indicating the presence of EGCG significantly destabilizes Lys340. d The 3-h PHF-EGCG structure reveals EGCG molecules stacked 4.8 Å apart, permitting each EGCG molecule to H-bond with individual stacked molecules of tau (dashed yellow lines connecting EGCG to tau side chains Asn327 and His329). The 4.8 Å spacing between tau molecules is characteristic of the intermolecular β-sheet hydrogen bonding distance (dashed yellow lines connecting tau molecules). However, this 4.8 Å spacing incurs unfavorable voids between EGCG rings A, C, and D (as indicated by gaps between space-filling atoms). e The voids between stacked aromatic groups can be filled by compressing the distance between these A, C, and D aromatic rings that face the solvent. In so</figDesc></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Nature Communications | (2022) 13:5451</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>We thank the donors and their families; without whom this work would not have been possible. We acknowledge <rs type="funder">NIH</rs> <rs type="grantNumber">1R01AG070895</rs> (to D.S.E.) and <rs type="funder">NIH</rs> <rs type="grantNumber">R01 AG048120</rs> (to D.S.E.) from the <rs type="funder">National Institute on Aging</rs>, and <rs type="funder">Howard Hughes Medical Institute</rs> (to D.S.E.); <rs type="grantNumber">1F32 NS095661</rs> from the <rs type="funder">National Institute of Neurological Disorders and Stroke</rs> (to P.M.S.), <rs type="grantNumber">A2016588F</rs> from the <rs type="funder">BrightFocus Foundation</rs> (to P.M.S.), <rs type="grantNumber">GM08042</rs> from the <rs type="funder">UCLA-Caltech</rs> <rs type="programName">Medical Scientist Training Program</rs> (to K.A.M.), the <rs type="funder">UCLA Chemistry-Biology Interface</rs> training grant (<rs type="grantName">USPHS National Research Service Award</rs> <rs type="grantNumber">5T32GM008496</rs>) (to K.A.M.), and <rs type="funder">HHMI</rs> for support. We thank <rs type="person">Jeffrey Zhang</rs> for discussion and <rs type="person">Garrett Gibbons</rs> and <rs type="person">Virginia Lee</rs> for generously gifting the GT38 antibody. We acknowledge the use of instruments at the <rs type="institution">Electron Imaging Center for NanoMachines</rs> supported by <rs type="funder">NIH</rs> (<rs type="grantNumber">1S10RR23057</rs>, <rs type="grantNumber">1S10OD018111</rs>, and <rs type="grantNumber">1U24GM116792</rs>), <rs type="funder">NSF</rs> (<rs type="grantNumber">DBI-1338135</rs>), and <rs type="funder">CNSI</rs> at <rs type="institution">UCLA</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_nEdGKXy">
+					<idno type="grant-number">1R01AG070895</idno>
+				</org>
+				<org type="funding" xml:id="_xDSDD4u">
+					<idno type="grant-number">R01 AG048120</idno>
+				</org>
+				<org type="funding" xml:id="_qmJecBn">
+					<idno type="grant-number">1F32 NS095661</idno>
+				</org>
+				<org type="funding" xml:id="_yJRMVrA">
+					<idno type="grant-number">A2016588F</idno>
+				</org>
+				<org type="funding" xml:id="_AM22ZJB">
+					<idno type="grant-number">GM08042</idno>
+				</org>
+				<org type="funding" xml:id="_H3zdTD9">
+					<orgName type="program" subtype="full">Medical Scientist Training Program</orgName>
+				</org>
+				<org type="funding" xml:id="_gFTxnqs">
+					<idno type="grant-number">5T32GM008496</idno>
+					<orgName type="grant-name">USPHS National Research Service Award</orgName>
+				</org>
+				<org type="funding" xml:id="_f8XbXJu">
+					<idno type="grant-number">1S10RR23057</idno>
+				</org>
+				<org type="funding" xml:id="_SQVHGQv">
+					<idno type="grant-number">1S10OD018111</idno>
+				</org>
+				<org type="funding" xml:id="_dG889as">
+					<idno type="grant-number">1U24GM116792</idno>
+				</org>
+				<org type="funding" xml:id="_5ENWYGt">
+					<idno type="grant-number">DBI-1338135</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>Structure coordinates and map files are deposited into the Worldwide Protein Data Bank (wwPDB) and the Electron Microscopy Data Bank (EMDB) with the following accession codes: PDB ID <ref type="url" target="https://doi.org/10.2210/pdb7upe/pdb">7UPE/EMD-26663</ref> (no EGCG), PDB ID <ref type="url" target="https://doi.org/10.2210/pdb7upf/pdb">7UPF/EMD-26664</ref> (1 h), and PDB ID <ref type="url" target="https://doi.org/10.2210/pdb7upg/pdb">7UPG/EMD- 26665</ref> (3 h). Source data are provided with this paper.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>D.S.E. is SAB chair and equity holder of ADRx, Inc. All other authors declare no conflicts.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head><p>The project was conceived and designed by P.M.S., K.A.M., D.R.B., and D.S.E. Acquisition and histologic/diagnostic analysis of patient brain tissue were performed by M.A.D., D.W.D., C.K.W., and H.V.V. P.M.S., K.A.M., X.C., and C.J.H. extracted tau fibrils from patient brains. CryoEM grids were prepared, and data were collected by P.M.S. with assistance from P.G. P.G., D.R.B., and P.M.S. processed cryoEM data and built atomic models with assistance from M.R.S. K.A.M. carried out in silico compound screening. In vitro compound screening assays were performed by K.A.M., P.M.S., H.P., C.J.H., and R.A. X.C. and C.J.H. performed dot blot analysis. D.R.B. and M.R.S. calculated solvation energies. K.A.M. performed molecular dynamics simulations. The manuscript was prepared by K.A.M., D.R.B., P.M.S., M.R.S., and D.S.E. with contributions from all other authors.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reporting summary</head><p>Further information on research design is available in the Nature Research Reporting Summary linked to this article.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Additional information</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary information</head><p>The online version contains supplementary material available at <ref type="url" target="https://doi.org/10.1038/s41467-022-32951-4">https://doi.org/10.1038/s41467-022-32951-4</ref>.</p><p>Correspondence and requests for materials should be addressed to David S. Eisenberg.</p><p>Peer review information Nature Communications thanks Sjors Scheres and the other anonymous reviewer(s) for their contribution to the peer review of this work. Peer reviewer reports are available.</p><p>Reprints and permission information is available at <ref type="url" target="http://www.nature.com/reprints">http://www.nature.com/reprints</ref> Publisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Prospective longitudinal atrophy in Alzheimer&apos;s disease correlates with the intensity and topography of baseline tau-PET</title>
+		<author>
+			<persName><forename type="first">La</forename><surname>Joie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Transl. Med</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">5732</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Tau: enabler of diverse brain disorders and target of rapidly evolving therapeutic strategies</title>
+		<author>
+			<persName><forename type="first">C.-W</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Shao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Mucke</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">371</biblScope>
+			<biblScope unit="page">8255</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">New insights into drug discovery targeting tau protein</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Soeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Takashima</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Mol. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">590896</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Tau-targeting therapies for Alzheimer disease</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">E</forename><surname>Congdon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Sigurdsson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="399" to="415" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">Lmtm</forename><surname>Alzforum</surname></persName>
+		</author>
+		<ptr target="https://www.alzforum.org/therapeutics/lmtm" />
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Epigallocatechin-3-gallate (EGCG): chemical and biomedical perspectives</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Nagle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ferreira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y.-D</forename><surname>Zhou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phytochemistry</title>
+		<imprint>
+			<biblScope unit="volume">67</biblScope>
+			<biblScope unit="page" from="1849" to="1855" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">The effect of (-)-epigallo-catechin-(3)gallate on amyloidogenic proteins suggests a common mechanism</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Andrich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bieschke</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Adv. Exp. Med. Biol</title>
+		<imprint>
+			<biblScope unit="volume">863</biblScope>
+			<biblScope unit="page" from="139" to="161" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Epigallocatechin-3-gallate modulates tau post-translational modifications and cytoskeletal network</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Sonawane</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chinnathambi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Oncotarget</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="1083" to="1099" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">EGCG impedes human Tau aggregation and interacts with Tau</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Sonawane</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">12579</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">The green tea polyphenol (-)-epigallocatechin gallate prevents the aggregation of tau protein into toxic oligomers at substoichiometric ratios</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Wobst</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sharma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">I</forename><surname>Diamond</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">E</forename><surname>Wanker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bieschke</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">FEBS Lett</title>
+		<imprint>
+			<biblScope unit="volume">589</biblScope>
+			<biblScope unit="page" from="77" to="83" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">EGCG remodels mature α-synuclein and amyloidβ fibrils and reduces cellular toxicity</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bieschke</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">107</biblScope>
+			<biblScope unit="page" from="7710" to="7715" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Epigallocatechin-3-gallate enhances clearance of phosphorylated tau in primary neurons</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Chesser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Ganeshan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">V W</forename><surname>Johnson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nutr. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="21" to="31" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">New inhibitors of scrapie-associated prion protein formation in a library of 2000 drugs and natural products</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Kocisko</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Virol</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="page">10288</biblScope>
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">A synergistic small-molecule combination directly eradicates diverse prion strain structures</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">E</forename><surname>Roberts</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Chem. Biol</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="936" to="946" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Bioavailability of epigallocatechin gallate administered with different nutritional strategies in healthy volunteers</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">A</forename><surname>Fernández</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Antioxidants</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">440</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Transmission and spreading of tauopathy in transgenic mouse brain</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Clavaguera</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Cell Biol</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="909" to="913" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Tau seeding activity begins in the transentorhinal/entorhinal regions and anticipates phospho-tau pathology in Alzheimer&apos;s disease and PART</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Kaufman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Del Tredici</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">L</forename><surname>Thomas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Braak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">I</forename><surname>Diamond</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol</title>
+		<imprint>
+			<biblScope unit="volume">136</biblScope>
+			<biblScope unit="page" from="57" to="67" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Synaptic tau seeding precedes tau pathology in human Alzheimer&apos;s disease brain</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Devos</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">267</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Detection of Alzheimer disease (AD)-specific tau pathology in AD and nonAD tauopathies by immunohistochemistry with novel conformation-selective tau antibodies</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">S</forename><surname>Gibbons</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neuropathol. Exp. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="page" from="216" to="228" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Cryo-EM structures of tau filaments from Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W P</forename><surname>Fitzpatrick</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">547</biblScope>
+			<biblScope unit="page" from="185" to="190" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Tau filaments from multiple cases of sporadic and inherited Alzheimer&apos;s disease adopt a common fold</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Falcon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol</title>
+		<imprint>
+			<biblScope unit="volume">136</biblScope>
+			<biblScope unit="page" from="699" to="708" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Crystal engineering of green tea epigallocatechin-3-gallate (EGCg) cocrystals and pharmacokinetic modulation in rats</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Smith</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Pharm</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="2948" to="2961" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization and multithreading</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Trott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Olson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comput. Chem</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page">455</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">ROSETTALIGAND: protein-small molecule docking with full side-chain flexibility</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Meiler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Baker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proteins</title>
+		<imprint>
+			<biblScope unit="volume">65</biblScope>
+			<biblScope unit="page" from="538" to="548" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Proteopathic tau seeding predicts tauopathy in vivo</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">B</forename><surname>Holmes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">111</biblScope>
+			<biblScope unit="page">4385</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">FRET-based Tau seeding assay does not represent prion-like templated assembly of Tau filaments</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kaniyappan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Neurodegener</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">39</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Cryo-EM structures of tau filaments from Alzheimer&apos;s disease with PET ligand APN-1607</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol</title>
+		<imprint>
+			<biblScope unit="volume">141</biblScope>
+			<biblScope unit="page" from="697" to="708" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Chaperones in Neurodegeneration</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Lindberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="13853" to="13859" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Ubiquitin signalling in neurodegeneration: mechanisms and therapeutic opportunities</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Schmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">Y</forename><surname>Gan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Komander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Dewson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Death Differ</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="570" to="590" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Disassembly of Tau fibrils by the human Hsp70 disaggregation machinery generates small seeding-competent species</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Nachman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">295</biblScope>
+			<biblScope unit="page">9676</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<monogr>
+		<title level="m" type="main">The AAA+ chaperone VCP disaggregates Tau fibrils and generates aggregate seeds</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Saha</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/2022.02.18.481043</idno>
+		<idno>. 2022.02.18.481043</idno>
+		<ptr target="https://doi.org/10.1101/2022.02.18.481043" />
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Novel tau filament fold in chronic traumatic encephalopathy encloses hydrophobic molecules</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Falcon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">568</biblScope>
+			<biblScope unit="page" from="420" to="423" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Functional amyloid-from bacteria to humans</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Fowler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">V</forename><surname>Koulov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">E</forename><surname>Balch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Kelly</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Biochem. Sci</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="217" to="224" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Leginon: new features and applications</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cheng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Protein Sci. Publ. Protein Soc</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="136" to="150" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<monogr>
+		<title level="m" type="main">Measuring the optimal exposure for single particle cryo-EM using a 2.6 Å reconstruction of rotavirus VP6</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Grant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Grigorieff</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">6980</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">CTFFIND4: Fast and accurate defocus estimation from electron micrographs</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rohou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Grigorieff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">192</biblScope>
+			<biblScope unit="page" from="216" to="221" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Automatic estimation and correction of anisotropic magnification distortion in electron microscopes</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Grant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Grigorieff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">192</biblScope>
+			<biblScope unit="page" from="204" to="208" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">EMAN2: an extensible image processing suite for electron microscopy</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Tang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">157</biblScope>
+			<biblScope unit="page" from="38" to="46" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">RELION: implementation of a Bayesian approach to cryo-EM structure determination</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H W</forename><surname>Scheres</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">180</biblScope>
+			<biblScope unit="page" from="519" to="530" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Automated map sharpening by maximization of detail and connectivity</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Terwilliger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">V</forename><surname>Sobolev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">V</forename><surname>Afonine</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">D</forename><surname>Adams</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr. Sect. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">74</biblScope>
+			<biblScope unit="page" from="545" to="559" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Features and development of Coot</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Emsley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Lohkamp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">G</forename><surname>Scott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Cowtan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr. D Biol. Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="page" from="486" to="501" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Real-space refinement in PHENIX for cryo-EM and crystallography</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">V</forename><surname>Afonine</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr. Sect. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">74</biblScope>
+			<biblScope unit="page" from="531" to="544" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">The expanding amyloid family: Structure, stability, function, and pathogenesis</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Sawaya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Hughes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Rodriguez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Riek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Eisenberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">184</biblScope>
+			<biblScope unit="page" from="4857" to="4873" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Interpretation of protein folding and binding with atomic solvation parameters</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Eisenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wesson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yamashita</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Scr</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="217" to="222" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Application of a self-consistent mean field theory to predict protein side-chains conformation and estimate their conformational entropy</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Koehl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Delarue</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Biol</title>
+		<imprint>
+			<biblScope unit="volume">239</biblScope>
+			<biblScope unit="page" from="249" to="275" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Open Babel: an open chemical toolbox</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">M</forename><surname>O'boyle</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cheminformatics</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page">33</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<monogr>
+		<title level="m" type="main">Structure-based discovery of fiber-binding compounds that reduce the cytotoxicity of amyloid beta</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Jiang</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2013">2013</date>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page">857</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">GROMACS: fast, flexible, and free</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Van Der Spoel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comput. Chem</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="1701" to="1718" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">CHARMM general force field: a force field for drug-like molecules compatible with the CHARMM all-atom additive biological force fields</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Vanommeslaeghe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comput. Chem</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="671" to="690" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">NIH Image to ImageJ: 25 years of image analysis</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Schneider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">S</forename><surname>Rasband</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">W</forename><surname>Eliceiri</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Methods</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="671" to="675" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

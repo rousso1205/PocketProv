@@ -1,0 +1,17 @@
+pocket_id,fpocket_native_rank,production_rank,evidence_jaccard,evidence_f1,retrospective_ligand_correspondence,ligand_correspondence_reason,selected_by_production
+pocket1,1,1,0.2222222222222222,0.26666666666666666,0.6875,,True
+pocket2,2,2,0.2222222222222222,0.26666666666666666,0.0,,False
+pocket3,3,,0.0,,0.0,,False
+pocket4,4,5,0.09090909090909091,0.14285714285714288,0.0,,False
+pocket5,5,3,0.2222222222222222,0.26666666666666666,0.0,,False
+pocket6,6,,0.0,,0.0,,False
+pocket7,7,,0.0,,0.0,,False
+pocket8,8,,0.0,,0.0,,False
+pocket9,9,6,0.09090909090909091,0.14285714285714288,0.0,,False
+pocket10,10,,0.0,,0.0,,False
+pocket11,11,8,0.07692307692307693,0.14285714285714288,0.0,,False
+pocket12,12,7,0.1,0.15384615384615383,0.03125,,False
+pocket13,13,,0.0,,0.0,,False
+pocket14,14,,0.0,,0.0,,False
+pocket15,15,4,0.2222222222222222,0.26666666666666666,0.0,,False
+pocket16,16,,0.0,,0.0,,False

@@ -1,0 +1,17 @@
+pocket_id,native_fpocket_rank,fpocket_score,druggability_score,volume,alpha_sphere_count,pocket_residue_count,centroid_x,centroid_y,centroid_z,centroid_source,mean_alpha_sphere_radius,alpha_sphere_density,apolar_alpha_sphere_proportion,polarity_score,hydrophobicity_score,charge_score,alpha_sphere_file
+pocket1,1,1.0,0.091,495.529,36,9,161.00638888888886,152.45138888888889,135.16330555555555,alpha_sphere_derived,4.266,0.072649633018451,,,,,fpocket/alpha_spheres/pocket1_alpha_spheres.json
+pocket2,2,1.0,0.09,485.312,33,9,121.28054545454545,129.9720606060606,137.93936363636362,alpha_sphere_derived,4.312,0.06799749439535803,,,,,fpocket/alpha_spheres/pocket2_alpha_spheres.json
+pocket3,3,0.0,0.001,424.243,56,12,120.96478571428572,161.45589285714286,136.6054464285714,alpha_sphere_derived,3.964,0.13199982085738599,,,,,fpocket/alpha_spheres/pocket3_alpha_spheres.json
+pocket4,4,1.0,0.684,482.66,44,8,113.5510681818182,125.18172727272727,137.19038636363638,alpha_sphere_derived,4.051,0.09116148013094102,,,,,fpocket/alpha_spheres/pocket4_alpha_spheres.json
+pocket5,5,0.0,0.026,482.767,32,9,138.60325,116.33609375,141.60203125,alpha_sphere_derived,3.936,0.06628456377507162,,,,,fpocket/alpha_spheres/pocket5_alpha_spheres.json
+pocket6,6,0.0,0.001,497.841,35,12,143.07128571428572,129.1579142857143,137.88511428571428,alpha_sphere_derived,3.751,0.07030357081879555,,,,,fpocket/alpha_spheres/pocket6_alpha_spheres.json
+pocket7,7,-1.0,0.001,91.156,16,11,190.186,144.5948125,139.4173125,alpha_sphere_derived,3.426,0.1755232787748475,,,,,fpocket/alpha_spheres/pocket7_alpha_spheres.json
+pocket8,8,0.0,0.002,474.714,36,12,161.40258333333335,120.88158333333334,134.41736111111112,alpha_sphere_derived,4.079,0.07583513441777576,,,,,fpocket/alpha_spheres/pocket8_alpha_spheres.json
+pocket9,9,1.0,0.538,490.028,43,8,168.50679069767443,157.28462790697674,134.90504651162792,alpha_sphere_derived,4.069,0.08775008775008775,,,,,fpocket/alpha_spheres/pocket9_alpha_spheres.json
+pocket10,10,2.0,0.002,244.966,23,10,113.19447826086956,143.09300000000002,134.29078260869565,alpha_sphere_derived,3.541,0.09389058073365283,,,,,fpocket/alpha_spheres/pocket10_alpha_spheres.json
+pocket11,11,3.0,0.003,280.365,20,8,134.17104999999998,155.45625,139.91085,alpha_sphere_derived,3.773,0.07133558040411606,,,,,fpocket/alpha_spheres/pocket11_alpha_spheres.json
+pocket12,12,2.0,0.17,314.671,17,7,162.9259411764706,141.08688235294116,134.89870588235294,alpha_sphere_derived,3.812,0.054024679744876396,,,,,fpocket/alpha_spheres/pocket12_alpha_spheres.json
+pocket13,13,0.0,0.001,362.499,20,6,121.90854999999999,111.52574999999999,131.99295,alpha_sphere_derived,3.77,0.055172565993285495,,,,,fpocket/alpha_spheres/pocket13_alpha_spheres.json
+pocket14,14,2.0,0.0,222.282,21,9,185.4667142857143,163.24004761904763,140.42280952380952,alpha_sphere_derived,3.875,0.09447458633627553,,,,,fpocket/alpha_spheres/pocket14_alpha_spheres.json
+pocket15,15,0.0,0.004,364.16,19,9,142.23978947368423,165.96057894736842,137.13063157894737,alpha_sphere_derived,4.089,0.05217486818980668,,,,,fpocket/alpha_spheres/pocket15_alpha_spheres.json
+pocket16,16,2.0,0.0,309.873,21,9,182.9748095238095,127.62904761904763,138.2014761904762,alpha_sphere_derived,3.842,0.06776969919934941,,,,,fpocket/alpha_spheres/pocket16_alpha_spheres.json

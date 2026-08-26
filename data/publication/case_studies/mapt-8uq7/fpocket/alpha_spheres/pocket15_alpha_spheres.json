@@ -1,0 +1,137 @@
+{
+  "alpha_spheres": [
+    {
+      "radius_angstrom": 3.84,
+      "sphere_id": "pocket15:sphere:1",
+      "x": 142.421,
+      "y": 167.087,
+      "z": 134.814
+    },
+    {
+      "radius_angstrom": 4.27,
+      "sphere_id": "pocket15:sphere:2",
+      "x": 141.489,
+      "y": 165.975,
+      "z": 132.341
+    },
+    {
+      "radius_angstrom": 4.64,
+      "sphere_id": "pocket15:sphere:3",
+      "x": 141.201,
+      "y": 165.801,
+      "z": 135.042
+    },
+    {
+      "radius_angstrom": 4.19,
+      "sphere_id": "pocket15:sphere:4",
+      "x": 141.705,
+      "y": 165.996,
+      "z": 132.596
+    },
+    {
+      "radius_angstrom": 4.25,
+      "sphere_id": "pocket15:sphere:5",
+      "x": 141.963,
+      "y": 166.077,
+      "z": 133.675
+    },
+    {
+      "radius_angstrom": 3.9,
+      "sphere_id": "pocket15:sphere:6",
+      "x": 142.544,
+      "y": 165.853,
+      "z": 133.262
+    },
+    {
+      "radius_angstrom": 3.57,
+      "sphere_id": "pocket15:sphere:7",
+      "x": 142.872,
+      "y": 167.246,
+      "z": 134.601
+    },
+    {
+      "radius_angstrom": 4.2,
+      "sphere_id": "pocket15:sphere:8",
+      "x": 142.183,
+      "y": 165.963,
+      "z": 137.349
+    },
+    {
+      "radius_angstrom": 4.27,
+      "sphere_id": "pocket15:sphere:9",
+      "x": 141.965,
+      "y": 165.946,
+      "z": 137.093
+    },
+    {
+      "radius_angstrom": 3.71,
+      "sphere_id": "pocket15:sphere:10",
+      "x": 142.167,
+      "y": 164.658,
+      "z": 135.47
+    },
+    {
+      "radius_angstrom": 3.9,
+      "sphere_id": "pocket15:sphere:11",
+      "x": 143.019,
+      "y": 165.805,
+      "z": 138.013
+    },
+    {
+      "radius_angstrom": 3.59,
+      "sphere_id": "pocket15:sphere:12",
+      "x": 143.348,
+      "y": 167.157,
+      "z": 139.34
+    },
+    {
+      "radius_angstrom": 4.25,
+      "sphere_id": "pocket15:sphere:13",
+      "x": 142.443,
+      "y": 166.04,
+      "z": 138.431
+    },
+    {
+      "radius_angstrom": 3.99,
+      "sphere_id": "pocket15:sphere:14",
+      "x": 142.702,
+      "y": 166.935,
+      "z": 139.631
+    },
+    {
+      "radius_angstrom": 4.65,
+      "sphere_id": "pocket15:sphere:15",
+      "x": 141.649,
+      "y": 165.622,
+      "z": 140.059
+    },
+    {
+      "radius_angstrom": 4.32,
+      "sphere_id": "pocket15:sphere:16",
+      "x": 142.357,
+      "y": 165.923,
+      "z": 141.746
+    },
+    {
+      "radius_angstrom": 4.45,
+      "sphere_id": "pocket15:sphere:17",
+      "x": 142.114,
+      "y": 165.913,
+      "z": 141.469
+    },
+    {
+      "radius_angstrom": 4.1,
+      "sphere_id": "pocket15:sphere:18",
+      "x": 142.189,
+      "y": 164.968,
+      "z": 140.281
+    },
+    {
+      "radius_angstrom": 3.61,
+      "sphere_id": "pocket15:sphere:19",
+      "x": 142.225,
+      "y": 164.286,
+      "z": 140.269
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+flowchart TD
+    A["Target-attributed literature residues"] --> B["Residue normalization"]
+    B --> C["Structure parsing"]
+    C --> D["Sequence-aware or documented direct-numbering correspondence"]
+    D --> E["Residue identity check"]
+    E --> F["Mapped"]
+    E --> G["Ambiguous"]
+    E --> H["Identity mismatch"]
+    E --> I["Structure missing or unmapped"]
+    F --> J["Direct structural overlap analysis"]
+    G --> K["Preserve compatible candidates without silent chain selection"]
+    K --> L["Ambiguity-aware publication matching"]

@@ -1,0 +1,1106 @@
+{
+  "mappings": [
+    {
+      "ambiguity_flag": false,
+      "candidate_mappings": [],
+      "insertion_code": null,
+      "literature_residue_name": "SER",
+      "literature_residue_number": 202,
+      "mapped_chain": null,
+      "mapped_normalized_label": null,
+      "mapped_pdb_residue_name": null,
+      "mapped_pdb_residue_number": null,
+      "mapping_confidence": null,
+      "mapping_method": null,
+      "mapping_status": "unmapped",
+      "mapping_warnings": [
+        "direct residue number not present in chain"
+      ],
+      "normalized_literature_label": "SER202",
+      "residue_identity_agreement": null,
+      "sequence_alignment_position": null,
+      "source_unique_residue": {
+        "catalytic_or_functional_support": false,
+        "computational_support": false,
+        "conflicts": [],
+        "crystallographic_support": false,
+        "evidence_record_ids": [
+          "evidence-0004-0001"
+        ],
+        "evidence_records": [
+          {
+            "article_id": "mapt-8uq7-article-0004",
+            "article_title": "Cryo-EM structure of Alzheimer's disease tau filaments with PET ligand MK-6240",
+            "chain_id": null,
+            "confidence": 0.9,
+            "evidence_id": "evidence-0004-0001",
+            "evidence_type": "uncertain",
+            "experimental_method": null,
+            "residue_name": "SER",
+            "residue_number": 202,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.95,
+            "residue_owner_reason": "explicit_target_protein_residue_context",
+            "residue_raw": "Ser202",
+            "section_title": "Immunohistochemistry",
+            "source_filename": "mapt_article4.pdf",
+            "source_text": "Antibody was diluted in Ventana dilution buffer as follows: AT8 (phosphor-Tau Ser202, Thr205) (InVitrogen) 1/1000.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Microtubule-associated protein tau",
+            "warnings": []
+          }
+        ],
+        "evidence_types": [
+          "uncertain"
+        ],
+        "experimental_methods": [],
+        "explicitly_reported_chains": [],
+        "ligand_or_substrate_contact_support": false,
+        "mutagenesis_support": false,
+        "normalized_label": "SER202",
+        "regulatory_or_allosteric_support": false,
+        "residue_name": "SER",
+        "residue_number": 202,
+        "review_support": false,
+        "source_sections": [
+          "Immunohistochemistry"
+        ],
+        "support_category": "uncertain",
+        "supporting_article_count": 1,
+        "supporting_article_ids": [
+          "mapt-8uq7-article-0004"
+        ],
+        "target_id": "mapt-8uq7",
+        "total_mentions": 1,
+        "unique_residue_id": "mapt-8uq7:SER202",
+        "warnings": []
+      },
+      "support_category": "uncertain",
+      "supporting_article_count": 1,
+      "unique_residue_id": "mapt-8uq7:SER202"
+    },
+    {
+      "ambiguity_flag": true,
+      "candidate_mappings": [
+        {
+          "chain_id": "A",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "LYS340",
+          "residue_name": "LYS",
+          "residue_number": 340,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "B",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "LYS340",
+          "residue_name": "LYS",
+          "residue_number": 340,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "C",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "LYS340",
+          "residue_name": "LYS",
+          "residue_number": 340,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "D",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "LYS340",
+          "residue_name": "LYS",
+          "residue_number": 340,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "E",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "LYS340",
+          "residue_name": "LYS",
+          "residue_number": 340,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "F",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "LYS340",
+          "residue_name": "LYS",
+          "residue_number": 340,
+          "sequence_alignment_position": null
+        }
+      ],
+      "insertion_code": null,
+      "literature_residue_name": "LYS",
+      "literature_residue_number": 340,
+      "mapped_chain": null,
+      "mapped_normalized_label": null,
+      "mapped_pdb_residue_name": null,
+      "mapped_pdb_residue_number": null,
+      "mapping_confidence": null,
+      "mapping_method": null,
+      "mapping_status": "ambiguous",
+      "mapping_warnings": [
+        "accepted_direct_numbering_fallback",
+        "multiple compatible chain mappings"
+      ],
+      "normalized_literature_label": "LYS340",
+      "residue_identity_agreement": null,
+      "sequence_alignment_position": null,
+      "source_unique_residue": {
+        "catalytic_or_functional_support": false,
+        "computational_support": false,
+        "conflicts": [],
+        "crystallographic_support": false,
+        "evidence_record_ids": [
+          "evidence-0002-0002",
+          "evidence-0002-0003"
+        ],
+        "evidence_records": [
+          {
+            "article_id": "mapt-8uq7-article-0002",
+            "article_title": "Structure-based discovery of small molecules that disaggregate Alzheimer's disease tissue derived tau fibrils in vitro",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0002-0002",
+            "evidence_type": "uncertain",
+            "experimental_method": null,
+            "residue_name": "LYS",
+            "residue_number": 340,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Lys340",
+            "section_title": "Atomic model building",
+            "source_filename": "mapt_article2.pdf",
+            "source_text": "Subtraction of the no-EGCG model from the 3-h EGCG model shows a large increase in free energy of Lys340 at the EGCG binding site, indicating the presence of EGCG significantly destabilizes Lys340.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Microtubule-associated protein tau",
+            "warnings": []
+          },
+          {
+            "article_id": "mapt-8uq7-article-0002",
+            "article_title": "Structure-based discovery of small molecules that disaggregate Alzheimer's disease tissue derived tau fibrils in vitro",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0002-0003",
+            "evidence_type": "uncertain",
+            "experimental_method": null,
+            "residue_name": "LYS",
+            "residue_number": 340,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Lys340",
+            "section_title": "4 Fig. 4 |",
+            "source_filename": "mapt_article2.pdf",
+            "source_text": "Subtraction of the no-EGCG model from the 3-h EGCG model shows a large increase in free energy of Lys340 at the EGCG binding site, indicating the presence of EGCG significantly destabilizes Lys340.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Microtubule-associated protein tau",
+            "warnings": []
+          }
+        ],
+        "evidence_types": [
+          "uncertain"
+        ],
+        "experimental_methods": [],
+        "explicitly_reported_chains": [],
+        "ligand_or_substrate_contact_support": false,
+        "mutagenesis_support": false,
+        "normalized_label": "LYS340",
+        "regulatory_or_allosteric_support": false,
+        "residue_name": "LYS",
+        "residue_number": 340,
+        "review_support": false,
+        "source_sections": [
+          "4 Fig. 4 |",
+          "Atomic model building"
+        ],
+        "support_category": "uncertain",
+        "supporting_article_count": 1,
+        "supporting_article_ids": [
+          "mapt-8uq7-article-0002"
+        ],
+        "target_id": "mapt-8uq7",
+        "total_mentions": 2,
+        "unique_residue_id": "mapt-8uq7:LYS340",
+        "warnings": []
+      },
+      "support_category": "uncertain",
+      "supporting_article_count": 1,
+      "unique_residue_id": "mapt-8uq7:LYS340"
+    },
+    {
+      "ambiguity_flag": true,
+      "candidate_mappings": [
+        {
+          "chain_id": "A",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "SER341",
+          "residue_name": "SER",
+          "residue_number": 341,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "B",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "SER341",
+          "residue_name": "SER",
+          "residue_number": 341,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "C",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "SER341",
+          "residue_name": "SER",
+          "residue_number": 341,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "D",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "SER341",
+          "residue_name": "SER",
+          "residue_number": 341,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "E",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "SER341",
+          "residue_name": "SER",
+          "residue_number": 341,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "F",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "SER341",
+          "residue_name": "SER",
+          "residue_number": 341,
+          "sequence_alignment_position": null
+        }
+      ],
+      "insertion_code": null,
+      "literature_residue_name": "SER",
+      "literature_residue_number": 341,
+      "mapped_chain": null,
+      "mapped_normalized_label": null,
+      "mapped_pdb_residue_name": null,
+      "mapped_pdb_residue_number": null,
+      "mapping_confidence": null,
+      "mapping_method": null,
+      "mapping_status": "ambiguous",
+      "mapping_warnings": [
+        "accepted_direct_numbering_fallback",
+        "multiple compatible chain mappings"
+      ],
+      "normalized_literature_label": "SER341",
+      "residue_identity_agreement": null,
+      "sequence_alignment_position": null,
+      "source_unique_residue": {
+        "catalytic_or_functional_support": false,
+        "computational_support": true,
+        "conflicts": [],
+        "crystallographic_support": false,
+        "evidence_record_ids": [
+          "evidence-0002-0001"
+        ],
+        "evidence_records": [
+          {
+            "article_id": "mapt-8uq7-article-0002",
+            "article_title": "Structure-based discovery of small molecules that disaggregate Alzheimer's disease tissue derived tau fibrils in vitro",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0002-0001",
+            "evidence_type": "computational_only",
+            "experimental_method": "computational modeling",
+            "residue_name": "SER",
+            "residue_number": 341,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Ser341",
+            "section_title": "Molecular dynamics and energetics of compound-fibril complexes",
+            "source_filename": "mapt_article2.pdf",
+            "source_text": "EGCG appears to rapidly form a hydrogen bond with the backbone amide of Ser341, disrupting the hydrogen-bond network between the fibril layers (Supplementary Fig. 8g, h).",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Microtubule-associated protein tau",
+            "warnings": []
+          }
+        ],
+        "evidence_types": [
+          "computational_only"
+        ],
+        "experimental_methods": [
+          "computational modeling"
+        ],
+        "explicitly_reported_chains": [],
+        "ligand_or_substrate_contact_support": false,
+        "mutagenesis_support": false,
+        "normalized_label": "SER341",
+        "regulatory_or_allosteric_support": false,
+        "residue_name": "SER",
+        "residue_number": 341,
+        "review_support": false,
+        "source_sections": [
+          "Molecular dynamics and energetics of compound-fibril complexes"
+        ],
+        "support_category": "computational_only",
+        "supporting_article_count": 1,
+        "supporting_article_ids": [
+          "mapt-8uq7-article-0002"
+        ],
+        "target_id": "mapt-8uq7",
+        "total_mentions": 1,
+        "unique_residue_id": "mapt-8uq7:SER341",
+        "warnings": []
+      },
+      "support_category": "computational_only",
+      "supporting_article_count": 1,
+      "unique_residue_id": "mapt-8uq7:SER341"
+    },
+    {
+      "ambiguity_flag": true,
+      "candidate_mappings": [
+        {
+          "chain_id": "A",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "GLN351",
+          "residue_name": "GLN",
+          "residue_number": 351,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "B",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "GLN351",
+          "residue_name": "GLN",
+          "residue_number": 351,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "C",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "GLN351",
+          "residue_name": "GLN",
+          "residue_number": 351,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "D",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "GLN351",
+          "residue_name": "GLN",
+          "residue_number": 351,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "E",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "GLN351",
+          "residue_name": "GLN",
+          "residue_number": 351,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "F",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "GLN351",
+          "residue_name": "GLN",
+          "residue_number": 351,
+          "sequence_alignment_position": null
+        }
+      ],
+      "insertion_code": null,
+      "literature_residue_name": "GLN",
+      "literature_residue_number": 351,
+      "mapped_chain": null,
+      "mapped_normalized_label": null,
+      "mapped_pdb_residue_name": null,
+      "mapped_pdb_residue_number": null,
+      "mapping_confidence": null,
+      "mapping_method": null,
+      "mapping_status": "ambiguous",
+      "mapping_warnings": [
+        "accepted_direct_numbering_fallback",
+        "multiple compatible chain mappings"
+      ],
+      "normalized_literature_label": "GLN351",
+      "residue_identity_agreement": null,
+      "sequence_alignment_position": null,
+      "source_unique_residue": {
+        "catalytic_or_functional_support": false,
+        "computational_support": false,
+        "conflicts": [],
+        "crystallographic_support": false,
+        "evidence_record_ids": [
+          "evidence-0003-0001",
+          "evidence-0003-0007",
+          "evidence-0003-0009"
+        ],
+        "evidence_records": [
+          {
+            "article_id": "mapt-8uq7-article-0003",
+            "article_title": "Stacked binding of a PET ligand to Alzheimer's tau paired helical filaments",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0003-0001",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "GLN",
+            "residue_number": 351,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Gln351",
+            "section_title": "GTP-1 pi-stacking complements small molecule-protein interactions",
+            "source_filename": "mapt_article3.pdf",
+            "source_text": "Notably, the piperidine ring and fluoroethyl tail of GTP-1 are parallel to the filament and project across two \u03b2-strands, appearing to contact the sidechain and backbone of Gln351 in both strands.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Microtubule-associated protein tau",
+            "warnings": []
+          },
+          {
+            "article_id": "mapt-8uq7-article-0003",
+            "article_title": "Stacked binding of a PET ligand to Alzheimer's tau paired helical filaments",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0003-0007",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "GLN",
+            "residue_number": 351,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Gln351",
+            "section_title": "GTP-1 pi-stacking complements small molecule-protein interactions",
+            "source_filename": "mapt_article3.pdf",
+            "source_text": "The oxygen of the Gln351 sidechain is well positioned to make a noncanonical hydrogen bond with the C-H bond of the beta carbon of the fluoroethyl tail, which points toward the fibril backbone.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Microtubule-associated protein tau",
+            "warnings": []
+          },
+          {
+            "article_id": "mapt-8uq7-article-0003",
+            "article_title": "Stacked binding of a PET ligand to Alzheimer's tau paired helical filaments",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0003-0009",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "GLN",
+            "residue_number": 351,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Gln351",
+            "section_title": "4 Fig. 4 |",
+            "source_filename": "mapt_article3.pdf",
+            "source_text": "a The ligand binding pocket of GTP-1 is highlighted in gold, and the specific residues forming the binding pocket (Gln351, Lys353, Asp358, and Ile360) are shown.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Microtubule-associated protein tau",
+            "warnings": []
+          }
+        ],
+        "evidence_types": [
+          "ligand_or_substrate_contact"
+        ],
+        "experimental_methods": [],
+        "explicitly_reported_chains": [],
+        "ligand_or_substrate_contact_support": true,
+        "mutagenesis_support": false,
+        "normalized_label": "GLN351",
+        "regulatory_or_allosteric_support": false,
+        "residue_name": "GLN",
+        "residue_number": 351,
+        "review_support": false,
+        "source_sections": [
+          "4 Fig. 4 |",
+          "GTP-1 pi-stacking complements small molecule-protein interactions"
+        ],
+        "support_category": "primary_experimental",
+        "supporting_article_count": 1,
+        "supporting_article_ids": [
+          "mapt-8uq7-article-0003"
+        ],
+        "target_id": "mapt-8uq7",
+        "total_mentions": 3,
+        "unique_residue_id": "mapt-8uq7:GLN351",
+        "warnings": []
+      },
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "unique_residue_id": "mapt-8uq7:GLN351"
+    },
+    {
+      "ambiguity_flag": true,
+      "candidate_mappings": [
+        {
+          "chain_id": "A",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "LYS353",
+          "residue_name": "LYS",
+          "residue_number": 353,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "B",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "LYS353",
+          "residue_name": "LYS",
+          "residue_number": 353,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "C",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "LYS353",
+          "residue_name": "LYS",
+          "residue_number": 353,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "D",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "LYS353",
+          "residue_name": "LYS",
+          "residue_number": 353,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "E",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "LYS353",
+          "residue_name": "LYS",
+          "residue_number": 353,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "F",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "LYS353",
+          "residue_name": "LYS",
+          "residue_number": 353,
+          "sequence_alignment_position": null
+        }
+      ],
+      "insertion_code": null,
+      "literature_residue_name": "LYS",
+      "literature_residue_number": 353,
+      "mapped_chain": null,
+      "mapped_normalized_label": null,
+      "mapped_pdb_residue_name": null,
+      "mapped_pdb_residue_number": null,
+      "mapping_confidence": null,
+      "mapping_method": null,
+      "mapping_status": "ambiguous",
+      "mapping_warnings": [
+        "accepted_direct_numbering_fallback",
+        "multiple compatible chain mappings"
+      ],
+      "normalized_literature_label": "LYS353",
+      "residue_identity_agreement": null,
+      "sequence_alignment_position": null,
+      "source_unique_residue": {
+        "catalytic_or_functional_support": false,
+        "computational_support": false,
+        "conflicts": [],
+        "crystallographic_support": false,
+        "evidence_record_ids": [
+          "evidence-0003-0004",
+          "evidence-0003-0005",
+          "evidence-0003-0010"
+        ],
+        "evidence_records": [
+          {
+            "article_id": "mapt-8uq7-article-0003",
+            "article_title": "Stacked binding of a PET ligand to Alzheimer's tau paired helical filaments",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0003-0004",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "LYS",
+            "residue_number": 353,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Lys353",
+            "section_title": "GTP-1 pi-stacking complements small molecule-protein interactions",
+            "source_filename": "mapt_article3.pdf",
+            "source_text": "Lys353 lies at the base of the concave binding groove, where it forms a bifurcated hydrogen bond with the benzimidazole nitrogen (2.8 \u00c5 N-N distance) and the pyrimido nitrogen (3.4 \u00c5) of GTP-1, satisfying the hydrogen bonding potential of the buried polar atoms within the tricyclic aromatic ring.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Microtubule-associated protein tau",
+            "warnings": []
+          },
+          {
+            "article_id": "mapt-8uq7-article-0003",
+            "article_title": "Stacked binding of a PET ligand to Alzheimer's tau paired helical filaments",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0003-0005",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "LYS",
+            "residue_number": 353,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Lys353",
+            "section_title": "GTP-1 pi-stacking complements small molecule-protein interactions",
+            "source_filename": "mapt_article3.pdf",
+            "source_text": "Lys353 also completes its hydrogen bonding potential by forming a strong salt bridge with Asp358 in the same strand and a weaker hydrogen bond with Asp358 in the adjacent strand.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Microtubule-associated protein tau",
+            "warnings": []
+          },
+          {
+            "article_id": "mapt-8uq7-article-0003",
+            "article_title": "Stacked binding of a PET ligand to Alzheimer's tau paired helical filaments",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0003-0010",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "LYS",
+            "residue_number": 353,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Lys353",
+            "section_title": "4 Fig. 4 |",
+            "source_filename": "mapt_article3.pdf",
+            "source_text": "a The ligand binding pocket of GTP-1 is highlighted in gold, and the specific residues forming the binding pocket (Gln351, Lys353, Asp358, and Ile360) are shown.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Microtubule-associated protein tau",
+            "warnings": []
+          }
+        ],
+        "evidence_types": [
+          "ligand_or_substrate_contact"
+        ],
+        "experimental_methods": [],
+        "explicitly_reported_chains": [],
+        "ligand_or_substrate_contact_support": true,
+        "mutagenesis_support": false,
+        "normalized_label": "LYS353",
+        "regulatory_or_allosteric_support": false,
+        "residue_name": "LYS",
+        "residue_number": 353,
+        "review_support": false,
+        "source_sections": [
+          "4 Fig. 4 |",
+          "GTP-1 pi-stacking complements small molecule-protein interactions"
+        ],
+        "support_category": "primary_experimental",
+        "supporting_article_count": 1,
+        "supporting_article_ids": [
+          "mapt-8uq7-article-0003"
+        ],
+        "target_id": "mapt-8uq7",
+        "total_mentions": 3,
+        "unique_residue_id": "mapt-8uq7:LYS353",
+        "warnings": []
+      },
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "unique_residue_id": "mapt-8uq7:LYS353"
+    },
+    {
+      "ambiguity_flag": true,
+      "candidate_mappings": [
+        {
+          "chain_id": "A",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ASP358",
+          "residue_name": "ASP",
+          "residue_number": 358,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "B",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ASP358",
+          "residue_name": "ASP",
+          "residue_number": 358,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "C",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ASP358",
+          "residue_name": "ASP",
+          "residue_number": 358,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "D",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ASP358",
+          "residue_name": "ASP",
+          "residue_number": 358,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "E",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ASP358",
+          "residue_name": "ASP",
+          "residue_number": 358,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "F",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ASP358",
+          "residue_name": "ASP",
+          "residue_number": 358,
+          "sequence_alignment_position": null
+        }
+      ],
+      "insertion_code": null,
+      "literature_residue_name": "ASP",
+      "literature_residue_number": 358,
+      "mapped_chain": null,
+      "mapped_normalized_label": null,
+      "mapped_pdb_residue_name": null,
+      "mapped_pdb_residue_number": null,
+      "mapping_confidence": null,
+      "mapping_method": null,
+      "mapping_status": "ambiguous",
+      "mapping_warnings": [
+        "accepted_direct_numbering_fallback",
+        "multiple compatible chain mappings"
+      ],
+      "normalized_literature_label": "ASP358",
+      "residue_identity_agreement": null,
+      "sequence_alignment_position": null,
+      "source_unique_residue": {
+        "catalytic_or_functional_support": false,
+        "computational_support": false,
+        "conflicts": [],
+        "crystallographic_support": false,
+        "evidence_record_ids": [
+          "evidence-0003-0006",
+          "evidence-0003-0011"
+        ],
+        "evidence_records": [
+          {
+            "article_id": "mapt-8uq7-article-0003",
+            "article_title": "Stacked binding of a PET ligand to Alzheimer's tau paired helical filaments",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0003-0006",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "ASP",
+            "residue_number": 358,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Asp358",
+            "section_title": "GTP-1 pi-stacking complements small molecule-protein interactions",
+            "source_filename": "mapt_article3.pdf",
+            "source_text": "Lys353 also completes its hydrogen bonding potential by forming a strong salt bridge with Asp358 in the same strand and a weaker hydrogen bond with Asp358 in the adjacent strand.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Microtubule-associated protein tau",
+            "warnings": []
+          },
+          {
+            "article_id": "mapt-8uq7-article-0003",
+            "article_title": "Stacked binding of a PET ligand to Alzheimer's tau paired helical filaments",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0003-0011",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "ASP",
+            "residue_number": 358,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Asp358",
+            "section_title": "4 Fig. 4 |",
+            "source_filename": "mapt_article3.pdf",
+            "source_text": "a The ligand binding pocket of GTP-1 is highlighted in gold, and the specific residues forming the binding pocket (Gln351, Lys353, Asp358, and Ile360) are shown.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Microtubule-associated protein tau",
+            "warnings": []
+          }
+        ],
+        "evidence_types": [
+          "ligand_or_substrate_contact"
+        ],
+        "experimental_methods": [],
+        "explicitly_reported_chains": [],
+        "ligand_or_substrate_contact_support": true,
+        "mutagenesis_support": false,
+        "normalized_label": "ASP358",
+        "regulatory_or_allosteric_support": false,
+        "residue_name": "ASP",
+        "residue_number": 358,
+        "review_support": false,
+        "source_sections": [
+          "4 Fig. 4 |",
+          "GTP-1 pi-stacking complements small molecule-protein interactions"
+        ],
+        "support_category": "primary_experimental",
+        "supporting_article_count": 1,
+        "supporting_article_ids": [
+          "mapt-8uq7-article-0003"
+        ],
+        "target_id": "mapt-8uq7",
+        "total_mentions": 2,
+        "unique_residue_id": "mapt-8uq7:ASP358",
+        "warnings": []
+      },
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "unique_residue_id": "mapt-8uq7:ASP358"
+    },
+    {
+      "ambiguity_flag": true,
+      "candidate_mappings": [
+        {
+          "chain_id": "A",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ILE360",
+          "residue_name": "ILE",
+          "residue_number": 360,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "B",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ILE360",
+          "residue_name": "ILE",
+          "residue_number": 360,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "C",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ILE360",
+          "residue_name": "ILE",
+          "residue_number": 360,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "D",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ILE360",
+          "residue_name": "ILE",
+          "residue_number": 360,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "E",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ILE360",
+          "residue_name": "ILE",
+          "residue_number": 360,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "F",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ILE360",
+          "residue_name": "ILE",
+          "residue_number": 360,
+          "sequence_alignment_position": null
+        }
+      ],
+      "insertion_code": null,
+      "literature_residue_name": "ILE",
+      "literature_residue_number": 360,
+      "mapped_chain": null,
+      "mapped_normalized_label": null,
+      "mapped_pdb_residue_name": null,
+      "mapped_pdb_residue_number": null,
+      "mapping_confidence": null,
+      "mapping_method": null,
+      "mapping_status": "ambiguous",
+      "mapping_warnings": [
+        "accepted_direct_numbering_fallback",
+        "multiple compatible chain mappings"
+      ],
+      "normalized_literature_label": "ILE360",
+      "residue_identity_agreement": null,
+      "sequence_alignment_position": null,
+      "source_unique_residue": {
+        "catalytic_or_functional_support": false,
+        "computational_support": false,
+        "conflicts": [],
+        "crystallographic_support": false,
+        "evidence_record_ids": [
+          "evidence-0003-0012"
+        ],
+        "evidence_records": [
+          {
+            "article_id": "mapt-8uq7-article-0003",
+            "article_title": "Stacked binding of a PET ligand to Alzheimer's tau paired helical filaments",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0003-0012",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "ILE",
+            "residue_number": 360,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Ile360",
+            "section_title": "4 Fig. 4 |",
+            "source_filename": "mapt_article3.pdf",
+            "source_text": "a The ligand binding pocket of GTP-1 is highlighted in gold, and the specific residues forming the binding pocket (Gln351, Lys353, Asp358, and Ile360) are shown.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Microtubule-associated protein tau",
+            "warnings": []
+          }
+        ],
+        "evidence_types": [
+          "ligand_or_substrate_contact"
+        ],
+        "experimental_methods": [],
+        "explicitly_reported_chains": [],
+        "ligand_or_substrate_contact_support": true,
+        "mutagenesis_support": false,
+        "normalized_label": "ILE360",
+        "regulatory_or_allosteric_support": false,
+        "residue_name": "ILE",
+        "residue_number": 360,
+        "review_support": false,
+        "source_sections": [
+          "4 Fig. 4 |"
+        ],
+        "support_category": "primary_experimental",
+        "supporting_article_count": 1,
+        "supporting_article_ids": [
+          "mapt-8uq7-article-0003"
+        ],
+        "target_id": "mapt-8uq7",
+        "total_mentions": 1,
+        "unique_residue_id": "mapt-8uq7:ILE360",
+        "warnings": []
+      },
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "unique_residue_id": "mapt-8uq7:ILE360"
+    }
+  ]
+}

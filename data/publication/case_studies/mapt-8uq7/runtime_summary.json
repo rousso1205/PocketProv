@@ -1,0 +1,82 @@
+{
+  "generated_artifact_count": 80,
+  "generated_at": "2026-08-26T02:33:38+00:00",
+  "input_pdf_count": 4,
+  "peak_memory_unavailable_reason": "not_recorded_without_invasive_instrumentation",
+  "platform": {
+    "machine": "AMD64",
+    "python": "3.13.13",
+    "release": "11",
+    "system": "Windows"
+  },
+  "stage_runtimes": [
+    {
+      "duration_seconds": 431.460343,
+      "stage_name": "literature_ingestion",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.294534,
+      "stage_name": "evidence_extraction",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.038863,
+      "stage_name": "evidence_consolidation",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.299403,
+      "stage_name": "residue_mapping",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 78.139547,
+      "stage_name": "fpocket_export",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.194445,
+      "stage_name": "evidence_geometry_matching",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.057417,
+      "stage_name": "explainable_ranking",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.215263,
+      "stage_name": "grid_generation",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.123885,
+      "stage_name": "retrospective_validation",
+      "status": "failed",
+      "warning": "could not load post-hoc validation_reference.json"
+    },
+    {
+      "duration_seconds": 0.074909,
+      "stage_name": "figure_export",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.209873,
+      "stage_name": "case_study_report",
+      "status": "succeeded",
+      "warning": null
+    }
+  ],
+  "target_id": "mapt-8uq7",
+  "total_runtime_seconds": 511.115361
+}

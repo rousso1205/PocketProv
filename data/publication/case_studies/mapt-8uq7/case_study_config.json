@@ -1,0 +1,52 @@
+{
+    "case_study_id":  "mapt-8uq7",
+    "case_study_root":  "data/publication/case_studies/mapt-8uq7",
+    "figures_directory":  "figures",
+    "frozen_benchmark_policy":  "do_not_modify",
+    "input_directory":  "input",
+    "literature_pdf_paths":  [
+                                 "input/mapt_article1.pdf",
+                                 "input/mapt_article2.pdf",
+                                 "input/mapt_article3.pdf",
+                                 "input/mapt_article4.pdf"
+                             ],
+    "literature_files":  [
+                             "input/mapt_article1.pdf",
+                             "input/mapt_article2.pdf",
+                             "input/mapt_article3.pdf",
+                             "input/mapt_article4.pdf"
+                         ],
+    "notes":  [
+                  "Isolated publication case-study configuration.",
+                  "Known binding residues and ligands are post-hoc only.",
+                  "Frozen benchmark outputs must not be modified.",
+                  "MAPT/8UQ7 is a noncanonical fibril or cleft stress-test case."
+              ],
+    "production_expected_residues_policy":  "not_configured",
+    "requested_pdb":  "8UQ7",
+    "stage8_output_directory":  "stage8",
+    "structure_path":  "input/8UQ7.pdb",
+    "target_config":  {
+                          "expected_residues":  [
+
+                                                ],
+                          "gene_symbol":  "MAPT",
+                          "retrospective_ligand_metadata":  {
+
+                                                            },
+                          "target_aliases":  [
+                                                 "MAPT",
+                                                 "Tau",
+                                                 "tau protein",
+                                                 "microtubule-associated protein tau",
+                                                 "PHF tau"
+                                             ],
+                          "target_id":  "mapt-8uq7",
+                          "target_name":  "Microtubule-associated protein tau",
+                          "target_sequence":  null,
+                          "target_sequence_id":  null,
+                          "uniprot_id":  "P10636"
+                      },
+    "validation_directory":  "validation",
+    "validation_metadata_policy":  "post_hoc_only"
+}

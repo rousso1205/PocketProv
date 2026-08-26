@@ -1,0 +1,2356 @@
+{
+  "ranking_table": [
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.091,
+      "f1": 0.26666666666666666,
+      "final_rank": 1,
+      "fpocket_native_rank": 1,
+      "fpocket_score": 1.0,
+      "geometry_score": 1.0,
+      "jaccard": 0.2222222222222222,
+      "matched_article_count": 1,
+      "pocket_id": "pocket1",
+      "precision": 0.2222222222222222,
+      "production_explanation": "pocket1 is a unmerged pocket with ranking score 0.273049 labelled score_not_probability; strongest evidence is literature_recall; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.2730486111111111,
+      "rankable": true,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.12499999999999999,
+          "contribution_unavailable": null,
+          "normalized_value": 0.3333333333333333,
+          "raw_value": 0.3333333333333333,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.05555555555555555,
+          "contribution_unavailable": null,
+          "normalized_value": 0.2222222222222222,
+          "raw_value": 0.2222222222222222,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.05555555555555555,
+          "contribution_unavailable": null,
+          "normalized_value": 0.2222222222222222,
+          "raw_value": 0.2222222222222222,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.03125,
+          "contribution_unavailable": null,
+          "normalized_value": 0.5,
+          "raw_value": 0.5,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 0.0056875,
+          "contribution_unavailable": null,
+          "normalized_value": 0.091,
+          "raw_value": 0.091,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.26666666666666666,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 1.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.5,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.5,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.3333333333333333,
+      "rejection_reason": "jaccard_below_threshold",
+      "selected": true
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.09,
+      "f1": 0.26666666666666666,
+      "final_rank": 2,
+      "fpocket_native_rank": 2,
+      "fpocket_score": 1.0,
+      "geometry_score": 1.0,
+      "jaccard": 0.2222222222222222,
+      "matched_article_count": 1,
+      "pocket_id": "pocket2",
+      "precision": 0.2222222222222222,
+      "production_explanation": "pocket2 is a unmerged pocket with ranking score 0.272986 labelled score_not_probability; strongest evidence is literature_recall; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.2729861111111111,
+      "rankable": true,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.12499999999999999,
+          "contribution_unavailable": null,
+          "normalized_value": 0.3333333333333333,
+          "raw_value": 0.3333333333333333,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.05555555555555555,
+          "contribution_unavailable": null,
+          "normalized_value": 0.2222222222222222,
+          "raw_value": 0.2222222222222222,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.05555555555555555,
+          "contribution_unavailable": null,
+          "normalized_value": 0.2222222222222222,
+          "raw_value": 0.2222222222222222,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.03125,
+          "contribution_unavailable": null,
+          "normalized_value": 0.5,
+          "raw_value": 0.5,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 0.005624999999999999,
+          "contribution_unavailable": null,
+          "normalized_value": 0.09,
+          "raw_value": 0.09,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.26666666666666666,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 1.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.5,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.5,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.3333333333333333,
+      "rejection_reason": "jaccard_below_threshold",
+      "selected": false
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.001,
+      "f1": null,
+      "final_rank": null,
+      "fpocket_native_rank": 3,
+      "fpocket_score": 0.0,
+      "geometry_score": 0.0,
+      "jaccard": 0.0,
+      "matched_article_count": 0,
+      "pocket_id": "pocket3",
+      "precision": 0.0,
+      "production_explanation": "pocket3 is a unmerged pocket with ranking score 0.015688 labelled score_not_probability; strongest evidence is fpocket_score; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.0156875,
+      "rankable": false,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.015625,
+          "contribution_unavailable": null,
+          "normalized_value": 0.25,
+          "raw_value": 0.25,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 6.25e-05,
+          "contribution_unavailable": null,
+          "normalized_value": 0.001,
+          "raw_value": 0.001,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "selected": false
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.684,
+      "f1": 0.14285714285714288,
+      "final_rank": 5,
+      "fpocket_native_rank": 4,
+      "fpocket_score": 1.0,
+      "geometry_score": 1.0,
+      "jaccard": 0.09090909090909091,
+      "matched_article_count": 1,
+      "pocket_id": "pocket4",
+      "precision": 0.125,
+      "production_explanation": "pocket4 is a unmerged pocket with ranking score 0.190477 labelled score_not_probability; strongest evidence is literature_recall; weak evidence: candidate_precision, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.19047727272727272,
+      "rankable": true,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.06249999999999999,
+          "contribution_unavailable": null,
+          "normalized_value": 0.16666666666666666,
+          "raw_value": 0.16666666666666666,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.03125,
+          "contribution_unavailable": null,
+          "normalized_value": 0.125,
+          "raw_value": 0.125,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.022727272727272728,
+          "contribution_unavailable": null,
+          "normalized_value": 0.09090909090909091,
+          "raw_value": 0.09090909090909091,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.03125,
+          "contribution_unavailable": null,
+          "normalized_value": 0.5,
+          "raw_value": 0.5,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 0.042749999999999996,
+          "contribution_unavailable": null,
+          "normalized_value": 0.684,
+          "raw_value": 0.684,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.14285714285714288,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 1.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.25,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.25,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.16666666666666666,
+      "rejection_reason": "jaccard_below_threshold",
+      "selected": false
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.026,
+      "f1": 0.26666666666666666,
+      "final_rank": 3,
+      "fpocket_native_rank": 5,
+      "fpocket_score": 0.0,
+      "geometry_score": 0.0,
+      "jaccard": 0.2222222222222222,
+      "matched_article_count": 1,
+      "pocket_id": "pocket5",
+      "precision": 0.2222222222222222,
+      "production_explanation": "pocket5 is a unmerged pocket with ranking score 0.253361 labelled score_not_probability; strongest evidence is literature_recall; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.2533611111111111,
+      "rankable": true,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.12499999999999999,
+          "contribution_unavailable": null,
+          "normalized_value": 0.3333333333333333,
+          "raw_value": 0.3333333333333333,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.05555555555555555,
+          "contribution_unavailable": null,
+          "normalized_value": 0.2222222222222222,
+          "raw_value": 0.2222222222222222,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.05555555555555555,
+          "contribution_unavailable": null,
+          "normalized_value": 0.2222222222222222,
+          "raw_value": 0.2222222222222222,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.015625,
+          "contribution_unavailable": null,
+          "normalized_value": 0.25,
+          "raw_value": 0.25,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 0.001625,
+          "contribution_unavailable": null,
+          "normalized_value": 0.026,
+          "raw_value": 0.026,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.26666666666666666,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 1.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.3333333333333333,
+      "rejection_reason": "jaccard_below_threshold",
+      "selected": false
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.001,
+      "f1": null,
+      "final_rank": null,
+      "fpocket_native_rank": 6,
+      "fpocket_score": 0.0,
+      "geometry_score": 0.0,
+      "jaccard": 0.0,
+      "matched_article_count": 0,
+      "pocket_id": "pocket6",
+      "precision": 0.0,
+      "production_explanation": "pocket6 is a unmerged pocket with ranking score 0.015688 labelled score_not_probability; strongest evidence is fpocket_score; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.0156875,
+      "rankable": false,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.015625,
+          "contribution_unavailable": null,
+          "normalized_value": 0.25,
+          "raw_value": 0.25,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 6.25e-05,
+          "contribution_unavailable": null,
+          "normalized_value": 0.001,
+          "raw_value": 0.001,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "selected": false
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.001,
+      "f1": null,
+      "final_rank": null,
+      "fpocket_native_rank": 7,
+      "fpocket_score": -1.0,
+      "geometry_score": -1.0,
+      "jaccard": 0.0,
+      "matched_article_count": 0,
+      "pocket_id": "pocket7",
+      "precision": 0.0,
+      "production_explanation": "pocket7 is a unmerged pocket with ranking score 0.000063 labelled score_not_probability; strongest evidence is druggability_score; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 6.25e-05,
+      "rankable": false,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 6.25e-05,
+          "contribution_unavailable": null,
+          "normalized_value": 0.001,
+          "raw_value": 0.001,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "selected": false
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.002,
+      "f1": null,
+      "final_rank": null,
+      "fpocket_native_rank": 8,
+      "fpocket_score": 0.0,
+      "geometry_score": 0.0,
+      "jaccard": 0.0,
+      "matched_article_count": 0,
+      "pocket_id": "pocket8",
+      "precision": 0.0,
+      "production_explanation": "pocket8 is a unmerged pocket with ranking score 0.015750 labelled score_not_probability; strongest evidence is fpocket_score; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.01575,
+      "rankable": false,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.015625,
+          "contribution_unavailable": null,
+          "normalized_value": 0.25,
+          "raw_value": 0.25,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 0.000125,
+          "contribution_unavailable": null,
+          "normalized_value": 0.002,
+          "raw_value": 0.002,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "selected": false
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.538,
+      "f1": 0.14285714285714288,
+      "final_rank": 6,
+      "fpocket_native_rank": 9,
+      "fpocket_score": 1.0,
+      "geometry_score": 1.0,
+      "jaccard": 0.09090909090909091,
+      "matched_article_count": 1,
+      "pocket_id": "pocket9",
+      "precision": 0.125,
+      "production_explanation": "pocket9 is a unmerged pocket with ranking score 0.181352 labelled score_not_probability; strongest evidence is literature_recall; weak evidence: candidate_precision, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.18135227272727272,
+      "rankable": true,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.06249999999999999,
+          "contribution_unavailable": null,
+          "normalized_value": 0.16666666666666666,
+          "raw_value": 0.16666666666666666,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.03125,
+          "contribution_unavailable": null,
+          "normalized_value": 0.125,
+          "raw_value": 0.125,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.022727272727272728,
+          "contribution_unavailable": null,
+          "normalized_value": 0.09090909090909091,
+          "raw_value": 0.09090909090909091,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.03125,
+          "contribution_unavailable": null,
+          "normalized_value": 0.5,
+          "raw_value": 0.5,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 0.033625,
+          "contribution_unavailable": null,
+          "normalized_value": 0.538,
+          "raw_value": 0.538,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.14285714285714288,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 1.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.25,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.25,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.16666666666666666,
+      "rejection_reason": "jaccard_below_threshold",
+      "selected": false
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.002,
+      "f1": null,
+      "final_rank": null,
+      "fpocket_native_rank": 10,
+      "fpocket_score": 2.0,
+      "geometry_score": 2.0,
+      "jaccard": 0.0,
+      "matched_article_count": 0,
+      "pocket_id": "pocket10",
+      "precision": 0.0,
+      "production_explanation": "pocket10 is a unmerged pocket with ranking score 0.047000 labelled score_not_probability; strongest evidence is fpocket_score; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.04700000000000001,
+      "rankable": false,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.04687500000000001,
+          "contribution_unavailable": null,
+          "normalized_value": 0.75,
+          "raw_value": 0.75,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 0.000125,
+          "contribution_unavailable": null,
+          "normalized_value": 0.002,
+          "raw_value": 0.002,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "selected": false
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.003,
+      "f1": 0.14285714285714288,
+      "final_rank": 8,
+      "fpocket_native_rank": 11,
+      "fpocket_score": 3.0,
+      "geometry_score": 3.0,
+      "jaccard": 0.07692307692307693,
+      "matched_article_count": 1,
+      "pocket_id": "pocket11",
+      "precision": 0.125,
+      "production_explanation": "pocket11 is a unmerged pocket with ranking score 0.175668 labelled score_not_probability; strongest evidence is fpocket_score; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.17566826923076923,
+      "rankable": true,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.06249999999999999,
+          "contribution_unavailable": null,
+          "normalized_value": 0.16666666666666666,
+          "raw_value": 0.16666666666666666,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.03125,
+          "contribution_unavailable": null,
+          "normalized_value": 0.125,
+          "raw_value": 0.125,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.019230769230769232,
+          "contribution_unavailable": null,
+          "normalized_value": 0.07692307692307693,
+          "raw_value": 0.07692307692307693,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.0625,
+          "contribution_unavailable": null,
+          "normalized_value": 1.0,
+          "raw_value": 1.0,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 0.0001875,
+          "contribution_unavailable": null,
+          "normalized_value": 0.003,
+          "raw_value": 0.003,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.14285714285714288,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 1.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.16666666666666666,
+      "rejection_reason": "jaccard_below_threshold",
+      "selected": false
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.17,
+      "f1": 0.15384615384615383,
+      "final_rank": 7,
+      "fpocket_native_rank": 12,
+      "fpocket_score": 2.0,
+      "geometry_score": 2.0,
+      "jaccard": 0.1,
+      "matched_article_count": 1,
+      "pocket_id": "pocket12",
+      "precision": 0.14285714285714285,
+      "production_explanation": "pocket12 is a unmerged pocket with ranking score 0.180714 labelled score_not_probability; strongest evidence is literature_recall; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.18071428571428572,
+      "rankable": true,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.06249999999999999,
+          "contribution_unavailable": null,
+          "normalized_value": 0.16666666666666666,
+          "raw_value": 0.16666666666666666,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.03571428571428571,
+          "contribution_unavailable": null,
+          "normalized_value": 0.14285714285714285,
+          "raw_value": 0.14285714285714285,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.025000000000000005,
+          "contribution_unavailable": null,
+          "normalized_value": 0.1,
+          "raw_value": 0.1,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.04687500000000001,
+          "contribution_unavailable": null,
+          "normalized_value": 0.75,
+          "raw_value": 0.75,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 0.010625,
+          "contribution_unavailable": null,
+          "normalized_value": 0.17,
+          "raw_value": 0.17,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.15384615384615383,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 1.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.25,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.25,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.16666666666666666,
+      "rejection_reason": "jaccard_below_threshold",
+      "selected": false
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.001,
+      "f1": null,
+      "final_rank": null,
+      "fpocket_native_rank": 13,
+      "fpocket_score": 0.0,
+      "geometry_score": 0.0,
+      "jaccard": 0.0,
+      "matched_article_count": 0,
+      "pocket_id": "pocket13",
+      "precision": 0.0,
+      "production_explanation": "pocket13 is a unmerged pocket with ranking score 0.015688 labelled score_not_probability; strongest evidence is fpocket_score; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.0156875,
+      "rankable": false,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.015625,
+          "contribution_unavailable": null,
+          "normalized_value": 0.25,
+          "raw_value": 0.25,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 6.25e-05,
+          "contribution_unavailable": null,
+          "normalized_value": 0.001,
+          "raw_value": 0.001,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "selected": false
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.0,
+      "f1": null,
+      "final_rank": null,
+      "fpocket_native_rank": 14,
+      "fpocket_score": 2.0,
+      "geometry_score": 2.0,
+      "jaccard": 0.0,
+      "matched_article_count": 0,
+      "pocket_id": "pocket14",
+      "precision": 0.0,
+      "production_explanation": "pocket14 is a unmerged pocket with ranking score 0.046875 labelled score_not_probability; strongest evidence is fpocket_score; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.04687500000000001,
+      "rankable": false,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.04687500000000001,
+          "contribution_unavailable": null,
+          "normalized_value": 0.75,
+          "raw_value": 0.75,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "selected": false
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.004,
+      "f1": 0.26666666666666666,
+      "final_rank": 4,
+      "fpocket_native_rank": 15,
+      "fpocket_score": 0.0,
+      "geometry_score": 0.0,
+      "jaccard": 0.2222222222222222,
+      "matched_article_count": 1,
+      "pocket_id": "pocket15",
+      "precision": 0.2222222222222222,
+      "production_explanation": "pocket15 is a unmerged pocket with ranking score 0.251986 labelled score_not_probability; strongest evidence is literature_recall; weak evidence: candidate_precision, druggability_score, fpocket_score, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.2519861111111111,
+      "rankable": true,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.12499999999999999,
+          "contribution_unavailable": null,
+          "normalized_value": 0.3333333333333333,
+          "raw_value": 0.3333333333333333,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.05555555555555555,
+          "contribution_unavailable": null,
+          "normalized_value": 0.2222222222222222,
+          "raw_value": 0.2222222222222222,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.05555555555555555,
+          "contribution_unavailable": null,
+          "normalized_value": 0.2222222222222222,
+          "raw_value": 0.2222222222222222,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.015625,
+          "contribution_unavailable": null,
+          "normalized_value": 0.25,
+          "raw_value": 0.25,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 0.00025,
+          "contribution_unavailable": null,
+          "normalized_value": 0.004,
+          "raw_value": 0.004,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.26666666666666666,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 1.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.3333333333333333,
+      "rejection_reason": "jaccard_below_threshold",
+      "selected": false
+    },
+    {
+      "accepted": false,
+      "descriptive_metric_names": [
+        "f1",
+        "matched_article_count",
+        "primary_experimental_recall",
+        "crystallographic_recall",
+        "mutagenesis_recall",
+        "ligand_contact_recall"
+      ],
+      "druggability_score": 0.0,
+      "f1": null,
+      "final_rank": null,
+      "fpocket_native_rank": 16,
+      "fpocket_score": 2.0,
+      "geometry_score": 2.0,
+      "jaccard": 0.0,
+      "matched_article_count": 0,
+      "pocket_id": "pocket16",
+      "precision": 0.0,
+      "production_explanation": "pocket16 is a unmerged pocket with ranking score 0.046875 labelled score_not_probability; strongest evidence is fpocket_score; weak evidence: candidate_precision, druggability_score, jaccard_similarity, literature_recall; missing evidence: evidence_completeness, mapping_quality; mapping ambiguity is not indicated; Fpocket descriptor incompleteness is not indicated; higher score outranks lower-scoring candidates through larger normalized contributions.",
+      "production_ranking_score": 0.04687500000000001,
+      "rankable": false,
+      "ranking_components": [
+        {
+          "component_name": "literature_recall",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.3
+        },
+        {
+          "component_name": "candidate_precision",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "jaccard_similarity",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.2
+        },
+        {
+          "component_name": "mapping_quality",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "evidence_completeness",
+          "contribution": null,
+          "contribution_unavailable": "missing",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": 0.1
+        },
+        {
+          "component_name": "fpocket_score",
+          "contribution": 0.04687500000000001,
+          "contribution_unavailable": null,
+          "normalized_value": 0.75,
+          "raw_value": 0.75,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "druggability_score",
+          "contribution": 0.0,
+          "contribution_unavailable": null,
+          "normalized_value": 0.0,
+          "raw_value": 0.0,
+          "used_in_ranking": true,
+          "weight": 0.05
+        },
+        {
+          "component_name": "f1",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "matched_article_count",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "primary_experimental_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "crystallographic_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "mutagenesis_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": null,
+          "used_in_ranking": false,
+          "weight": null
+        },
+        {
+          "component_name": "ligand_contact_recall",
+          "contribution": null,
+          "contribution_unavailable": "descriptive_metric_not_used_by_production_scorer",
+          "normalized_value": null,
+          "raw_value": 0.0,
+          "used_in_ranking": false,
+          "weight": null
+        }
+      ],
+      "ranking_score_label": "score_not_probability",
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "selected": false
+    }
+  ]
+}

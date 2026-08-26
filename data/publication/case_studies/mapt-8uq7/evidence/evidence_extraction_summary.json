@@ -1,0 +1,65 @@
+{
+  "article_qc_counts": {
+    "mapt-8uq7-article-0001": {
+      "ambiguous_unresolved_residues": 1,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 0,
+      "raw_residue_mentions": 1,
+      "substrate_peptide_residues": 0,
+      "target_mapping_eligible_residues": 0,
+      "target_protein_residues": 0
+    },
+    "mapt-8uq7-article-0002": {
+      "ambiguous_unresolved_residues": 12,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 3,
+      "raw_residue_mentions": 15,
+      "substrate_peptide_residues": 0,
+      "target_mapping_eligible_residues": 3,
+      "target_protein_residues": 3
+    },
+    "mapt-8uq7-article-0003": {
+      "ambiguous_unresolved_residues": 18,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 13,
+      "raw_residue_mentions": 27,
+      "substrate_peptide_residues": 0,
+      "target_mapping_eligible_residues": 9,
+      "target_protein_residues": 9
+    },
+    "mapt-8uq7-article-0004": {
+      "ambiguous_unresolved_residues": 13,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 2,
+      "raw_residue_mentions": 14,
+      "substrate_peptide_residues": 0,
+      "target_mapping_eligible_residues": 1,
+      "target_protein_residues": 1
+    }
+  },
+  "articles_available": 4,
+  "articles_processed": 4,
+  "articles_with_at_least_one_residue_record": 4,
+  "evidence_counts_by_article": {
+    "mapt-8uq7-article-0001": 1,
+    "mapt-8uq7-article-0002": 15,
+    "mapt-8uq7-article-0003": 27,
+    "mapt-8uq7-article-0004": 14
+  },
+  "evidence_counts_by_evidence_type": {
+    "computational_only": 7,
+    "ligand_or_substrate_contact": 9,
+    "uncertain": 41
+  },
+  "evidence_counts_by_experimental_method": {
+    "computational modeling": 6,
+    "cryo-EM": 3
+  },
+  "generated_at": "2026-08-26T02:32:18+00:00",
+  "rejected_or_uncertain_residue_mentions": 44,
+  "successfully_normalized_residue_mentions": 18,
+  "target_attributed_evidence_records": 13,
+  "target_id": "mapt-8uq7",
+  "total_residue_mentions": 57,
+  "warnings": []
+}

@@ -1,0 +1,21 @@
+{
+  "article_ids": [
+    "mapt-8uq7-article-0001",
+    "mapt-8uq7-article-0002",
+    "mapt-8uq7-article-0003",
+    "mapt-8uq7-article-0004"
+  ],
+  "generated_at": "2026-08-26T02:25:08+00:00",
+  "grobid_success_rate": 1.0,
+  "mean_sections_per_successfully_parsed_article": 21.25,
+  "pdfs_configured": 4,
+  "pdfs_failed": 0,
+  "pdfs_found": 4,
+  "pdfs_successfully_parsed": 4,
+  "requested_structure": "8UQ7",
+  "target_id": "mapt-8uq7",
+  "total_figure_captions": 17,
+  "total_parsed_sections": 85,
+  "total_table_captions": 0,
+  "warnings": []
+}

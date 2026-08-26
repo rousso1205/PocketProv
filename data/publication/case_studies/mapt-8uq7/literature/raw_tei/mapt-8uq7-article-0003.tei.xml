@@ -1,0 +1,1684 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Stacked binding of a PET ligand to Alzheimer&apos;s tau paired helical filaments</title>
+				<funder>
+					<orgName type="full">UCSF Neurodegenerative Disease Brain Bank</orgName>
+				</funder>
+				<funder ref="#_uZ4NhQC #_xmYnKq7 #_DHRdRqY #_JNMHeem">
+					<orgName type="full">National Institutes of Health</orgName>
+				</funder>
+				<funder ref="#_9uTrPmG">
+					<orgName type="full">Rainwater Charitable Foundation</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Gregory</forename><forename type="middle">E</forename><surname>Merz</surname></persName>
+							<idno type="ORCID">0000-0003-0842-4935</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Institute for Neurodegenerative Diseases</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Neurology</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Matthew</forename><forename type="middle">J</forename><surname>Chalkley</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Pharmaceutical Chemistry</orgName>
+								<orgName type="department" key="dep2">Cardiovascular Research Institute</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Sophia</forename><forename type="middle">K</forename><surname>Tan</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Pharmaceutical Chemistry</orgName>
+								<orgName type="department" key="dep2">Cardiovascular Research Institute</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Eric</forename><surname>Tse</surname></persName>
+							<idno type="ORCID">0000-0002-2082-9006</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Institute for Neurodegenerative Diseases</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Joanne</forename><surname>Lee</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute for Neurodegenerative Diseases</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Stanley</forename><forename type="middle">B</forename><surname>Prusiner</surname></persName>
+							<idno type="ORCID">0000-0003-1955-5498</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Institute for Neurodegenerative Diseases</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Neurology</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Biochemistry and Biophysics</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Nick</forename><forename type="middle">A</forename><surname>Paras</surname></persName>
+							<idno type="ORCID">0000-0001-5742-4056</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Institute for Neurodegenerative Diseases</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Neurology</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">William</forename><forename type="middle">F</forename><surname>Degrado</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute for Neurodegenerative Diseases</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Pharmaceutical Chemistry</orgName>
+								<orgName type="department" key="dep2">Cardiovascular Research Institute</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Daniel</forename><forename type="middle">R</forename><surname>Southworth</surname></persName>
+							<email>daniel.southworth@ucsf.edu</email>
+							<idno type="ORCID">0000-0001-7108-9389</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Institute for Neurodegenerative Diseases</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Biochemistry and Biophysics</orgName>
+								<orgName type="institution">University of California San Francisco</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Stacked binding of a PET ligand to Alzheimer&apos;s tau paired helical filaments</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">06498E48BBABD78CD8134B8393287BA3</idno>
+					<idno type="DOI">10.1038/s41467-023-38537-y</idno>
+					<note type="submission">Received: 22 December 2022 Accepted: 5 May 2023</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-08-26T02:32+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Accumulation of filamentous aggregates of tau protein in the brain is a pathological hallmark of Alzheimer's disease (AD) and many other neurodegenerative tauopathies. The filaments adopt disease-specific cross-β amyloid conformations that self-propagate and are implicated in neuronal loss. Development of molecular diagnostics and therapeutics is of critical importance. However, mechanisms of small molecule binding to the amyloid core is poorly understood. We used cryo-electron microscopy to determine a 2.7 Å structure of AD patient-derived tau paired-helical filaments bound to the PET ligand GTP-1. The compound is bound stoichiometrically at a single site along an exposed cleft of each protofilament in a stacked arrangement matching the fibril symmetry. Multiscale modeling reveals pi-pi aromatic interactions that pair favorably with the small molecule-protein contacts, supporting high specificity and affinity for the AD tau conformation. This binding mode offers critical insight into designing compounds to target different amyloid folds found across neurodegenerative diseases.</p><p>The abnormal accumulation of misfolded tau proteins in the brain occurs in a large (&gt;25) 1 subset of neurodegenerative diseases (NDs) known as tauopathies 2,3 , the most common and widely studied of which is Alzheimer's disease (AD) 4 . The spread of tau deposits, known as neurofibrillary tangles (NFTs) in AD, parallels neuronal loss and cognitive impairment <ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b5">6</ref> and serves as a marker for disease progression 7 . Moreover, accumulation and maturation of NFTs appear to be the final stages of a process in which soluble tau misfolds into amyloid filaments that self-propagate and transmit as prions across neurons via synaptic junctions 8 . Prions were first identified in the scrapie prion protein (PrP Sc ), which causes Creutzfeldt-Jakob (CJD), Gerstmann-Sträussler-Scheinker (GSS), and other incurable diseases <ref type="bibr" target="#b8">9,</ref><ref type="bibr" target="#b9">10</ref> in which amyloids also accumulate with disease progression. Cryo-electron microscopy (Cryo-EM) of tau filaments purified from postmortem patient brains with different NDs has revealed that the amyloid core adopts different cross-β sheet structural conformations comprised of the tau microtubule-binding repeat <ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref> . For example, AD filaments are comprised of 3 R and 4 R isoforms and adopt a C-shaped fold <ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b12">13</ref> , while in Pick's disease, 3 R tau forms an elongated J-shaped fold <ref type="bibr" target="#b11">12</ref> , and in corticobasal degeneration (CBD), 4 R tau adopts a four-layered β-strand arrangement 15 . These distinct structural conformations have opened up the possibility of binding small molecules to different tau filaments for disease-specific targeting; here, we determined a cryo-EM structure of a small molecule bound to tau that reveals a potential mechanism for achieving sitespecificity.</p><p>Small molecules that can discriminate among amyloid filaments <ref type="bibr" target="#b16">17,</ref><ref type="bibr" target="#b17">18</ref> , and even strains of the same prions <ref type="bibr" target="#b18">19,</ref><ref type="bibr" target="#b19">20</ref> , have been developed. However, the basis of this specificity is unknown. Despite this limitation, a number of promising tau-selective positron-emission tomography (PET) ligands for AD have been developed and tested in vivo <ref type="bibr" target="#b20">21</ref> . Many such molecules contain heterocyclic aromatic moieties,</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>including Tauvid, a first-generation tau PET ligand that is FDAapproved and clinically available <ref type="bibr" target="#b21">22</ref> . While second-generation PET tracers have been developed to reduce off-target binding and optimize pharmacokinetic properties <ref type="bibr" target="#b22">23,</ref><ref type="bibr" target="#b23">24</ref> , direct binding to disease-relevant tau filament folds is under characterized. Docking studies have predicted that PET tracers bind end-to-end with the plane of the aromatic rings parallel to the fibril axis <ref type="bibr" target="#b24">25,</ref><ref type="bibr" target="#b25">26</ref> , and a cryo-EM structure of the PET tracer APN-1607 at low resolution <ref type="bibr" target="#b26">27</ref> has been modeled to have the same orientation. Conversely, the cryo-EM structure of AD tau PHFs incubated with the green tea molecule Epigallocatechin gallate (EGCG, a compound known to disaggregate amyloid filaments in vitro) <ref type="bibr" target="#b27">28</ref> shows several unique densities along the filament surface, and model building indicated that the most well-defined density represented EGCG with aromatic rings stacked perpendicular to the fibril axis <ref type="bibr" target="#b28">29</ref> . However, the molecular details of the interactions were not well resolved based on the density and multiple binding sites.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>GTP-1 binds specifically to a unique cleft in tau AD PHFs</head><p>Using cryo-EM, we sought to determine the co-structure of AD tau filaments and GTP-1 (Genentech Tau Probe 1), a high affinity (11 nM K d ), second-generation tau PET tracer that is currently in clinical trials (Fig. <ref type="figure" target="#fig_0">1a</ref>) <ref type="bibr" target="#b29">30</ref> . Tau filament samples purified from postmortem frontal cortex tissue from a patient with AD (see Methods) <ref type="bibr" target="#b10">11</ref> showed high infectivity in a cell-based assay <ref type="bibr" target="#b30">31</ref> (Supplementary Fig. <ref type="figure" target="#fig_0">1</ref>) and were incubated with 20 μM GTP-1 prior to vitrification. The micrograph images and 2D classification reveal well-resolved filaments primarily in the PHF conformation, with crossover distances between 700 and 800 Å (Supplementary Fig. <ref type="figure" target="#fig_1">2</ref>). A minor population of straight filaments (SFs) was also identified; however, further structural characterization was not feasible due to limited abundance (Supplementary Fig. <ref type="figure" target="#fig_1">2</ref>). Using standard helical reconstruction methods (Supplementary Table <ref type="table">1</ref> and Methods), a structure of the PHF was determined with an overall resolution of 2.7 Å (Supplementary Fig. <ref type="figure" target="#fig_2">3a</ref>, <ref type="figure">b</ref>) and is comprised of two protofilaments related by two-fold symmetry with a 2.37 Å rise and 179.45°twist (Supplementary Table <ref type="table">1</ref>), consistent with previously reported structures of PHFs prepared from AD brain tissue <ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b12">13</ref> . The central region surrounding the protofilament interface is at the highest resolution at ~2.5 Å and the periphery is at ~3.2 Å, indicating high resolution across the β-sheet core, as evidenced by well-resolved side chain densities (Supplementary Fig. <ref type="figure" target="#fig_2">3c</ref>).</p><p>Remarkably, the structure reveals strong additional density that is indicative of the GTP-1 small molecule bound to a solvent-exposed cleft (Fig. <ref type="figure" target="#fig_0">1b</ref>, <ref type="figure">c</ref>). This density appears identical in both protofilaments, indicating equivalent binding, considering two-fold symmetry was not enforced in the refinement. While other densities are present around the filament core, these are poorly resolved in comparison and similar to previously reported tau filament structures (Supplementary Fig. <ref type="figure" target="#fig_3">4</ref>) <ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b12">13</ref> . Importantly, difference map analysis comparing the GTP-1 co-structure (tau PHF:GTP-1) to a previously determined PHF map (<ref type="url" target="https://www.ebi.ac.uk/emdb/EMD-0259">EMDB: 0259</ref>) <ref type="bibr" target="#b12">13</ref> identifies that this density is uniquely present (Fig. <ref type="figure" target="#fig_0">1d</ref>). Additional unresolved densities adjacent to the filament core are identical to those seen in previous PHF structures (Supplementary Fig. <ref type="figure" target="#fig_3">4</ref>). These densities are unknown but may represent neuronal metabolites or additional disordered regions of tau outside the structured core, as previously reported <ref type="bibr" target="#b10">11</ref> . The lack of additional sites of small molecule density in our structure establishes a specific, singlesite interaction by GTP-1 and contrasts with other structural studies showing more heterogeneous small molecule binding to tau PHFs <ref type="bibr" target="#b24">[25]</ref><ref type="bibr" target="#b25">[26]</ref><ref type="bibr" target="#b26">[27]</ref><ref type="bibr" target="#b28">29</ref> . Notably, the 20 μM GTP-1 concentration used is well above the measured IC 50 (22 nM) <ref type="bibr" target="#b29">30</ref> (see Methods), further supporting the specificity. The GTP-1 density reveals binding in a stacked, geometric repeat that precisely matches that of protein monomers in the fibril (Fig. <ref type="figure" target="#fig_0">1e</ref>). This arrangement is distinct from previous studies reporting binding end to end or parallel to the fibril axis <ref type="bibr" target="#b24">[25]</ref><ref type="bibr" target="#b25">[26]</ref><ref type="bibr" target="#b26">[27]</ref> but is similar to the stacked EGCG-tau model <ref type="bibr" target="#b28">29</ref> .</p><p>An atomic model of the tau portion of PHF:GTP-1 was achieved by docking and refinement of the previous PHF structure solved in the absence of an exogenous ligand (Fig. <ref type="figure" target="#fig_1">2a</ref>) <ref type="bibr" target="#b12">13</ref> . The protofilaments form the canonical C-shaped cross-β fold found in AD that is comprised of the 3 R and 4 R tau domains (residues 306-378) and interact laterally via the antiparallel PGGGQ motif (residues 332-336). The overall filament structure is nearly identical to previous structures of AD PHFs (α-carbon RMSD = 0.5 Å) (Supplementary Fig. <ref type="figure">5a</ref>). GTP-1 is bound in the cleft comprised of residues 351-360 (Fig. <ref type="figure" target="#fig_1">2A</ref>), adjacent to the three-strand β-helix (β5-7) in the protofilament. Small differences are seen in the sidechains of the residues lining the binding pocket, namely Gln351, Lys353, Asp358, and Ile360 (Supplementary Fig. <ref type="figure">5b</ref>).</p><p>Accurately modeling small molecule ligands is a notable challenge <ref type="bibr" target="#b31">32</ref> , and the tau PHF:GTP-1 structure presents additional difficulties due to the novel stacked arrangement of GTP-1 in which ligand-ligand interactions are likely making substantial contributions. Furthermore, while the tricyclic aromatic ring is rigid, the piperidine ring and fluoroethyl tail are highly flexible and difficult to model by standard methods (Supplementary Fig. <ref type="figure">6</ref>). Our best modeling approach resulted from a combination of molecular mechanics to generate different conformers and density functional theory to perform constrained optimizations of dimers to capture small molecule-small molecule interactions, followed by refinement with Phenix <ref type="bibr" target="#b32">33</ref> . The final modeled conformer yields excellent map-model agreement and is energetically reasonable (Fig. <ref type="figure" target="#fig_1">2b</ref>, Supplementary Fig. <ref type="figure">7</ref>, Supplementary Table <ref type="table">1</ref>, and Supplementary Dataset 1; see Methods). This map-model agreement, along with the fact that the ligand density has a similar resolution to the adjacent filament structure (~2.6 Å) and remains present at high sigma threshold values, indicates near-complete occupancy of GTP-1 (Supplementary Figs. <ref type="figure" target="#fig_2">3c</ref>, <ref type="figure" target="#fig_3">4b</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>GTP-1 pi-stacking complements small molecule-protein interactions</head><p>GTP-1 binds in the C-shaped groove of the PHF filament comprised of strands β6 and β7, which are separated by a kink at Gly355 that creates a concave cleft complementing the convex shape of the GTP-1 stack (Fig. <ref type="figure" target="#fig_1">2b</ref>). We identify that each molecule of GTP-1 binds across three βstrands, making direct contacts with Gln351 in strand 1, Gln351 and Lys353 in strand 2, and Ile360 in strand 3, as well as the backbone between Gln351 and Lys353 in strands 1 and 2 (Fig. <ref type="figure" target="#fig_1">2c</ref>). Notably, the piperidine ring and fluoroethyl tail of GTP-1 are parallel to the filament and project across two β-strands, appearing to contact the sidechain and backbone of Gln351 in both strands. Although the site is comprised of primarily polar residues, there is precise matching between apolar portions of the sidechains and those of the small molecule (Fig. <ref type="figure" target="#fig_1">2d</ref> and Supplementary Fig. <ref type="figure">8</ref>). The aliphatic carbon of Ile360 contacts C7 of the phenyl ring and the apolar carbons of the Gln353 sidechain line the section of the pocket occupied by the relatively nonpolar fluoroethyl tail. Specific hydrogen bonding interactions also make prominent contributions to the binding of GTP-1. Lys353 lies at the base of the concave binding groove, where it forms a bifurcated hydrogen bond with the benzimidazole nitrogen (2.8 Å N-N distance) and the pyrimido nitrogen (3.4 Å) of GTP-1, satisfying the hydrogen bonding potential of the buried polar atoms within the tricyclic aromatic ring. Lys353 also completes its hydrogen bonding potential by forming a strong salt bridge with Asp358 in the same strand and a weaker hydrogen bond with Asp358 in the adjacent strand. The oxygen of the Gln351 sidechain is well positioned to make a noncanonical hydrogen bond with the C-H bond of the beta carbon of the fluoroethyl tail, which points toward the fibril backbone. Indeed, when the proteinligand interaction energy is broken down on a per residue basis, these two residues contribute more than 50% of the overall interaction energy (Supplementary Table <ref type="table">2</ref>, note: these values do not account for desolvation effects). This tail orientation also allows for close van der Waals contacts with backbone atoms in two strands and for the interaction with the sidechain of Gln351 (Fig. <ref type="figure" target="#fig_1">2e</ref>). Overall, there is remarkable physiochemical and geometric complementarity between GTP-1 and the binding cleft of the tau filament, which is unique to this cleft (Supplementary Fig. <ref type="figure">8</ref>) and may explain the specificity of GTP-1 binding to this site.</p><p>Examining tau PHF:GTP-1, we observe that the GTP-1 heterocycles are situated at an optimal distance for pi-pi stacking (3.3-3.5 Å) <ref type="bibr" target="#b33">34</ref> , and GTP-1 forms an extended assembly scaffolded by the tau filament, reminiscent of supramolecular polymers that are highly cooperative <ref type="bibr" target="#b34">35</ref> . Unlike those molecules, GTP-1 contains both a rigid heteroaromatic and flexible nonaromatic region (aromatic: pyrimido[1,2-a]benzimidazole; nonaromatic: 2-fluoro-4-ethylpiperidine) (Fig. <ref type="figure" target="#fig_2">3a</ref>). To assess the favorability of these interactions, we performed Hartree-Fock London Dispersion calculations <ref type="bibr" target="#b35">36</ref> . Each region of GTP-1 makes distinct contributions to the overall interaction; the major component (16 kcal/ mol, 57%) indeed originates from the aromatic-aromatic interaction, whereas the smallest contribution comes from the cross interaction of the nonaromatic region with the aromatic region (5 kcal/mol, 18%), and the remainder comes from the nonaromatic-nonaromatic interaction (7 kcal/mol, 25%) (Fig. <ref type="figure" target="#fig_2">3b</ref>). Given that these subunits (aromatic and nonaromatic) have a similar surface area (340 Å 2 and 315 Å 2 , respectively), this speaks to the electronic favorability of stacking aromatic molecules as opposed to nonaromatic molecules. Moreover, this analysis does not consider entropic and hydrophobic contributions, which will also favor more rigid, aromatic molecules. The "tilt" angle of GTP-1, which leads to each compound crossing multiple tau strands, is congruent to that formed by the z-axis of the fibril, which is defined by a 4.77 Å repeat in this amyloid filament (note: helical twist is negligible over a short assembly) and the distance between two aromatic rings along the normal to the plane, typically most favorable between 3.3 and 3.5 Å. This angle is then described by a simple cosine relationship between these two distances, here 44°(Fig. <ref type="figure" target="#fig_2">3c</ref>, <ref type="figure">d</ref>). Given the commonality of these two constraints, we anticipate that the adoption of a tilted heterocycle relative to the amyloid backbone may prove to be a common motif for binding filament structures, as this allows for significant favorable pi-pi interactions between small molecules while maintaining the translational symmetry of the amyloid. Indeed, this arrangement was seen in the PET ligand flortaucipir bound to chronic traumatic encephalopathy (CTE) filaments <ref type="bibr" target="#b36">37</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>The tau PHF:GTP-1 structure suggests a potentially powerful strategy for the discovery and design of small molecules that bind with high affinity to amyloids in both a sequence-and conformation-specific manner. Filaments present a unique challenge for small-molecule design because their accessible surfaces tend to be relatively flat. This limits the amount of surface area potentially lost upon binding of a monomeric small molecule, hence the propensity for docking studies to show face-on binding of flat small molecules to the amyloid <ref type="bibr" target="#b24">25,</ref><ref type="bibr" target="#b25">26</ref> . However, the modeling of EGCG bound to one of the sites in tau PHFs by Eisenberg and colleagues indicates a similar ligand orientation to our tau PHF:GTP-1 model, in which the rings lie perpendicular to and match the symmetry of the fibril <ref type="bibr" target="#b28">29</ref> . Thus, this model, although at low resolution, suggests the potential generality of this motif. These structures suggest that this polymeric motif may have favorable filament binding properties, and we performed several calculations in an attempt to further examine this potential favorability. Although GTP-1 forms multiple productive contacts with the amyloid, the surface area lost upon binding a single monomer is negligible at 0.3 Å 2 . However, when two GTP-1 molecules stack, the overall loss of surface area increases to 85 Å 2 (most of which is the apolar face of GTP-1) and creates a large driving force associated with the burial of hydrophobic groups as additional monomers are added. That this effect is not observed when two monomers are separated by an unliganded binding site suggests the system may be cooperative (Supplementary Table <ref type="table">3</ref>). To further examine this cooperativity, we undertook singlepoint density functional theory (DFT) calculations for binding of one, two, and three molecules of GTP-1 to five strands of a truncated model (residues 351-360) of tau (Supplementary Fig. <ref type="figure">9</ref>). Although the accuracy of the calculations is intrinsically limited due to their static nature and lack of explicit solvation, potential trends can be gleaned. Notably, the binding energy of a single tracer against the five strands is the same in all three potential binding sites. For two tracers bound in adjacent sites, the energy is the sum of the small molecule-protein binding energies and the small molecule-small molecule dimerization energy, suggesting positive cooperativity. The same trends continue with three tracers (the minimal model for an extended stack), suggesting the calculations are relevant to the overall assembly. In contrast, two tracers separated by an unliganded binding site (a minimal model for sparse binding) shows no favorable small molecule-small molecule binding energy (Supplementary Table <ref type="table">3</ref>). While the concentration of GTP-1 (20 μM) used here is much higher than the likely concentration of free CNS drugs typically found in the brain (~30 nM-3.5 μM) <ref type="bibr" target="#b37">38</ref> , cooperative systems such as this that bury hydrophobic surface area are predicted to preferentially form large assemblies even at low concentrations <ref type="bibr" target="#b34">35</ref> . We also used molecular dynamics to simulate five stacked ligands centered in nine strands of both protofilaments and found the stacked assembly to be stable over 100 ns (Fig. <ref type="figure" target="#fig_2">3e</ref>). Throughout the simulation, the GTP-1:tau and GTP-1:GTP-1 interactions seen in the experimental structure were maintained, and no penetration of water was observed into the dry protein-small molecule interface, confirming the geometric and electrostatic complementarity of stacked GTP-1 with this binding groove (Fig. <ref type="figure" target="#fig_2">3f</ref>, Supplementary Dataset 2). Moreover, the observed behavior, that both small molecule-protein and small molecule-small molecule interactions are local and that the latter are positively cooperative, is analogous to other well-studied biological systems. These systems, including the random coil-to-helix transition of a polypeptide or the binding of dye molecules to DNA, are well described by mathematical models <ref type="bibr" target="#b38">[39]</ref><ref type="bibr" target="#b39">[40]</ref><ref type="bibr" target="#b40">[41]</ref> . This suggests a route forward to better understanding the thermodynamic and kinetic behavior of small molecule-amyloid interaction under physiological conditions. In addition to the tau PHF:EGCG and CTE-flortaucipir structures <ref type="bibr" target="#b28">29,</ref><ref type="bibr" target="#b36">37</ref> , templated assembly and symmetry matching have also been observed in the assemblies of similar aromatic molecules with globular proteins, although the limited size of the binding sites restricts the assembly size to a maximum of four molecules <ref type="bibr" target="#b41">[42]</ref><ref type="bibr" target="#b42">[43]</ref><ref type="bibr" target="#b43">[44]</ref> .</p><p>Rather than binding to a nondescript surface along a uniform βsheet, the strong geometric and physical complementarity between GTP-1 and this unique cleft likely imparts considerable specificity for AD filaments (Fig. <ref type="figure" target="#fig_3">4a</ref>). The local architecture of Gln351 to Ile360 that comprises the GTP-1 binding site is markedly different in filament structures of other tauopathies. In many cases, the key residues that form close contacts in the AD structure are either not solvent exposed or instead form a convex surface as opposed to the concave cleft suitable for binding. Although CTE protofilaments have a similar C-shaped architecture to AD, this region of the CTE filament structure is defined by a much shallower angle formed by the kink at Gly355. This causes Ile360 to shift ~3 Å further from Gln351 than in the AD structure, which would result in the loss of the apolar interaction between Ile360 and C7 of the GTP-1 phenyl ring (Fig. <ref type="figure" target="#fig_3">4b</ref>) that accounts for almost 20% of the ligand-protein interaction (Supplementary Table <ref type="table">2</ref>). Based on these structural differences, GTP-1 likely does not stack in this cleft of CTE filaments. While it is possible that GTP-1 binds to other β-sheet folds, it would likely involve an alternate mode of binding and different sequence elements within the tau filament structure.</p><p>The specific and stoichiometric binding of GTP-1 is distinct from established small molecule dyes, such as thioflavin T (ThT), that are known to heterogeneously bind many different types of amyloid folds <ref type="bibr" target="#b44">45,</ref><ref type="bibr" target="#b45">46</ref> . In crystal structures of ThT bound to soluble proteins <ref type="bibr" target="#b46">[47]</ref><ref type="bibr" target="#b47">[48]</ref><ref type="bibr" target="#b48">[49]</ref> , it is observed to dimerize in a head-to-tail fashion. HFLD calculations demonstrate that the observed dimers have similar interaction energies as observed for GTP-1 suggesting that ThT can likely stack in a manner similar to GTP-1 (Supplementary Fig. <ref type="figure" target="#fig_0">10</ref>). However, the geometric diversity of the observed structures likely due to the flatter nature of ThT is consistent with a variety of (stacked) binding modes being accessible. Moreover, in contrast to GTP-1 or flortaucipir, ThT lacks a strong hydrogen bond acceptor that could help localize the molecule to specific regions of the amyloid and seed stacking. As such, the ThT:filament stoichiometry is unknown, whereas we have shown that GTP-1 binds to AD PHF's in a 1:1 fashion. Thus, although GTP-1 does not possess intrinsic fluorescence, the development of fluorescent GTP-1 analogs with similar binding characteristics could serve as powerful biomarkers for the absolute quantification of PHFs in vivo or as biochemical tools for ex vivo experiments.</p><p>Symmetry matching, as observed in the structure of GTP-1 bound to PHFs from a patient with AD, may provide a powerful strategy to increase the druggability of available binding sites in filaments. In an emergent system such as this, small changes to the binding site likely confer a large effect on the binding of GTP-1. Thus, designing smallmolecule compounds with high specificity and affinity for a single site within the amyloid filament conformation may be feasible. This analysis suggests that in the development of future tools for diagnostics and, potentially, therapeutics, an emphasis should be placed on heterocycles that stack favorably in the context of the amyloid axial symmetry and on achieving shape and electrostatic synergy with the targeted binding cleft. Understanding not only the amyloid assembly as a supramolecular entity but also the small molecule, reveals a previously unknown route to designing amyloid filament binding small molecules.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethical review process and informed consent</head><p>Alzheimer's disease tissue was obtained from the UCSF Neurodegenerative Disease Brain Bank (NDBB). These experiments were approved by the NDBB Institutional Review Board 11-05588 and the UCSF Memory and Aging Center Autopsy Program Institutional Review Board 12-10512. This research was conducted in accordance with the principles of the Declaration of Helsinki. Informed consent was obtained from the patient's next of kin, including for identifying data to be shared with researchers using tissue obtained from the UCSF NDBB.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Experimental design</head><p>Samples were selected based on brain tissue availability and postmortem neuropathological examination. Sex was not considered in this study, as the structure of AD filaments does not vary by sex. Randomization and blinding were not performed in this study, as there was only one patient sample, with the sample size limited by tissue availability.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Purification of tau filaments</head><p>Filament purification was based on Fitzpatrick et al <ref type="bibr" target="#b10">11</ref> . Briefly, 5 g of fresh-frozen frontal cortex tissue from an 88-year-old male patient with Alzheimer's disease was homogenized at 10 mL/g of tissue in 10 mM Tris-HCl (pH 7.4), 800 mM NaCl, 1 mM EGTA, and 10% sucrose. The homogenate was centrifuged at 20,000 g for 10 minutes, and the supernatant was kept. The pellets were resuspended in 5 volumes of the same buffer, centrifuged again, and the 2 supernatants were combined. A final concentration of 1% N-laurosarcosinate (w/v) was added to the combined supernatant, and this mixture was incubated for 1 h at room temperature. It was then centrifuged at 100,000 g for 1 h, and the pellets were resuspended in 30 volumes of 10 mM Tris-HCl (pH 7.4), 800 mM NaCl, 1 mM EGTA, 5 mM EDTA, and 10% sucrose. This was followed by another centrifugation at 20,100 g for 30 minutes at 4 °C. The supernatant was kept and centrifuged at 100,000 g for 1 h, and the final pellet resuspended in 20 mM Tris-HCl (pH 7.4) and 100 mM NaCl at a concentration of 10 μL/g frozen tissue.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Negative stain imaging</head><p>Purified frontal cortex tissue was diluted 1:10 for a final concentration of 100 μL/g frozen tissue. 5 μL was added to a glow-discharged 400 mesh copper grid with a layer of amorphous carbon. After 30 seconds, the grid was blotted with filter paper, washed, and blotted twice with nanopore water. 5 μL of 0.75% uranyl formate was then added and blotted. Three more 5 μL aliquots of uranyl formate were added and removed by vacuum aspiration. Images were collected on a Talos L120C (Thermo Fisher Scientific) operating at 120 kV and equipped with a Ceta-D (Thermo Fisher Scientific) camera.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Tau quantification and infectivity</head><p>Total tau in the final purification fraction frozen on grids was quantified using a Total Tau cellular kit (HTRF, Cisbio). The output was read on a PHERAstar FSX plate reader (BMG LABTECH). A standard curve was generated using recombinant 0N4R tau.</p><p>Infectivity assays were then performed similarly to Woerman et al. <ref type="bibr" target="#b30">31</ref> , and an HEK293T cell line expressing the 4R repeat domain of tau (residues 243 to 375 in 2N4R tau) with mutations P301L and V337M fused to yellow fluorescent protein (YFP) at the C-terminus was used. Cells were cultured and plated in 1x Dulbecco's modified Eagle medium supplemented with 10% (vol/vol) fetal bovine serum. Cells were plated in a 96-well plate (3000 cells per well) with 0.1 μg/mL final concentration of Hoechst 33342. Cells were then returned to an incubator that maintained a humidified atmosphere of 5% CO 2 at 37 °C for 2 h. Samples were diluted to the appropriate tau concentration with Dulbecco's PBS (DPBS), mixed with Lipofectamine 2000 (Thermo Fisher Scientific; final concentration: 0.03%), and incubated for 1 h at room temperature. Samples were then added to the cells in six replicate wells and incubated for 3 days at 37 °C in a humidified atmosphere of 5% CO 2 . Plates were imaged using the IN Cell Analyzer 6000 cellimaging system (GE Healthcare). Images were then analyzed using the IN Cell Developer software (GE Healthcare), with an algorithm that detects aggregated protein using pixel intensity and size thresholds in living cells. The output, DxA, is a measure of the size and brightness of these aggregates.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Cryo-EM grid preparation and data collection</head><p>Purified frontal cortex tissue was incubated with 20 μM ligand for 45 minutes prior to freezing. Three μL of this mixture was added to a glow-discharged 200 mesh 1.2/1.3 R Au Quantifoil grid for 10 seconds before blotting for 2 seconds. A second 3 μL aliquot was added for 3 seconds and blotted for 1 second before being plunge frozen in liquid ethane using a FEI Vitrobot Mark IV (Thermo Fisher Scientific). Superresolution movies were collected at a nominal magnification of X105,000 (physical pixel size: 0.417 Å per pixel) on a Titan Krios (Thermo Fisher Scientific) operated at 300 kV and equipped with a K3 direct electron detector and BioQuantum energy filter (Gatan, Inc.) set to a slit width of 20 eV. A defocus range of 0.8 to 1.8 μm was used with a total exposure time of 2.024 seconds fractionated into 0.025-second subframes. Movies were motion-corrected using MotionCor2 <ref type="bibr" target="#b49">50</ref> in Scipion <ref type="bibr" target="#b50">51</ref> and were Fourier cropped by a factor of 2 to a final pixel size of 0.834 Å per pixel.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Image processing</head><p>For GTP-1, 15,160 micrographs were collected, and all processing was done in RELION 3.1 <ref type="bibr" target="#b51">52</ref> . Dose-weighted summed micrographs were imported into RELION 3.1. The contrast transfer function was estimated using CTFFIND-4.1. Filaments were manually picked and then segments were extracted with a box size of 900 pixels downscaled to 300 pixels. A larger box size of 1200 pixels downscaled to 300 pixels was used to estimate the filament crossover distance. Contaminants and segments contributing to straight filaments were separated out using reference-free 2D class averaging. The remaining segments were re-extracted with a box size of 288 pixels without downscaling. The map from <ref type="url" target="https://www.ebi.ac.uk/emdb/EMD-0259">EMDB 0259</ref>  <ref type="bibr" target="#b12">13</ref> low-pass filtered to 15 Å was used as an initial model. One or more rounds of 3D classification with image alignment were performed, with helical rise and tilt parameters fixed to eliminate obvious junk particles. Local rise and tilt were fixed during a first round of 3D auto-refinement using C 1 symmetry and a PHF map low-pass filtered to 10 Å. A second round of 3D auto-refinement was run imposing C 21 symmetry and allowing rise and twist parameters to vary, using the map from the first auto-refinement low-pass filtered to 4.5 Å as a model. Contrast transfer function (CTF) refinement was then run, fitting the defocus and astigmatism, as well as estimating 4 th order aberrations. These particles were then used in a 3D classification job allowing the rise and twist to vary but without image alignment. Particles contributing to the highest resolution map(s) were selected, and a final 3D auto-refinement was run. Maps were sharpened using the standard post-processing procedures in RELION. Full statistics are shown in Supplementary Table <ref type="table">1</ref>.</p><p>A reconstruction of straight filaments was attempted using the same workflow, but a high-resolution structure was unable to be obtained, even after extensive 2D and 3D classification.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Refinement of Tau PHF</head><p>Prior to ligand placement, a single strand of a previously solved PHF model (PDB: 6HRE) <ref type="bibr" target="#b12">13</ref> [<ref type="url" target="https://doi.org/10.2210/pdb6HRE/pdb">https://doi.org/10.2210/pdb6HRE/pdb</ref>] was refined against the density using Phenix <ref type="bibr" target="#b32">33</ref> . Refinement of side chains in the GTP-1 binding pocket was done in COOT <ref type="bibr" target="#b52">53</ref> . This apo model was then translated to give a stack spanning five rungs and validated in Phenix.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Computation and modeling of GTP-1</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>General Considerations.</head><p>All molecular mechanics-based conformer searches were performed using the ConfGen tool in Maestro <ref type="bibr" target="#b53">54</ref> . The OPLS4 forcefield <ref type="bibr" target="#b54">55</ref> was used, and an energy threshold of 21 kJ/mol (or 5.02 kcal/mol) was used. All DFT calculations were performed using ORCA 5.0.3 <ref type="bibr" target="#b55">56</ref> . Optimizations were performed using the BP86 functional <ref type="bibr" target="#b56">57,</ref><ref type="bibr" target="#b57">58</ref> and the def2-SVP basis sets <ref type="bibr" target="#b58">59</ref> with an auxiliary basis set approximation <ref type="bibr" target="#b59">60</ref> , a dispersion correction <ref type="bibr" target="#b60">61</ref> , and a solvent polarization model (CPCM) <ref type="bibr" target="#b61">62</ref> . Dichloromethane was used as the solvent model because it has dielectric properties similar to those found in proteins <ref type="bibr" target="#b62">63</ref> . In cases of unconstrained optimization, a numerical frequency calculation was performed to confirm that the geometry was at a global minimum. In cases where a constrained optimization was performed, the electronic energy was used for comparison as an estimate of the enthalpy, which is valid assuming a similar zero-point energy, vibrational energy, rotational energy, and translational energy. This estimate is necessary because these systems are not at a global minimum, and, thus, the exact calculation of the enthalpy and entropy via DFT will be prone to errors. Given that systems of similar size are being compared, the following estimate should be valid for determining relative energies:</p><formula xml:id="formula_0">U = E electronic + E zero point energy + E vibrational + E rotational + E translational ð1Þ H = U + k B T<label>ð2Þ</label></formula><p>Modeling of GTP-1. A DFT-minimized monomer of GTP-1 was used as the input for the initial conformer search (0.5 Å RMSD) in Maestro. Outputs (43) were clustered by the position of the piperidine ring (maximum atom distance &lt;0.5 Å) ignoring the fluoroethyl tail. The centroids and their fit to the density can be seen in Supplementary Fig. <ref type="figure">7c</ref>. From the best-fit conformer, a dimer was then generated taking into account the translational vector of the amyloid (the rotational element is considered to be negligible over two units). The dimer was then optimized for a series of torsional angles and the electronic energies were compared (Supplementary Fig. <ref type="figure">7e</ref>). The lowest energy torsion also improved the fit to the density, so that was used for a further conformational search in Maestro. In this search, all of the atoms of the tricyclic aromatic and the piperidine ring were held constant (i.e., only the fluoroethyl tail was varied) and the outputs were required to have at least one atom that varied by more than 0.1 Å. Both small molecule-small molecule and small molecule-protein clashes were then considered for the outputs (13). Clashes were defined as two heavy atoms (C, N, O, F) with a distance of &lt;2.5 Å. All outputs that passed the clash filter (5) were again subjected to a constrained DFT optimization, and that final output was compared to the cryo-EM density. Selecting the best output based on the density, a final refinement was done in Phenix. See Supplementary Dataset 1.</p><p>For the modeled conformer, the interaction energy can be evaluated via a Hartree-Fock London Dispersion calculation, which decomposes the overall energy of a system into the energy of the individual units and the energy arising from their interactions. This calculation was performed using the def2-TZVP(-f) basis set <ref type="bibr" target="#b58">59</ref> with the auxiliary basis sets def2/J <ref type="bibr" target="#b59">60</ref> and def2-TZVP/C 64 in a continuous polarized solvent model <ref type="bibr" target="#b59">60</ref> . The interaction energy of -26 kcal/mol for a GTP-1 dimer can be decomposed into the components coming from the aromatic and nonaromatic subregions by performing calculations on those individual pairs with a proton capping the portion of the molecule that was removed.</p><p>Binding to the amyloid. Estimates of the interaction energy of the small molecule(s) with the protein could be readily achieved via single point calculations in the apo-and holo-state. To speed calculations, a truncated active site region was considered, consisting of residues 351-360 of a given strand with protons added to cap the backbone. Five strands in total were considered. A single PET tracer appears to interact with three strands of the amyloid backbone via visual inspection, so there were three binding sites across the five strands. Single point calculations were performed with a single GTP-1 in each of the binding sites, and the energies were confirmed to be constant, suggesting that protein-small molecule interactions are local (Supplementary Table <ref type="table">1</ref>). If long-range interactions were observed, then positioning GTP-1 in the middle binding site should be more favorable. This validates the model size.</p><p>We also performed calculations in which GTP-1 occupies both the top two or both the bottom two binding sites, which were isoenergetic. However, calculations with two GTP-1 spaced out (i.e., the middle binding site is empty) show lower energy. A final calculation in which all three sites are occupied by GTP-1 confirms the trends shown with the two sites. As every additional GTP-1 added after three effectively introduces another unit into the interior of the stack, a calculation on a larger system is not needed.</p><p>The ΔΔE binding term (Supplementary Table <ref type="table">1</ref>) was evaluated by comparing the energy to the energy of binding one GTP-1 in the middle of the stack adjusted for the stoichiometry. The negative terms seen for the 2 GTP-1 (top), 2 GTP-1 (bottom), and 3 GTP-1 are a result of the cooperative effect of the GTP-1 interactions. The magnitude of that interaction (about -19 kcal/mol) suggests that DFT probably slightly underestimates this dispersion-based interaction, a well-known phenomenon <ref type="bibr" target="#b64">65</ref> .</p><p>The surface area was evaluated using the same truncated systems with the get area feature in PyMOL (solvent turned on and the dot density set to the maximum) <ref type="bibr" target="#b65">66</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Atomistic molecular dynamics simulations of ligand-bound tau</head><p>Simulation parameters and analysis. The MD system was prepared using AmberTools in Amber18 <ref type="bibr" target="#b66">67,</ref><ref type="bibr" target="#b67">68</ref> . The N-termini of the cryo-EM structure were acetylated, while the C-termini were amidated. The electrostatic potential of GTP-1 was calculated using Gaussian09 <ref type="bibr" target="#b68">69</ref> , which was subsequently used to fit partial charges of the molecule. Additional GTP-1 parameters were generated using AmberTools. The structure was then solvated with SPC/E-modeled waters in an octahedron with 8 Å buffer from the protein, and the system was neutralized by adding Cl-ions. All simulations were performed using Amber18 with the ff14SB forcefield <ref type="bibr" target="#b69">70,</ref><ref type="bibr" target="#b70">71</ref> . Simulations began with 1000 restrained steepest-descent minimization steps before switching to a maximum of 5000 steps in conjugate gradient steps. The system was then heated up to 300 K over 50 ps in NVT equilibration with Langevin thermostat control of temperature and harmonic restraints on protein and small molecule atoms with a 10 kcal/(mol•Å 2 ) force constant. The system was then switched to NPT, which used the Monte Carlo barostat to maintain pressure at 1 atm. The restraints were gradually removed over 1 ns, and the simulation progressed to an unrestrained production run for 100 ns.</p><p>The systems were simulated under periodic boundary conditions, employing the SHAKE algorithm with 2.3 fs timesteps. Particle Mesh Ewald was used for long-range electrostatics, and non-bonded interactions were cut off at 8 Å. Two independent simulations of GTP-1-bound paired helical filaments were performed, for a total of four simulated protofilaments. Using MDAnalysis <ref type="bibr" target="#b71">72,</ref><ref type="bibr" target="#b72">73</ref> , time series of RMSDs were calculated to the starting cryo-EM structure as a measure of conformational stability. See Supplementary Dataset 2.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 |</head><label>1</label><figDesc>Fig. 1 | Cryo-EM map of AD tau PHF with density for bound GTP-1. a Chemical structure of GTP-1. b X-Y-slice view of the cryo-EM map of AD PHFs incubated with GTP-1. Extra density corresponding to GTP-1 is indicated by white triangles. c Cryo-EM map of tau PHF:GTP-1. The density corresponding to GTP-1 is colored in green. d Difference map (salmon density) between (C) and a previously determined apo-AD PHF map (EMDB: 0259), low-pass filtered to 3.5 Å. The density for the apo PHF protofilament (grey) is shown as a reference. e Side view of tau PHF:GTP-1 structure showing the ligand density (green) in a stacked arrangement with one molecule spanning across multiple rungs of the tau protofilament.</figDesc><graphic coords="3,60.46,48.74,480.19,520.81" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 |</head><label>2</label><figDesc>Fig. 2 | Atomic model of tau PHF and bound GTP-1. a Refined tau PHF atomic model fit into the PHF:GTP-1 density. b Map and model of the GTP-1 binding site with GTP-1 modeled into the density using a combination of molecule mechanics and density functional theory (DFT) approaches. c Side view of tau PHF:GTP-1 model, showing individual GTP-1 molecules fit at an angle relative to the backbone and making contact across 3 rungs of tau. d GTP-1 electrostatic (Coulomb) potential surface representation showing complementarity to the GTP-1 binding pocket. e Close contacts (&lt;3.5 Å) of GTP-1 with sites in the binding pocket.</figDesc><graphic coords="4,326.68,421.88,159.69,149.26" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 |</head><label>3</label><figDesc>Fig. 3 | Favorable ligand-ligand interactions support stacked arrangement. a Comparison of the structure of GTP-1 monomer from an unconstrained DFT optimization (yellow) with the final modeled structure optimized in the context of amyloid-imposed constraints (coral). b Energy decomposition of the GTP-1 stacking interaction in a dimer using an HFLD calculation. c Illustration of the stacked GTP-1 interactions demonstrating the slipped nature of the stack, the retention of the amyloid displacement vector, and the distance of the pi-pi interactions. d Abstracted depiction of how the crossing angle between the plane of the amyloid backbone and the plane of the heterocycle is determined by the amyloid displacement vector and the optimal dimer interaction distance. e The RMSD of the GTP-1 heavy atoms throughout the 100 ns MD simulation, showing the stability of the GTP-1 binding pose. f Representative final frames of a 100-ns MD simulation of tau PHF:GTP-1 (left) and unliganded tau PHF (right) demonstrate both the stability of the GTP-1 binding pose and the complete occlusion of water from the GTP-1 binding site throughout the trajectory.</figDesc><graphic coords="5,99.49,48.89,410.67,472.36" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4 |</head><label>4</label><figDesc>Fig. 4 | Comparison of the GTP-1 binding pocket residues in other tau filament structures. a The ligand binding pocket of GTP-1 is highlighted in gold, and the specific residues forming the binding pocket (Gln351, Lys353, Asp358, and Ile360) are shown. This binding pocket is unique to AD filaments compared to existing filament structures, thus indicating GTP-1 binding may be specific to the AD conformation. b Residues 351-360 in AD (purple) and CTE (pink) filament structures, with the rotamer of Lys353 matching that in our AD + GTP-1 structure. The change in concavity of the pocket would move Ile360 away from GTP-1 and would prevent a productive apolar interaction with C7 on the GTP-1 heterocycle.</figDesc><graphic coords="7,61.27,63.44,479.34,334.90" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Nature Communications | (2023) 14:3048</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>We thank <rs type="person">Bill Seeley</rs> and the <rs type="institution">UCSF Neurodegenerative Disease Brain Bank</rs> for providing patient tissue for this study. We also thank <rs type="person">Neil Vasdev</rs> and <rs type="person">MedChem Imaging</rs> for providing GTP-1 PET ligand. This work was funded by the <rs type="funder">Rainwater Charitable Foundation</rs> (D.R.S.), and the <rs type="funder">National Institutes of Health</rs> (P01AG002132: D.R.S., S.B.P., and W.F.D.; F32GM139379: M.J.C.). The <rs type="funder">UCSF Neurodegenerative Disease Brain Bank</rs> receives funding support from <rs type="funder">NIH</rs> grants <rs type="grantNumber">P30AG062422</rs>, <rs type="grantNumber">P01AG019724</rs>, <rs type="grantNumber">U01AG057195</rs>, and <rs type="grantNumber">U19AG063911</rs>, as well as the <rs type="funder">Rainwater Charitable Foundation</rs> and the <rs type="projectName">Bluefield Project</rs> to <rs type="person">Cure FTD</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_uZ4NhQC">
+					<idno type="grant-number">P30AG062422</idno>
+				</org>
+				<org type="funding" xml:id="_xmYnKq7">
+					<idno type="grant-number">P01AG019724</idno>
+				</org>
+				<org type="funding" xml:id="_DHRdRqY">
+					<idno type="grant-number">U01AG057195</idno>
+				</org>
+				<org type="funding" xml:id="_JNMHeem">
+					<idno type="grant-number">U19AG063911</idno>
+				</org>
+				<org type="funded-project" xml:id="_9uTrPmG">
+					<orgName type="project" subtype="full">Bluefield Project</orgName>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>Cryo-EM maps and atomic coordinates have been deposited in the EMDB and PDB with accession codes: <ref type="url" target="https://www.ebi.ac.uk/emdb/EMD-29458">EMD-29458</ref> and <ref type="url" target="http://doi.org/10.2210/pdb8FUG/pdb">PDB 8FUG</ref>. Any other relevant data are available from the corresponding author upon request.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>S.B.P. is the founder of Prio-Pharma, which did not contribute support for this study. W.F.D. is a member of the scientific advisory boards of Alzheon Inc., Pliant, Longevity, CyteGen, Amai, and ADRx Inc., none of which contributed support for this study. The remaining authors declare no competing interests.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head><p>G.E.M. purified patient tissue samples, prepared EM grids, collected data, performed cryo-EM image analysis, performed model building and refinement, developed figures, and wrote and edited the manuscript. M.J.C. performed calculations, performed model building and refinement, developed figures, and wrote and edited the manuscript. S.T. performed calculations and developed figures. E.T. operated the Krios microscope and helped with data collection. J.L. performed tau quantification and infectivity assays. S.B.P. supervised the project and edited the manuscript. N.A.P. provided critical ideas and methods and edited the manuscript. W.F.D. supervised the project and edited the manuscript. D.R.S. initiated the project, supervised the project, and edited the manuscript.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reporting summary</head><p>Further information on research design is available in the Nature Portfolio Reporting Summary linked to this article.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Additional information</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary information</head><p>The online version contains supplementary material available at <ref type="url" target="https://doi.org/10.1038/s41467-023-38537-y">https://doi.org/10.1038/s41467-023-38537-y</ref>.</p><p>Correspondence and requests for materials should be addressed to Daniel R. Southworth.</p><p>Peer review information Nature Communications thanks Byron Caughey, Jeffrey Kelly and the other, anonymous, reviewer(s) for their contribution to the peer review of this work. A peer review file is available.</p><p>Reprints and permissions information is available at <ref type="url" target="http://www.nature.com/reprints">http://www.nature.com/reprints</ref> Publisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Current directions in tau research: highlights from Tau</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Sexton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Alzheimers Dement</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="988" to="1007" />
+			<date type="published" when="2020">2020. 2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Propagation of tau aggregates and neurodegeneration</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Goedert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Eisenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Crowther</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="189" to="210" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">A brief overview of tauopathy: causes, consequences, and therapeutic strategies</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Orr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Sullivan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Frost</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Pharmacol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="637" to="648" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Neuropathological staging of Alzheimerrelated changes</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Braak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Braak</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol. (Berl.)</title>
+		<imprint>
+			<biblScope unit="volume">82</biblScope>
+			<biblScope unit="page" from="239" to="259" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Differential distribution of neurofibrillary tangles in the cerebral cortex of dementia pugilistica and Alzheimer&apos;s disease cases</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">R</forename><surname>Hof</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol</title>
+		<imprint>
+			<biblScope unit="volume">85</biblScope>
+			<biblScope unit="page" from="23" to="30" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Epidemiological pathology of dementia: attributable-risks at death in the Medical Research Council Cognitive Function and Ageing Study</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">E</forename><surname>Matthews</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Med</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">1000180</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Cerebrospinal fluid total tau as a marker of Alzheimer&apos;s disease intensity</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Sämgård</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J. Geriatr. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="403" to="410" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Prion-like spreading in tauopathies</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">I</forename><surname>Ayers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">I</forename><surname>Giasson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Borchelt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biol. Psychiat</title>
+		<imprint>
+			<biblScope unit="volume">83</biblScope>
+			<biblScope unit="page" from="337" to="346" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<monogr>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Prusiner</surname></persName>
+		</author>
+		<title level="m">Prion Biology</title>
+		<editor>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Prusiner</surname></persName>
+		</editor>
+		<imprint>
+			<publisher>Cold Spring Harbor Laboratory Press</publisher>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="1" to="15" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">A unifying role for prions in neurodegenerative diseases</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Prusiner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">336</biblScope>
+			<biblScope unit="page" from="1511" to="1513" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Cryo-EM structures of tau filaments from Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W P</forename><surname>Fitzpatrick</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">547</biblScope>
+			<biblScope unit="page" from="185" to="190" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Structures of filaments from Pick&apos;s disease reveal a novel tau protein fold</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Falcon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">561</biblScope>
+			<biblScope unit="page" from="137" to="140" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Tau filaments from multiple cases of sporadic and inherited Alzheimer&apos;s disease adopt a common fold</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Falcon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol</title>
+		<imprint>
+			<biblScope unit="volume">136</biblScope>
+			<biblScope unit="page" from="699" to="708" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Novel tau filament fold in chronic traumatic encephalopathy encloses hydrophobic molecules</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Falcon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">568</biblScope>
+			<biblScope unit="page" from="420" to="423" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Novel tau filament fold in corticobasal degeneration</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">580</biblScope>
+			<biblScope unit="page" from="283" to="287" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Structure-based classification of tauopathies</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">598</biblScope>
+			<biblScope unit="page" from="359" to="363" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Florbetapir (F-18), a PET imaging agent that binds to amyloid plaques for the potential detection of Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Okamura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Yanai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IDrugs</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="890" to="899" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Brain imaging: Applications of tau PET imaging</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Okamura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Yanai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="197" to="198" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Structural heterogeneity and intersubject variability of Aβ in familial and sporadic Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Condello</surname></persName>
+		</author>
+		<idno>782-E791</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">115</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Emergence of distinct and heterogeneous strains of amyloid beta with advanced Alzheimer&apos;s disease pathology in Down syndrome</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Maxwell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol. Com</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">201</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Tau PET imaging in neurodegenerative tauopathiesstill a challenge</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Leuzy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="1112" to="1134" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<monogr>
+		<title level="m" type="main">The first FDA-approved PET tracer for imaging tau pathology in Alzheimer&apos;s disease. Pharmaceuticals</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Jie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Treyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Schibli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Mu</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Tauvid</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2021">2021</date>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">110</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Preclinical evaluation of 18 F-RO6958948, 11 C-RO6931643, and 11 C-RO6924963 as novel PET radiotracers for imaging tau aggregates in Alzheimer disease</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Honer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Nucl. Med</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="page" from="675" to="681" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Tau PET imaging with (18)F-PI-2620 in patients with Alzheimer disease and healthy controls: a first-in-humans study</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mueller</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Nucl. Med</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="911" to="919" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Computational insight into the binding profile of the second-generation PET tracer PI2620 with tau fibrils</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kuang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">A</forename><surname>Murugan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nordberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Agren</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">ACS Chem. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="900" to="908" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Tau protein binding modes in Alzheimer&apos;s disease for cationic luminescent ligands</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Todarwal</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Phys. Chem. B</title>
+		<imprint>
+			<biblScope unit="volume">125</biblScope>
+			<biblScope unit="page" from="11628" to="11636" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Cryo-EM structures of tau filaments from Alzheimer&apos;s disease with PET ligand APN-1607</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol</title>
+		<imprint>
+			<biblScope unit="volume">141</biblScope>
+			<biblScope unit="page" from="697" to="708" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">The effect of (-)-epigallo-catechin-(3)gallate on amyloidogenic proteins suggests a common mechanism</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Andrich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bieschke</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Adv. Exp. Med Biol</title>
+		<imprint>
+			<biblScope unit="volume">863</biblScope>
+			<biblScope unit="page" from="139" to="161" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Structure-based discovery of small molecules that disaggregate Alzheimer&apos;s disease tissue derived tau fibrils in vitro</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Seidler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">5451</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">(18)F]GTP1 (Genentech Tau Probe 1), a radioligand for detecting neurofibrillary tangle tau pathology in Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sanabria Bohorquez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Nucl. Med Mol. Imaging</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="2077" to="2089" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Tau prions from Alzheimer&apos;s disease and chronic traumatic encephalopathy patients propagate in cultured cells</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Woerman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>E8187-E8196</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Cryo-EM model validation recommendations based on outcomes of the 2019 EMDataResource challenge</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Lawson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Methods</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="156" to="164" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Macromolecular structure determination using X-rays, neutrons and electrons: recent developments in Phenix</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Liebschner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr D</title>
+		<imprint>
+			<biblScope unit="volume">75</biblScope>
+			<biblScope unit="page" from="861" to="877" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Heteroaromatic π-stacking energy landscapes</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Huber</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Model</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="page" from="1371" to="1379" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Watersoluble supramolecular polymers of paired and stacked heterocycles: assembly, structure, properties, and a possible path to pre-RNA</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">B</forename><surname>Schuster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Cafferty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Karunakaran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">V</forename><surname>Hud</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Am. Chem. Soc</title>
+		<imprint>
+			<biblScope unit="volume">143</biblScope>
+			<biblScope unit="page" from="9279" to="9296" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">HFLD: a nonempirical London dispersion-corrected Hartree-Fock method for the quantification and analysis of noncovalent interaction energies of large molecular systems dagger</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Altun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Neese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Bistoni</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Theory Comput</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="5894" to="5907" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<monogr>
+		<title level="m" type="main">Cryo-EM structures of chronic traumatic encephalopathy tau filaments with PET ligand flortaucipir</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Ghetti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Goedert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H W</forename><surname>Scheres</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2012">2022.2012.2015.520545. 2022</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">Preprint at bioRxiv</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">On the rate and extent of drug delivery to the brain</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hammarlund-Udenaes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Friden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Syvanen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gupta</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pharm. Res</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="1737" to="1750" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Aggregation of dyes bound to polyanions</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">F</forename><surname>Bradley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Wolf</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="944" to="952" />
+			<date type="published" when="1959">1959</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Theory of the phase transition between helix and random coil in polypeptide chains</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">H</forename><surname>Zimm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Bragg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Phys</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page">526</biblScope>
+			<date type="published" when="1959">1959</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Cooperative binding to linear biopolymers. 1. Fundamental static and dynamic properties</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Schwarz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Biochem</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="442" to="453" />
+			<date type="published" when="1970">1970</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Flavonol activation defines an unanticipated ligand-binding site in the kinase-RNase domain of IRE1</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Wiseman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Cell</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="291" to="304" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Assembly of a pi-pi stack of ligands in the binding site of an acetylcholine-binding protein</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Stornaiuolo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">1875</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Discovery of a novel cGAMP competitive ligand of the inactive form of STING</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Siu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">ACS Med Chem. Lett</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="92" to="97" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Binding mode of Thioflavin T and other molecular probes in the context of amyloid fibrils-current status</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Groenning</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Biol</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="1" to="18" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Polarized super-resolution structural imaging inside amyloid fibrils using</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Shaban</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Valades-Cruz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Savatier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Brasselet</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Thioflavine T. Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">12482</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Investigation into the binding of dyes within protein crystals</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mcpherson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Larson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr F</title>
+		<imprint>
+			<biblScope unit="volume">74</biblScope>
+			<biblScope unit="page" from="593" to="602" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Comparison of the binding of reversible inhibitors to human butyrylcholinesterase and acetylcholinesterase: a crystallographic, kinetic and calorimetric study</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">L</forename><surname>Rosenberry</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Molecules</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page">2098</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Protein-induced photophysical changes to the amyloid indicator dye thioflavin T</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">S</forename><surname>Wolfe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">107</biblScope>
+			<biblScope unit="page" from="16863" to="16868" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">MotionCor2: anisotropic correction of beaminduced motion for improved cryo-electron microscopy</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Q</forename><surname>Zheng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Methods</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="331" to="332" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Scipion: a software framework toward integration, reproducibility and validation in 3D electron microscopy</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>De La Rosa-Trevin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">195</biblScope>
+			<biblScope unit="page" from="93" to="99" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Helical reconstruction in RELION</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H W</forename><surname>Scheres</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">198</biblScope>
+			<biblScope unit="page" from="163" to="176" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Features and development of Coot</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Emsley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Lohkamp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">G</forename><surname>Scott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Cowtan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr D. Biol. Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="page" from="486" to="501" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">ConfGen: a conformational search method for efficient generation of bioactive conformers</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Watts</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Model</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="534" to="546" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">OPLS4: improving force field accuracy on challenging regimes of chemical space</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Theory Comput</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="4291" to="4300" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Software update: The ORCA program system-Version 5.0</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Neese</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Wires Comput. Mol. Sci</title>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Density-functional exchange-energy approximation with correct asymptotic-behavior</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Becke</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Rev. A</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="3098" to="3100" />
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Density-functional approximation for the correlationenergy of the inhomogeneous electron-gas</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Perdew</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Rev. B</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="8822" to="8824" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Balanced basis sets of split valence, triple zeta valence and quadruple zeta valence quality for H to Rn: Design and assessment of accuracy</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Weigend</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ahlrichs</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Chem. Chem. Phys</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="3297" to="3305" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Accurate Coulomb-fitting basis sets for H to Rn</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Weigend</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Chem. Chem. Phys</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="1057" to="1065" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">A consistent and accurate ab initio parametrization of density functional dispersion correction (DFT-D) for the 94 elements H-Pu</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Grimme</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Antony</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ehrlich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Krieg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Phys</title>
+		<imprint>
+			<biblScope unit="volume">132</biblScope>
+			<biblScope unit="page">154104</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Quantum mechanical continuum solvation models</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Tomasi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Mennucci</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cammi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Rev</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="page" from="2999" to="3093" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">On the Dielectric &quot;Constant&quot; of proteins: smooth dielectric function for macromolecular modeling and its implementation in DelPhi</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Alexov</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Theory Comput</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="2126" to="2136" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Optimized accurate auxiliary basis sets for RI-MP2 and RI-CC2 calculations for the atoms Rb to Rn</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hellweg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hattig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hofener</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Klopper</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Theor. Chem. Acc</title>
+		<imprint>
+			<biblScope unit="volume">117</biblScope>
+			<biblScope unit="page" from="587" to="597" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">A Comprehensive Overview of the DFT-D3 London-Dispersion Correction</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Goerigk</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Non-Covalent Interactions in Quantum Chemistry and Physics: Theory and Applications</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="195" to="219" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<monogr>
+		<title level="m" type="main">The PyMOL Molecular Graphics System v</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<pubPlace>Schrödinger, LLC</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<monogr>
+		<title/>
+		<author>
+			<persName><surname>Amber</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2018">2018. 2018</date>
+			<pubPlace>San Francisco</pubPlace>
+		</imprint>
+		<respStmt>
+			<orgName>University of California</orgName>
+		</respStmt>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<analytic>
+		<title level="a" type="main">An overview of the Amber biomolecular simulation package</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Salomon-Ferrer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Case</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Walker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Wires Comput Mol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="198" to="210" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<monogr>
+		<title level="m" type="main">Gaussian 09, Revision A.02</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Frisch</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<publisher>Gaussian, Inc</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<monogr>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Ponder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Case</surname></persName>
+		</author>
+		<title level="m">Advances in Protein Chemistry</title>
+		<imprint>
+			<publisher>Academic Press</publisher>
+			<date type="published" when="2003">2003</date>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="page" from="27" to="85" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b70">
+	<analytic>
+		<title level="a" type="main">ff14SB: improving the accuracy of protein side chain and backbone parameters from ff99SB</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Maier</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Theory Comput</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="3696" to="3713" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b71">
+	<monogr>
+		<title level="m" type="main">MDAnalysis: a Python package for the rapid analysis of molecular dynamics simulations. 15th Python in Science Conference</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Gowers</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="page" from="98" to="105" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b72">
+	<analytic>
+		<title level="a" type="main">MDAnalysis: a toolkit for the analysis of molecular dynamics simulations</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Michaud-Agrawal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Denning</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">B</forename><surname>Woolf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Beckstein</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comput Chem</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="2319" to="2327" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

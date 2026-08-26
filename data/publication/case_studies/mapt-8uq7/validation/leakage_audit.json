@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "after_sha256": "67536941d5db4d29eb5648c310368a8108eacc23432b6bbe4ae67e350fc8019f",
+      "artifact_name": "docking_box",
+      "before_sha256": "67536941d5db4d29eb5648c310368a8108eacc23432b6bbe4ae67e350fc8019f",
+      "path": "grid/docking_box.json",
+      "unchanged": true
+    },
+    {
+      "after_sha256": "aa27cd564c712b954bb44c78e61eed857e9e0703ccbf49099d1d37b95765810a",
+      "artifact_name": "evidence_matching",
+      "before_sha256": "aa27cd564c712b954bb44c78e61eed857e9e0703ccbf49099d1d37b95765810a",
+      "path": "matching/evidence_geometry_metrics.json",
+      "unchanged": true
+    },
+    {
+      "after_sha256": "50763dfcfe2c4268d4ab9443368e2f9f98764a903fbcc9ac82ff3ab12a5fc0aa",
+      "artifact_name": "fpocket_candidates",
+      "before_sha256": "50763dfcfe2c4268d4ab9443368e2f9f98764a903fbcc9ac82ff3ab12a5fc0aa",
+      "path": "fpocket/fpocket_candidates.json",
+      "unchanged": true
+    },
+    {
+      "after_sha256": "3228bf52b1af650b50b3bb19400e9f3b8fa225c698ef59bc5d486bb9e9d0016d",
+      "artifact_name": "fpocket_residues",
+      "before_sha256": "3228bf52b1af650b50b3bb19400e9f3b8fa225c698ef59bc5d486bb9e9d0016d",
+      "path": "fpocket/pocket_residues.csv",
+      "unchanged": true
+    },
+    {
+      "after_sha256": "0d35b8fe0fe703a3e5c698be75eabf574778a7312e4bf1a7bfc0c60aa6b605fb",
+      "artifact_name": "grid_points",
+      "before_sha256": "0d35b8fe0fe703a3e5c698be75eabf574778a7312e4bf1a7bfc0c60aa6b605fb",
+      "path": "grid/grid_points.json",
+      "unchanged": true
+    },
+    {
+      "after_sha256": "9d0f7d558e649f0585cabe0bea5b3dcc7e57f53e3f8f6d49a6e8ccec1396268f",
+      "artifact_name": "grid_summary",
+      "before_sha256": "9d0f7d558e649f0585cabe0bea5b3dcc7e57f53e3f8f6d49a6e8ccec1396268f",
+      "path": "grid/grid_summary.json",
+      "unchanged": true
+    },
+    {
+      "after_sha256": "db61540a6368ee9d69902ea4eff83c4a963c6472206768e61ebfbc301f4d5a1d",
+      "artifact_name": "ranking_summary",
+      "before_sha256": "db61540a6368ee9d69902ea4eff83c4a963c6472206768e61ebfbc301f4d5a1d",
+      "path": "ranking/ranking_summary.json",
+      "unchanged": true
+    },
+    {
+      "after_sha256": "ee9243dd3f268ba20503e653b0c4bb91cc7aa7cef87df06e4527c2cd5c87e037",
+      "artifact_name": "ranking_table",
+      "before_sha256": "ee9243dd3f268ba20503e653b0c4bb91cc7aa7cef87df06e4527c2cd5c87e037",
+      "path": "ranking/ranking_table.json",
+      "unchanged": true
+    }
+  ],
+  "audited_steps": [
+    "step7_fpocket_candidates",
+    "step8_evidence_matching",
+    "step9_ranking",
+    "step10_grid"
+  ],
+  "passed": true,
+  "production_impact": "none"
+}

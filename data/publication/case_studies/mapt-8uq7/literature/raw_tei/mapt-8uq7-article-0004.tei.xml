@@ -1,0 +1,1287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Cryo-EM structure of Alzheimer&apos;s disease tau filaments with PET ligand MK-6240</title>
+				<funder>
+					<orgName type="full">Douglas Brain Bank</orgName>
+				</funder>
+				<funder ref="#_Xj8RxDJ">
+					<orgName type="full">Fonds de Recherche du Québec -Santé</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Colin J. Adair Charitable Foundation</orgName>
+				</funder>
+				<funder ref="#_Px2RXrW">
+					<orgName type="full">Canadian Institutes of Health Research</orgName>
+					<orgName type="abbreviated">CIHR</orgName>
+				</funder>
+				<funder ref="#_qcSFW2G">
+					<orgName type="full">Cancer Prevention and Research Institute of Texas Core Facility Support</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">CEMF</orgName>
+				</funder>
+				<funder ref="#_crGe6C7">
+					<orgName type="full">National Institute of Health</orgName>
+				</funder>
+				<funder ref="#_P3bAVM3">
+					<orgName type="full">Alzheimer&apos;s Association</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Peter</forename><surname>Kunach</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Neurology</orgName>
+								<orgName type="institution">McGill University</orgName>
+								<address>
+									<settlement>Montreal</settlement>
+									<region>QC</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Center for Alzheimer&apos;s and Neurodegenerative Diseases</orgName>
+								<address>
+									<settlement>Peter O&apos;</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jaime</forename><surname>Vaquer-Alicea</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Center for Alzheimer&apos;s and Neurodegenerative Diseases</orgName>
+								<address>
+									<settlement>Peter O&apos;</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Matthew</forename><forename type="middle">S</forename><surname>Smith</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Donnell Jr. Brain Institute</orgName>
+								<address>
+									<settlement>Dallas</settlement>
+									<region>TX US</region>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Pharmaceutical Chemistry</orgName>
+								<orgName type="institution">UCSF</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA US</region>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jim</forename><surname>Monistrol</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Center for Alzheimer&apos;s and Neurodegenerative Diseases</orgName>
+								<address>
+									<settlement>Peter O&apos;</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Robert</forename><surname>Hopewell</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="institution">Montreal Neurological Institute</orgName>
+								<address>
+									<settlement>Montreal</settlement>
+									<region>QC</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Luc</forename><surname>Moquin</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="institution">Montreal Neurological Institute</orgName>
+								<address>
+									<settlement>Montreal</settlement>
+									<region>QC</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Joseph</forename><surname>Therriault</surname></persName>
+							<idno type="ORCID">0000-0002-7826-4781</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Neurology</orgName>
+								<orgName type="institution">McGill University</orgName>
+								<address>
+									<settlement>Montreal</settlement>
+									<region>QC</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cecile</forename><surname>Tissot</surname></persName>
+							<idno type="ORCID">0000-0003-2711-3833</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Neurology</orgName>
+								<orgName type="institution">McGill University</orgName>
+								<address>
+									<settlement>Montreal</settlement>
+									<region>QC</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Nesrine</forename><surname>Rahmouni</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Neurology</orgName>
+								<orgName type="institution">McGill University</orgName>
+								<address>
+									<settlement>Montreal</settlement>
+									<region>QC</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Gassan</forename><surname>Massarweh</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="institution">Montreal Neurological Institute</orgName>
+								<address>
+									<settlement>Montreal</settlement>
+									<region>QC</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jean-Paul</forename><surname>Soucy</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="institution">Montreal Neurological Institute</orgName>
+								<address>
+									<settlement>Montreal</settlement>
+									<region>QC</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Marie-Christine</forename><surname>Guiot</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Neurology</orgName>
+								<orgName type="institution">McGill University</orgName>
+								<address>
+									<settlement>Montreal</settlement>
+									<region>QC</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="institution">Montreal Neurological Institute</orgName>
+								<address>
+									<settlement>Montreal</settlement>
+									<region>QC</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Brian</forename><forename type="middle">K</forename><surname>Shoichet</surname></persName>
+							<idno type="ORCID">0000-0002-6098-7367</idno>
+							<affiliation key="aff2">
+								<orgName type="department">Donnell Jr. Brain Institute</orgName>
+								<address>
+									<settlement>Dallas</settlement>
+									<region>TX US</region>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Pedro</forename><surname>Rosa-Neto</surname></persName>
+							<email>pedro.rosa@mcgill.ca</email>
+							<idno type="ORCID">0000-0001-9116-1376</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Neurology</orgName>
+								<orgName type="institution">McGill University</orgName>
+								<address>
+									<settlement>Montreal</settlement>
+									<region>QC</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Marc</forename><forename type="middle">I</forename><surname>Diamond</surname></persName>
+							<email>marc.diamond@utsouthwestern.edu</email>
+							<idno type="ORCID">0000-0002-8085-7770</idno>
+							<affiliation key="aff1">
+								<orgName type="department">Center for Alzheimer&apos;s and Neurodegenerative Diseases</orgName>
+								<address>
+									<settlement>Peter O&apos;</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Sarah</forename><forename type="middle">H</forename><surname>Shahmoradian</surname></persName>
+							<email>sarah.shahmoradian@utsouthwestern.edu</email>
+							<idno type="ORCID">0000-0001-9752-7287</idno>
+							<affiliation key="aff1">
+								<orgName type="department">Center for Alzheimer&apos;s and Neurodegenerative Diseases</orgName>
+								<address>
+									<settlement>Peter O&apos;</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff4">
+								<orgName type="institution" key="instit1">Program of Biophysics</orgName>
+								<orgName type="institution" key="instit2">UCSF</orgName>
+								<address>
+									<settlement>San Francisco</settlement>
+									<region>CA</region>
+									<country>US</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Cryo-EM structure of Alzheimer&apos;s disease tau filaments with PET ligand MK-6240</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">57FB9EB3D52581058834B42154B06C96</idno>
+					<idno type="DOI">10.1038/s41467-024-52265-x</idno>
+					<note type="submission">Received: 11 October 2023 Accepted: 28 August 2024</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-08-26T02:32+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Positron Emission Tomography (PET) ligands have advanced Alzheimer's disease (AD) diagnosis and treatment. Using autoradiography and cryo-EM, we identify AD brain tissue with elevated tau burden, purify filaments, and determine the structure of second-generation high avidity PET ligand MK-6240 at 2.31 Å resolution, which bound at a 1:1 ratio within the cleft of tau paired-helical filament (PHF), engaging with glutamine 351, lysine 353, and isoleucine 360. This information elucidates the basis of MK-6240 PET in quantifying PHF deposits in AD and may facilitate the structure-based design of superior ligands against tau amyloids.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Alzheimer's Disease (AD) is characterized by the progressive accumulation of amyloid-beta (Aβ) plaques and neurofibrillary tangles (NFTs) which are central to AD pathogenesis. Neurofibrillary tangles are composed of tau protein fibril polymoprhs, notably the paired helical filaments (PHFs) and straight filaments (SFs). Their relative abundance has been previously described as approximately 90% PHF and 10% SF in cortical extractions from AD brain <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref> . Positron emission tomography (PET) imaging with Aβ and tau ligands has enhanced diagnostic accuracy and understanding of AD progression <ref type="bibr" target="#b6">7</ref> . First-generation tau-PET ligands have enabled in vivo detection of tau tangles and have predictive capabilities for brain atrophy and cognitive decline in pre-symptomatic individuals <ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref> .</p><p>Building on this, second-generation tau-PET ligands have been developed to improve specificity, pharmacokinetics, and avidity. These ligands are based on optimized chemical structures such as pyridoindole, phenyl-butadienyl-benzothiazoles, and quinoline/benzimidazole derivatives <ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref> . Specifically, pyrrolopyridinyl isoquinoline amine derivatives like [18 F]MK-6240 have shown superior binding to tau tangles compared to first-generation tracers <ref type="bibr" target="#b14">15</ref> . The development of second-generation tau-PET ligands, such as [18 F]MK-6240, is vital for early AD detection, disease staging, and therapeutic intervention evaluation <ref type="bibr" target="#b17">[18]</ref><ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref><ref type="bibr" target="#b20">[21]</ref><ref type="bibr" target="#b21">[22]</ref><ref type="bibr" target="#b22">[23]</ref> .</p><p>While ligand development methods have been productive <ref type="bibr" target="#b23">[24]</ref><ref type="bibr" target="#b24">[25]</ref><ref type="bibr" target="#b25">[26]</ref><ref type="bibr" target="#b26">[27]</ref><ref type="bibr" target="#b27">[28]</ref> , cryogenic electron microscopy (cryo-EM) offers atomic-resolution insights into filament binding <ref type="bibr" target="#b28">[29]</ref><ref type="bibr" target="#b29">[30]</ref><ref type="bibr" target="#b30">[31]</ref> . Previous work using cryo-EM has resolved the interaction between PM-PBB3 (APN-1607) and PHFs/SFs, showing a parallel binding mode between the ligand and receptor, where a ligand-to-tau monomer ratio of 1:6 was observed <ref type="bibr" target="#b28">29</ref> . Surprisingly, the same group could not resolve an interaction between Flortaucipir and PHFs or SFs from AD or PART <ref type="bibr" target="#b25">26</ref> . Recently, GTP-1, a secondgeneration tau ligand, has been resolved with PHFs using cryo-EM <ref type="bibr" target="#b30">31</ref> . The cryo-EM structures resolved for APN-1607 and GTP-1 show occupancy of a common binding site including amino acids Q351, K353, and I360. In vitro studies have shown that GTP-1 and Flortaucipir <ref type="bibr" target="#b31">32</ref> and MK-6240 and Flortaucipir <ref type="bibr" target="#b23">24,</ref><ref type="bibr" target="#b26">27</ref> , compete for the same binding site. Therefore, the absence of a structure between Flortaucipir and tau fibrils from AD-patient brain is perplexing. However, based on this data, we hypothesized that MK-6240 could be resolved within this common binding site.</p><p>In this work, we focus on MK-6240, which is the only secondgeneration tau-PET ligand with subnanomolar EC 50 for tau pathology in AD <ref type="bibr" target="#b23">24,</ref><ref type="bibr" target="#b24">25,</ref><ref type="bibr" target="#b26">27,</ref><ref type="bibr" target="#b27">28</ref> increasingly used in clinical studies <ref type="bibr" target="#b22">23</ref> . We study whether its structure in complex with AD-derived tau fibrils using cryo-EM could reveal unique binding features related to its characteristics.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Clinical history and neuropathological characterization</head><p>We started with a neuropathologically confirmed AD case, scored as A3, B3, C3 according to Thal phases (Aβ), Braak stage (NFT), and CERAD score (Neuritic plaque). This combination of A, B, and C scores constitutes a high degree of AD neuropathologic change, which characterizes the most advanced neuropathological stage <ref type="bibr" target="#b32">33</ref> . We selected frontal cortical tissue to purify AD filaments (Supplementary Fig. <ref type="figure" target="#fig_0">1</ref>). Guided by autoradiography with [18 F]MK-6240, we dissected regions with high AD tau filament concentration (Supplementary Fig. <ref type="figure" target="#fig_1">2A</ref>) and extracted sarkosyl-insoluble tau filaments using standard methods (Supplementary Fig. <ref type="figure" target="#fig_1">2B</ref>) <ref type="bibr" target="#b33">34</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Characterization of the MK-6240 binding site and mode</head><p>Cryo-EM confirmed the presence of isolated tau filaments (Supplementary Fig. <ref type="figure">3A</ref>, <ref type="figure">B</ref>), and in vivo binding of the purified tau filaments to MK-6240 was validated by inoculation into the rat hippocampus (Supplementary Figs. <ref type="figure">4</ref> and <ref type="figure">5</ref>).</p><p>Prior to cryo-EM imaging, we incubated tau PHFs from the frontal cortex with 20 µM MK-6240 (Fig. <ref type="figure" target="#fig_0">1A</ref>) or 3% DMSO as a control (Supplementary Fig. <ref type="figure">6A</ref>). Cryo-EM reconstructions using RELION revealed PHF conformations consistent with known structures, with an estimated resolution of 3.0 Å (Fourier Shell Correlation, FSC = 0.143) (Supplementary Fig. <ref type="figure">7</ref>). Analysis of PHFs complexed with MK-6240 yielded a higher resolution of 2.31 Å (FSC = 0.143) (Supplementary Fig. <ref type="figure">8</ref>). The density corresponding to MK-6240 was discernible at 12.5 standard deviations above the noise, and the amino acid main chain was extended up to 16 standard deviations (Fig. <ref type="figure" target="#fig_0">1B</ref>). Notably, MK-6240 molecules exhibited a 1:1 stoichiometry with tau monomer rungs (Fig. <ref type="figure" target="#fig_0">1C</ref>, G), a pattern that was mirrored in the cross-sections (Supplementary Fig. <ref type="figure">6A</ref>), presented at a sigma contrast value of 7.5.</p><p>Using Chimera, we fit the atomic coordinates of MK-6240 within the largest non-protein density in the C-shaped cavity of each tau protofilament, predicting packing interactions with amino acids Q351 and I360, and a hydrogen-bond with K353 (Fig. <ref type="figure" target="#fig_0">1E-G</ref>). The alignment of the 6-Azaindole ring of MK-6240 near K353 was stabilized by an interresidue ion pair with neighboring D358. Hydrophobic contacts were formed between the fluorine (Fl) of the isoquinoline ring and adjacent carbons with Q351's aliphatic chain, while the Fl was oriented alongside Q351's sidechain carboxamide. This positioning facilitated van der Waals interactions with I360 and the 6-Azaindole ring, leaving the Fl and primary amine groups solvent exposed and supported by electrostatic complementarity with polar residues (Fig. <ref type="figure" target="#fig_1">2A</ref>).</p><p>MK-6240's binding configuration was characterized by a slanted columnar arrangement from staggered alignment, revealing a 4.8 Å spacing at equivalent distal atoms (Fig. <ref type="figure" target="#fig_0">1D</ref>), similar to the separation between AD PHF protofilament rungs <ref type="bibr" target="#b33">34</ref> . This alignment avoided steric hindrance from MK-6240's halogen, with a 3.4 Å distance between the closest atoms and overlapping aromatic rings (Fig. <ref type="figure" target="#fig_0">1D</ref>) suitable for an offset stacking arrangement <ref type="bibr" target="#b34">35</ref> . The columnated MK-6240, inclined at approximately 43°, conformed to the fibril's twist, ensuring stable binding and mirroring cryo-EM structures of tau with GTP-1. This orientation prevented collisions between projecting MK-6240 molecules and tau filament, possibly involving hydrogen bonding between the azaindole ring's amine and K353 (Fig. <ref type="figure" target="#fig_1">2A/B</ref>) and inducing torsion on the mainchain between K340 and G355 (Supplementary Fig. <ref type="figure">6C</ref>).</p><p>In addition to the unambiguous binding site (red arrow), we observed an additional density, potentially indicating a substoichiometric interaction involving I360 and H362 (orange arrow) (Supplementary Fig. <ref type="figure">6A</ref>). This density was absent in our control structure. We predict that MK-6240 could form a hydrogen bond with H362 in a non-columnated binding mode. These findings, along with the reported subtle densities in other PHF maps, require further investigation to determine their relevance.</p><p>We observed an MK-6240-induced amino acid rearrangement at the level of the cryo-EM map. To show this, we generated a difference map by subtracting the unbound PHF map from the bound PHF + MK-6240 map. We overlaid the difference map (Salmon density, Supplementary Fig. <ref type="figure">6B</ref>) onto the unbound PHF map (Grey density, Supplementary Fig. <ref type="figure">6B</ref>). To validate the observation, we aligned the bound PHF + MK-6240 model to three unbound PHF models using the amino acids outside the region we observed the rearrangement (i.e., 306-339 and 356-374). We show the alignment between our PHF + MK-6240 map and our unbound model (Supplementary Fig. <ref type="figure">6C</ref>). Next, we calculated the α-carbon root-mean-square deviations (RMSDs) of residues 340-355 between the MK-6240 bound model and our unbound PHF model with two additional published PHF models to account for differences in model building. We found that the RMSDs of residues 340-355 were 1.1 Å, 1.6 Å, and 1.2 Å for the unbound PHF models 5o3l <ref type="bibr" target="#b31">32</ref> , 6HRE <ref type="bibr" target="#b35">36</ref> , and our vehicle control model, respectively. To contextualize these findings, we compared the α-carbon RMSD between our control structure and unbound PHF models 5o3l and 6HRE which was 0.65 Å each, indicating highly similar unbound structures (Supplementary Fig. <ref type="figure">9A</ref>). Lastly, Merz et al. <ref type="bibr" target="#b30">31</ref> , observed a subtle side-chain rearrangement with the binding of GTP-1 when compared to the unbound model 6HRE. We used the GTP-1 bound model (8FUG) and compared it to our unbound model and found that the α-carbon RMSD of residues 340-355 RMSD values of 0.56 Å. The comparison of α-carbon RMSD from the GTP-1 model and PHF + MK-6240 model was 1.65 Å (Supplementary Fig. <ref type="figure">9B</ref>). This contrasts the effects of a nanomolar binder (GTP-1) and a sub-nanomolar binder (MK-6240) in its ability to induce backbone changes at the binding interface, with MK-6240 eliciting more significant conformational alterations as evidenced by the higher RMSD values.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>In sillico validation of MK-6240 binding site</head><p>To inform our structural model, we used a new implementation of UCSF DOCK 3.8. SymDOCK <ref type="bibr" target="#b36">37</ref> , checks that prospective poses can form a stack using the symmetry of the protein and evaluates the ligand-ligand van der Waals energy. We docked MK-6240 against the structure of GTP-1 bound to AD PHF tau <ref type="bibr" target="#b30">31</ref> . Among the top 50 poses (by DOCK score) generated for MK-6240, the 9th-best one by docking score fits the electron density best (Fig. <ref type="figure" target="#fig_1">2B</ref>), though the top four docking poses also closely resemble the experimental structure (Fig. <ref type="figure" target="#fig_1">2C</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>It has been well documented that the PHF is the predominant tau polymorph in Alzheimer's disease <ref type="bibr" target="#b3">4,</ref><ref type="bibr" target="#b4">5</ref> , however, it has also been observed in various other neurodegenerative conditions, such as Familial British Dementia, Familial Danish Dementia, and PrP Cerebral Amyloid Angiopathy <ref type="bibr" target="#b5">6</ref> . Our data suggests that MK-6240 is a useful tool for measuring PHFs. Therefore, MK-6240 may have in vivo utility in these respective conditions, contingent on the presence of sufficient PHF polymorph.</p><p>It is still unknown whether the interaction of PET ligands with tau filaments, as revealed by cryo-EM structures, accurately reflects their binding modes in vivo <ref type="bibr" target="#b29">30</ref> . For example, inaccurate structural models could be derived as a result of saturating ligand concentrations used in cryo-EM experiments. Future work will aim to resolve structures using sub-stoichiometric conditions. Additionally, the structure of MK-6240 complexed with SFs is important to determine because they are present in NFTs in AD. Additionally, the utility of MK-6240 in PART would hinge on its ability to bind SF, where the SF polymorph is more abundant than the PHF <ref type="bibr" target="#b28">29</ref> .</p><p>While stacked interactions between ligands are rare in traditional protein-ligand complexes, they are frequently observed in fibril-ligand complexes <ref type="bibr" target="#b29">30,</ref><ref type="bibr" target="#b30">31,</ref><ref type="bibr" target="#b37">38</ref> . It seems that ligand-ligand interactions act as a stabilizing molecular glue. To this end, MK-6240 has few interactions with its receptor compared to what is typical for such high-affinity ligands. The surface area involved in ligand-ligand interface (243 Å2) is greater than that observed in the ligand-protein interface (208 Å2), resulting in 46% of the solvent-accessible surface area (SASA) of an MK-6240 monomer being buried by the protein, or 69% of the SASA of an MK-6240 monomer bound to protein within a stack of MK-6240 molecules. These values are similar to what has been previously calculated for GTP-1 bound to tau fibrils <ref type="bibr" target="#b29">30</ref> .</p><p>Tao et al.'s <ref type="bibr" target="#b38">39</ref> highlighted the importance of binding modes in determining ligand specificity. Structural analyses show varying binding modes among tau-PET ligands and amyloid disaggregants: APN-1607 binds in a parallel fashion, ECGC adopts a flat stacking mode, while MK-6240 and GTP-1 both use diagonal stacking. Future experiments will help clarify how binding mode contributes to specificity.</p><p>With this in mind, one could foresee that the development of libraries of chemical scaffolds capable of adopting stacked binding modes facilitated by pi-pi interactions will serve as a useful starting point. Therefore, Structure-Activity relationship studies can focus on adjusting these scaffolds to contain functional groups capable of complexing with specific amino acids on the amyloid surface. In the case of MK-6240 and GTP-1, leveraging the formation of hydrogen bond interactions may also be a promising starting point. We have begun implementing these ideas in pursuing novel binders.</p><p>Our study represents the examination of the molecular binding interface of PHFs derived from AD brain complexed with MK-6240, a second-generation, high avidity tau-PET ligand. The binding mode involves specific amino acid contacts and a stacked arrangement with pi-pi aromatic interaction, reflecting a 1:1 stoichiometric ratio. These findings will guide rational PET ligand design for PHFs and other amyloid targets, contributing to the advancement of diagnostic tools in neurodegenerative diseases. Future research should investigate the additional density potentially indicating a substoichiometric interaction and the unknown ability of the straight filament mainchain to accommodate MK-6240 binding.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Clinical history and neuropathology</head><p>Patient sample was obtained from the Douglas-Bell Canada Brain Bank with the approval of the Brain Bank's scientific review and Douglas Institute's research ethics boards. We extracted tau filaments from the frontal cortex of a neuropathologically confirmed case of AD. She had developed severe cognitive and functional symptoms in the 8 years prior to death. MRI indicated severe subcortical atherosclerosisassociated leuco-encephalopathy.</p><p>Neuropathological ABC categorization was: A3, B3, C3. Additional pathological findings included cerebral amyloid angiopathy, vascular pathology related to hypertension and/or atherosclerosis, and severe diabetes. The dentate gyrus and the CA1 region of the hippocampus, which had limited TDP-43 co-pathology, were excluded from the selection process. We observed no evidence of Lewy body pathology. The patient exhibited severe amnestic symptoms starting 8 years prior to death, experiencing difficulties in word-finding and expressing coherent ideas. Assistance was required for eating, maintaining personal hygiene, and climbing stairs. Impairments in temporal and spatial orientation were noted, although recognition of familiar individuals remained intact. MRI results indicated moderate small vessel disease. Progressive cognitive decline was evident through decreasing MMSE scores.</p><p>For detailed neuropathological characterization, please refer to Supplementary Fig. <ref type="figure" target="#fig_0">1</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Immunohistochemistry</head><p>Immunohistochemistry was performed on formalin fixed paraffin embedded (FFPE) 5-micron sections, using a Ventana Discovery Ultra automatic stainer. The Ventana staining protocol included a 24 min pretreatment with Cell Conditioner 1 (CC1 Ventana), followed by incubation with the primary antibody for 60 min. Antibody was diluted in Ventana dilution buffer as follows: AT8 (phosphor-Tau Ser202, Thr205) (InVitrogen) 1/1000. Detection was performed using Discovery OmniMap DAB anti Ms RUO. (Ventana). The slides were scanned at 20X on an Aperio ScanScope XP and visualized using AperioImageScope software.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Tissue guided autoradiography</head><p>Guided by autoradiography with [ 18 F]MK-6240, tau filament-rich regions were recovered. Flash-frozen tissues were sectioned into 20 µm thick slices using a freezing sliding microtome (Leica CM3050 S) at -15 °C. The sections were then placed on coated microscope slides and allowed to thaw at room temperature. Following this, the samples were air-dried and preincubated with a phosphate-buffered saline (PBS) solution (pH 7.4) containing 1% bovine serum albumin for 10 min to remove endogenous ligands. After additional air-drying, the samples were incubated with 20.4 MBq of [ 18 F]MK-6240 in 600 mL of PBS for 150 min. Next, the tissues were dipped three times in PBS, followed by a dip in 4 °C distilled H 2 O and dried under a stream of cool air. Finally, the samples were exposed to a radioluminographic imaging plate (Fujifilm BA SMS2025) for 20 min, and the activity quantified as photostimulated luminescence units per mm 2 using ImageGauge software 4.0 (Fujifilm Medical Systems, Inc.).</p><p>The cortical regions utilized in the study are highlighted in Supplementary Fig. <ref type="figure" target="#fig_1">2</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Extraction of tau filaments</head><p>Sarkosyl-insoluble material was extracted from the cortical grey matter. Tissues were homogenized using a protocol adapted from the preprint by Fitzpatrick et al. <ref type="bibr" target="#b33">34</ref> . A total of 4 g of tissue was homogenized in extraction buffer (10 mM Tris-HCl, pH 7.4, 10% Sucrose, 0.8 M NaCl, 5 mM EDTA, 1 mM EGTA, and a protease phosphatase inhibitor (Roche) at a ratio of 20 mL/g. The homogenates were centrifuged at 3900 × g for 10 min, followed by incubation with 2% sarkosyl for 1 h at room temperature with constant stirring. The resulting supernatant was then spun at 100,000 × g for 1 h at 4 °C to obtain sarkosyl-insoluble pellets. These pellets were resuspended in extraction buffer at a ratio of 1 mL/g of starting material and centrifuged at 3000 × g for 5 min at 4 °C. The resulting supernatant was diluted 5-fold in a buffer containing 50 mM Tris-HCl, pH 7.5, 0.15 M NaCl, 10% Sucrose, and 0.2% sarkosyl, and then subjected to centrifugation at 100,000 × g for 30 min at 4 °C. The pellet obtained was resuspended in Tau Buffer (20 mM Tris-HCl, pH 7.4, 100 mM NaCl) at a ratio of 250 µL/g of starting material and centrifuged at 100,000 × g for 30 min. Finally, the resulting pellet was resuspended in Tau Buffer at a ratio of 75 µL/g of starting material.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Incubation of AD-tau filaments with MK-6240</head><p>MK-6240 was purchased from NucMedCor. 10 mg of MK-6240 was dissolved in 1 mL of 100% DMSO and then titrated to a working solution 600 µM. Certificate of Analysis included at the end of this manuscript. 1 µL of working solution was added to 30 µL of sarkosyl-insoluble fraction from AD brain for a final concentration of 20 µM MK-6240 and 3% DMSO and incubated at room temperature for 3 h.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Cryo-EM grid preparation</head><p>To ensure saturation of all potential binding sites, the sarkosylinsoluble fraction was incubated with MK-6240 at a concentration of 20 µM prior to vitrification. Subsequently, the sample was centrifuged at 2500 × g for 1 min. For cryo-electron microscopy, a volume of 3.5 µL of the sample was applied to a glow-discharged holey carbon grid (Quantifoil Cu R1.2/1.3, 300 mesh) and rapidly frozen in liquid ethane using an FEI Vitrobot Mark IV (Thermo Fischer Scientific). The grids were then loaded onto a 300 kV Titan Krios microscope for imaging. Movies consisting of 60 frames were acquired using a Gatan K3 summit detector in CDS mode. The total electron dose administered was 62 e-/Å2, and the super resolution pixel size was set at 0.415 Å. To eliminate inelastically scattered electrons, a GIF quantum energy filter (Gatan) with a slit width of 20 eV was employed.</p><p>Further details can be found in Supplementary Table <ref type="table">1</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Helical reconstruction</head><p>The collected movies were binned by two, motion corrected, and dose weighted using the motion correction implementation provided by RELION 4.0 <ref type="bibr" target="#b39">40</ref> . Aligned and dose-weighted micrographs were then used to estimate the contrast transfer function (CTF) using CTFFIND-4.1 <ref type="bibr" target="#b40">41</ref> .</p><p>The image processing steps were guided by the protocols described by Lovestam et al. <ref type="bibr" target="#b41">42</ref> and Scheres <ref type="bibr" target="#b42">43</ref> . Initially, filaments were manually picked and extracted using a box size of approximately 850 Å (1024 pixels) with an inter-box distance of 14.25 Å (three subunits), which was then downscaled by a factor of four. A first round of reference-free 2D classification was performed using a mask diameter of 840 Å and a tube diameter of 200 Å, resulting in predominantly PHF 2D-class averages. The highest resolution averages were selected, and particles were re-extracted using a box size of 280 Å without rescaling. The best 2D-class averages were chosen.</p><p>For de novo 3D initial model generation, the relion_helix_-inimodel2d program <ref type="bibr" target="#b42">43</ref> was employed with a cross-over distance of 740 Å. A first 3D auto-refinement was conducted using the initial model as a reference. Subsequently, a second 3D auto-refinement was performed using a soft-edged solvent-flattened mask (lowpass filtered, 15 Å) generated from the output of the first refinement. Finally, a pseudo 2-1 helical screw symmetry was imposed (twist: 179.42°, rise: 2.37 Å), and a search range for helical rise and twist was set to accurately refine the half-maps.</p><p>Bayesian polishing was performed on the particles, and the polished particles were used for a fourth round of 3D auto-refinement. Three rounds of CTF-refinement were subsequently conducted. Following this, a 3D classification without further image alignment was performed to eliminate segments that contributed to suboptimal 3D reconstructions.</p><p>For further refinement, a single class containing 32,986 particles was selected. These particles underwent another set of auto-refinement, particle polishing, and three rounds of CTF refinements to generate a final reconstruction. Masking and post-processing techniques were applied, resulting in a map with a resolution of 2.31 Å using an FSC criterion of 0.143. The reconstruction incorporated pseudo 2-1 helical screw symmetry with a twist of 179.462°and a rise of 2.382 Å using the relion_helix_toolbox program <ref type="bibr" target="#b42">43</ref> , with a central Z length of 30%.</p><p>The post-processed map obtained from the above steps was then utilized for model building and refinement. Additional details can be found in Supplementary Fig. <ref type="figure">7</ref>,<ref type="figure">8</ref> and Supplementary Table <ref type="table">1</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Model building and refinement</head><p>A model consisting of three rungs was initially generated using model_angelo <ref type="bibr" target="#b43">44</ref> , specifically utilizing the sequence S305-R379 from the microtubule binding domain. An individual rung was then extracted from the model using Chimera <ref type="bibr" target="#b44">45</ref> and subjected to real-space refinement with ISolde <ref type="bibr" target="#b45">46</ref> . Model validation was performed using Phenix <ref type="bibr" target="#b46">47</ref> .</p><p>Additional information and details can be found in Supplementary Table <ref type="table">1</ref>.</p><p>We translated and rotated a copy of the 3 Rung model refined from our cryo-EM map into a model containing 6 tau rungs because a single ligand interacts with 4 rungs. Running this calculation for the 3-rung model would have left some of the middle ligand hanging off the side of the modeled protein. Doing so undervalues the buried SASA, so we calculated these values for the 6-rung model. We calculated the buried SASA for an MK-6240 monomer in the protein fibril using Chimera. See supplementary data for calculations.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Animals</head><p>All procedures described were performed in accordance with the Canadian Council on Animal Care guidelines and approved by the McGill University Animal Ethics Committee. Five 3-month-old male Sprague Dawley rats were used. They were housed at the Douglas Mental Health University Institute animal facility on a 12/12 h light/dark cycle and had ad libitum access to food and water.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Surgery</head><p>Rats were administered 0.1cc medetomidine and deeply anesthetized with 5% isoflurane at 1 L/min oxygen. Upon reaching a lack of withdrawal reflex, isoflurane was adjusted to approximately 1% for maintenance. The rat was immobilized in a stereotaxic frame (David Kopf Instruments), with drill and microinjection pump attachments. Animals were aseptically inoculated with human brain extracts in the dorsal hippocampus (bregma: -2 mm; lateral: -3.5 mm; depth: -3.5 mm) using a 5 µL Hamilton syringe. Injection needles were lowered to -3.75 mm for approximately 1 min to create a cavity at the injection site, followed by a return to -3.5 mm where the inoculum was delivered. Each of the two injection sites received 1.5 µl of inoculum.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MRI acquisition</head><p>MRI acquisition was performed in a 7 T BioSpec animal MRI from Bruker. This scanner was equipped with Avance III electronics and the 500 V/300 A B-GA12S2 gradient upgrade with a standard 40 mm quadrature volumetric transceiver. Animals were anesthetized with a 1% isoflurane/medical air mixture. A constant 37 °C air flow was used to keep the animals warm.</p><p>Structural imaging was obtained using the Bruker standard 3D-True Fast Imaging with Steady State Precession pulse sequence. To remove banding artifacts, a root-mean-square image of eight phase advance (angles of 0-315 degrees in increments of 45) acquisitions was obtained. Each TrueFISP phase angle acquisition was acquired as follows: slices oriented in the rostrocaudal axis, FOV of 36 × 36 × 36 mm with a matrix of 180 × 180 × 180, TE/TR of 2.5/5.0 ms, NEX of 2, flip angle of 30°, and a bandwidth of 50 kHz; no accelerations were used. The resulting image is an average of 16 acquisitions with an isotropic 200 μm resolution and was acquired in a total scanning time of 46 min.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>PET imaging</head><p>PET acquisition was performed using a CTI Concorde R4 MicroPET for small animals. Animals were induced using 5% isoflurane in 1.0 L/min oxygen and then maintained with 2% isoflurane in medical air. A 9 min transmission scan was done using a rotating [57Co] point source <ref type="bibr" target="#b47">48</ref> . This was followed with a bolus injection of [ 18 F]MK-6240 or [ 18 F]NAV4694 in the tail vein. The emission scan began immediately after, which lasted for 60 min. The data from the dynamic scan were reframed into 27 sequential time frames of increasing durations (8× 30 sec, 6× 1 min, 5× 2 min, and 8× 5 min). MINC tools were used for image processing and analysis (<ref type="url" target="http://www.bic.mni.mcgill.ca/ServicesSoftware">www.bic.mni.mcgill.ca/ServicesSoftware</ref>), following the pipeline that was previously described by Parent et al. <ref type="bibr" target="#b48">49</ref> . Briefly, averaged PET images for each animal were coregistered to their respective structural MRI, which was then non-linearly transformed into the Waxholm Sprague Dawley Space Atlas (<ref type="url" target="https://www.nitrc.org/projects/whs-sd-atlas">https://www.nitrc.org/  projects/whs-sd-atlas</ref>). The binding potential (BP ND ) maps were generated using the SRTM model, [ 18 F]NAV-4694 BP ND was calculated for each voxel using cerebellar gray matter as a reference region and for [ 18 F]MK-6240 BP ND was calculated for each voxel using the striatum <ref type="bibr" target="#b49">50</ref> . The parametric maps were blurred using a 1 mm Full Width Half Maximum Gaussian kernel.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Solvent accessible surface area (SASA) calculations</head><p>We translated and rotated a copy of the 3 Rung model refined from our cryo-EM map into a model containing 6 tau rungs because a single ligand interacts with 4 rungs. Running this calculation for the 3-rung model would have left some of the middle ligand hanging off the side of the modeled protein. Doing so undervalues the buried SASA, so we calculated these values for the 6-rung model.</p><p>We calculated the buried SASA for an MK-6240 monomer in the protein fibril using Chimera.</p><p>The SASA of a single ligand in the fibril, is Z = 20328 Å <ref type="bibr" target="#b1">2</ref> The SASA of just the protein is P = 20293 Å 2 Then the SASA of MK-6240 buried in the protein is (X + P -Z) / 2 = 208 Å 2 or 46% of the MK-6240 monomer surface area.</p><p>Next, we calculated the buried SASA for an MK-6240 monomer in a ligand stack.</p><p>The SASA of a ligand dimer is D = 657 Å <ref type="bibr" target="#b1">2</ref> The SASA of a ligand trimer is T = 865 Å 2 Then the buried SASA in just the ligand stack is 2X -D = 244 Å2, or X -(T -D) = 243 Å 2 or 54% of the MK-6240 monomer surface area.</p><p>Lastly, to be consistent with the calculations from the literature <ref type="bibr" target="#b29">30</ref> , we calculated the buried SASA for an MK-6240 monomer in a stack of ligand in the protein fibril.</p><p>The SASA of a protein fibril with 3 bound ligands in a stack (S), of a fibril with 2 bound ligands separated by a site between them (N), and of a single ligand monomer out in space (X). Like the calculation with a single ligand in the fibril, the buried SASA at the ligand-protein interface and ligand-ligand interface is:</p><p>(X + N -S) / 2 X = 451 Å 2 , N = 20373 Å 2 , and S = 20201 Å 2 . Thus, the buried SASA is 311 Å 2 , or 69% of MK-6240 monomer surface area.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 |</head><label>1</label><figDesc>Fig. 1 | Structure of MK-6240 bound to tau PHF. A Molecular structure of MK-6240. B Cryo-EM map of AD tau PHFs (Grey) with bound MK-6240 (Red). C Sideview depiction of MK-6240 (red) situated within the binding pocket of the cleft within the AD tau PHF (Grey). MK-6240 adopted a stacked arrangement perpendicular to the fibril axis. One MK-6240 molecule spanned approximately two tau monomer rungs. D Isolated atomic representation of MK-6240 with its binding orientation. Peripheral atoms (alpha-carbon Hydrogen, left; and Fluorine, right) exhibit a 4.8 Å distance between them. Between heterocycles or parallel atoms within MK-6240 molecules, a ~3.3 Å distance is observed. E Close-up depiction of the binding site, accentuating the proximity of the three amino acids (Q351, K353, and I360) to MK-6240. F Atomic model showcasing the MK-6240 binding site on paired helical filaments. Cryo-EM density (white) is juxtaposed with the atomic model of the tau fold (blue) and MK-6240 (orange). G Side-view, zoomed-in perspective (from within the cleft) of the MK-6240 binding site, revealing the ~1:1 stoichiometry and the angle that aligns individual MK-6240 molecules with both themselves and the filament axis.</figDesc><graphic coords="2,60.49,416.69,480.02,234.82" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 |</head><label>2</label><figDesc>Fig. 2 | Electrostatic interactions between MK-6240 and PHFs and correspondence of the docking prediction to the experimental result. A Coulombic energy map depicting the cryo-EM density of the binding pocket, with amino acids from the tau fold and MK-6240. B Optimal pose resulting from MK-6240 binding via symmetry docking (illustrated within the protein chain modelled to the cryo-EM structure, key amino acids are highlighted), revealing hydrogen bonding involving the secondary amine of the azaindole ring and K353. Minimized energetic scores align with the manually docked pose of MK-6240 in the cryo-EM density as shown in (B). C The top four poses (Green &gt; Yellow &gt; Orange &gt; Red) generated through symmetry docking, showcasing robust alignment and a predilection for the orientation of the secondary amine of the azaindole ring system to facilitate interaction with K353. Flexibility variations toward the solvent-exposed region are observed among these poses.</figDesc><graphic coords="3,120.47,48.76,360.00,210.50" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Nature Communications | (2024) 15:8497</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>We thank the radiochemistry team at the <rs type="institution">Montreal Neurological Institute</rs> for synthesizing [18 F]MK-6240, especially <rs type="person">Karen Ross</rs>, <rs type="person">I-Huang Tsai</rs>, <rs type="person">Robert Hopewell</rs> for MK-6240 productions. We are grateful to the <rs type="funder">Douglas Brain Bank</rs> and the families of donors for providing patient tissues. We also thank <rs type="person">Dominique Mirault</rs> for coordinating the brain donations and <rs type="person">Dr. Naguib Mechawar</rs>, the director of the <rs type="institution">Douglas Brain Bank</rs>. We thank the staff members from the <rs type="institution" subtype="infrastructure">Douglas Hospital animal facility</rs> for animal care and husbandry. We gratefully acknowledge the <rs type="institution" subtype="infrastructure">Cryo-Electron Microscopy Facility (CEMF) and Structural Biology Laboratory (SBL) at UT Southwestern Medical Center</rs> for training in data acquisition, including <rs type="person">Drs. Daniel Stoddard</rs>, <rs type="person">Jose Martinez</rs>, <rs type="person">Raymond Welch</rs> from <rs type="funder">CEMF</rs>, and <rs type="person">Drs. Zhe Chen</rs>, <rs type="person">Yang Li</rs>, and <rs type="person">Yan Han</rs> from SBL. We thank <rs type="person">Rebecca Jackson</rs> and <rs type="person">Phoebe Doss</rs> from the <rs type="institution" subtype="infrastructure">Electron Microscopy Core Facility</rs> at <rs type="institution">UTSW</rs> for training on Tecnai Spirit, and thank <rs type="person">Michel Goedert</rs> for facilitating our introduction to <rs type="institution">Sofia Lovestam</rs>, who assisted with questions related to cryo-EM reconstruction using RELION 4.0. We extend thanks to <rs type="person">Paul Seidler</rs> for discussions about the interpretation of the data presented in this manuscript. The <rs type="institution" subtype="infrastructure">University of Texas Southwestern Medical Center (UTSW) Cryo-Electron Microscopy Facility</rs> is funded in part by the <rs type="funder">Cancer Prevention and Research Institute of Texas Core Facility Support</rs> Award <rs type="grantNumber">RP170644</rs>. <rs type="institution">Weston Brain Institute</rs>, <rs type="funder">Canadian Institutes of Health Research (CIHR)</rs> (<rs type="grantNumber">MOP-11-51-31</rs>, FRN, 152985, PI:PR-N), the <rs type="funder">Alzheimer's Association</rs> (<rs type="grantNumber">NIRG-12-259245</rs>, <rs type="projectName">PR-N</rs>), <rs type="funder">Fonds de Recherche du Québec -Santé</rs> (FRQS; Checheur bourcier and <rs type="grantNumber">2020-VICO-279314</rs>)), <rs type="funder">Colin J. Adair Charitable Foundation</rs>, by <rs type="funder">National Institute of Health</rs> grant <rs type="grantNumber">R35GM122481</rs> (to BKS).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_qcSFW2G">
+					<idno type="grant-number">RP170644</idno>
+				</org>
+				<org type="funding" xml:id="_Px2RXrW">
+					<idno type="grant-number">MOP-11-51-31</idno>
+				</org>
+				<org type="funded-project" xml:id="_P3bAVM3">
+					<idno type="grant-number">NIRG-12-259245</idno>
+					<orgName type="project" subtype="full">PR-N</orgName>
+				</org>
+				<org type="funding" xml:id="_Xj8RxDJ">
+					<idno type="grant-number">2020-VICO-279314</idno>
+				</org>
+				<org type="funding" xml:id="_crGe6C7">
+					<idno type="grant-number">R35GM122481</idno>
+				</org>
+			</listOrg>
+
+			<listOrg type="infrastructure">
+				<org type="infrastructure">					<orgName type="extracted">Douglas Hospital animal facility</orgName>
+				</org>
+				<org type="infrastructure">					<orgName type="extracted">Cryo-Electron Microscopy Facility (CEMF) and Structural Biology Laboratory (SBL) at UT Southwestern Medical Center</orgName>
+				</org>
+				<org type="infrastructure">					<orgName type="extracted">Electron Microscopy Core Facility</orgName>
+				</org>
+				<org type="infrastructure">					<orgName type="extracted">University of Texas Southwestern Medical Center (UTSW) Cryo-Electron Microscopy Facility</orgName>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>Cryo-EM maps and atomic coordinates have been deposited in the EMDB and PDB with accession codes: <ref type="url" target="https://www.ebi.ac.uk/pdbe/entry/emdb/EMD-42463">EMD-42463</ref> and PDB <ref type="url" target="http://doi.org/10.2210/pdb8UQ7/pdb">8UQ7</ref>. Any other relevant data are available from the corresponding author upon request. Source data is provided with this manuscript as a source date file. Previously published accession codes referred to in this manuscript: 5o3l [<ref type="url" target="https://doi.org/10.2210/pdb6HRE/pdb">https://doi.org/10.2210/pdb6HRE/pdb</ref>], 6HRE, and <ref type="url" target="https://doi.org/10.2210/pdb8fug/pdb">8FUG</ref>.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>The authors declare no competing interests.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head><p>The project was conceived and designed by PK, PRN, MD, and SS. Acquisition and histologic/diagnostic analysis of patient brain tissue were performed by MCG. JVA prepared cryo-EM grids and edited the manuscript. PK cut tissue and performed relative autoradiography, purified patient tissue samples, prepared grids, performed PET experiments and analyzed all data, performed cryo-EM image analysis, model building, and refinement, developed figures. JM helped with model refinement, helped movie generation with PK and SS, and edited the manuscript. GM and JPS oversaw all aspects related to radiopharmaceutical productions. JPS oversaw nuclear medicine procedures conducted in this manuscript. PRN oversaw all PET analytical pipelines and autoradiography experiments. MSS conducted the symmetry docking and SASA calculations under the supervision of BKS. PK and SS wrote the paper. MD, PRN, and SS edited the paper with input from all authors. SS supervised the project.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Additional information</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary information</head><p>The online version contains supplementary material available at <ref type="url" target="https://doi.org/10.1038/s41467-024-52265-x">https://doi.org/10.1038/s41467-024-52265-x</ref>.</p><p>Correspondence and requests for materials should be addressed to Pedro Rosa-Neto, Marc I. Diamond or Sarah H. Shahmoradian.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Peer review information</head><p>Nature Communications thanks the anonymous reviewer(s) for their contribution to the peer review of this work. A peer review file is available.</p><p>Reprints and permissions information is available at <ref type="url" target="http://www.nature.com/reprints">http://www.nature.com/reprints</ref> Publisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p><p>Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit <ref type="url" target="http://creativecommons.org/licenses/by-nc-nd/4.0/">http://  creativecommons.org/licenses/by-nc-nd/4.0/</ref>.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">A/T/N: An unbiased descriptive classification scheme for Alzheimer disease biomarkers</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Jack</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="539" to="547" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<monogr>
+		<title level="m" type="main">NIA-AA Research Framework: Toward a biological definition of Alzheimer&apos;s disease. Alzheimer&apos;s Dement</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Jack</surname><genName>Jr</genName></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="535" to="562" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">National Institute on Aging-Alzheimer&apos;s Association guidelines for the neuropathologic assessment of Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">T</forename><surname>Hyman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Alzheimers Dement</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="1" to="13" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Reappraisal of the fine structure of Alzheimer&apos;s neurofibrillary tangles</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Yagishita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Itoh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Nan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Amano</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="page" from="239" to="246" />
+			<date type="published" when="1981">1981</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Straight and paired helical filaments in Alzheimer disease have a common structural unit</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Crowther</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci</title>
+		<imprint>
+			<biblScope unit="volume">88</biblScope>
+			<biblScope unit="page" from="2288" to="2292" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Structure-based classification of tauopathies</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">598</biblScope>
+			<biblScope unit="page" from="359" to="363" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">The Use of Tau PET to stage Alzheimer disease according to the braak staging framework</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Macedo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Nucl. Med</title>
+		<imprint>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="page" from="1171" to="1178" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Association of elevated amyloid and tau positron emission tomography signal with near-term development of alzheimer disease symptoms in older adults without cognitive impairment</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Strikwerda-Brown</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">JAMA Neurol</title>
+		<imprint>
+			<biblScope unit="volume">79</biblScope>
+			<biblScope unit="page" from="975" to="985" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Associations of Amyloid, Tau, and neurodegeneration biomarker profiles with rates of memory decline among individuals without dementia</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Jack</surname><genName>Jr</genName></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">JAMA</title>
+		<imprint>
+			<biblScope unit="volume">321</biblScope>
+			<biblScope unit="page" from="2316" to="2325" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">ATN classification and clinical progression in subjective cognitive decline: The SCIENCe project</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Ebenau</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">95</biblScope>
+			<biblScope unit="page" from="46" to="e58" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">PET imaging of tau deposition in the aging human brain</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schöll</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="page" from="971" to="982" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Discriminative Accuracy of [18F]flortaucipir positron emission tomography for Alzheimer disease vs other neurodegenerative disorders</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ossenkoppele</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">JAMA</title>
+		<imprint>
+			<biblScope unit="volume">320</biblScope>
+			<biblScope unit="page" from="1151" to="1162" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Tau beats amyloid in predicting brain atrophy in Alzheimer disease: implications for prognosis and clinical trials</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Malpetti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Joie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">D</forename><surname>Rabinovici</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Nucl. Med</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page">830</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Prospective longitudinal atrophy in Alzheimer&apos;s disease correlates with the intensity and topography of baseline tau-PET</title>
+		<author>
+			<persName><forename type="first">La</forename><surname>Joie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Transl. Med</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">5732</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Tau PET imaging in neurodegenerative tauopathiesstill a challenge</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Leuzy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="1112" to="1134" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Intrinsic connectivity of the human brain provides scaffold for tau aggregation in clinical variants of Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Therriault</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Transl. Med</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">8693</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Microglial activation and tau propagate jointly across Braak stages</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Pascoal</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Med</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="1592" to="1599" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">In vivo characterization and quantification of neurofibrillary Tau PET Radioligand 18F-MK-6240 in humans from Alzheimer disease dementia to young controls</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Betthauser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Nucl. Med</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="page" from="93" to="99" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Brain imaging of Alzheimer dementia patients and elderly controls with 18F-MK-6240, a PET tracer targeting neurofibrillary tangles</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">G</forename><surname>Lohith</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Nucl. Med</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="page" from="107" to="114" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Longitudinal 18F-MK-6240 tau tangles accumulation follows Braak stages</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Pascoal</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">144</biblScope>
+			<biblScope unit="page" from="3517" to="3528" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">18F-MK-6240 PET for early and late detection of neurofibrillary tangles</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Pascoal</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">143</biblScope>
+			<biblScope unit="page" from="2818" to="2830" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Biomarker modeling of Alzheimer&apos;s disease using PET-based Braak staging</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Therriault</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Aging</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="526" to="535" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Tau-targeting antisense oligonucleotide MAPTRx in mild Alzheimer&apos;s disease: a phase 1b, randomized, placebo-controlled trial</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Mummery</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Med</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="1437" to="1447" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Characterization of MK6240, a tau PET tracer, in autopsy brain tissue from Alzheimer&apos;s disease cases</title>
+		<author>
+			<persName><forename type="first">M.-L</forename><surname>Malarte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nordberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lemoine</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Nucl. Med. Mol. Imaging</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="1093" to="1102" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Discriminative binding of tau PET tracers PI2620, MK6240 and RO948 in Alzheimer&apos;s disease, corticobasal degeneration and progressive supranuclear palsy brains</title>
+		<author>
+			<persName><forename type="first">M.-L</forename><surname>Malarte</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41380-022-01875-2</idno>
+		<ptr target="https://doi.org/10.1038/s41380-022-01875-2" />
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Psych</title>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Comparative binding properties of the tau PET tracers THK5117, THK5351, PBB3, and T807 in postmortem Alzheimer brains</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lemoine</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Alzheimer&apos;s Res. Ther</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">96</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Preclinical characterization of 18F-MK-6240, a promising PET tracer for in vivo quantification of human neurofibrillary tangles</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">D</forename><surname>Hostetler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Nucl. Med</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="page" from="1599" to="1606" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<monogr>
+		<title level="m" type="main">PYRROLO[2,3-C]PYRIDINES AS IMAGING AGENTS FOR NEUROFIBRILARY TANGLES</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Walji</surname></persName>
+		</author>
+		<imprint>
+			<biblScope unit="volume">154</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Cryo-EM structures of tau filaments from Alzheimer&apos;s disease with PET ligand APN-1607</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol</title>
+		<imprint>
+			<biblScope unit="volume">141</biblScope>
+			<biblScope unit="page" from="697" to="708" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Cryo-EM structures of chronic traumatic encephalopathy tau filaments with PET ligand flortaucipir</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Ghetti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Goedert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H W</forename><surname>Scheres</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Biol</title>
+		<imprint>
+			<biblScope unit="volume">435</biblScope>
+			<biblScope unit="page">168025</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<monogr>
+		<title level="m" type="main">Stacked binding of a small molecule PET tracer to Alzheimer&apos;s tau paired helical filaments</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Merz</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/2022.09.30.510175</idno>
+		<idno>bioRxiv 2022.09.30.510175</idno>
+		<ptr target="https://doi.org/10.1101/2022.09.30.510175" />
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">18F]GTP1 (Genentech Tau Probe 1), a radioligand for detecting neurofibrillary tangle tau pathology in Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sanabria Bohórquez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Nucl. Med. Mol. Imaging</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="2077" to="2089" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">National Institute on Aging-Alzheimer&apos;s Association guidelines for the neuropathologic assessment of Alzheimer&apos;s disease: a practical approach</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Montine</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol</title>
+		<imprint>
+			<biblScope unit="volume">123</biblScope>
+			<biblScope unit="page" from="1" to="11" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Cryo-EM structures of tau filaments from Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W P</forename><surname>Fitzpatrick</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">547</biblScope>
+			<biblScope unit="page" from="185" to="190" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<monogr>
+		<title level="m" type="main">Solution-Phase Measurements of Aromatic Interactions</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">D</forename><surname>Shimizu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hwang</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<publisher>The Royal Society of Chemistry</publisher>
+			<biblScope unit="volume">20</biblScope>
+		</imprint>
+	</monogr>
+	<note>Monographs in Supramolecular Chemistry No</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Tau filaments from multiple cases of sporadic and inherited Alzheimer&apos;s disease adopt a common fold</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Falcon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol</title>
+		<imprint>
+			<biblScope unit="volume">136</biblScope>
+			<biblScope unit="page" from="699" to="708" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Docking for molecules that bind in a symmetric stack with SymDOCK</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Smith</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Model</title>
+		<imprint>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="page" from="425" to="434" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Structure-based discovery of small molecules that disaggregate Alzheimer&apos;s disease tissue derived tau fibrils in vitro</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Seidler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">5451</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Structural mechanism for specific binding of chemical compounds to amyloid fibrils</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Tao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Chem. Biol</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1235" to="1245" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Helical reconstruction in RELION</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H W</forename><surname>Scheres</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">198</biblScope>
+			<biblScope unit="page" from="163" to="176" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">CTFFIND4: Fast and accurate defocus estimation from electron micrographs</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rohou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Grigorieff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">192</biblScope>
+			<biblScope unit="page" from="216" to="221" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">High-throughput cryo-EM structure determination of amyloids</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lövestam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H W</forename><surname>Scheres</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Faraday Discuss</title>
+		<imprint>
+			<biblScope unit="volume">240</biblScope>
+			<biblScope unit="page" from="243" to="260" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Amyloid structure determination in RELION-3.1</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H W</forename><surname>Scheres</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr D. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="page" from="94" to="101" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<monogr>
+		<author>
+			<persName><forename type="first">K</forename><surname>Jamali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kimanius</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Scheres</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Modelangelo</surname></persName>
+		</author>
+		<idno type="DOI">10.48550/arXiv.2210.00006</idno>
+		<idno type="arXiv">arXiv:2210.00006</idno>
+		<ptr target="https://doi.org/10.48550/arXiv.2210.00006" />
+		<title level="m">Automated Model Building in Cryo-EM Maps</title>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note>q-bio.QM</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">UCSF Chimera-a visualization system for exploratory research and analysis</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">F</forename><surname>Pettersen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comput Chem</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="1605" to="1612" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">ISOLDE: a physically realistic environment for model building into low-resolution electron-density maps</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">I</forename><surname>Croll</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr D. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">74</biblScope>
+			<biblScope unit="page" from="519" to="530" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">PHENIX: a comprehensive Python-based system for macromolecular structure solution</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">D</forename><surname>Adams</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr D. Biol. Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="page" from="213" to="221" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">MicroPET imaging and transgenic models: a blueprint for Alzheimer&apos;s disease clinical research</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Zimmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Parent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Cuello</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Gauthier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Rosa-Neto</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="629" to="641" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Multimodal imaging in rat model recapitulates Alzheimer&apos;s disease biomarkers abnormalities</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Parent</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="12263" to="12271" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Parametric imaging of ligand-receptor binding in PET using a simplified reference region model</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">N</forename><surname>Gunn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Lammertsma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">P</forename><surname>Hume</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">J</forename><surname>Cunningham</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="279" to="287" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

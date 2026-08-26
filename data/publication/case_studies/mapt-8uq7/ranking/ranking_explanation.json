@@ -1,0 +1,6 @@
+{
+  "geometry_only_best_explanation": "pocket1 was the geometry-only best candidate by Fpocket native rank 1 with Fpocket score 1.000000 and was also selected by production ranking.",
+  "metric_selection_disagreements": [],
+  "selected_pocket_explanation": "pocket1 was selected with production ranking score 0.273049 labelled score_not_probability; recall=0.333333, precision=0.222222, jaccard=0.222222, rankable=True, accepted=False.",
+  "strongest_evidence_overlap_explanation": "pocket1 had the strongest evidence-overlap recall (0.333333) and matches the production-selected candidate."
+}

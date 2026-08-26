@@ -1,0 +1,69 @@
+{
+  "candidate_comparison": {
+    "geometry_rank_of_ligand_best": 1,
+    "ligand_best_candidate_id": "pocket1",
+    "ligand_best_candidate_metric": 0.6875,
+    "ligand_best_candidate_status": "identified",
+    "production_rank_of_ligand_best": 1,
+    "rank_improvement": 0,
+    "rank_improvement_definition": "fpocket_native_rank_minus_production_rank",
+    "selected_pocket_equals_ligand_best": true,
+    "warnings": []
+  },
+  "known_site_validation": {
+    "integrated_known_site_recall": {
+      "reason": "known_site_residues_not_supplied",
+      "value": null
+    },
+    "known_site_residue_count": 0,
+    "known_site_residues_recovered_by_selected_pocket": 0,
+    "known_site_residues_represented_in_literature_evidence": 0,
+    "known_site_residues_represented_in_literature_pocket_intersection": 0,
+    "literature_known_site_recall": {
+      "reason": "known_site_residues_not_supplied",
+      "value": null
+    },
+    "residues": [],
+    "selected_pocket_known_site_recall": {
+      "reason": "known_site_residues_not_supplied",
+      "value": null
+    }
+  },
+  "ligand_vs_final_grid": {
+    "distance_definition": "nearest_grid_point_center_distance_angstrom",
+    "grid_coverage_distance_threshold": 1.5,
+    "grid_point_count": 384,
+    "ligand_atom_count": 32,
+    "ligand_atoms_inside_grid_bounds": 19,
+    "ligand_atoms_outside_grid_bounds": 13,
+    "ligand_box_coverage": {
+      "reason": null,
+      "value": 0.59375
+    },
+    "ligand_grid_spatial_coverage": {
+      "reason": null,
+      "value": 0.78125
+    },
+    "mean_ligand_to_nearest_grid_point_distance": 1.0913905771094654,
+    "median_ligand_to_nearest_grid_point_distance": 0.8534373466912725,
+    "minimum_ligand_to_grid_point_distance": 0.18900529093124532
+  },
+  "ligand_vs_selected_pocket": {
+    "distance_definition": "nearest_alpha_sphere_surface_distance_angstrom",
+    "ligand_atom_count": 32,
+    "ligand_to_pocket_spatial_coverage": {
+      "reason": null,
+      "value": 0.6875
+    },
+    "mean_ligand_to_nearest_alpha_sphere_distance": 0.3587763459850317,
+    "median_ligand_to_nearest_alpha_sphere_distance": 0.0,
+    "minimum_ligand_to_alpha_sphere_distance": 0.0,
+    "selected_pocket_alpha_sphere_count": 36,
+    "selected_pocket_alpha_sphere_coverage": {
+      "reason": null,
+      "value": 0.5
+    }
+  },
+  "production_impact": "none",
+  "scientific_use": "retrospective_validation_only"
+}

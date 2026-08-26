@@ -1,0 +1,8 @@
+unique_residue_id,normalized_literature_label,supporting_article_count,support_category,mapping_status,reason,mapping_warnings
+mapt-8uq7:SER202,SER202,1,uncertain,unmapped,direct residue number not present in chain,direct residue number not present in chain
+mapt-8uq7:LYS340,LYS340,1,uncertain,ambiguous,accepted_direct_numbering_fallback;multiple compatible chain mappings,accepted_direct_numbering_fallback;multiple compatible chain mappings
+mapt-8uq7:SER341,SER341,1,computational_only,ambiguous,accepted_direct_numbering_fallback;multiple compatible chain mappings,accepted_direct_numbering_fallback;multiple compatible chain mappings
+mapt-8uq7:GLN351,GLN351,1,primary_experimental,ambiguous,accepted_direct_numbering_fallback;multiple compatible chain mappings,accepted_direct_numbering_fallback;multiple compatible chain mappings
+mapt-8uq7:LYS353,LYS353,1,primary_experimental,ambiguous,accepted_direct_numbering_fallback;multiple compatible chain mappings,accepted_direct_numbering_fallback;multiple compatible chain mappings
+mapt-8uq7:ASP358,ASP358,1,primary_experimental,ambiguous,accepted_direct_numbering_fallback;multiple compatible chain mappings,accepted_direct_numbering_fallback;multiple compatible chain mappings
+mapt-8uq7:ILE360,ILE360,1,primary_experimental,ambiguous,accepted_direct_numbering_fallback;multiple compatible chain mappings,accepted_direct_numbering_fallback;multiple compatible chain mappings

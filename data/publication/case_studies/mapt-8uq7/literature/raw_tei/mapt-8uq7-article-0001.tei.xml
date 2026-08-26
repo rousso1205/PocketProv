@@ -1,0 +1,1431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Cryo-EM structures of Tau filaments from Alzheimer&apos;s disease brain</title>
+				<funder ref="#_RFQYHXy">
+					<orgName type="full">US National Institutes of Health</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Horizon 2020 IMPRiND</orgName>
+				</funder>
+				<funder ref="#_qHsxYUJ">
+					<orgName type="full">UK Medical Research Council</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Department of Pathology and Laboratory Medicine, Indiana University School of Medicine</orgName>
+				</funder>
+				<funder ref="#_DvuTf5H #_SjwsA4C">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_HfHVKzv">
+					<orgName type="full">European Union</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2018-01-05">2018 January 05.</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Anthony</forename><forename type="middle">W P</forename><surname>Fitzpatrick</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">MRC Laboratory of Molecular Biology</orgName>
+								<address>
+									<addrLine>Francis Crick Avenue</addrLine>
+									<postCode>CB2 0QH</postCode>
+									<settlement>Cambridge</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Benjamin</forename><surname>Falcon</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">MRC Laboratory of Molecular Biology</orgName>
+								<address>
+									<addrLine>Francis Crick Avenue</addrLine>
+									<postCode>CB2 0QH</postCode>
+									<settlement>Cambridge</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Shaoda</forename><surname>He</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">MRC Laboratory of Molecular Biology</orgName>
+								<address>
+									<addrLine>Francis Crick Avenue</addrLine>
+									<postCode>CB2 0QH</postCode>
+									<settlement>Cambridge</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alexey</forename><forename type="middle">G</forename><surname>Murzin</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">MRC Laboratory of Molecular Biology</orgName>
+								<address>
+									<addrLine>Francis Crick Avenue</addrLine>
+									<postCode>CB2 0QH</postCode>
+									<settlement>Cambridge</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Garib</forename><surname>Murshudov</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">MRC Laboratory of Molecular Biology</orgName>
+								<address>
+									<addrLine>Francis Crick Avenue</addrLine>
+									<postCode>CB2 0QH</postCode>
+									<settlement>Cambridge</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Holly</forename><forename type="middle">J</forename><surname>Garringer</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Pathology and Laboratory Medicine</orgName>
+								<orgName type="institution">Indiana University School of Medicine</orgName>
+								<address>
+									<postCode>46202</postCode>
+									<settlement>Indianapolis</settlement>
+									<region>IN</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">R</forename><surname>Anthony Crowther</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">MRC Laboratory of Molecular Biology</orgName>
+								<address>
+									<addrLine>Francis Crick Avenue</addrLine>
+									<postCode>CB2 0QH</postCode>
+									<settlement>Cambridge</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Bernardino</forename><surname>Ghetti</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Pathology and Laboratory Medicine</orgName>
+								<orgName type="institution">Indiana University School of Medicine</orgName>
+								<address>
+									<postCode>46202</postCode>
+									<settlement>Indianapolis</settlement>
+									<region>IN</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Michel</forename><surname>Goedert</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">MRC Laboratory of Molecular Biology</orgName>
+								<address>
+									<addrLine>Francis Crick Avenue</addrLine>
+									<postCode>CB2 0QH</postCode>
+									<settlement>Cambridge</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Sjors</forename><forename type="middle">H W</forename><surname>Scheres</surname></persName>
+							<email>scheres@mrc-lmb.cam.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="laboratory">MRC Laboratory of Molecular Biology</orgName>
+								<address>
+									<addrLine>Francis Crick Avenue</addrLine>
+									<postCode>CB2 0QH</postCode>
+									<settlement>Cambridge</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Cryo-EM structures of Tau filaments from Alzheimer&apos;s disease brain</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2018-01-05">2018 January 05.</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">C44B76B601C7B5552AA6C5826DD8AF31</idno>
+					<idno type="DOI">10.1038/nature23002</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-08-26T02:26+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Alzheimer's disease (AD) is the most common neurodegenerative disease, and there are no mechanism-based therapies. AD is defined by the presence of abundant neurofibrillary lesions and neuritic plaques in cerebral cortex. Neurofibrillary lesions are made of paired helical and straight Tau filaments (PHFs and SFs), whereas Tau filaments with different morphologies characterize other neurodegenerative diseases. No high-resolution structures of Tau filaments are available.</p><p>Here we present cryo-electron microscopy (cryo-EM) maps at 3.4-3.5 Å resolution and corresponding atomic models of PHFs and SFs from AD brain. Filament cores are made of two identical protofilaments comprising residues 306-378 of Tau, which adopt a combined cross-β/βhelix structure and define the seed for Tau aggregation. PHFs and SFs differ in their interprotofilament packing, showing that they are ultrastructural polymorphs. These findings demonstrate that cryo-EM allows atomic characterization of amyloid filaments from patientderived material, and pave the way to study a range of neurodegenerative diseases.</p><p>Neurofibrillary lesions strongly correlate with cognitive deficits, making them an important therapeutic target for AD 1 . Dominantly inherited mutations in MAPT cause frontotemporal dementia and parkinsonism linked to chromosome 17 (FTDP-17T), showing that dysfunction of Tau is sufficient to cause neurodegeneration and dementia 2 .</p><p>Users may view, print, copy, and download text and data-mine the content in such documents, for the purposes of academic research,</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Ultrastructurally, Tau inclusions are made of PHFs and SFs <ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref> . By negative-stain electron microscopy, the core of PHFs and SFs consists of a double helical stack of C-shaped subunits <ref type="bibr" target="#b5">6</ref> , whereas the amino-and carboxy-terminal regions of Tau are disordered and project away from the core to form the fuzzy coat <ref type="bibr" target="#b6">7</ref> . In AD, Tau filaments form from fulllength Tau in cells, but have lost most of their fuzzy coat in extracellular ghost tangles.</p><p>Neurofibrillary lesions appear to propagate in the course of AD through connected pathways, from subcortical areas to transentorhinal cortex, limbic system and neocortex <ref type="bibr" target="#b7">8</ref> . Although the molecular Tau species responsible for neurodegeneration are unknown, short filaments constitute the major species of seed-competent Tau in the brains of mice transgenic for human P301S Tau <ref type="bibr" target="#b8">9</ref> .</p><p>Six Tau isoforms ranging from 352 to 441 amino acids are expressed in adult human brain, produced by alternative mRNA splicing of transcripts from MAPT, the Tau gene <ref type="bibr" target="#b9">10</ref> . They differ by the presence or absence of inserts of 29 or 58 amino acids in the amino-terminal half, and the inclusion or not of the 31 amino acid microtubule-binding repeat, encoded by exon 10 of MAPT, in the carboxy-terminal half. Inclusion of exon 10 results in the production of three Tau isoforms with four repeats each (4R), and its exclusion in a further three isoforms with three repeats each (3R). The four repeats (R1-R4) comprise residues 244-368, in the numbering of the 441 amino acid Tau isoform.</p><p>Neurodegenerative diseases with abundant filamentous Tau inclusions are referred to as tauopathies <ref type="bibr" target="#b10">11</ref> . Besides AD, they include tangle-only dementia (TD), chronic traumatic encephalopathy (CTE), argyrophilic grain disease (AGD), progressive supranuclear palsy (PSP), corticobasal degeneration (CBD), globular glial tauopathy (GGT) and Pick's disease (PiD) <ref type="bibr" target="#b10">11</ref> . Unlike AD, these other diseases lack Aβ plaques. In AD, TD and CTE, all six Tau isoforms (3R and 4R) are present in the disease filaments. In AGD, PSP, CBD and GGT, only 4R Tau isoforms are found, whereas in PiD only 3R Tau inclusions are present. The existence of human tauopathies with distinct filament morphologies <ref type="bibr" target="#b11">12</ref> has led to the suggestion that different molecular conformers of aggregated Tau may exist. Multiple molecular conformers may also explain why AD brain-derived filaments are more effective than in vitro assembled filaments of recombinant protein in inducing Tau pathology in mouse brain <ref type="bibr" target="#b12">13</ref> .</p><p>Progress in understanding tauopathies is hampered by the lack of atomic structures of Tau filaments from brain. Studies of amyloids are complicated by potential differences in structure between filaments in the brain and those assembled in vitro. Low-resolution cryo-EM structures are available of in vitro assembled filaments of Aβ <ref type="bibr" target="#b13">14</ref> , and solid-state NMR has been used to study the structures of recombinant Aβ <ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref> and α-synuclein <ref type="bibr" target="#b17">18</ref> . Even when seeding in vitro filament growth with extracts from diseased brain <ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b17">18</ref> , structures may not be amplified according to their relative abundance in the brain. Here, we present atomic models, as determined by cryo-EM, for the core of PHFs and SFs that were purified from AD brain.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Neuropathological characteristics</head><p>We used cerebral cortex (Figure <ref type="figure" target="#fig_1">1a</ref>) of a 74 year-old female (patient B.J.C.) with a neuropathologically confirmed diagnosis of AD. The interval between clinical diagnosis and death was 10 years. The patient's Apolipoprotein-E genotype was ε3/ε4. Exons 16 and 17 of the Amyloid precursor protein gene, exons 3-13 of the Presenilin-1 gene, as well as exons 4, 5, 7 and 12 of the Presenilin-2 gene (including adjacent intronic sequences) were sequenced and no disease-causing mutations were found. The patient's mother had died aged 86 with a 16 year history of AD. Thioflavin S staining showed the presence of abundant neurofibrillary tangles and neuritic plaques in cerebral cortex (Figure <ref type="figure" target="#fig_1">1b</ref>). The sarkosylinsoluble fraction of the patient's neocortex contained numerous PHFs and SFs, which were composed of full-length, hyperphosphorylated Tau, as assessed by immuno-gold EM (Extended Data Figure <ref type="figure" target="#fig_0">1</ref>). Negatively stained PHFs had a longitudinal spacing between crossovers of 650-800 Å and a width of about 300 Å at the widest part and 100-150 Å at the narrowest. SFs were about 150 Å wide with crossover distances ranging from 700-900 Å (Figure <ref type="figure" target="#fig_1">1c</ref>). By Western blotting, pathological Tau bands of 60, 64, 68 and 72 kDa were present (Extended Data Figure <ref type="figure" target="#fig_1">1a</ref>). These characteristics are like those described previously for PHFs and SFs from AD brains <ref type="bibr" target="#b18">19</ref> . Sarkosyl-insoluble material seeded aggregation of fulllength human Tau in cultured cells <ref type="bibr" target="#b19">20</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>PHFs and SFs are ultrastructural polymorphs</head><p>The sarkosyl-insoluble fraction of the patient's cerebral cortex was purified by differential centrifugation and gel filtration (Methods) with no disruption to the structures of PHFs and SFs (Extended Data Figure <ref type="figure" target="#fig_2">2a-c</ref>). The purified sarkosyl-insoluble fraction also seeded the aggregation of full-length human Tau in cultured cells (Extended Data Figure <ref type="figure" target="#fig_2">2d</ref>). The two types of filaments could be readily distinguished in cryo-EM images, and corresponding 3D reconstructions were calculated separately to overall resolutions of 3.4 and 3.5 Å (Extended Data Figure <ref type="figure" target="#fig_3">3</ref>) using helical reconstruction in RELION <ref type="bibr" target="#b20">21</ref> . The maps showed clear side-chain densities (Figure <ref type="figure" target="#fig_2">2</ref>) and β-strands were well separated in the direction along the helical axis (Figure <ref type="figure" target="#fig_1">1e</ref>), allowing us to propose stereo-chemically refined atomic models for the cores of PHFs and SFs (Methods).</p><p>Consistent with previous findings <ref type="bibr" target="#b5">6</ref> , both PHFs and SFs are composed of two protofilaments with C-shaped subunits. Successive rungs of β-strands along a protofilament are related by helical symmetry: with a rise of 4.7 Å and a twist of approximately -1° in both PHFs and SFs. In PHFs, but not SFs, the two protofilaments are related by an approximate 2 1 screw symmetry. A clear pattern of side chain densities and various landmark features in the two maps revealed that the core of both protofilaments in PHFs and in SFs is composed of residues V 306 -F 378 , i.e. all of R3 and R4, as well as 10 amino acids carboxy-terminal to the repeats (Extended Data Figure <ref type="figure" target="#fig_4">4</ref>). The protofilament cores of PHFs and SFs are similar (Extended Data Figure <ref type="figure" target="#fig_5">5</ref>), showing that they are ultrastructural polymorphs, reminiscent of fibrils formed by a peptide of transthyretin <ref type="bibr" target="#b21">22</ref> .</p><p>Additional, weaker densities appear at both the amino-and carboxy-terminal regions of the core (orange density in Figure <ref type="figure" target="#fig_2">2</ref>). The weaker densities suggest that these regions correspond to a mixture of peptides and/or a more dynamic or transiently occupied structure than the filament core. The weaker density at the amino-terminal region can accommodate approximately 16 residues in a β-sheet-like conformation that may represent a mixture of the C-termini of R1 and R2, which would result from the 3R and 4R alternative splicing products. This is consistent with our Western blotting results, which indicated that all six brain Tau isoforms were present in PHFs and SFs (Extended Data Figure <ref type="figure" target="#fig_1">1a</ref>). Another region of additional density is interacting with the sidechains of K 317 , T 319 and K 321 in both types of filaments (red arrows in Figure <ref type="figure" target="#fig_2">2</ref>). This density is strongest in SFs where it forms part of the protofilament interface, whereas in PHFs it occurs at the surface of both protofilaments.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Generality of PHF and SF structures</head><p>We used pronase treatment, mass spectrometry and antibody labeling to corroborate our model of a structured R3:R4 core with extending densities at the amino-and carboxytermini. Pronase treatment has previously been shown to remove the fuzzy coat of PHFs and SFs, while leaving the structured core intact <ref type="bibr" target="#b6">7</ref> . We confirmed that cryo-EM structures of the core of both PHFs and SFs do not change upon pronase-treatment (Extended Data Figure <ref type="figure">6</ref>). Mass spectrometry of the pronase-treated filaments showed that residues I 260 -R 406 of 3R and residues K 281 -R 406 of 4R Tau are present in the structured core of the filaments, with R3:R4 (V 306 -R 406 ) being by far the most abundant species (Extended Data Figure <ref type="figure">7a</ref>). This finding is also in good agreement with peptides identified in earlier work <ref type="bibr" target="#b22">23,</ref><ref type="bibr" target="#b23">24</ref> , and a recent report on mass spectrometry of trypsin-treated PHFs and SFs from 10 AD cases <ref type="bibr" target="#b24">25</ref> .</p><p>In addition, to confirm that R2 is not part of the pronase-resistant core, we used Anti-4R, an antibody raised against V 275 -C 291 of R2 (with D 279 ) <ref type="bibr" target="#b25">26</ref> . In agreement with a pronaseresistant R3:R4 core, Anti-4R detected both PHFs and SFs before, but not after, pronase treatment. By contrast, antibody MN423, which recognizes tau truncated at E 391 <ref type="bibr" target="#b23">24</ref> , detected PHFs and SFs only after pronase treatment (Extended Data Figure <ref type="figure">7b</ref>), as reported previously <ref type="bibr" target="#b18">19</ref> . The model of an ordered R3:R4 core is also consistent with the observation that antibodies BR135 and TauC4, which recognize sequences inside R3 <ref type="bibr" target="#b9">10</ref> and R4 <ref type="bibr" target="#b24">25</ref> , respectively, do not label either PHFs or SFs, whereas they do label PHF Tau on denaturing gels (Extended Data Figure <ref type="figure" target="#fig_1">1a</ref>). Sequence analysis of the PHF core also showed the presence of R3:R4 of Tau <ref type="bibr" target="#b23">24</ref> .</p><p>Thus, we propose that PHFs and SFs have a common core structure composed primarily of R3:R4, with a mixture of R1 and R2 directly preceding V 306 .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Structure of the common protofilament</head><p>The core of PHFs and SFs is composed of eight β-sheets (β1-8) that run along the length of the protofilament, adopting a C-shaped architecture. Each C is comprised of a β-helix region, where three β-sheets are arranged in a triangular fashion, and two regions with a cross-β architecture, where pairs of β-sheets pack anti-parallel to each other (Figure <ref type="figure" target="#fig_3">3a-b</ref>). Forming such a continuous β-strand architecture along the chain of an individual Tau molecule (80% of residues are in a β-strand conformation occupying only 13.3% of the total ϕ/ψ space) is achieved by interspersing the β-strand regions with β-breaking prolines (P 312 , P 332 , P 364 ), β-turn glycines (G 323 , G 355 ) or β-arc residues (E 342 , D 348 ). The strain of having many twisted β-strand regions is further relieved by changes in the height of the chain along the helical axis, resulting in differences of up to 10 Å between the highest point in β1 and the lowest point in the tip of the β-helix (Figure <ref type="figure" target="#fig_3">3c</ref>). Thereby, an ordered, in-register, parallel hydrogen-bonding pattern is maintained throughout the protofilament structure. Additional hydrogen bonds that stabilize the protofilament are implied by the side chains of ladders of asparagines and glutamines.</p><p>Starting from the termini (Figure <ref type="figure" target="#fig_3">3d</ref>), there is a heterotypic cross-β interface formed between β1-2 and β8. The amino-terminal end of the ordered core is formed by the hexapeptide 306 VQIVYK 311 , which forms a complementary packing interface with residues 374-378 from the opposing β8 by face-to-face packing of hydrophobic groups. Strands β2 and β8 pack against each other through a polar-zipper motif. Next, there is a right-angle turn accomplished through G 323 and G 326 on one side and a compact 364 PGGG 367 motif on the other side. It is possible that cysteine C 322 forms intra-sheet disulphide bonds, but we were unable to detect a regular pattern that would allow us to visualise density for such bonds in our helical reconstruction. A hydrophobic cluster of L 324 , I 326 and V 363 stabilizes the region immediately following the turn and the cross-β interface between β3 and β7 is further cemented by hydrogen bonds between the sidechains of H 328 and T 361 . Following β3, residues 332 PGGG 335 adopt an extended β-spiral conformation. Finally, the two sides meet through a β-helix structure that is defined by three β-strands in R4 (β4-6). Two-residue (E 342 , K 343 ) and three-residue ( 347 KDR 349 ) β-arc corners punctuate the triangular β-helix geometry, which is closed with a pivotal ~70° glycine conformation (G 355 ). Hydrophobic clustering, aliphatic stacking (V 339 , L 344 , V 350 , and I 354 ) and aromatic stacking (F 346 ) stabilize the interior of the β-helix. Alternating charged residues between E 338 and R 349 on the solvent exposed surface of the β-helix provide intramolecular charge compensation that offsets the repulsive effects of stacking sidechains with identical charge.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>PHFs and SFs form different interfaces</head><p>The ultrastructural polymorphism between PHFs and SFs is due to differences in lateral contacts between the two protofilaments. In PHFs, the two protofilaments form identical structures that are related by helical symmetry, and the interface is formed by the antiparallel stacking of residues 332 PGGGQ 336 (Figure <ref type="figure" target="#fig_4">4a</ref>). The offset of half the β-strand distance along the helical axis results in a staggered packing of 333 GGG 335 from both protofilaments in PHFs. In particular, the glycine tripeptide adopts a characteristic polyglycine II, β-spiral structure <ref type="bibr" target="#b26">27</ref> that forms a hydrogen-bonding pattern both within and between the two protofilaments. The PHF interface is further stabilized by the formation of two hydrogen bonds between Q 336 and the backbone carboxyl of K 331 on the opposite protofilament.</p><p>In SFs, the two protofilaments pack asymmetrically (Figure <ref type="figure" target="#fig_2">2b</ref>). The weaker β-sheet-like density at the amino-terminal end of the structured core is only visible in one of the protofilaments, as steric hindrance at the protofilament interface prevents the formation of a peripheral β-strand on the second protofilament. Although the β-helices of the two protofilaments appear to be in a similar chemical environment, the β-helix of the second protofilament is more disordered. The backbones of the two protofilaments are nearest each other between residues 321 KCGS 324 of the first and 313 VELSK 317 of the second protofilament, where the protofilaments are packed against each other at approximately the same position along the helical axis (Figure <ref type="figure" target="#fig_4">4b</ref>). However, these residues do not form interprotofilament salt-bridges or hydrogen bonds, nor does the interaction seem to be mediated by hydrophobic packing. Instead, the SF protofilament interface appears to be stabilized through the region of additional density that is interacting with the side chains of K 317 , T 319 and K 321 of both protofilaments (red arrow, Figure <ref type="figure" target="#fig_2">2b</ref>). These residues are part of the epitope of the Alz-50 and MC-1 antibodies <ref type="bibr" target="#b27">28</ref> that is formed by two discontinuous portions of Tau: 7 EFE 9 and 313 VDLSKVTSKC 322 . Nuclear magnetic resonance (NMR) experiments on heparin-induced filaments of recombinant 4R Tau confirm the interaction between the amino-terminus and residues 313-322 of the structured core <ref type="bibr" target="#b28">29</ref> , which is strongly affected by ionic strength, and takes place mainly through intra-molecular interactions <ref type="bibr" target="#b28">29,</ref><ref type="bibr" target="#b29">30</ref> . Therefore, although we cannot preclude the role of other poly-anionic molecules, we speculate that the additional density corresponds to 7 EFE 9 , and that salt bridges between the negatively charged glutamates of the amino-terminus and the positively charged lysines of the core stabilize the interaction between the two protofilaments. Similar additional density is also interacting with K 317 and K 321 in PHFs, where it does not contribute to the protofilament interface (red arrows, Figure <ref type="figure" target="#fig_2">2a</ref>). Mutations directly preceding the 7 EFE 9 motif, i.e. R5L <ref type="bibr" target="#b30">31</ref> and R5H <ref type="bibr" target="#b31">32</ref> , have been observed in FTDP-17T.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>AD PHFs and SFs consist of an ordered core of pairs of protofilaments comprising residues 306-378, and disordered amino-and carboxy-termini forming the fuzzy coat (Figure <ref type="figure" target="#fig_5">5</ref>). The core forms a sufficient platform for the incorporation of both 3R and 4R Tau into the growing filament. As we were unable to detect any order in the fuzzy coat, this heteromolecular addition may occur in a random manner. This would explain why PHFs and SFs are able to seed in vitro aggregation of recombinant samples containing only 3R Tau, only 4R Tau, or a mixture of 3R and 4R Tau <ref type="bibr" target="#b12">13</ref> . It may also explain why the intracerebral injection of PHFs and SFs from AD brain leads to neuronal uptake, seeding and propagation in wild-type mice <ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b32">33</ref> , since the Tau 306-378 sequence is identical in humans and mice. The ordered core is probably necessary and sufficient for the seeded assembly of Tau in AD brain.</p><p>The protofilament core is composed of a combination of two structural motifs that are closely associated with amyloid and prion structures -cross-β packing <ref type="bibr" target="#b33">34</ref> and β-helices <ref type="bibr" target="#b34">35</ref> . This structure is markedly different from the conformation of Tau bound to microtubules, where residues 269-284 and 300-312 adopt a hairpin conformation and the rest of the structure appears disordered by NMR <ref type="bibr" target="#b35">36</ref> . The generic cross-β structure is widely accessible to peptides of varying lengths with unrelated amino acid sequences <ref type="bibr" target="#b36">37</ref> . In AD Tau, in-register, anti-parallel β-sheet packing is mediated through a mixture of hydrophobic and polar interactions. The amino-terminal part of the cross-β structure is formed by the hexapeptide 306 VQIVYK 311 , which is essential for the assembly of Tau filaments <ref type="bibr" target="#b37">38,</ref><ref type="bibr" target="#b38">39</ref> . In contrast to homotypic interactions seen in microcrystals of isolated peptides <ref type="bibr" target="#b39">40</ref> , the hexapeptide in AD Tau packs through a heterotypic, non-staggered interface with the opposing residues 373-378. The same packing interface is absent in the widely used K18 and K19 constructs <ref type="bibr" target="#b40">41</ref> , which span three or four repeat domains of recombinantly expressed Tau, and terminate at E 372 . Therefore, filaments made of K18 and K19 proteins cannot represent the complete core structure of AD brain-derived PHFs and SFs, and care should be taken when extrapolating experimental results derived from the use of constructs ending before F 378 to Tau aggregation in vivo <ref type="bibr" target="#b41">42</ref> .</p><p>In contrast to generic cross-β structures, β-helices are mediated by specific interactions that are not accessible to most amino acid sequences <ref type="bibr" target="#b42">43</ref> . β-Helices can only arise from sequences with a specific pattern of hydrophobic residues on the inside, polar residues on the outside, and a pivotal β-arch forming glycine at the end of the motif. An example of such β-helices is the prion-forming domain of HET-s from the filamentous fungus Podospora anserina <ref type="bibr" target="#b43">44</ref> . The HET-s prions form a β-solenoid core, which is essential for infectivity, composed of two charge-complementary left-handed β-helical windings and a linker region. Despite having little sequence similarity, the β-helices in AD Tau and HET-s 218-289 (PDB-entry 2RNM <ref type="bibr" target="#b43">44</ref> ) adopt a similar fold (Extended Data Figure <ref type="figure">8</ref>), raising the possibility that this motif may serve as a scaffold for prion-like, templated misfolding <ref type="bibr" target="#b44">45</ref> . The β-helix in Tau is closed by G 355 , which is located in the 353 KIGS 356 motif of R4 that comprises the potential phosphorylation site S 356 .</p><p>Knowledge of the atomic coordinates of Tau filaments may be useful for the rational design of specific inhibitors of Tau aggregation, as well as tracer compounds. Luminescent conjugated oligothiophenes (LCOs) bind to HET-s 218-289 through exposed lysine ladders on the surface of the β-solenoid <ref type="bibr" target="#b45">46</ref> . Therefore, LCOs such as pentameric formyl thiophene acetic acid (pFTAA), a fluorescent dye that identifies neurofibrillary lesions in AD brain sections <ref type="bibr" target="#b46">47</ref> , may bind to aggregated Tau in a similar way. The specific structure of the β-helix (or possibly the protofilament interface), as opposed to the more generic cross-β structure near the termini of the core, may also provide a binding site for positron emission tomography ligands that show specific binding to AD Tau filaments, but not to Tau filaments from non-AD diseases, Aβ, or α-synuclein <ref type="bibr" target="#b47">48</ref> .</p><p>Different molecular conformers of Tau have been suggested to be related to specific neurodegenerative diseases. The structures presented here show how different protofilament packing interactions lead to ultrastructural polymorphism in Tau filaments. Protein sequencing and mass-spectrometric analyses of Tau filaments from various diseases have indicated that in PiD, CBD and PSP, R1 and R2 are more resistant to trypsin digestion than in AD <ref type="bibr" target="#b24">25</ref> . This raises the possibility of another type of polymorphism, where Tau protofilaments may form from alternative combinations of the repeats (R1:R2 and R2:R3 from 4R Tau, and R1:R3 from 3R Tau) (Extended Data Figure <ref type="figure">9</ref>). Whether these hypothetical conformations exist in other tauopathies remains to be seen.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion</head><p>The cryo-EM structures of AD PHFs and SFs establish a basis for understanding the differences between molecular conformers of Tau aggregates, and explain how different isoforms are incorporated into the filaments. Our results demonstrate that amyloid structures from human brain may be obtained by cryo-EM. This opens up new possibilities for studying the molecular mechanisms underlying a wide range of neurodegenerative diseases.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Extraction of Tau filaments from AD brain</head><p>Sarkosyl-insoluble material was extracted from grey matter of frontal and temporal cortex as described <ref type="bibr" target="#b18">19</ref> . The resuspended pellet (10 μl/g tissue) was further purified by 30-fold dilution in 10 mM Tris-HCl pH 7.4, 800 mM NaCl, 5 mM EDTA, 1 mM EGTA with a final concentration of 10% (w/v) sucrose, followed by centrifugation at 20,100 × g for 30 min at 4°C. The pellet, containing large contaminants such as collagen, was discarded. The supernatant was centrifuged at 100,000 × g for 1 h at 4°C. The pellet was resuspended in 20 mM Tris-HCl pH 7.4 containing 100 mM NaCl at 10 μl/g tissue, and run over a Superose 6 Increase 3.1/300 column (GE Healthcare). PHFs and SFs eluted in the void volume, whereas ferritin, the main contaminant, and residual sucrose were retained. The filaments were concentrated using a Vivacon 500 centrifuge device (Viva Products) at 3,000 × g and stored at 4°C. Pronase treatment was carried out as described <ref type="bibr" target="#b18">19</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Immunolabeling, histology and molecular genetics</head><p>Western blotting and immunogold EM were carried out as described <ref type="bibr" target="#b18">19</ref> . For Western blotting, samples were resolved on 4-20% or 10% Tris-glycine gels (Novex), and the primary antibodies were diluted in PBS plus 0.1% Tween 20 and 1% BSA. BR133, BR134 and BR135 10 at 1:4000; AT8 (Thermo; catalogue nr. MN1020) at 1:1000; MC-1 28 at 1:10; HT7 (Thermo; catalogue nr. MN1000) at 1:2500, Anti 4R-tau (Cosmo Bio; catalogue nr. CAC-TIP-4RT-P01) and TauC4 25 at 1:2000; and MN423 24 at 1:500. For immunogold EM, primary antibodies were diluted as follows: BR133, BR134, BR135, AT8, Anti 4R, TauC4 and MN423 at 1:50; and MC-1 at 1:10. Neurohistology, immunohistochemistry, and molecular genetics were carried out as described <ref type="bibr" target="#b48">49</ref> . For immunohistochemistry, the following antibody dilutions were used: RD3 (Millipore; catalogue nr. 05-803) at 1:3000; Anti-4R at 1:100; and AT8 and AT100 (Thermo; catalogue nr. MN1060) at 1:300. The brain sections were 8 μm thick, and were counterstained with haematoxylin.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Seeded aggregation</head><p>Seeded aggregation in cells was carried out as described <ref type="bibr" target="#b49">50</ref> . HEK 293T cells (ECACC) expressing full-length wild-type 0N4R tau were incubated for 3 h with the Tau filament preparation used for cryo-EM diluted 1:1000 in OptiMEM, followed by a change to complete medium (DMEM plus Glutamax and 10% foetal calf serum) and growth for 72 h. Cells were lysed in 10 mM Tris-HCl pH 7.4, 800 mM NaCl, 5 mM EDTA, 1 mM EGTA with a final concentration of 10% (w/v) sucrose by freeze-thaw, followed by sarkosyl extraction and Western blotting. Band densities were calculated using ImageJ (NIH).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Mass spectrometry</head><p>Purified Tau filaments were disaggregated using 4 M guanidinium hydrochloride and digested with trypsin. The proteolytic peptides were injected for analysis by liquid chromatography tandem mass spectrometry (LC-MS/MS) and identified by matching molecular mass to a peptide-fragment database. Pronase-treated Tau filaments were processed in a similar way, but with an additional ultracentrifugation step to separate pronase-cleaved "fuzzy" coat regions from the core of the filament. In this case, the pellet containing the pronase-resistant core of the PHFs and SFs was disaggregated, trypsin digested and analysed by LC-MS/MS. Relative abundances of peptide fragments were quantified by measuring the areas under the readout curves from ion-mass chromatography.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Cryo-Electron Microscopy</head><p>For cryo-EM, aliquots of 3 μl of purified Tau filaments at a concentration of 1 mg/ml were applied to glow-discharged holey carbon grids (Quantifoil Au R1.2/1.3, 300 mesh), blotted with filter paper to remove excess sample, and plunge-frozen in liquid ethane using an FEI Vitrobot Mark IV. Cryo-EM images were acquired on a Gatan K2-Summit detector in superresolution counting mode on an FEI Titan Krios at 300 kV. A GIF-Quantum energy filter (Gatan) was used with a slit width of 20 eV to remove inelastically scattered electrons. For full-length filaments (FL), fifty movie frames were recorded each with an exposure time of 200 ms using a dose rate of 1.2 electrons per Å 2 per frame for a total accumulated dose of 60 electrons per Å 2 at a pixel size of 1.04 Å on the specimen. For pronase-treated filaments (PT), twenty movie frames were recorded, each with an exposure time of 800 ms using a dose rate of 2.75 electrons per Å 2 per frame, resulting in a total accumulated dose of 55 electrons per Å 2 at a pixel size of 1.15 Å on the specimen. The final data sets are composed of 1560 (FL) and 523 (PT) micrographs with defocus values in both data sets ranging from -1.0 to -3.0 μm.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Helical Reconstruction</head><p>Similar procedures were applied to the FL and PT data sets. All super-resolution frames were corrected for gain reference, binned by a factor of 2, motion-corrected and doseweighted using MOTIONCOR2 <ref type="bibr" target="#b50">51</ref> . Aligned, non-dose-weighted micrographs were then used to estimate the contrast transfer function (CTF) using Gctf <ref type="bibr" target="#b51">52</ref> . All subsequent imageprocessing steps were performed using helical reconstruction methods in RELION 2.0 <ref type="bibr" target="#b20">21</ref> .</p><p>Filaments were picked manually, and segments were extracted using a box size of 280 Å and an inter-box distance of ~10% (30 Å) of the box length. Reference-free 2D classification to identify homogeneous subsets was initially performed using a regularisation value of T=2.</p><p>Selected class averages were repositioned onto the original micrographs according to the classification of individual segments to aid manual separation of the filaments into PHFs and SFs, which were then processed as separate data sets. An additional round of reference-free 2D classification was performed on the PHF and SF data sets yielding distinct classes for different views of the filaments.</p><p>Initial models for 3D classification were created from previously derived PHF and SF crosssections <ref type="bibr" target="#b5">6</ref> . Similar results could also be obtained from alternative initial models that were reconstructed from 2D class averages of segments that were extracted in a box that was large enough to almost comprise an entire pitch length. We first used 3D classification of the PHF and SF datasets with a regularisation parameter of T=4. These calculations yielded sub-nanometer (in the x-y plane only) reconstructions, in which individual β-sheets were clearly separated within the C-shaped subunits of both PHFs and SFs, but no structure was discernable along the (helical) z-axis. These results reflect the difficulty in reconstructing amyloid filaments, which have notoriously few layer lines visible in their power spectra between very low resolutions (~50Å) and the distance between β-strands (4.7Å).</p><p>We experimented with higher values of T in order to force the use of higher spatial frequencies in the regularised likelihood optimisation. 2D classifications with T-values as high as 20 yielded 2D class averages with clearly discernable β-strand separation, but possibly due to overfitting most of the segments were assigned to a single class representing a mixture of different views. More conservative regularisations with T=8 yielded a more representative number of different 2D class averages that still showed clear β-strand separation.</p><p>We then selected those segments from the PHF and SF data sets that were assigned to 2D class averages with β-strand separation for subsequent 3D classification runs. For these calculations, we used a single class (K=1); a T-value of 20; and we used the previously obtained sub-nanometer PHF and SF reconstructions, low-pass filtered to 15 Å, as initial models. Imposing a helical rise of 4.7 Å and a helical twist of -1° (as estimated from the cross-over distances of filaments in the micrographs) led to 3D reconstructions of both PHFs and SFs in which β-strands were clearly resolved. At this point, we tested a range of different helical parameters. Optimizations of the helical twist all converged onto values of approximately -1° per 4.7 Å rise. Helical rises of multiples of 4.7 Å all led to β-strand separation, but in agreement with the observed absence of layer lines between 50 and 4.7 Å (Extended Data Figure <ref type="figure" target="#fig_3">3d</ref>) we were unable to detect any repeating patterns among successive rungs of β-strands. Therefore, we decided to impose a helical rise of 4.7 Å, which results in a reconstruction in which all rungs of β-strands are identical. Finally, as we realised that PHFs consist of two identical protofilaments related by an approximate 2 1 screw, we imposed additional helical symmetry on the PHFs by using a rise of 4.7/2Å and a twist of (360°-1°)/2. This additional symmetry was absent in SFs, where the two protofilaments pack in an asymmetrical manner.</p><p>3D classifications with local optimisation of the helical twist and rise were used for all four data sets to further select segments for high-resolution refinement. Although these classifications resulted in relatively small subsets of the initial data sets (Extended Data Table <ref type="table" target="#tab_0">1</ref>), reconstructions from much larger subsets gave similar reconstructions, albeit to lower resolutions, that were still in full agreement with our atomic interpretation (see below). This indicates that image classification did not select for a specific structure from a conformationally heterogeneous data set, but instead was successful in distinguishing the better segments from data sets with images of varying quality, which is in line with observations in single-particle analysis. Image classification also did not separate variable twists of PHFs and SFs. Instead, RELION combines segments from filaments with variable twists into a single 3D reconstruction and reduces the corresponding blurring effects by only using the central part of an intermediate asymmetrical reconstruction for real-space helical symmetrisation <ref type="bibr" target="#b20">21</ref> . For both PHFs and SFs, we used a 10% value for the corresponding helical_z_percentage parameter.</p><p>High-resolution refinements were performed using RELION's 3D auto-refinement, during which both the helical twist and rise were optimised <ref type="bibr" target="#b20">21</ref> . As initial models, we used 7 Å lowpass filtered maps of the PHF and SF from the 3D classification runs with K=1. In some refinements, the two half-maps converged onto different translations along the helical axis.</p><p>In such cases, it was necessary to halt the run, align the two half-maps outside RELION, before resuming the refinement. Final, overall resolution estimates were calculated from Fourier shell correlations at 0.143 between the two independently refined half-maps, using phase-randomisation to correct for convolution effects of a generous, soft-edged solvent mask <ref type="bibr" target="#b52">53</ref> . Local resolution estimates were obtained using the same phase-randomisation procedure, but with a soft spherical mask that was moved over the entire map. Final PHF and SF reconstructions were sharpened using standard post-processing procedures in RELION, resulting in B-factors of approximately -100 Å 2 on all maps (Extended Data Table <ref type="table" target="#tab_0">1</ref>), and helical symmetry was imposed on the post-processed maps using the relion_helix_toolbox program <ref type="bibr" target="#b20">21</ref> . The PHF reconstructions from the FL and PT data sets were very similar, with overall resolution estimates of 3.4 and 3.5 Å (cf. Figure <ref type="figure" target="#fig_2">2</ref> and Extended Data Figure <ref type="figure">6</ref>). The SF map from the FL data set had an overall resolution of 3.4 Å, but due to a lower abundance of SFs after pronase treatment, the corresponding map only reached 5.1 Å and β-strands were thus not separated.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Model Building and Refinement</head><p>The PHF and SF maps from the PT and FL data sets have complementary regions for model building. The β-helix motif at the tips of the C-shaped protofilaments is better ordered in the PHFs than in SFs, whereas the amino-and carboxy-terminal ends of the protofilament cores are best ordered in the SF map from the FL data set. Moreover, density for the cross-β structures near the termini of the PHFs is better defined in the PT reconstruction than in the FL reconstruction. Combined, the different maps allow for unambiguous main-chain tracing of the atomic models (Figure <ref type="figure" target="#fig_2">2</ref>; Extended Data Figures <ref type="figure" target="#fig_4">4</ref> and <ref type="figure">6</ref>). Initial model building started by fitting the L-type β-helix from the magic-angle spinning NMR-derived structure of filaments of the prion-forming domain HET-s 218-289 (PDB-entry 2RNM) in the tip of the protofilaments of the PT PHF reconstruction. The sequence of only one of the four microtubule-binding repeats of Tau had a sequence that was compatible with the observed density in both PHFs and SFs (Extended Data Figure <ref type="figure" target="#fig_4">4</ref>). Using the β-helix region as a starting point, we then built the remainder of the amino-and carboxy-terminal regions by manually adding amino acids and targeted real-space refinement in COOT <ref type="bibr" target="#b53">54</ref> .</p><p>Fourier-space refinement of the complete atomic model against the PHF and SF maps was performed in REFMAC <ref type="bibr" target="#b54">55</ref> . A stack of three consecutive monomers from each of the protofilaments was refined in order to preserve nearest-neighbour interactions for the middle chain. Local symmetry restraints were imposed in REFMAC to keep all β-strand rungs identical. Since most of the structure adopts a β-strand conformation, hydrogen-bond restraints were imposed to preserve a parallel, in-register hydrogen-bonding pattern in earlier stages of the model building process. In addition, ϕ/ψ angle restraints were imposed for the polyglycine II region, 333 GGG 335 , and the three-residue β-arc, 347 KDR 349 . The dihedral angles for polyglycine II were taken from Crick's proposed fold <ref type="bibr" target="#b26">27</ref> (ϕ = -80, ψ =150) and those for the three-residue β-arc from the crystal structure of PDB-entry 1QRE <ref type="bibr" target="#b55">56</ref> . Side-chain clashes were detected using MOLPROBITY <ref type="bibr" target="#b56">57</ref> and corrected by iterative cycles of real-space refinement in COOT and Fourier-space refinement in REFMAC. Refinements of atomic models were performed for the FL and PT PHFs and for the FL SF. The refined model from the FL SF was rigid-body fitted into the PT SF map. For each refined structure, separate model refinements were performed against a single half-map, and the resulting model was compared to the other half-map to confirm the absence of overfitting. The final models were stable in refinements without additional restraints. Statistics for the final models are shown in Extended Data Table <ref type="table" target="#tab_0">1</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethical Review Board and informed consent</head><p>The Indiana Alzheimer Disease Center studies are reviewed and approved by the Indiana University Institutional Review Board. Informed consent was obtained from the patient's next of kin.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Extended Data</head><p>Extended Data       </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Immunolabeling of the brain sample a,b. Immunolabeling of the sarkosyl-insoluble fraction from the patient's temporal cortex. Immunoblots (a) using anti-Tau antibodies BR133 (amino-terminus), BR135 (R3), TauC4 (R4), BR134 (carboxy-terminus), AT8 (pS202/pT205) and MC1. Immunogold negative-stain electron microscopy (b) of PHFs and SFs with BR133, BR135, TauC4, BR134, AT8 and MC1. Scale bar, 500 Å. c. Light microscopy of sections from the temporal cortex showing staining of neurofibrillary tangles, neuropil threads and plaque neurites using RD3 (3R), Anti-4R (4R), AT8 and AT100 (pT212/pS214/pT217). Nuclei are counterstained blue. Scale bar, 50 μm. Extended Data Figure 2. PHFs and SFs at various stages in the purification a-c. Cryo-EM micrographs and reference-free 2D class averages for PHFs (blue insets) and SFs (green insets) for the Tau sample after the sucrose step (a), gel filtration (b), and pronase treatment (c). Examples of PHFs and SFs in the micrographs are indicated with blue and green arrows, respectively. Scale bars, 500 Å. d. Western blots with antibody HT7 (Thermo; catalogue nr. MN1000) of the total lysate, sarkosyl-soluble and sarkosyl-insoluble fractions of HEK 293T cells expressing wild-type 0N4R human tau and treated with (+) or without (-) the sarkosyl-insoluble fraction from the patient's temporal cortex following gel filtration show that the cryo-EM sample is capable of seeding aggregation of human Tau. e. Densitometric analysis (mean ± standard error of the mean, n=3) of HT7 blots of sarkosylinsoluble fractions from cells. Extended Data Figure 3. Cryo-EM map and model comparisons a. Fourier Shell Correlation (FSC) curves between two independently refined half-maps for the FL PHFs (blue, solid); FL SF (green, solid); PT PHF (blue, dashed) and PT SFs (green, dashed). b. FSC curves between the cryo-EM reconstructions and the refined atomic models, using the same colour coding as in a. c. Local resolution estimates for the four cryo-EM reconstructions. d. Comparison of power spectra (the squared amplitudes of the Fourier Transform, FT) of reference-free 2D class averages with those of corresponding projections of the atomic models. In PHFs the approximate 2 1 screw symmetry between subunits on the two protofilaments leads to off-meridional n=1 Bessel function peaks on the 1/(4.7 Å) layer line (blue arrows). For SFs, where the asymmetric unit consists of two subunits at the same level, one from each protofilament, there is a meridional n=0 Bessel function peak on the 1/ (4.7 Å) layer line (green arrows).</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Structure of Tau filaments from Alzheimer's brain a. Coronal section at the level of the precentral gyrus of the brain used in this study shows an enlarged lateral ventricle (grey background). Grey matter from frontal cortex (red) and temporal cortex (magenta) was used for cryo-EM. b. Thioflavin S staining light microscopy showing abundant neurofibrillary tangles (yellow arrows) and a neuritic plaque (white arrow) in temporal cortex. c. Negatively stained electron micrograph of purified Tau filaments, in which PHFs (blue arrows) and SFs (green arrows) are readily distinguished. de. Cryo-EM reconstructions of PHFs (blue) and SFs (green).</figDesc><graphic coords="19,84.00,62.00,504.00,314.40" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Cross-sections of the PHF and SF cryo-EM structures Cryo-EM density and atomic models of PHFs (a) and SFs (b). Overviews of the helical reconstructions (left) show the orientation of the cross-sectional densities (right). Sharpened, high-resolution maps are shown in blue (PHFs) and green (SFs). Red arrows point at additional densities in contact with K317 and K321. Unsharpened, 4.5 Å low-pass filtered density is shown in grey. Unsharpened density highlighted with an orange background is reminiscent of a less-ordered β-sheet and could accommodate an additional 16 amino acids, which would correspond to a mixture of residues 259-274 (R1) from 3R Tau and residues 290-305 (R2) from 4R Tau.</figDesc><graphic coords="20,84.00,62.00,504.00,134.40" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. The common protofilament core a. Sequence alignment of the four microtubule-binding repeats (R1-R4) with the observed eight β-strand regions coloured from blue to red. The sixteen residues from R1 or R2 that may form an additional, less-ordered β-sheet are indicated with grey dashed lines. b. Rendered view of the secondary structure elements in three successive rungs. c. As in b, but in a view perpendicular to the helical axis, revealing the differences in height along the helical axis within a single molecule. d. Schematic view of the protofilament core.</figDesc><graphic coords="21,214.80,62.00,242.40,504.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. Protofilament interface in PHFs and SFs a. Packing between residues 332 PGGGQ 336 of the two protofilaments in PHFs. Interprotofilament hydrogen bonds are shown in orange and green. Intra-protofilament hydrogen bonds are shown in yellow. b. Packing between residues 317-324 and residues 312-321 of the protofilaments in SFs. Additional density between the side chains of lysines 317 and 321 is shown as a green mesh.</figDesc><graphic coords="22,192.00,62.00,288.00,194.40" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. Schematic representation of full-length Tau filaments a. Primary structure of the longest Tau isoform in human brain. The two inserts near the amino-terminus are labeled N1 and N2. The microtubule-binding repeats are labeled R1-4. The 7 EFE 9 motif near the amino-terminus is marked with a blue circle. b. The six different isoforms pack randomly along the helical axis. c. In PHFs, the amino-terminal region of Tau monomers in both protofilaments folds back to form an additional, less ordered β-sheet against β1-β2 of the ordered core, then becomes disordered, and folds back to form an interaction between 7 EFE 9 and lysines 317 and 321 of the core. d. In SFs, only a single additional β-sheet can form, and the amino-terminus of one of the protofilaments forms part of the protofilament interface.</figDesc><graphic coords="23,197.04,62.00,277.92,288.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><graphic coords="13,180.12,186.37,311.76,302.17" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><graphic coords="14,170.04,62.00,331.92,463.35" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc>Cryo-EM structure determination and model statistics for full-length (FL) and pronasetreated (PT) filaments</figDesc><table><row><cell cols="3">Extended Data Data Collection FL PHF PT PHF</cell><cell>FL SF</cell><cell>PT SF</cell></row><row><cell>Magnification</cell><cell>×105,000</cell><cell>×105,000</cell><cell>×105,000</cell><cell>×105,000</cell></row><row><cell>Defocus range (μm)</cell><cell cols="4">-1.0 to -3.0 -1.0 to -3.0 -1.0 to -3.0 -1.0 to -3.0</cell></row><row><cell>Voltage (kV)</cell><cell>300</cell><cell>300</cell><cell>300</cell><cell>300</cell></row><row><cell>Microscope</cell><cell>Krios</cell><cell>Krios</cell><cell>Krios</cell><cell>Krios</cell></row><row><cell>Camera</cell><cell>K2 Summit</cell><cell>K2 Summit</cell><cell>K2 Summit</cell><cell>K2 Summit</cell></row><row><cell>Frame exposure time (s)</cell><cell>0.2</cell><cell>0.8</cell><cell>0.2</cell><cell>0.8</cell></row><row><cell># movie frames</cell><cell>50</cell><cell>20</cell><cell>50</cell><cell>20</cell></row><row><cell>Total electron dose (e -/Å -2 )</cell><cell>60</cell><cell>55</cell><cell>60</cell><cell>55</cell></row><row><cell>Pixel size (Å)</cell><cell>1.04</cell><cell>1.15</cell><cell>1.04</cell><cell>1.15</cell></row><row><cell>Reconstruction</cell><cell>FL PHF</cell><cell>PT PHF</cell><cell>FL SF</cell><cell>PT SF</cell></row><row><cell>Box size (pixel)</cell><cell>270</cell><cell>270</cell><cell>270</cell><cell>270</cell></row><row><cell>Inter-box distance (Å)</cell><cell>28</cell><cell>28</cell><cell>28</cell><cell>28</cell></row><row><cell># segments extracted</cell><cell>214,757</cell><cell>66,585</cell><cell>84,701</cell><cell>9,273</cell></row><row><cell># segments after Class2D</cell><cell>214,262</cell><cell>61,321</cell><cell>84,089</cell><cell>8,891</cell></row><row><cell># segments after Class3D</cell><cell>23,086</cell><cell>20,778</cell><cell>24,689</cell><cell>8,627</cell></row><row><cell>Resolution (Å)</cell><cell>3.4</cell><cell>3.5</cell><cell>3.4</cell><cell>4.9</cell></row><row><cell>Map sharpening B-factor (Å 2 )</cell><cell>-105</cell><cell>-106</cell><cell>-114</cell><cell>-79</cell></row><row><cell>Helical rise (Å)</cell><cell>2.36</cell><cell>2.36</cell><cell>4.74</cell><cell>4.78</cell></row><row><cell>Helical twist (°)</cell><cell>179.4</cell><cell>179.4</cell><cell>-1.05</cell><cell>-1.01</cell></row><row><cell>Atomic model</cell><cell>FL PHF</cell><cell>PT PHF</cell><cell>FL SF</cell><cell>PT SF</cell></row><row><cell># unique non-hydrogen atoms</cell><cell>555</cell><cell>555</cell><cell>555</cell><cell>-</cell></row><row><cell>R.m.s.d. bonds (Å)</cell><cell>0.01</cell><cell>0.01</cell><cell>0.01</cell><cell>-</cell></row><row><cell>R.m.s.d. angles (°)</cell><cell>1.04</cell><cell>0.82</cell><cell>0.81</cell><cell>-</cell></row><row><cell>Molprobity clashscore, all atoms</cell><cell>5.13</cell><cell>7.42</cell><cell>5.78</cell><cell>-</cell></row><row><cell>Molprobity score</cell><cell>2.03</cell><cell>1.88</cell><cell>1.91</cell><cell>-</cell></row><row><cell>Favored rotamers (%)</cell><cell>98.44</cell><cell>96.88</cell><cell>96.85</cell><cell>-</cell></row><row><cell>Ramachandran outliers (%)</cell><cell>0.00</cell><cell>0.00</cell><cell>0.00</cell><cell>-</cell></row><row><cell>Ramachandran favoured (%)</cell><cell>78.4</cell><cell>92.49</cell><cell>88.11</cell><cell>-</cell></row><row><cell>Cβ deviations &gt; 0.25 Å (%)</cell><cell>0.00</cell><cell>0.00</cell><cell>0.00</cell><cell>-</cell></row><row><cell>Bad bonds (%)</cell><cell>0.00</cell><cell>0.00</cell><cell>0.00</cell><cell>-</cell></row><row><cell>Bad angles (%)</cell><cell>0.00</cell><cell>0.00</cell><cell>0.00</cell><cell>-</cell></row><row><cell>Average FSC model-vs-map</cell><cell>0.80</cell><cell>0.80</cell><cell>0.75</cell><cell>-</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Nature. Author manuscript; available in PMC 2018 January 05.</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p>These findings mark the culmination of a conversation at the <rs type="institution">MRC Laboratory of Molecular Biology 34 years ago between Aaron Klug</rs>, the late <rs type="person">Martin Roth</rs> and R.A.C. about the structural analysis of Alzheimer filaments. We are grateful to the patient's family for donating brain tissue; to <rs type="person">Francine Epperson</rs>, <rs type="person">Rose Marie Richardson</rs> and <rs type="person">Urs Kuederli</rs> for human brain collection and analysis; to <rs type="person">Peter Davies</rs>, <rs type="person">Masato Hasegawa</rs> and <rs type="person">Michal Novak</rs> for antibodies MC-1, <rs type="grantNumber">TauC4</rs> and <rs type="grantNumber">MN423</rs>, respectively; to <rs type="person">Hong Zhou</rs> for use of the <rs type="institution">Titan Krios at the University of California at Los Angeles</rs>; to <rs type="person">Shaoxia Chen</rs>, <rs type="person">Christos Savva</rs> and <rs type="person">Giuseppe Cannone</rs> for support with electron microscopy at the <rs type="affiliation">MRC Laboratory of Molecular Biology</rs>; to <rs type="person">Toby Darling</rs> and <rs type="person">Jake Grimmett</rs> for help with computing; and to <rs type="person">Mark Skehel</rs> for support with mass spectrometry. M.G. is an <rs type="person">Honorary Professor</rs> in the <rs type="institution">Department of Clinical Neurosciences of the University of Cambridge</rs>. This work was supported by the <rs type="funder">UK Medical Research Council</rs> (<rs type="grantNumber">MC_UP_A025_1012</rs> to G.M., MC_U105184291 to M.G. and <rs type="grantNumber">MC_UP_A025_1013</rs> to S.H.W.S.), the <rs type="funder">European Union</rs> (<rs type="grantName">Marie Curie International Outgoing Fellowship</rs> to A.W.P.F., <rs type="programName">Joint Programme-Neurodegeneration Research</rs> to M.G. and B.F., and <rs type="funder">Horizon 2020 IMPRiND</rs> to M.G. and A.W.P.F.), the <rs type="funder">US National Institutes of Health</rs> (grant <rs type="grantNumber">P30-AG010133</rs> to B.G.) and the <rs type="funder">Department of Pathology and Laboratory Medicine, Indiana University School of Medicine</rs> (to B.G.).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_DvuTf5H">
+					<idno type="grant-number">TauC4</idno>
+				</org>
+				<org type="funding" xml:id="_qHsxYUJ">
+					<idno type="grant-number">MN423</idno>
+				</org>
+				<org type="funding" xml:id="_SjwsA4C">
+					<idno type="grant-number">MC_UP_A025_1012</idno>
+				</org>
+				<org type="funding" xml:id="_HfHVKzv">
+					<idno type="grant-number">MC_UP_A025_1013</idno>
+					<orgName type="grant-name">Marie Curie International Outgoing Fellowship</orgName>
+					<orgName type="program" subtype="full">Joint Programme-Neurodegeneration Research</orgName>
+				</org>
+				<org type="funding" xml:id="_RFQYHXy">
+					<idno type="grant-number">P30-AG010133</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Cryo-EM maps have been deposited to the Electron Microscopy Data Bank (accession numbers 3741 for FL PHF; 3742 for PT PHF; 3743 for FL SF; and 3744 for PT SF). Refined atomic models have been deposited to the Protein Data Bank (accession numbers 5O3L for FL PHF; 5O3O for PT PHF; and 5O3T for FL SF).</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The authors declare no competing financial interests.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>B.G. performed neuropathology; H.J.G. performed genetic analysis; B.F. conducted filament extraction and immunolabeling; A.W.P.F. performed cryo-EM; S.H. and S.H.W.S. provided cryo-EM software; A.W.P.F. and S.H.W.S. analysed cryo-EM data; A.W.P.F., A.G.M and G.M. built the atomic model; R.A.C. contributed to the inception of the study. M.G. and S.H.W.S. supervised the project. All authors contributed to writing the manuscript.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary Material</head><p>Refer to Web version on PubMed Central for supplementary material.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Plaques, tangles and dementia. A quantitative study</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">K</forename><surname>Wilcock</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Esiri</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurol Sci</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="page" from="343" to="356" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 7175555</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Frontotemporal dementia caused by microtubule-associated protein tau gene (MAPT) mutations: a chameleon for neuropathology and neuroimaging</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Ghetti</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropathol Appl Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="24" to="46" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 25556536</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Paired helical filaments in electron microscopy of Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kidd</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">197</biblScope>
+			<biblScope unit="page" from="192" to="193" />
+			<date type="published" when="1963">1963</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">The fine structure of neurofibrillary tangles in Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Terry</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neuropathol Exp Neurol</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="629" to="642" />
+			<date type="published" when="1963">1963</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 14069842</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Reappraisal of the fine structure of Alzheimer&apos;s neurofibrillary tangles</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Yagishita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Itoh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Nan</forename><forename type="middle">W</forename><surname>Amano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="page" from="239" to="246" />
+			<date type="published" when="1981">1981</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 7257733</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Straight and paired helical filaments in Alzheimer disease have a common structural unit</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Crowther</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">88</biblScope>
+			<biblScope unit="page">1706519</biblScope>
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Structural characterization of the core of the paired helical filament of Alzheimer disease</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Wischik</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">85</biblScope>
+			<biblScope unit="page" from="4884" to="4888" />
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 2455299</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Potential pathways of abnormal Tau and α-synuclein dissemination in sporadic Alzheimer&apos;s and Parkinson&apos;s diseases</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Braak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Del</forename><surname>Tredici</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cold Spring Harb Perspect Biol</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<date type="published" when="2016">2016. 023630</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 27580631</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Short fibrils constitute the major species of seed-competent Tau in the brains of mice transgenic for human P301S Tau</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Jackson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="762" to="772" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 26791207</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Multiple isoforms of human microtubule-associated protein tau: sequences and localization in neurofibrillary tangles of Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Goedert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Spillantini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Jakes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Rutherford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Crowther</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="519" to="526" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 2484340</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Like prions: the propagation of aggregated tau and αsynuclein in neurodegeneration</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Goedert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Masuda-Suzukake</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Falcon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">140</biblScope>
+			<biblScope unit="page" from="266" to="278" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 27658420</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Abnormal tau-containing filaments in neurodegenerative diseases</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Crowther</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Goedert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Struct Biol</title>
+		<imprint>
+			<biblScope unit="volume">130</biblScope>
+			<biblScope unit="page" from="271" to="279" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 10940231</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Unique pathological tau conformers from Alzheimer&apos;s brains transmit tau pathology in nontransgenic mice</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Guo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Exp Med</title>
+		<imprint>
+			<biblScope unit="volume">213</biblScope>
+			<biblScope unit="page" from="2635" to="2654" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 27810929</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Peptide dimer structure in an Aβ(1-42) fibril visualized with cryo-EM</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schmidt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="11858" to="11863" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 26351699</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Atomic resolution structure of monomorphic Aβ42 amyloid fibrils</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Colvin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Am Chem Soc</title>
+		<imprint>
+			<biblScope unit="volume">138</biblScope>
+			<biblScope unit="page" from="9663" to="9674" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 27355699</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Molecular structure of β-amyloid fibrils in Alzheimer&apos;s disease brain tissue</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">X</forename><surname>Lu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">154</biblScope>
+			<biblScope unit="page" from="1257" to="1268" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 24034249</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Atomic-resolution structure of a disease-relevant Aβ(1-42) amyloid fibril</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Wälti</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="page" from="E4976" to="4984" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 27469165</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Solid-state NMR structure of a pathogenic fibril of full-length human αsynuclein</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Tuttle</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Struct Mol Biol</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="409" to="415" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 27018801</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Tau proteins of Alzheimer paired helical filaments: abnormal phosphorylation of all six brain isoforms</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Goedert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Spillantini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Cairns</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Crowther</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="159" to="168" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 1530909</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Cytosolic Fc receptor TRIM21 inhibits seeded tau aggregation</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">A</forename><surname>Mcewan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">114</biblScope>
+			<biblScope unit="page" from="574" to="579" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 28049840</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Helical reconstruction in RELION</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Shw</forename><surname>Scheres</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jsb.2017.02.003</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Struct Biol</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Atomic structure and hierarchical assembly of a cross-β amyloid fibril</title>
+		<author>
+			<persName><forename type="first">Awp</forename><surname>Fitzpatrick</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="page" from="5468" to="5473" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 23513222</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Identification of 3-and 4-repeat tau isoforms within the PHF in Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Jakes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Novak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Davison</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Wischik</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">EMBO J</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="2725" to="2729" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 1915258</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Isolation of a fragment of tau derived from the core of the paired helical filament of Alzheimer disease</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Wischik</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">85</biblScope>
+			<biblScope unit="page" from="4506" to="4510" />
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 3132715</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Biochemical classification of tauopathies by immunoblot, protein sequence and mass spectrometric analyses of sarkosyl-insoluble and trypsin-resistant tau</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Taniguchi-Watanabe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol</title>
+		<imprint>
+			<biblScope unit="volume">131</biblScope>
+			<biblScope unit="page" from="267" to="280" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 26538150</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Extensive deamidation at asparagine residue 279 accounts for weak immunoreactivity of tau with RD4 antibody in Alzheimer&apos;s disease brain</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Dan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol Commun</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page">54</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 24252707</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Structure of polyglycine II</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Crick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rich</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">176</biblScope>
+			<biblScope unit="page" from="780" to="781" />
+			<date type="published" when="1955">1955</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 13265825</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Alz-50 and MC-1, a new monoclonal antibody raised to paired helical filaments, recognize conformational epitopes on recombinant tau</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Jicha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Bowser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">G</forename><surname>Kazam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Davies</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci Res</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="128" to="132" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 9130141</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">The dynamic structure of filamentous tau</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bibow</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Angew Chem Int Ed Engl</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="11520" to="11524" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 21990182</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">The structural basis of monoclonal antibody Alz50&apos;s selectivity for Alzheimer&apos;s disease pathology</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Carmel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Mager</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">I</forename><surname>Binder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kuret</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Chem</title>
+		<imprint>
+			<biblScope unit="volume">271</biblScope>
+			<biblScope unit="page" from="32789" to="32795" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 8955115</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">An R5L tau mutation in a subject with a progressive supranuclear palsy phenotype</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Poorkaj</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Neurol</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="511" to="516" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 12325083</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Late-onset frontotemporal dementia with a novel exon 1 (Arg5His) tau gene mutation</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hayashi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Neurol</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="page" from="525" to="530" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 11921059</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Brain homogenates from human tauopathies induce tau inclusions in mouse brain</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Clavaguera</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="page" from="9535" to="9540" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 23690619</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Common core structure of amyloid fibrils by synchrotron X-ray diffraction</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sunde</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Mol Biol</title>
+		<imprint>
+			<biblScope unit="volume">273</biblScope>
+			<biblScope unit="page" from="729" to="739" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 9356260</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Evidence for assembly of prions with left-handed beta-helices into trimers</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Govaerts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wille</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Prusiner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">E</forename><surname>Cohen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="8342" to="8347" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 15155909</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Folding of the Tau protein on microtubules</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kadavath</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Angew Chem Int Ed Engl</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="page" from="10347" to="10351" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 26094605</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Protein misfolding, functional amyloid, and human disease</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Chiti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Dobson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu Rev Biochem</title>
+		<imprint>
+			<biblScope unit="volume">75</biblScope>
+			<biblScope unit="page" from="333" to="366" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 16756495</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Assembly of tau protein into Alzheimer paired helical filaments depends on a local sequence motif ((306)VQIVYK(311)) forming beta structure</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Von Bergen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page" from="5129" to="5134" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 10805776</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Identification of key amino acids responsible for the distinct aggregation properties of microtubule-associated protein 2 and tau</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Xie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurochem</title>
+		<imprint>
+			<biblScope unit="volume">135</biblScope>
+			<biblScope unit="page" from="19" to="26" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 26134402</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Atomic structures of amyloid cross-beta spines reveal varied steric zippers</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Sawaya</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">447</biblScope>
+			<biblScope unit="page" from="453" to="457" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 17468747</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Domains of tau protein and interactions with microtubules</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Gustke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Trinczek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Biernat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Mandelkow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Mandelkow</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="9511" to="9522" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 8068626</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Tau prion strains dictate patterns of cell pathology, progression rate, and regional vulnerability in vivo</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Kaufman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">92</biblScope>
+			<biblScope unit="page" from="796" to="812" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 27974162</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Beta-rolls, beta-helices, and other beta-solenoid proteins</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">V</forename><surname>Kajava</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Steven</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Adv Protein Chem</title>
+		<imprint>
+			<biblScope unit="volume">73</biblScope>
+			<biblScope unit="page" from="55" to="96" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 17190611</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Amyloid fibrils of the HET-s(218-289) prion form a beta solenoid with a triangular hydrophobic core</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wasmer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">319</biblScope>
+			<biblScope unit="page" from="1523" to="1526" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 18339938</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">The activities of amyloids from a structural perspective</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Riek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Eisenberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">539</biblScope>
+			<biblScope unit="page" from="227" to="235" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 27830791</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Structure-based drug design identifies polythiophenes as antiprion compounds</title>
+		<author>
+			<persName><forename type="first">U</forename><forename type="middle">S</forename><surname>Herrmann</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci Transl Med</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="299" to="123" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Novel pentameric thiophene derivatives for in vitro and in vivo optical imaging of a plethora of protein aggregates in cerebral amyloidoses</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Åslund</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">ACS Chem Biol</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="673" to="684" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 19624097</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Tau positron emission tomography imaging</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">C</forename><surname>Kolb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">I</forename><surname>Andrés</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cold Spring Harb Perspect Biol</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<date type="published" when="2017">2017. 023721</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 27940517</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">The tauopathy associated with mutation +3 in intron 10 of Tau: characterization of the MSTD family</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Spina</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">131</biblScope>
+			<biblScope unit="page" from="72" to="89" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 18065436</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Conformation determines the seeding potencies of native and recombinant Tau aggregates</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Falcon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Chem</title>
+		<imprint>
+			<biblScope unit="volume">290</biblScope>
+			<biblScope unit="page" from="1049" to="1065" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 25406315</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">MotionCor2: anisotropic correction of beam-induced motion for improved cryoelectron microscopy</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Q</forename><surname>Zheng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Methods</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="331" to="332" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 28250466</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Real-time CTF determination and correction</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Gctf</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Struct Biol</title>
+		<imprint>
+			<biblScope unit="volume">193</biblScope>
+			<biblScope unit="page" from="1" to="12" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 26592709</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">High-resolution noise substitution to measure overfitting and validate resolution in 3D structure determination by single particle electron cryomicroscopy</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ultramicroscopy</title>
+		<imprint>
+			<biblScope unit="volume">135</biblScope>
+			<biblScope unit="page" from="24" to="35" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 23872039</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Features and development of Coot</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Emsley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Lohkamp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">G</forename><surname>Scott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Cowtan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr D</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="page">20383002</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Refinement of Macromolecular Structures by the Maximum-Likelihood Method</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">N</forename><surname>Murshudov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Vagin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Dodson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr D</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page" from="240" to="255" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 15299926</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">A closer look at the active site of gammaclass carbonic anhydrases: high-resolution crystallographic studies of the carbonic anhydrase from Methanosarcina thermophila</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Iverson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">E</forename><surname>Alber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kisker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Ferry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Rees</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="9222" to="9231" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 10924115</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">MolProbity: all-atom structure validation for macromolecular crystallography</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">B</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr D</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="page" from="12" to="21" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 20057044</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

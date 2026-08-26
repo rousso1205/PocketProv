@@ -1,0 +1,17 @@
+pocket_id,fpocket_native_rank,fpocket_score,druggability_score,pocket_residue_count,mapped_literature_residue_count,matched_residue_count,recall,precision,jaccard,f1,primary_experimental_recall,crystallographic_recall,mutagenesis_recall,ligand_contact_recall,catalytic_functional_recall,multi_article_ge2_recall,multi_article_ge3_recall,matched_article_count,matched_article_fraction,accepted,rankable,rejection_reason
+pocket1,1,1.0,0.091,9,6,2,0.3333333333333333,0.2222222222222222,0.2222222222222222,0.26666666666666666,0.5,,,0.5,,,,1,0.5,false,true,jaccard_below_threshold
+pocket2,2,1.0,0.09,9,6,2,0.3333333333333333,0.2222222222222222,0.2222222222222222,0.26666666666666666,0.5,,,0.5,,,,1,0.5,false,true,jaccard_below_threshold
+pocket3,3,0.0,0.001,12,6,0,0.0,0.0,0.0,,0.0,,,0.0,,,,0,0.0,false,false,no_matching_literature_residues
+pocket4,4,1.0,0.684,8,6,1,0.16666666666666666,0.125,0.09090909090909091,0.14285714285714288,0.25,,,0.25,,,,1,0.5,false,true,jaccard_below_threshold
+pocket5,5,0.0,0.026,9,6,2,0.3333333333333333,0.2222222222222222,0.2222222222222222,0.26666666666666666,0.0,,,0.0,,,,1,0.5,false,true,jaccard_below_threshold
+pocket6,6,0.0,0.001,12,6,0,0.0,0.0,0.0,,0.0,,,0.0,,,,0,0.0,false,false,no_matching_literature_residues
+pocket7,7,-1.0,0.001,11,6,0,0.0,0.0,0.0,,0.0,,,0.0,,,,0,0.0,false,false,no_matching_literature_residues
+pocket8,8,0.0,0.002,12,6,0,0.0,0.0,0.0,,0.0,,,0.0,,,,0,0.0,false,false,no_matching_literature_residues
+pocket9,9,1.0,0.538,8,6,1,0.16666666666666666,0.125,0.09090909090909091,0.14285714285714288,0.25,,,0.25,,,,1,0.5,false,true,jaccard_below_threshold
+pocket10,10,2.0,0.002,10,6,0,0.0,0.0,0.0,,0.0,,,0.0,,,,0,0.0,false,false,no_matching_literature_residues
+pocket11,11,3.0,0.003,8,6,1,0.16666666666666666,0.125,0.07692307692307693,0.14285714285714288,0.0,,,0.0,,,,1,0.5,false,true,jaccard_below_threshold
+pocket12,12,2.0,0.17,7,6,1,0.16666666666666666,0.14285714285714285,0.1,0.15384615384615383,0.25,,,0.25,,,,1,0.5,false,true,jaccard_below_threshold
+pocket13,13,0.0,0.001,6,6,0,0.0,0.0,0.0,,0.0,,,0.0,,,,0,0.0,false,false,no_matching_literature_residues
+pocket14,14,2.0,0.0,9,6,0,0.0,0.0,0.0,,0.0,,,0.0,,,,0,0.0,false,false,no_matching_literature_residues
+pocket15,15,0.0,0.004,9,6,2,0.3333333333333333,0.2222222222222222,0.2222222222222222,0.26666666666666666,0.0,,,0.0,,,,1,0.5,false,true,jaccard_below_threshold
+pocket16,16,2.0,0.0,9,6,0,0.0,0.0,0.0,,0.0,,,0.0,,,,0,0.0,false,false,no_matching_literature_residues

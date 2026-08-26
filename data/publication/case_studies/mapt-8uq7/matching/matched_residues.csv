@@ -1,0 +1,13 @@
+pocket_id,unique_residue_id,mapped_chain,mapped_residue_name,mapped_residue_number,insertion_code,support_category,supporting_article_count,evidence_types,supporting_article_ids
+pocket1,mapt-8uq7:GLN351,A,GLN,351,,primary_experimental,1,ligand_or_substrate_contact,mapt-8uq7-article-0003
+pocket1,mapt-8uq7:LYS353,A,LYS,353,,primary_experimental,1,ligand_or_substrate_contact,mapt-8uq7-article-0003
+pocket2,mapt-8uq7:GLN351,A,GLN,351,,primary_experimental,1,ligand_or_substrate_contact,mapt-8uq7-article-0003
+pocket2,mapt-8uq7:LYS353,A,LYS,353,,primary_experimental,1,ligand_or_substrate_contact,mapt-8uq7-article-0003
+pocket4,mapt-8uq7:GLN351,A,GLN,351,,primary_experimental,1,ligand_or_substrate_contact,mapt-8uq7-article-0003
+pocket5,mapt-8uq7:LYS340,A,LYS,340,,uncertain,1,uncertain,mapt-8uq7-article-0002
+pocket5,mapt-8uq7:SER341,A,SER,341,,computational_only,1,computational_only,mapt-8uq7-article-0002
+pocket9,mapt-8uq7:GLN351,A,GLN,351,,primary_experimental,1,ligand_or_substrate_contact,mapt-8uq7-article-0003
+pocket11,mapt-8uq7:LYS340,A,LYS,340,,uncertain,1,uncertain,mapt-8uq7-article-0002
+pocket12,mapt-8uq7:ILE360,A,ILE,360,,primary_experimental,1,ligand_or_substrate_contact,mapt-8uq7-article-0003
+pocket15,mapt-8uq7:LYS340,A,LYS,340,,uncertain,1,uncertain,mapt-8uq7-article-0002
+pocket15,mapt-8uq7:SER341,A,SER,341,,computational_only,1,computational_only,mapt-8uq7-article-0002

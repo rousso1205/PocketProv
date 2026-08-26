@@ -1,0 +1,21 @@
+{
+  "ambiguous_residues": 6,
+  "counts_by_mapping_status": {
+    "ambiguous": 6,
+    "unmapped": 1
+  },
+  "generated_at": "2026-08-26T02:32:18+00:00",
+  "identity_mismatches": 0,
+  "mapped_residues": 0,
+  "mapped_residues_supported_by_at_least_2_articles": 0,
+  "mapped_residues_with_crystallographic_support": 0,
+  "mapped_residues_with_mutagenesis_support": 0,
+  "mapped_residues_with_primary_experimental_support": 0,
+  "mapping_errors": 0,
+  "mapping_rate": 0.0,
+  "mapping_rate_definition": "mapped unique literature residues / total mappable unique literature residues",
+  "target_id": "mapt-8uq7",
+  "total_unique_literature_residues": 7,
+  "unmapped_residues": 1,
+  "warnings": []
+}

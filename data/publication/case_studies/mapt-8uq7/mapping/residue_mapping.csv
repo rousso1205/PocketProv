@@ -1,0 +1,8 @@
+unique_residue_id,literature_residue_name,literature_residue_number,normalized_literature_label,supporting_article_count,support_category,mapping_status,mapped_chain,mapped_pdb_residue_name,mapped_pdb_residue_number,insertion_code,mapped_normalized_label,residue_identity_agreement,mapping_method,sequence_alignment_position,mapping_confidence,ambiguity_flag,candidate_mappings,mapping_warnings
+mapt-8uq7:SER202,SER,202,SER202,1,uncertain,unmapped,,,,,,,,,,false,,direct residue number not present in chain
+mapt-8uq7:LYS340,LYS,340,LYS340,1,uncertain,ambiguous,,,,,,,,,,true,A:LYS340;B:LYS340;C:LYS340;D:LYS340;E:LYS340;F:LYS340,accepted_direct_numbering_fallback;multiple compatible chain mappings
+mapt-8uq7:SER341,SER,341,SER341,1,computational_only,ambiguous,,,,,,,,,,true,A:SER341;B:SER341;C:SER341;D:SER341;E:SER341;F:SER341,accepted_direct_numbering_fallback;multiple compatible chain mappings
+mapt-8uq7:GLN351,GLN,351,GLN351,1,primary_experimental,ambiguous,,,,,,,,,,true,A:GLN351;B:GLN351;C:GLN351;D:GLN351;E:GLN351;F:GLN351,accepted_direct_numbering_fallback;multiple compatible chain mappings
+mapt-8uq7:LYS353,LYS,353,LYS353,1,primary_experimental,ambiguous,,,,,,,,,,true,A:LYS353;B:LYS353;C:LYS353;D:LYS353;E:LYS353;F:LYS353,accepted_direct_numbering_fallback;multiple compatible chain mappings
+mapt-8uq7:ASP358,ASP,358,ASP358,1,primary_experimental,ambiguous,,,,,,,,,,true,A:ASP358;B:ASP358;C:ASP358;D:ASP358;E:ASP358;F:ASP358,accepted_direct_numbering_fallback;multiple compatible chain mappings
+mapt-8uq7:ILE360,ILE,360,ILE360,1,primary_experimental,ambiguous,,,,,,,,,,true,A:ILE360;B:ILE360;C:ILE360;D:ILE360;E:ILE360;F:ILE360,accepted_direct_numbering_fallback;multiple compatible chain mappings

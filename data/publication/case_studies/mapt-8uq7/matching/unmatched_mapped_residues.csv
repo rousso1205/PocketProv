@@ -1,0 +1,2 @@
+unique_residue_id,mapped_chain,mapped_residue_name,mapped_residue_number,insertion_code,support_category,supporting_article_count,evidence_types,supporting_article_ids
+mapt-8uq7:ASP358,A,ASP,358,,primary_experimental,1,ligand_or_substrate_contact,mapt-8uq7-article-0003
