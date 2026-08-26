@@ -1,0 +1,2591 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Exploring Highly Functionalized Tetrahydropyridine as a Dual Inhibitor of Monoamine Oxidase A and B: Synthesis, Structural Analysis, Single Crystal XRD, Supramolecular Assembly Exploration by Hirshfeld Surface Analysis, and Computational Studies</title>
+				<funder ref="#_rprhJnF">
+					<orgName type="full">Supercomputing Laboratory at King Abdullah University of Science &amp; Technology</orgName>
+					<orgName type="abbreviated">KAUST</orgName>
+				</funder>
+				<funder ref="#_CDWeMDr">
+					<orgName type="full">HEC Pakistan</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2022-08-11">August 11, 2022</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Bilal</forename><forename type="middle">Ahmad</forename><surname>Khan</surname></persName>
+							<email>bkhan@ajku.edu.pk</email>
+						</author>
+						<author>
+							<persName><forename type="first">Muhammad</forename><surname>Ashfaq</surname></persName>
+							<email>ashfaq.muhammad@uos.edu.pk</email>
+						</author>
+						<author>
+							<persName><roleName>Khurram</roleName><forename type="first">Shabbir</forename><surname>Muhammad</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Shahzad</forename><surname>Munawar</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Nawaz</forename><surname>Muhammad</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Abdullah</forename><forename type="middle">G</forename><surname>Tahir</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Saleh</forename><forename type="middle">S</forename><surname>Al-Sehemi</surname></persName>
+						</author>
+						<author>
+							<persName><surname>Alarfaji</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Azad</forename><surname>Jammu</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>Pakistan</roleName><surname>Kashmir</surname></persName>
+						</author>
+						<author>
+							<persName><surname>Muzaffarabad</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Shahzad</forename><surname>Khurram</surname></persName>
+						</author>
+						<author>
+							<persName><surname>Munawar</surname></persName>
+						</author>
+						<author>
+							<persName><surname>Tahir</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Abdullah</forename><forename type="middle">G</forename><surname>Al-Sehemi</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Saleh</forename><forename type="middle">S</forename><surname>Alarfaji</surname></persName>
+						</author>
+						<author>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">sı Supporting Information</orgName>
+								<orgName type="department" key="dep2">Department of Chemistry</orgName>
+								<orgName type="department" key="dep3">Department of Physics</orgName>
+								<orgName type="institution" key="instit1">University</orgName>
+								<orgName type="institution" key="instit2">University of Sargodha</orgName>
+								<address>
+									<addrLine>Punjab 40100</addrLine>
+									<settlement>Sargodha</settlement>
+									<country>Pakistan;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Chemistry</orgName>
+								<orgName type="department" key="dep2">College of Science</orgName>
+								<orgName type="institution">King Khalid University</orgName>
+								<address>
+									<postCode>61413</postCode>
+									<settlement>Abha</settlement>
+									<country>Saudi Arabia;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff2">
+								<orgName type="department">Institute of Chemistry</orgName>
+								<orgName type="institution">University of Sargodha</orgName>
+								<address>
+									<addrLine>Sargodha 40100</addrLine>
+									<settlement>Pakistan</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Chemistry</orgName>
+								<orgName type="institution">University of Mianwali</orgName>
+								<address>
+									<postCode>42200 0000-0001-9055-2519</postCode>
+									<settlement>Mianwali</settlement>
+									<country key="PK">Pakistan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Physics</orgName>
+								<orgName type="institution">University of Sargodha</orgName>
+								<address>
+									<postCode>40100</postCode>
+									<settlement>Sargodha Punjab</settlement>
+									<country key="PK">Pakistan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff5">
+								<orgName type="department" key="dep1">Department of Chemistry</orgName>
+								<orgName type="department" key="dep2">College of Science</orgName>
+								<orgName type="institution">King Khalid University</orgName>
+								<address>
+									<postCode>61413</postCode>
+									<settlement>Abha</settlement>
+									<country>Saudi Arabia;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff6">
+								<orgName type="department" key="dep1">Department of Chemistry</orgName>
+								<orgName type="department" key="dep2">College of Science</orgName>
+								<orgName type="institution">King Khalid University</orgName>
+								<address>
+									<postCode>61413</postCode>
+									<settlement>Abha</settlement>
+									<country>Saudi Arabia;</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Exploring Highly Functionalized Tetrahydropyridine as a Dual Inhibitor of Monoamine Oxidase A and B: Synthesis, Structural Analysis, Single Crystal XRD, Supramolecular Assembly Exploration by Hirshfeld Surface Analysis, and Computational Studies</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2022-08-11">August 11, 2022</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">9A0642D1C153AD6512A2637C0F838C45</idno>
+					<idno type="DOI">10.1021/acsomega.2c03909</idno>
+					<note type="submission">Received: June 22, 2022 Accepted: August 2, 2022</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-08-26T01:38+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Metrics &amp; More Article Recommendations</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Ethyl 4-(4-fluorophenylamino)-2,6-bis(4-(trifluoromethyl)phenyl)-1-(4-fluoro-phenyl)-1,2,5,6-tetrahydropyridine-3-carboxylate (FTEAA) has been synthesized efficiently in an iodine-catalyzed five-component reaction of 4-fluoroaniline, 4trifluoromethyl benzaldehyde, and ethyl acetoacetate in methanol at 55 °C for 12 h. Various spectro-analytical techniques such as 1 H and 13 C NMR and Fourier-transform infrared spectroscopy have validated the structure of FTEAA. Further confirmation of the structure of FTEAA has been established on the basis of single-crystal X-ray diffraction analysis. The supramolecular assembly of FTEAA in terms of strong and comparatively weak noncovalent interactions is fully investigated by Hirshfeld surface analysis, the interaction energy between pairs of molecules, and energy frameworks. The void analysis is conducted to explore the strength and stability of the crystal structure. Furthermore, molecular docking analysis was computationally performed to see the potential intermolecular interactions between the selected proteins and FTEAA. The binding interaction energies are found to be -8.8 and -9.6 kcal/mol for the proteins MAO-B (PDB ID: 2V5Z) and MAO-A (PDB ID: 2Z5X), respectively. These reasonably good binding energies (more negative values) indicate the efficient associations between the FTEAA and target proteins. The proteins and FTEAA were also analyzed for intermolecular interactions. FTEAA and proteins interact in a variety of ways, like conventional hydrogen bonds, carbon-hydrogen bonds, alkyl, π-alkyl, and halide interactions.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">INTRODUCTION</head><p>The piperidine scaffold, the most important structural feature of many pharmaceuticals and found in the top-selling small molecule pharmaceutical, is ubiquitous in many natural products and medicinal products. Moreover, the piperidine moiety behaves as the main chromophore in several commercial drugs, including Aricept, alogliptin, desloratadine, raloxifene, and Ritalin (Figure <ref type="figure" target="#fig_0">1</ref>). <ref type="bibr" target="#b33">1,</ref><ref type="bibr" target="#b1">2</ref> In addition, piperidines have widespread pharmacological applications as antibacterial, antifungal, anticancer, anti-tuberculosis, elastase inhibitors, antiobesity, antianalgesic, acetylcholine serine protease inhibitor, antihypertensive, antidepressant, neuroprotective, and antipsychotics. <ref type="bibr">3,</ref><ref type="bibr" target="#b2">4</ref> Due to the significant relevance of piperidine derivatives belonging to the pharmacologically active scaffold in different therapeutic drugs, their synthesis has been extensively studied in the literature. <ref type="bibr" target="#b3">5,</ref><ref type="bibr" target="#b4">6</ref> Dysthymia and nervous ailments such as Parkinson's and Alzheimer's diseases arise because of an over-release of monoamine oxidases, which diminishes the levels of monoaminergic transmitters and, hence, the communication in the central nervous system. The communication and intracellular levels of monoamine oxidases can be maintained by administering monoamine oxidase inhibitors. <ref type="bibr" target="#b5">7</ref> Among monoamine oxidases, monoamine oxidase A has the potential to catalyze the deamination of adrenaline and noradrenaline as well as serotonin; however, monoamine oxidase B catalyzes the disintegration of phenyl ethyl amine (a central nervous stimulant) and phenyl methyl amine. <ref type="bibr" target="#b6">8</ref> Additionally, monoamine oxidases A and B can break down dopamine, tryptamine, and tyramine. <ref type="bibr" target="#b7">9</ref> Monoamine oxidases are administrated by the use of cordyline, <ref type="bibr" target="#b8">10</ref> moclobemide (MAO-A), <ref type="bibr" target="#b9">11</ref> and selegiline (MOA-B). <ref type="bibr" target="#b10">12</ref> Owing to their tendency to break down monoamine neurotransmitters, monoamine oxidases are effective protein targets for drug development. The molecules disclosing inhibition potential in opposition to MAO-A and B could serve as potential drugs to cure depression and Parkinson's and Alzheimer's diseases. <ref type="bibr" target="#b11">13</ref> Recently, cis-and trans-isomers of 1-propargyl-4-styrylpiperidine have been reported as potent inhibitors of MAO-A and MAO-B having IC 50 values of 0.7261 + 0.0269 and 0.3422 + 0.0224 μM, respectively <ref type="bibr" target="#b12">14</ref> (Figure <ref type="figure" target="#fig_1">2</ref>).</p><p>Tetrahydropyridines, structures with one double bond in the piperidine nucleus, possess good monoamine oxidase substrate properties. 1-Methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP) and its analogues are inhibitors of monoamine oxidase B. <ref type="bibr" target="#b13">15</ref> Installation of various substituents on the tetrahydropyridine has shown an increase in activity toward monoamine oxidase B inhibition (Figure <ref type="figure" target="#fig_1">2b</ref>). <ref type="bibr">16</ref> The introduction of fluorine and trifluoromethyl groups onto the core structure of MPTP provided better enzyme substrates for monoamine oxidase A and B <ref type="bibr" target="#b14">17</ref> as the fluorine and trifluoromethyl groups are known to impart enhanced metabolic stability, lipophilicity, and dipole moment to druglike molecules. <ref type="bibr">18,</ref><ref type="bibr">19</ref> The current study involved the synthesis and characterization of a densely substituted tetrahydropyridine-based derivative, ethyl 4-(4-fluorophenylamino)-2,6-bis(4-(trifluoromethyl)phenyl)-1-(4-fluoro-phenyl)-1,2,5,6-tetrahy-dropyridine-3-carboxylate (FTEAA). Furthermore, the synthesized derivative is evaluated for potential dual inhibition of MAO-A and B proteins. Several important structural aspects are determined through the X-ray diffraction (XRD) technique for the single crystal structure of FTEAA. As intermolecular interactions play a vital role in crystal formation, the supramolecular assembly of FTEAA in terms of strong as well as, comparatively, weak noncovalent interactions is fully investigated by Hirshfeld surface (HS) analysis. Furthermore, docking studies to examine the binding interactions of FTEAA within the active pockets of MAO-A and B proteins supplement the current experimental findings regarding inhibition activity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">RESULTS AND DISCUSSION</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Single Crystal Analysis.</head><p>Single crystal XRD is utilized for crystal structure determination. The Cambridge structure database search ratifies the originality of the crystal structure of FTEAA. The experimental details are listed in Table <ref type="table" target="#tab_0">1</ref>, while selected bond lengths and bond angles are given in Table <ref type="table">2</ref>.</p><p>In FTEAA (Figure <ref type="figure" target="#fig_4">3a</ref> and Table <ref type="table" target="#tab_0">1</ref>), the 1,2,3,6tetrahydropyridine group A (C1-C5/N1) is puckered with a total puckering amplitude of 0.681 (2) Å, θ = 84.69 (17)°and φ = 248.83(17) Å. The C-atom (C4) deviation from the mean plane of group A is greater than that of other atoms in the mean plane, with a value of 0.4187 (1) Å. The conformation of the tetrahydropyridine ring is "a flatted boat" conformation (Figure <ref type="figure" target="#fig_4">3b</ref>), which is substantiated by the puckering of C1 and C4 atoms to the extent of 0.5010 (3) and 0.6573 (3) Å, respectively, from the least square plane defined by (C2/C3/ C5/N1) atoms. The flattened boat conformation is also confirmed by the torsional angles associated with the tetrahydropyridine ring that are C(5)-N(1)-C(1)-C(2) = 37.1 (2)°, N(1)-C(1)-C(2)-C(3) = -46.8 (2)°, C(1)-C(2)-C(3)-C(4) = 2.7 (2)°, C(2)-C(3)-C(4)-C(5) = 49.0 (2)°, C(1)-N(1)-C(5)-C(4) = 12.6 (2)°, and C(3)-C(4)-C(5)-N(1) = -55.94 (19)°. The phenyl ring B (C6-C11), ethyl formate group C (C13-C15/O1/O2), 4fluoroaniline group D (C16-C21/N2/F4), phenyl ring E (C22-C27), and fluorophenyl ring F (C29-C34/F8) are planar with root mean square deviations of 0.0087, 0.0126, 0.0171, 0.0039, and 0.0076 Å, respectively. The mean plane of group A makes the dihedral angles of 82.32 (6), 32.79 (9), 72.39 (6), 82.42 (6), and 28.04 (9)°with ring B and groups D, E, and F, respectively. The dihedral angles infer that group A is nearly perpendicular to ring B and group E. One of the  trifluoro groups (F1A-F3A) is disordered over two sets of locations with an occupancy ratio of 0.508(6): 0.492 (6). The mean plane of the major part (F1A-F3A) is orientated at a dihedral angle of 11.89 (3)°, relative to the mean plane of the minor part (F1B-F3B). The anisotropic displacement parameter (ADP) of the major part of each disordered atom is made equal to the ADP of the minor part. The DFIX and DANG restraints are used for stabilizing disordered parts in refinement. The molecular configuration is stabilized by intramolecular N-H•••O bonding to form an S (6) loop. The molecules are connected and arranged in the shape of dimers via C-H•••F bonding (Figure <ref type="figure" target="#fig_5">4</ref>). As a result of dimerization, an R 2  <ref type="table">2</ref>). Intermolecular C-H•••π interactions connect the molecular units in the form of a dimer. One such dimer is shown in Figure <ref type="figure" target="#fig_6">5</ref>.</p><p>The Cambridge structural database (CSD 9) provides nine crystal structures that are closely related to the crystal structure of FTEAA. The reference codes of these nine structures are COJCIP, <ref type="bibr" target="#b15">20</ref> GATCUB, <ref type="bibr" target="#b16">21</ref> KAGSAQ, <ref type="bibr" target="#b17">22</ref> KAGSEU, <ref type="bibr" target="#b14">17</ref> LETBET, <ref type="bibr" target="#b18">23</ref> MEJTAZ, <ref type="bibr" target="#b19">24</ref> MEWTOZ, <ref type="bibr" target="#b20">25</ref> MONVAO, <ref type="bibr" target="#b21">26</ref> and WIHCOH. <ref type="bibr" target="#b22">27</ref> The S (6) intramolecular H-bonding loop was formed through intramolecular N-H•••O bonding between the amino group and carbonyl O-atom in all the nine crystal structures of the CSD. The same H-bonded loop is formed in FTEAA by the intramolecular H-bonding between the amino group and carbonyl O-atom. The tetrahydropyridine ring adopted a boat conformation, with some deviation in all the nine crystal structures of the CSD except in the crystal structures with reference code COJCIP and MEJTAZ. The authors of the crystal structure with reference code MEJTAZ did not describe the conformation of the tetrahydropyridine ring as well as intra-and intermolecular H-bonding. The tetrahydropyridine ring adopted a twisted chair conformation in the crystal structure with reference code COJCIP. Just like in FTEAA, the intermolecular C-H  Table 2. Selected Bond Lengths (Å) and Bond Angles (deg) of FTEAA selected bond lengths selected bond angles N1-C1 1.470 (2) C1-N1-C29 121.33 (15) N1-C5 1.453 (2) C5-N1-C29 119.98 (14) N1-C29 1.394 (2) C1-N1-C5 118.59 (14) N2-C3 1.354 (3) C3-N2-C16 125.50 (14) N2-C16 1.431 (3) C2-C13-O1 124.40 (18) O1-C13 1.231 (2) C2-C13-O2 113.77 (15) O2-C13 1.343 (2) O1-C13-O2 121.81 (16) O2-C14 1.451 (2) C13-O2-C14 116.17 (14) F4-C19 1.354 (3) O2-C14-C15 107.23 (16) F8-C32 1.365 (2) C18-C19-F4 118.9 (2) absent in KAGSAQ. <ref type="url" target="https://pubs.acs.org/doi/suppl/10.1021/acsomega.2c03909/suppl_file/ao2c03909_si_002.pdf">Figure</ref>  <ref type="figure" target="#fig_14">S1</ref> shows the simulated powder pattern of FTEAA. The sharp peaks indicated high crystallinity, and the most intense peaks in the simulated powder XRD pattern indicated the preferred growth direction.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">HS Exploration.</head><p>HS analysis is achieved on Crystal Explorer version 21.5. <ref type="bibr" target="#b23">28</ref> It is used for the exploration of the noncovalent interactions in the crystal packing of single crystals. <ref type="bibr" target="#b24">29</ref> The properties of the single crystal depend on the packing of molecules and noncovalent interactions that interlinked the molecules with each other. The HS concept was developed when scientists were trying to divide the electronic density of crystals into molecular fragments for integration purposes. <ref type="bibr">30,</ref><ref type="bibr" target="#b25">31</ref> HS can be plotted by using various properties like dnorm, shape index, curvedness, and so forth. The hydrogen bonding information can be extracted by drawing a graph of the HS over dnorm, where dnorm is the normalized distance. <ref type="bibr">32,</ref><ref type="bibr" target="#b26">33</ref> This surface contained three colors namely red, blue, and white. The red and blue regions show the short interatomic contacts and long interatomic contacts, respectively. <ref type="bibr">34,</ref><ref type="bibr">35</ref> The white regions stand for the contacts having an interatomic distance equal to the sum of van der Waals radii. The short contacts or the contacts that are suitable for the hydrogen bonding interactions are depicted by the red spots on the HS (Figure <ref type="figure" target="#fig_7">6a</ref>). The green dotted lines in Figure <ref type="figure" target="#fig_7">6a</ref> represent H-bonding interactions. π•••π stacking interactions can be visualized by HS that is plotted over the shape index. <ref type="bibr" target="#b30">36,</ref><ref type="bibr" target="#b31">37</ref> The existence of consecutive red and blue triangle areas on the HS around aromatic rings indicates their involvement in π•••π stacking interactions. <ref type="bibr" target="#b32">38</ref> The presence of such regions on the HS indicates the existence of the π•••π stacking interactions in FTEAA (Figure <ref type="figure" target="#fig_7">6b</ref>). However, these π•••π stacking interactions are very weak as the intercentroid   distance for this interaction ranges from 4.5501 (13) to 5.9959 (12) Å.</p><p>2D fingerprint plots express the involvement of the interatomic contacts in the packing of the crystal. 39,40 d i and d e represents the distances from the HS to the nearest atom both inside and outside of it, respectively. Figure <ref type="figure" target="#fig_8">7a</ref> is the 2D plot for all kinds of probable interactions in FTEAA. The fluorine atoms play an important role in the packing of the crystal, as the most significant contact for FTEAA is H-F or F-H (34.1%), as shown in Figure <ref type="figure" target="#fig_8">7b</ref>. Figure <ref type="figure" target="#fig_8">7f</ref> represents HS associated with H-F or F-H contact, which clearly shows the involvement of the fluorine atoms in the crystal packing interactions. The interacting region is shown by the red and blue regions of the surface. The other important contact is H-H, whose contribution to crystal packing is very close to that of H-F contacts (Figure <ref type="figure" target="#fig_8">7c</ref>). The blue regions around H-atoms in Figure <ref type="figure" target="#fig_8">7g</ref> show short H-H contacts. As expected, while looking at the hydrogen bond geometry table <ref type="table" target="#tab_1">(Table 3</ref>), C-H contacts must have a noteworthy involvement (15%) in the packing of the crystal. The most important interatomic contact that involves O-atoms is O-H, with a percentage contribution of 4.1% (Figure <ref type="figure" target="#fig_8">7e</ref>). The contacts with the relatively smaller contribution to the packing of the crystal are manifested in <ref type="url" target="https://pubs.acs.org/doi/suppl/10.1021/acsomega.2c03909/suppl_file/ao2c03909_si_002.pdf">Figure</ref>  <ref type="figure" target="#fig_1">S2</ref>.</p><p>The enrichment ratio for the pair of chemical moieties in the crystal provides the tendency of that pair of chemical species to make the crystal packing interactions. The enrichment ratio is obtained by dividing the proportion of the actual contact in the crystal packing with the proportion of random contact calculated theoretically. <ref type="url" target="https://pubs.acs.org/doi/suppl/10.1021/acsomega.2c03909/suppl_file/ao2c03909_si_002.pdf">Table</ref>  <ref type="table" target="#tab_0">S1</ref> shows the enrichment ratio of the pair of chemical moieties in FTEAA. The O-H contact  has the maximum tendency to generate crystal packing interactions in FTEAA, with an enrichment ratio of 1.43. The other contacts of higher propensity are C-H, F-H, and F-C with enrichment ratios of 1.19, 1.05, and 1.04, respectively.</p><p>To explore the interactions between pairs of molecules, interaction energy is calculated by creating a bunch of molecules of size 3.8 Å around the reference molecule (Figure <ref type="figure" target="#fig_9">8a</ref>). The B3LYP/6-31G(d,p) level electron density model is used for the calculations. <ref type="bibr" target="#b34">41</ref> Fifteen symmetry-related molecules are present around the reference molecule, and the coordinates of atoms that are involved in the interaction energy calculation are given in <ref type="url" target="https://pubs.acs.org/doi/suppl/10.1021/acsomega.2c03909/suppl_file/ao2c03909_si_002.pdf">Table</ref>  <ref type="table">S2</ref>. The total energy between the molecular pair is the sum of four energies known as electrostatic, polarization, dispersion, and repulsion. The negative energy value designates that the energy is attractive, whereas the positive energy value indicates repulsive energy. The total energy is greater for the molecule pairs for which the distance  between the molecular center is small. Figure <ref type="figure" target="#fig_9">8b</ref> shows that for most of the molecular pairs, the dispersion energy term dominates over other energy terms. Electrostatic energy is mostly attractive but, in some cases, it may be repulsive. For example, in the present case, it is repulsive for the molecular pairs, with the distance between the molecular centers being 10.04, 13.21, and 16.36 Å.</p><p>Energy frameworks for a single crystal are important to realize the topology of the single crystal. <ref type="bibr" target="#b35">42</ref> Interaction energies are used as input to form energy frameworks. The size or width of the cylinders is directly proportional to the strength of the interaction energy type. The width of the cylinders is smaller in the case of electrostatic energy (Figure <ref type="figure" target="#fig_10">9a</ref>) as compared to the width of the cylinders in the case of dispersive energy (Figure <ref type="figure" target="#fig_10">9b</ref>), which indicates that the contribution of dispersive energy is greater in defining the total energy as compared to the contribution of electrostatic energy. Figure <ref type="figure" target="#fig_10">9c</ref> is the energy frame for the total energy, which is obtained by adding up the contributions of electrostatic energy and dispersive energy.</p><p>A void analysis is important to understand the response of the single crystals to the applied stress. It is related to the mechanical properties of single crystals. The voids in the crystal packing are calculated by using the Hartree-Fock theory. <ref type="bibr">43,</ref><ref type="bibr">44</ref> The electron density of all the atoms present in the molecule is added up while assuming that the atoms are spherically symmetrical (Figure <ref type="figure" target="#fig_11">10</ref>). The volume of the void is determined to be 216.02 Å 3 . As voids occupy a very small amount of space (14.6%) in the crystal packing, this suggests that the molecules are tightly packed and that the crystal packing has no big cavities.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">1 H NMR and 13 C NMR Spectroscopy.</head><p>In the 1 H NMR spectrum, three protons of the methyl group were detected as a triplet at δ = 1.47 ppm. Two methylene protons (OCH 2 ) were observed as a multiplet at δ = 4.51-4.32 ppm. Two methylene protons present in the piperidine ring were observed as two doublets of doublets representing one proton each at δ = 2.65 and 2.81 ppm. A multiplet for N-CH-CH 2 of the ring was found at δ = 5.09-5.19 ppm. Another N-CHwas found as a singlet at δ = 6.39 ppm. Protons present in the trifluoro methylated aromatic ring were observed downfield as compared to the fluoro-containing aromatic ring. All the sixteen aromatic protons were observed between δ = 7.60-6.72 ppm. The proton present in the -NH was found as a broad singlet at δ = 10.19 ppm.</p><p>Similarly, the 13 C NMR spectrum of FTEAA has shown carbon peaks in total agreement with the carbon atoms present in FTEAA. The carbon atom of the methyl group was found at δ = 14.43 ppm, methylene attached to methyl was found at δ = 33.26 ppm, the carbonyl carbon was observed at δ = 167.54 ppm, and the alkenic carbon attached to carbonyl was found at δ = 97.11 ppm, whereas the second alkenic carbon attached to nitrogen atom was observed at δ = 137.08 ppm. All the aromatic carbon atoms were observed in the range of δ = 155.39-112.51 ppm. Trifluoro methylated carbon atom was found as a quartet at 125.01 ppm.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">Monoamine Oxidase Inhibition.</head><p>FTEAA was evaluated for its inhibitory potential against MAO-A and MAO-B enzymes. For this purpose, clorgyline and deprenyl were utilized as the standard drugs for MAO-A and MAO-B, respectively. FTEAA showed excellent inhibition of both MAOs in the lower micromolar range. The inhibitory concentration (IC 50 ) values of the tested compound and standard inhibitors are shown in Table <ref type="table" target="#tab_2">4</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">COMPUTATIONAL PROCEDURE</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Binding Energy and Intermolecular Analysis.</head><p>The FTEAA was analyzed after the docking that was carried out with two of the selected proteins, 2V5Z and 2Z5X. The docking studies gave rise to nine different conformational modes in which FTEAA could fit into the binding pocket of proteins. However, for the analysis of resulting interactions of FTEAA, its binding mode with the lowest root mean square deviation value was preferred over others. The binding energies were -8.8 and -9.6 kcal/mol for proteins 2V5Z and 2Z5X, respectively (see Table <ref type="table">5</ref>). These reasonably good  binding energies (more negative values) indicate the effective docking process and efficient associations between the FTEAA and proteins. The protein and FTEAA were then analyzed for intermolecular interactions. There are diverse interactions between FTEAA and proteins, including conventional hydrogen bonds; carbon-hydrogen bonds; and alkyl, π-alkyl, and halide interactions. Visualizing these interactions is essential and tells us the extent of association between the macromolecules (proteins) and FTEAA. The docking interaction visualization results of the FTEAA with the 2V5Z protein have been verified and shown in Figure <ref type="figure" target="#fig_12">11</ref>. It is obvious that favorable hydrogen bonding has been developed with ARG36 and ARG38 residues at 2.24 and 2.2 Å distances, respectively. Furthermore, the halide interactions can be seen with GLU390</p><p>and ASP37 residues. The alkyl and π-alkyl interactions can be observed with PRO234, ARG36, and ARG38 amino acid residues.</p><p>The docking interaction visualization results of the FTEAA with the 2Z5X protein have been demonstrated in Figure <ref type="figure" target="#fig_13">12</ref>. The docking developed desirable hydrogen bonding between the FTEAA and ARG76 with a 2.3 Å interaction distance. Another hydrogen bond emerged with GLN474 at the 2.73 Å interaction length. Other considerable associations include halide (fluorine) interactions with several residues, including GLU474, LYS199, VAL473, and GLU450. The π-alkyl associations were observed with LYS440 and TRP472. Carbon-hydrogen bonding was also observed with certain residues.  </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">ADMET and Drug Likeness.</head><p>Usually, the in silico computationally designed drugs undergo analysis for their pharmacokinetic properties before being experimented on in vivo or practicing them clinically. These drugs should follow four out of five of Lipinski's rules, which include that the molecular weight of the drug must not exceed 500 g/mol, hydrogen bond donors must be under five, hydrogen bond acceptors must essentially be less than ten, its lipophilicity (log P) should not cross the digit five, and the number of rotatable bonds must be less than 10. Table <ref type="table" target="#tab_3">6</ref> represents the potential of FTEAA to be used as an inhibitor drug. It may be seen that FTEAA truly follows the rule of five, and its properties come under the prescribed range. This indicates the physiochemical favorability of this drug to inhibit the proteins efficiently and control the disease spread.</p><p>The toxicological traits and pharmacokinetics of the FTEAA are determined by evaluating ADMET analysis. This analysis is done immediately after the docking process so that inhibitors with poor excretion and absorption properties and hepatotoxicity may be rejected early. In the FTEAA, it may be seen that intestinal absorption is high, at about 95.66% (see Table <ref type="table" target="#tab_3">6</ref>). The total clearance is 0.446 log/mL/min/kg for the entitled compound. The tolerable dose is prescribed to be 0.513 log mg/kg/day in the case of both the proteins.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">CONCLUSIONS</head><p>Efficient synthesis of highly functionalized piperidine FTEAA was accomplished by following a single-pot five-component procedure. The structure of FTEAA was validated with NMR ( 1 H and 13 C), Fourier-transform infrared (FT-IR) spectroscopy, and single-crystal XRD analysis. The supramolecular environment is elaborated by HS analysis, from which it is inferred that the H-F/F-H contact is a noteworthy donor to the crystal packing, and the O-H contact has a higher propensity to make the crystal packing interactions relative to other contacts. The void analysis confirmed the strength of the crystal packing. The supramolecular environment is further explored by the interaction energy between the molecular pairs and by the construction of the energy frameworks. FTEAA is found to be an effective inhibitor of both monoamine oxidase A and B with IC 50 values of 0.52 ± 0.03 and 1.02 ± 0.11 μM.</p><p>Additionally, the in silico molecular docking analysis also indicated that there is a reasonably good association between the FTEAA ligand and selected MAO proteins. The binding interaction energies were calculated through molecular docking methods. The entitled ligand shows binding interaction energies of -8.8 and -9.6 kcal/mol for proteins 2V5Z and 2Z5X, respectively. The negative binding energies were further supported by the study and visualization of intermolecular interactions among entitled ligand and proteins. The ADMET and drug-likeness studies indicated the potential of FTEAA to be used as a monoamine oxidase inhibitor.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">EXPERIMENTAL SECTION</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.1.">Material and Techniques.</head><p>All the chemicals, reagents, and solvents were acquired from Sigma-Aldrich and utilized without further purification. The melting point of FTEAA was measured by using the Gallenkamp melting point apparatus (MP-D). NMR spectra ( 1 H and 13 C) were measured on a Bruker AV-400 spectrometer (400 MHz). The FT-IR spectrum was recorded in the ATR (attenuated total reflectance) mode by using a Shimadzu FT-IR spectrophotometer.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.1.1.">Preparation of Ethyl 4-(4-fluorophenylamino)-2,6bis(4-(trifluoromethyl)phenyl)-1-(4-fluorophenyl)-1,2,5,6-tetrahydropyridine-3-carboxylate.</head><p>To prepare compound FTEAA, a 5 mL methanolic solution of 4-fluoroaniline (2 mmol, 186 mg), ethyl acetoacetate (1 mmol, 130 mg), and molecular iodine (10 mol %, 25 mg) was stirred at 55 °C for 25 min and 4-trifluoromethyl benzaldehyde (2 mmol, 348 mg) was added. After 12 h, the contents were cooled down to room temperature and subsequent precipitates were filtered, washed with absolute ethanol, dried, and recrystallized from 10% ethyl acetate/n-hexane to obtain FTEAA.</p><p>Colorless solid; yield 73%; mp 218-220 °C; solubility: acetone, chloroform, dichloromethane, ethyl acetate and ethanol; 1 H NMR (400 MHz, CDCl 3 ): δ ppm 1.47 (t, J = 7.15 Hz, 3H), 2.65 (dd, J = 15.31, 2.76 Hz, 1H), 2.81 (dd, J = 15.31, 5.77 Hz, 1H), 4.28-4.41 (m, 1H), 4.41-4.57 (m, 1H), 5.09-5.19 (m, 1H), 6.26-6.32 (m, 2H), 6.33-6.38 (m, 2H) 6.39 (s, 1H), 6.72-6.87 (m, 4 H), 7.20-7.31 (m, 2H), 7.43 (d, J = 8.28 Hz, 2H), 7.52-7.60 (m, 4H) 10.19 (br s, 1H) (<ref type="url" target="https://pubs.acs.org/doi/suppl/10.1021/acsomega.2c03909/suppl_file/ao2c03909_si_002.pdf">Figure</ref>  <ref type="figure" target="#fig_4">S3</ref><ref type="url" target="https://pubs.acs.org/doi/suppl/10.1021/acsomega.2c03909/suppl_file/ao2c03909_si_002.pdf">). 13 C NMR (101 MHz, CDCl 3 ): δ ppm 14.43,  33.26, 54.65, 57.35, 59.66, 76.36, 76.68, 97.11, 112.51, 116.67,  122.44, 122.56, 124.93, 124.97, 125.01, 125.28, 125.31, 125.40,  125.82, 126.36, 126.54, 128.28, 128.66, 128.84, 129.44, 137.08,  145.92, 146.27, 146.28, 147.73, 155.39, 167.54 (Figure</ref>  <ref type="figure" target="#fig_5">S4</ref>). FT-IR ν(cm -1 ): 3242 (N-H), 3080 (ArCH), 2981 (CH 2 ), 1649 (C�O), 1591 (C�C), 1115 (C-O), 764 (C�C).  a Conditions: 4-fluoroaniline (2.0 mmol), ethyl acetoacetate (1.0 mmol), molecular iodine (10 mol %), 4-trifluoromethyl benzaldehyde (2.0 mmol), methanol, 12 h, 55 °C.</p><p>The one-step five-component synthetic route was implemented to access the desired piperidine FTEAA as shown in Scheme <ref type="figure" target="#fig_0">1</ref>. The reported procedure was followed to prepare the desired compound. <ref type="bibr" target="#b37">45,</ref><ref type="bibr" target="#b38">46</ref> The purity was established based on thin-layer chromatography. The structure of FTEAA was confirmed on the basis of 1 H and 13 C NMR, FT-IR, and singlecrystal XRD analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.2.">Single Crystal Analysis Details.</head><p>For the single crystal analysis of FTEAA by X-ray, a Bruker Kappa Apex-II CCD diffractometer is used along with APEX-II software for the collection of data. The diffractometer contains an X-ray source that produces Cu Kα radiations, and data is collected at a low temperature of 150 K for the best possible results. SHELXT-2014 <ref type="bibr" target="#b39">47</ref> and SHELXL 2019/2 <ref type="bibr" target="#b40">48</ref> are used for the solution and refinement of the crystal structure, respectively. All the nonhydrogen atoms are assigned ADP in refinement, whereas all the H-atoms are assigned isotropic displacement parameters and refined with the help of the riding model. Initially, one of the trifluoro groups has unusual thermal ellipsoids. The problem is identified and resolved by solving the disorder in the trifluoro group by using DFIX, DANG, and EADP restraints. ORTEP-3, <ref type="bibr" target="#b42">49</ref> PLATON, <ref type="bibr" target="#b43">50</ref> and Mercury <ref type="bibr" target="#b45">51</ref> were used for the graphical illustration of the single-crystal XRD data.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.3.">Monoamine Oxidase Activity.</head><p>The assay was conducted in white 96-well plates as previously described. <ref type="bibr" target="#b46">52</ref> Before use, the enzymes MAO-A and MAO-B were irreversibly blocked at 25 °C for 15-20 min with clorgyline and deprenyl, respectively. The assay volume for MAO-A was 200 μL, containing 145 μL buffer, 10 μL of test compound (100 μM end concentration), and 20 μL (26 μg end concentration) of the freshly prepared enzyme. The assay volume for MAO-B was 100 μL, containing 45 μL of buffer, 10 μL of test compound (100 μM end concentration), and 20 μL (5 μg end concentration) of the freshly prepared enzyme. The reaction mixture was incubated at 37 °C for 10 min separately. After 15 min, 10 μL of the substrate (0.3 mM final concentration) was added, and at the end, 10 μL of Amplex red (fluorogenic substrate) was added to each well. The change in fluorescence was observed by using a FLUOstar Omega fluorescence plate reader (BMG Labtech GmbH, Ortenberg, Germany). The species with more than 50% inhibition of either MAO-A or MAO-B were further investigated and IC 50 values were calculated with the help of the PRISM 5.0 (GraphPad, San Diego, California, USA) program.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="6.">COMPUTATIONAL METHODOLOGY</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="6.1.">Protein Preparation.</head><p>The 3-dimensional structures of MAO-B (PDB ID: 2V5Z, resolution 1.60 Å) and MAO-A (PDB ID: 2Z5X) with a resolution of 2.20 Å were attained from the Protein Bank database. <ref type="bibr" target="#b47">53</ref> The MGL Tools were used to prepare the proteins for molecular docking analysis. <ref type="bibr" target="#b48">54</ref> Cocrystalized ligands and water molecules were removed from macromolecules and polar hydrogens, and Kollman Charges were added. <ref type="bibr" target="#b49">55</ref> </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="6.2.">Ligand Preparation.</head><p>The experimental structure of the FTEAA was fully optimized by using density functional theory methods with B3LYP, along with a 6-311G** basis set. <ref type="bibr" target="#b50">56</ref> The FTEAA was prepared in the PDBQT format in the MGL tool, and torsions were set by converting rotatable bonds into nonrotatable ones so that the FTEAA could not undergo structural variation or bond modification during the docking process. Some further details for molecular docking method-ology can be seen from our previous work with similar types of calculations. <ref type="bibr" target="#b51">57,</ref><ref type="bibr" target="#b52">58</ref> </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="6.3.">Molecular Docking.</head><p>The prepared proteins and FTEAA were subjected to molecular docking using Autodock Vina 4.2. A configuration file was prepared, and the grid centers and grid dimensions were set according to the prereported literature. However, the grid dimensions were also confirmed by locating the residues interacting with cocrystallized inhibitors. <ref type="bibr" target="#b53">59</ref> After docking, the 3-D and 2-D interactions of FTEAA with amino acid residues were visualized by the Biovia Discovery Studio visualizer (2020).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="6.4.">ADMET Analysis.</head><p>The physicochemical properties of the FTEAA were estimated through ADMET analysis, which includes adsorption, desorption, metabolism, excretion, and toxicity. This analysis was performed using a reliable online tool called pkCSM. <ref type="bibr" target="#b54">60</ref> ADMET properties indicate the drug-like properties of the FTEAA.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Commercial drugs bearing the piperidine moiety.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. (a) Piperidine-based geometric isomers selectively inhibit monoamine oxidase A and B. (b) Tetrahydropyridine-based inhibitors of monoamine oxidase A and B.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>2 ( 8 )</head><label>28</label><figDesc>loop is formed. The dimers are then interconnected via C-H•••O and N-H•••F bonding. An R 2 2 (14) loop is generated by C-H•••O bonding. The crystal packing is further stabilized by intra and as well as intermolecular C-H•••π interactions (Table</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><figDesc>•••O and C-H•••F H-bonding interactions are present in the crystal structures with reference codes COJCIP, LETBET, MEWTOZ, and WIHCOH, whereas C-H•••F bonding is absent in KAGSEU and C-H•••O bonding is</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. (a) ORTEP diagram of FTEAA drawn at a probability level of 50%. Hydrogen atoms are visible in the form of small circles of arbitrary radii. Only the main portion of the disordered trifluoro moiety is displayed for simplicity. (b) Conformation of the tetrahydropyridine ring in FTEAA with all atoms other than the tetrahydropyridine ring was omitted for clarity.</figDesc><graphic coords="3,315.84,60.44,239.24,280.29" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. Packing diagram of FTEAA. Only selected hydrogen atoms and the main part of the disordered trifluoro group are shown for simplicity.</figDesc><graphic coords="4,152.96,60.44,300.93,243.10" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. Graphical illustration of C-H•••π interactions in FTEAA.</figDesc><graphic coords="4,51.82,334.49,239.24,143.49" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Figure 6 .</head><label>6</label><figDesc>Figure 6. HS plotted over (a) dnorm in the range of -0.2348 to 1.5584 au; (b) shape index in the range of -1 to 1 au.</figDesc><graphic coords="4,150.80,610.87,305.24,117.58" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>Figure 7 .</head><label>7</label><figDesc>Figure 7. (a) 2D plots for overall interaction. (b-i) 2D plots of important contacts and their HS.</figDesc><graphic coords="5,51.59,60.44,503.72,399.80" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><head>Figure 8 .</head><label>8</label><figDesc>Figure 8. (a) Chemical diagram of the color-coded interaction mapping inside 3.8 Å of the reference molecule; (b) interaction energy results.</figDesc><graphic coords="6,109.42,60.44,388.06,193.66" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><head>Figure 9 .</head><label>9</label><figDesc>Figure 9. Energy framework for (a) coulomb energy, (b) dispersion energy, and (c) total energy.</figDesc><graphic coords="6,150.80,285.45,305.24,332.62" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_11"><head>Figure 10 .</head><label>10</label><figDesc>Figure 10. Graphical views of voids in the crystal packing of FTEAA along (a) c-axis and (b) b-axis.</figDesc><graphic coords="7,150.80,60.44,305.24,118.04" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_12"><head>Figure 11 .</head><label>11</label><figDesc>Figure 11. Interactions of the FTEAA with the 2V5Z protein; (a) overview of FTEAA adjustment in the binding pocket of protein with interacting residues, where green lines show hydrogen bond interactions between FTEAA and amino acid residues of 2V5Z; (b) 3-D diagram of the focused view having FTEAA and protein residues around it; (c) clear view having various residues and FTEAA interactions in a 2-dimensional illustration.</figDesc><graphic coords="8,77.39,60.44,452.13,194.63" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_13"><head>Figure 12 .</head><label>12</label><figDesc>Figure 12. Interactions of FTEAA with the 2Z5X protein; (a) overview of FTEAA adjustment in the binding pocket of the protein with interacting residues, where green lines show hydrogen bond interactions between FTEAA and amino acid residues of 2Z5X; (b) 3-D diagram of the focused view having FTEAA and protein residues around it and interaction distances; (c) 2-D diagram of the clear view has various residues and FTEAA interactions.</figDesc><graphic coords="8,73.87,306.48,459.10,227.74" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_14"><head>Scheme 1 .</head><label>1</label><figDesc>Scheme 1. Synthetic Route to Access FTEAA a</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 .</head><label>1</label><figDesc>Single-crystal Analysis of FTEAA</figDesc><table><row><cell>crystal data</cell><cell>FTEAA</cell></row><row><cell>CCDC</cell><cell>2173544</cell></row><row><cell>chemical formula</cell><cell>C 34 H 26 F 8 N 2 O 2</cell></row><row><cell>M r</cell><cell>646.57</cell></row><row><cell>crystal system, space group</cell><cell>triclinic, P1̅</cell></row><row><cell>temperature (K)</cell><cell>150 (2)</cell></row><row><cell>a, b, c (Å)</cell><cell>9.9381 (6), 11.7975 (7),</cell></row><row><cell></cell><cell>14.0204 (9)</cell></row><row><cell>α, β, γ (deg)</cell><cell>106.603 (5), 105.040 (6),</cell></row><row><cell></cell><cell>99.032 (5)</cell></row><row><cell>V (Å 3 )</cell><cell>1473.11 (17)</cell></row><row><cell>Z</cell><cell>2</cell></row><row><cell>density (calculated)g/cm -3</cell><cell>1.458</cell></row><row><cell>F(000)</cell><cell>664</cell></row><row><cell>radiation type</cell><cell>Cu Kα</cell></row><row><cell>wavelength (λ)</cell><cell>1.54184</cell></row><row><cell>μ (mm -1 )</cell><cell>1.088</cell></row><row><cell>crystal size (mm)</cell><cell>0.28 × 0.24 × 0.17</cell></row><row><cell>data collection</cell><cell></cell></row><row><cell>diffractometer</cell><cell>Bruker APEXII CCD</cell></row><row><cell>absorption correction</cell><cell>multiscan (SADABS; Bruker,</cell></row><row><cell></cell><cell>2007)</cell></row><row><cell>no. of measured, independent, and observed</cell><cell>9288, 4663, 3772</cell></row><row><cell>[I &gt; 2σ(I)] reflections</cell><cell></cell></row><row><cell>R</cell><cell></cell></row></table><note><p>int 0.034 θ range for data collection (deg) 3.474-62.769 index ranges -11 ≤ h ≤ 11, -13 ≤ k ≤ 12, -15 ≤ l ≤ 16 data refinement R[F 2 &gt; 2σ(F 2 )], wR(F 2 ), S 0.042, 0.116, 1.04 no. of reflections 4663 no. of parameters 426 H-atom treatment H-atom parameters constrained Δρ max , Δρ min (e Å -3 ) 0.32, -0.27</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 3 .</head><label>3</label><figDesc>Hydrogen-bond Geometry (Å, deg)</figDesc><table><row><cell>2-H2•••O1</cell><cell>0.88</cell><cell>2.11</cell><cell>2.683 (2)</cell><cell>122</cell></row><row><cell>N2-H2•••F5 i</cell><cell>0.88</cell><cell>2.34</cell><cell>3.067 (2)</cell><cell>140</cell></row><row><cell>C11-H11•••O1 ii</cell><cell>0.95</cell><cell>2.44</cell><cell>3.345 (2)</cell><cell>159</cell></row><row><cell>C24-H24•••F7 iii</cell><cell>0.95</cell><cell>2.51</cell><cell>3.356 (2)</cell><cell>148</cell></row><row><cell>C15-H15C•••F7 iv</cell><cell>0.98</cell><cell>2.62</cell><cell>3.570 (3)</cell><cell>164</cell></row><row><cell>C31-H31•••F8 v</cell><cell>0.95</cell><cell>2.48</cell><cell>3.412 (2)</cell><cell>168</cell></row><row><cell>C-H•••π</cell><cell>C-H</cell><cell>H•••π</cell><cell>C••• π</cell><cell>∠(C-H••• π)°C</cell></row><row><cell>21-H21•••Cg1</cell><cell>0.95</cell><cell>2.95</cell><cell>3.508 (2)</cell><cell>119</cell></row><row><cell>C15-H15B•••Cg2 vi</cell><cell>0.98</cell><cell>2.73</cell><cell>3.624 (2)</cell><cell>152</cell></row><row><cell cols="5">a Symmetry codes: (i) -x + 2, -y + 2, -z + 1; (ii) -x + 2, -y + 1, -z</cell></row><row><cell cols="5">+ 1; (iii) -x + 1, -y + 2, -z + 1; (iv) x, y-1, z; (v) -x, -y + 1, -z;</cell></row><row><cell cols="5">(vi) 1 -x, 1 -y, 1 -z. Cg1 and Cg2 are the centroid of phenyl rings</cell></row><row><cell cols="4">(C22-C27) and (C29-C34), respectively.</cell><cell></cell></row></table><note><p>a D-H•••A D-H H•••A D•••A ∠(D-H•••A)°N</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 4 .</head><label>4</label><figDesc>Monoamine Oxidase A and B Inhibition</figDesc><table><row><cell></cell><cell></cell><cell cols="3">IC 50 ± SEM (μM)/%age inhibition</cell></row><row><cell cols="2">code</cell><cell>MAO-A</cell><cell cols="2">MAO-B</cell></row><row><cell cols="2">FTEAA</cell><cell>0.52 ± 0.03</cell><cell cols="2">1.02 ± 0.11</cell></row><row><cell cols="2">clorgyline</cell><cell>0.0045 ± 0.0003</cell><cell cols="2">61.35 ± 1.13</cell></row><row><cell cols="2">deprenyl</cell><cell>67.25 ± 1.02</cell><cell cols="2">0.0196 ± 0.001</cell></row><row><cell cols="5">Table 5. Binding Energies (kcal/mol) between FTEAA and</cell></row><row><cell cols="4">Selected Proteins, the Number of H-bonds, and</cell><cell></cell></row><row><cell cols="5">Hydrophobic and Electrostatic Interactions for Docked</cell></row><row><cell>Proteins</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>binding</cell><cell></cell><cell></cell><cell></cell></row><row><cell>y</cell><cell>energy</cell><cell cols="3">number and types of interactions</cell></row><row><cell></cell><cell></cell><cell></cell><cell>hydrophobic</cell><cell>electrostatic</cell></row><row><cell cols="2">proteins kcal/mol</cell><cell>no. of H-bonds</cell><cell>interactions</cell><cell>Interactions</cell></row><row><cell>2V5Z</cell><cell>-8.8</cell><cell>ARG36 (2.24 Å),</cell><cell>3</cell><cell>1</cell></row><row><cell></cell><cell></cell><cell>ARG38 (2.20 Å)</cell><cell></cell><cell></cell></row><row><cell>2Z5X</cell><cell>-9.6</cell><cell>ARG76 (2.30 Å),</cell><cell>1</cell><cell>1</cell></row><row><cell></cell><cell></cell><cell>GLN474 (2.73 Å)</cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 6 .</head><label>6</label><figDesc>Predicted Pharmacokinetic Analysis of FTEAA</figDesc><table><row><cell></cell><cell>intestinal</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>absorption</cell><cell>total clearance</cell><cell>max. tolerable dose</cell><cell>RO5</cell></row><row><cell>compound</cell><cell>(%)</cell><cell>(log/mL/min/kg)</cell><cell>(log mg/kg/day)</cell><cell>rule</cell></row><row><cell>FTEAA</cell><cell>95.664</cell><cell>0.812</cell><cell>0.493</cell><cell>yes</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>https://doi.org/10.1021/acsomega.2c03909 ACS Omega 2022, 7, 29452-29464</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><p>■ ACKNOWLEDGMENTS B.A.K. is thankful to <rs type="funder">HEC Pakistan</rs> for the financial support (<rs type="grantNumber">NRPU-6455</rs>). The authors from <rs type="institution">King Khalid University</rs> extend their appreciation to the <rs type="institution">Deanship of Scientific Research at King Khalid University, Saudi Arabia</rs> for funding this work through Small Groups <rs type="grantNumber">RGP.1/318/43</rs>. For computer time, this research used the resources of the <rs type="funder">Supercomputing Laboratory at King Abdullah University of Science &amp; Technology (KAUST) in Thuwal, Saudi Arabia</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_CDWeMDr">
+					<idno type="grant-number">NRPU-6455</idno>
+				</org>
+				<org type="funding" xml:id="_rprhJnF">
+					<idno type="grant-number">RGP.1/318/43</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Notes</head><p>The authors declare no competing financial interest.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>■ ASSOCIATED CONTENT</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>* sı Supporting Information</head><p>The Supporting Information is available free of charge at <ref type="url" target="https://pubs.acs.org/doi/10.1021/acsomega.2c03909?goto=supporting-info">https://pubs.acs.org/doi/10.1021/acsomega.2c03909</ref>.</p><p>Crystallographic data for FTEAA (<ref type="url" target="https://pubs.acs.org/doi/suppl/10.1021/acsomega.2c03909/suppl_file/ao2c03909_si_001.cif">CIF</ref>) Stimulated powder pattern of FTEAA; remaining 2D plots (a-e) of FTEAA; 1 H NMR and 13 C NMR of compound FTEAA; enrichment ratio of the pair of the chemical species in FTEAA; and Cartesian coordinates of all atoms [16 molecules], 1152 atoms, that are involved in the interaction energy calculation (<ref type="url" target="https://pubs.acs.org/doi/suppl/10.1021/acsomega.2c03909/suppl_file/ao2c03909_si_002.pdf">PDF</ref>)</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Synthesis of polyamine derivatives having non-hypotensive Ca2+-permeable AMPA receptor antagonist activity</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yoneda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kawajiri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hasegawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Kito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Katano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Takano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Mimura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y.-Y</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X.-C</forename><surname>Zhen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-Q</forename><surname>Li</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.ejmech.2012.04.030</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Bioorg. Med. Chem. Lett</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="123" to="136" />
+			<date type="published" when="2001">2001. 2012</date>
+		</imprint>
+	</monogr>
+	<note>Synthesis and antidepressant activity of arylalkanol-piperidine derivatives as triple reuptake inhibitors Eur. J. Med. Chem.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">In vitro and in vivo pharmacological profile of 5-{2-[4-(6-fluoro-1Hindole-3-yl)piperidin-1-yl]ethyl}-4-(4-fluorophenyl)thiazole-2-carboxylic acid amide (NRA0562), a novel and putative atypical antipsychotic</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Funakoshi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kawashima</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Suzuki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Yoshikawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kumagai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nakazato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kameo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Goto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Okuyama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">N</forename><surname>Pati</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Das</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Quail</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kawase</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Sakagami</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Dimmock</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.molstruc.2011.01.019</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Mefloquine derivatives: Crystal structures and anti-tubercular activities of diphenyl</title>
+		<editor>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Wardell</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">M</forename><forename type="middle">V</forename><surname>De Souza</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Wardell</surname></persName>
+		</editor>
+		<imprint>
+			<date type="published" when="2002">2002. 2008. 2011</date>
+			<biblScope unit="volume">71</biblScope>
+			<biblScope unit="page" from="67" to="74" />
+		</imprint>
+	</monogr>
+	<note>Life Sci (benzylidene)piperidin-4-ones and N-acyl analogs displaying selective toxicity for malignant cells J. R. Cytotoxic ((R*, S*)-2, 8-bis (trifluoromethyl) quinolin-4-yl)-piperidin-2-yl-methanolato-O, N] boron and (±)-erythro-mefloquinium tetraphenylborate solvates J. Mol. Struct</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Structure-activity studies on the nociceptin/ orphanin FQ receptor antagonist 1-benzyl-N-{3-[spiroisobenzofuran-1(3H),4′-piperidin-1-yl]propyl} pyrrolidine-2-carboxamide</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Trapella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Fischetti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">'</forename><surname>Pela</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Lazzari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Guerrini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Calo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">'</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Rizzi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Camarda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lambert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Mcdonald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Regoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Salvadori</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bmc.2009.05.068</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Bioorg. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="5080" to="5095" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Quantitative Structure-Activity Relationship and Complex Network Approach to Monoamine Oxidase A and B Inhibitors</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Santana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>González-Díaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Quezada</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Uriarte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yánẽz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Vinã</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Orallo</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/jm800656v?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="page" from="6740" to="6751" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">A review on chemistry, synthesis and therapeutic importance of its derivatives</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Chhabria</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Patel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Modi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Brahmkshatriya</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Thiazole</surname></persName>
+		</author>
+		<idno type="DOI">10.2174/1568026616666160506130731</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Top. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="2841" to="2862" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Targeting Monoamine Oxidases with Multipotent Ligands: An Emerging Strategy in the Search of New Drugs Against Neurodegenerative Diseases</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Pisani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Catto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Leonetti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Nicolotti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Stefanachi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Campagna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Carotti</surname></persName>
+		</author>
+		<idno type="DOI">10.2174/092986711797379302</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="4568" to="4587" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">β-Phenylethylamine and benzylamine as substrates for human monoamine oxidase A: A source of some anomalies?</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Lewinsohn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Glover</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sandler</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0006-2952(80)90556-0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biochem. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="777" to="781" />
+			<date type="published" when="1980">1980</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">The therapeutic potential of monoamine oxidase inhibitors</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Youdim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Edmondson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">F</forename><surname>Tipton</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrn1883</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="295" to="309" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">The nature of the inhibition of rat liver monoamine oxidase types A and B by the acetylenic inhibitors clorgyline, l-deprenyl and pargyline</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Fowler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Mantle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">F</forename><surname>Tipton</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0006-2952(82)90575-5</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biochem. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="3555" to="3561" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Flavonoid Derivatives for Monoamine Oxidase-A Inhibition</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Esfahani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mirzaei</surname></persName>
+		</author>
+		<idno type="DOI">10.33945/sami/ajcb.2019.1.4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Adv. J. Chem., Sect. B</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="17" to="22" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">A new formulation of selegiline: improved bioavailability and selectivity for MAO-B inhibition</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Clarke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Brewer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Johnson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Mallard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Hartig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Taylor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Corn</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00702-003-0036-4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neural. Transm</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="page" from="1241" to="1255" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Finberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Rabey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mao-A</forename><surname>Inhibitors</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mao-B</forename></persName>
+		</author>
+		<idno type="DOI">10.3389/fphar.2016.00340</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychiatry and Neurology. Front. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">340</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Stereoselective activity of 1-propargyl-4-styrylpiperidine-like analogues that can discriminate between monoamine oxidase isoforms A and B</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Knez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Colettis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Iacovino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pisľar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Konc</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lesňik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Higgs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Kamecki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Mangialavori</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Dolsǎk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Trontelj</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Binda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Marder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gobec</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jmedchem.9b01886?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page" from="1361" to="1387" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Oxidation of Analogs of l-Methyl-4-Phenyl-1,2,3,6-Tetrahydropyridine by Monoamine Oxidases A and B and the Inhibition of Monoamine Oxidases by the Oxidation Products</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Hall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Murray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Castagnoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Castagnoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Kalgutkar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Castagnoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Youngster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Mckeown</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Z</forename><surname>Jin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">R</forename><surname>Ramsay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Heikkila</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Singer</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1471-4159.1989.tb09250.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Res. Toxicol</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">16</biblScope>
+			<biblScope unit="page" from="1837" to="1842" />
+			<date type="published" when="1989">1992. 1992. 1989</date>
+		</imprint>
+	</monogr>
+	<note>Synthesis of novel MPTP analogs as potential monoamine oxidase B (MAO-B) inhibitors J. Med. Chem. Studies on 1,2,3,6-tetrahydropyridine derivatives as potential monoamine oxidase inactivators J. Neurochem.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Potent neurotoxic fluorinated 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine analogs as potential probes in models of Parkinson disease</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Riachi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">K</forename><surname>Arora</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Sayre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">I</forename><surname>Harik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-J</forename><surname>Böhm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Banner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bendels</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kansy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Kuhn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Muller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Obst-Sander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Stahl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Kirk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Purser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">R</forename><surname>Moore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Swallow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Gouverneur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Jeschke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Kirk</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/op700134j?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Nematic Liquid Crystals for Active Matrix Displays: Molecular Design and Synthesis</title>
+		<imprint>
+			<publisher>Kirsch</publisher>
+			<date type="published" when="1988">1988. 2004, 5, 637. 2006. 2008. 2004. 2000. 2008</date>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="305" to="321" />
+		</imprint>
+	</monogr>
+	<note>Fluorine in Medicinal Chemistry Chembiochem Fluorine in medicinal chemistry: Recent therapeutic applications of fluorinated small molecules J. Neurochem. Fluorine in medicinal chemistry Chem. Soc. Rev. The Unique Role of Fluorine in the Design of Active Ingredients for Modern Crop Protection ChemBioChem P J. Fluorine Chem Angew. Chem., Int. Ed.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Atom and step economic multicomponent synthesis of highly functionalized novel N-alkyl piperidines: structural elucidation through spectral studies and single crystallographic analysis</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Chinnaraja</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rajalakshmi</surname></persName>
+		</author>
+		<idno type="DOI">10.1039/c4ra06505k</idno>
+	</analytic>
+	<monogr>
+		<title level="j">RSC Adv</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="41314" to="41322" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">One-pot synthesis of highly diversified tetrahydropyridines by tandem condensation of aldehydes, amines, and β-ketoesters</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ramachandran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Jayanthi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">T</forename><surname>Jeong</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tet.2011.09.105</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Tetrahedron</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="page" from="363" to="369" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Synthesis, stereochemical, single crystal X-ray structural and antimicrobial studies of some isobutyl-1,2,6-triaryl-4-(arylamino)-1,2,5,6-tetrahydropyridine-3-carboxylates: Exploring RAHB with S(6) graph set</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Anand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sethukumar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">U</forename><surname>Kumar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Krishnasamy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Senthan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Manikandan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Prakasam</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.molstruc.2020.129563</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Struct</title>
+		<imprint>
+			<biblScope unit="page">129563</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">6-tetrahydropyridine-3-carboxylate</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Anthal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Brahmachari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Das</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">K</forename><surname>Gupta</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Ethyl</surname></persName>
+		</author>
+		<idno type="DOI">10.1107/s1600536813002158</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr., Sect. E: Struct. Rep. Online</title>
+		<imprint>
+			<biblScope unit="volume">69</biblScope>
+			<biblScope unit="page" from="299" to="300" />
+			<date type="published" when="2013">4-anilino-2,6-bis(4-fluorophenyl)-1-phenyl-1,2,5,. 2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Cyanuric chloride catalyzed metal-free mild protocol for the synthesis of highly functionalized tetrahydropyridines</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ramesh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Maheswari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Arivazhagan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Malecki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Lalitha</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tetlet.2017.08.074</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Tetrahedron Lett</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="page" from="3905" to="3909" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">6-tetrahydropyridine-3-carboxylate</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Anthal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Brahmachari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Das</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">K</forename><surname>Gupta</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Methyl</surname></persName>
+		</author>
+		<idno type="DOI">10.1107/s160053681300370x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr., Sect. E: Struct. Rep. Online</title>
+		<imprint>
+			<biblScope unit="volume">69</biblScope>
+			<biblScope unit="page" from="373" to="374" />
+			<date type="published" when="2013">4-(4-fluoroanilino)-1,2,6-tris(4-fluorophenyl)-1,2,5,. 2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Trityl chloride as an efficient organic catalyst for one-pot, five-component and diastereoselective synthesis of highly substituted piperidines</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Sajadikhah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Hazeri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Maghsoodlou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Habibi-Khorassani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Willis</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11164-012-0997-8</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Res. Chem. Intermed</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="723" to="736" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">6-tetrahydropyridine-3-carboxylate</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Anthal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Brahmachari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Das</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">K</forename><surname>Gupta</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Ethyl</surname></persName>
+		</author>
+		<idno type="DOI">10.1107/s1600536813006090</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr., Sect. E: Struct. Rep. Online</title>
+		<imprint>
+			<biblScope unit="volume">69</biblScope>
+			<biblScope unit="page" from="506" to="507" />
+			<date type="published" when="2013">2,6-bis(4-chlorophenyl)-4-(4-fluoroanilino)-1-(4-fluorophenyl)-1,2,5,. 2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">CrystalExplorer: a program for Hirshfeld surface analysis, visualization and quantitative analysis of molecular crystals</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">R</forename><surname>Spackman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Turner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Mckinnon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Wolff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Grimwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Jayatilaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Spackman</surname></persName>
+		</author>
+		<idno type="DOI">10.1107/S1600576721002910</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Appl. Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="page">1006</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Sonicationassisted synthesis of new Schiff bases derived from 3-ethoxysalicylaldehyde: Crystal structure determination, Hirshfeld surface analysis, theoretical calculations and spectroscopic studies</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kargar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fallah-Mehrjardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Behjatmanesh-Ardakani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Torabi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Munawar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Munawar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Dege</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yaman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Muhammad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Alarfaji</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kargar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">U</forename><surname>Arshad</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Synthesis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Gil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Galmés</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hameed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Frontera</surname></persName>
+		</author>
+		<idno type="DOI">10.1039/d0nj02931a</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Struct</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">30</biblScope>
+			<biblScope unit="page" from="14592" to="14603" />
+			<date type="published" when="1243">2021, 1243, 130782. 2021. 2020</date>
+		</imprint>
+	</monogr>
+	<note>Crystal Structure, Hirshfeld Surface Analysis, and Computational Study of a Novel Organic Salt Obtained from Benzylamine and an Acidic Component ACS Omega Recurrent π-π stacking motifs in three new 4,5-dihydropyrazolylthiazole-coumarin hybrids: X-ray characterization, Hirshfeld surface analysis and DFT calculations New J. Chem.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">single crystal X-ray structure, Hirshfeld surface analyses, DFT computations and Monte Carlo simulations of New Eugenol derivatives bearing 1,2,3-triazole moiety</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Taia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Ibrahimi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Benhiba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Essaber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Aatif</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hökelek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Mague</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">K</forename><surname>Sebbar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Essassi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Syntheses ; Spackman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Jayatilaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">D L T</forename><surname>De La Torre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Caballero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">W</forename><surname>Hernández-Rodríguez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kuznetsov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Mirza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Khalid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Dft</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.molstruc.2019.127041</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Hirshfeld surface analysis</title>
+		<imprint>
+			<date type="published" when="1234">2021, 1234, 130189. 2009. 2019. 2020</date>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">127041</biblScope>
+		</imprint>
+	</monogr>
+	<note>CrystEngComm Rationalizing the stability and interactions of 2,4-diamino-5-(4chlorophenyl)-6-ethylpyrimidin-1-ium 2-hydroxy-3,5-dinitrobenzoate salt J. Mol. Struct single crystal analysis of the pyrimethamine-based novel co-crystal salt: 2,4diamino-5-(4-chloro-phenyl)-6-ethylpyrimidin-1-ium:4-hydroxybenzoate:methanol:hydrate (1:1:1:1) (DEHMH J. Mol. Struct</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Efficient synthesis, SC-XRD, and theoretical studies of O-benzenesulfonylated pyrimidines: role of noncovalent interaction influence in their supramolecular network</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Khalid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F U</forename><surname>Rehman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Haq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Rasool</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Braga</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acsomega.0c00975?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">ACS Omega</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="15115" to="15128" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Synthesis of Diaminopyrimidine Sulfonate Derivatives and Exploration of Their Structural and Quantum Chemical Insights via SC-XRD and the DFT Approach</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Khalid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Imran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hussain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Assiri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Khan</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acsomega.0c06323?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">ACS Omega</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">7047</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Novel oxovanadium and dioxomolybdenum complexes of tridentate ONO-donor Schiff base ligand: Synthesis, characterization, crystal structures, Hirshfeld surface analysis, DFT computational studies and catalytic activity for the selective oxidation of benzylic alcohols</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kargar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Forootan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fallah-Mehrjardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Behjatmanesh-Ardakani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Amiri Rudbari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Shahzad Munawar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Nawaz Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kargar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fallah-Mehrjardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Behjatmanesh-Ardakani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Munawar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Raza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Yildiz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Yasmeen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Munawar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Abbas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ahmed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Younus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Ahmad</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jcis.2021.05.169</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Colloid Interface Sci</title>
+		<imprint>
+			<biblScope unit="volume">602</biblScope>
+			<biblScope unit="issue">35</biblScope>
+			<biblScope unit="page" from="43" to="54" />
+			<date type="published" when="1241">2021, 523, 120414. 2021, 1241, 130653. 2021</date>
+		</imprint>
+	</monogr>
+	<note>Titanium(IV) complex containing ONO-tridentate Schiff base ligand: Synthesis, crystal structure determination, Hirshfeld surface analysis, spectral characterization, theoretical and computational studies J. Mol. Struct Synthesis of a 2D copper(II)-carboxylate framework having ultrafast adsorption of organic dyes Inorg. Chim. Acta</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Synthesis, crystal structure determination, Hirshfeld surface analysis, spectral characterization, theoretical and computational studies of titanium (IV) Schiff base complex</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kargar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fallah-Mehrjardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Behjatmanesh-Ardakani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Munawar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kuznetsov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">U</forename><surname>Khan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Raza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Muhammad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Muhammad</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.molstruc.2021.129893</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Coord. Chem</title>
+		<imprint>
+			<biblScope unit="page">129893</biblScope>
+			<date type="published" when="2021">2021, 74, 2682. 2021</date>
+		</imprint>
+	</monogr>
+	<note>2-Amino-6-methylpyridine based co-crystal salt formation using succinic acid: Single-crystal analysis and computational exploration J. Mol. Struct</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Single crystal inspection, Hirshfeld surface investigation and DFT study of a novel derivative of 4-fluoroaniline: 4-((4-fluorophenyl) amino)-4-oxobutanoic acid (BFAOB)</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Munawar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Bogdanov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Ahmed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ramalingam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Alam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Imran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sambandam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Munir</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s13738-021-02432-4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Iran. Chem. Soc</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<date type="published" when="1953">2021. 1953</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Schiff base ligands: synthesis, crystal structures, spectral investigations, biological activities, theoretical calculations and substitution effect on structures</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kargar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fallah-Mehrjardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Munawar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Behjatmanesh-Ardakani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Amiri Rudbari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Adabi Ardakani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sedighi-Khavidak</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Zn</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/00958972.2021.1990271</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Coord. Chem</title>
+		<imprint>
+			<biblScope unit="page">2720</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Imine-based Zwitterion: Synthesis, single-crystal characterization, and computational investigation</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Malik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kuznetsov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Siddique</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Mckinnon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Jayatilaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Spackman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Bogdanov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Glebov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Abdullah</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.molstruc.2020.129309</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Struct</title>
+		<imprint>
+			<biblScope unit="page" from="3814" to="3816" />
+			<date type="published" when="1253">2022, 1253, 132237. (39. 2007</date>
+		</imprint>
+	</monogr>
+	<note>Towards quantitative analysis of intermolecular interactions with Hirshfeld surfaces Commun. Chem. Single crystal investigation, Hirshfeld surface analysis and DFT exploration of the pyrimethamine based novel organic salt: 2, 4-diamino-5-(4chlorophenyl)-6-ethylpyrimidin-1-ium 3-carboxybenzoate hydrate (1: 1:</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Pyrimethamine-Based Novel Co-Crystal Salt: Synthesis, Single-Crystal Investigation, Hirshfeld surface analysis and DFT inspection of the 2,4-diamino-5-(4-chlorophenyl)-6-ethylpyrimidin-1-ium 2,4-dichlorobenzoate (1:1) (DECB)</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kuznetsov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Khalid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kargar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Behjatmanesh-Ardakani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fallah-Mehrjardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Torabi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Munawar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Bogdanov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Abdullah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kargar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bazrafshan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fallah-Mehrjardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Behjatmanesh-Ardakani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Rudbari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Munawar</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.poly.2021.115194</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Struct</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page">115194</biblScope>
+			<date type="published" when="1224">2021, 1224, 129309. 2021, 1228, 129445. 2021, 1233, 130105. 2021, 1235, 130215. 2021</date>
+		</imprint>
+	</monogr>
+	<note>J. Mol. Struct Ultrasoundbased synthesis, SC-XRD, NMR, DFT, HSA of new Schiff bases derived from 2-aminopyridine: Experimental and theoretical studies J. Mol. Struct DFT and single-crystal investigation of the pyrimethamine-based novel co-crystal salt: 2,4diamino-5-(4-chlorophenyl)-6-ethylpyrimidin-1-ium-4-methylbenzoate hydrate (1:1:1) (DEMH) J. Mol. Struct Synthesis, characterization, crystal structures, Hirshfeld surface analysis, DFT computational studies and catalytic activity of novel oxovanadium and dioxomolybdenum complexes with ONO tridentate Schiff base ligand Polyhedron</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Accurate and efficient model energies for exploring intermolecular interactions in molecular crystals</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Turner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Grabowsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Jayatilaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Spackman</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/jz502271c?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Phys. Chem. Lett</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="4249" to="4255" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">CrystalExplorermodel energies and energy frameworks: extension to metal coordination compounds, organic salts, solvates and open-shell systems</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">F</forename><surname>Mackenzie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">R</forename><surname>Spackman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Jayatilaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Spackman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Turner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Mckinnon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Jayatilaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Spackman</surname></persName>
+		</author>
+		<idno type="DOI">10.1107/s205225251700848x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">IUCrJ</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="issue">43</biblScope>
+			<biblScope unit="page" from="575" to="587" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Synthesis, crystal structure, Hirshfeld surface analysis, and computational study of a novel organic salt obtained from benzylamine and an acidic component</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Muhammad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Munawar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bogdanov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Alarfaji</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Munawar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Dege</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Yaman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Muhammad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Alarfaji</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Kargar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Arshad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">U</forename><surname>Haroon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Akhtar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Yousuf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Rasheed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zahra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Haq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kargar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Ashfaq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fallah-Mehrjardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Behjatmanesh-Ardakani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Munawar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Tahir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Ni</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.molstruc.2022.133381</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Synthesis, crystal structure, Hirshfeld surface investigation and comparative DFT studies of ethyl</title>
+		<imprint>
+			<publisher>BMC Chem</publisher>
+			<date type="published" when="2011">2011. 2021. 2021. 2022. 2022</date>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">133381</biblScope>
+		</imprint>
+	</monogr>
+	<note>Visualisation and characterisation of voids in crystalline materials ACS Omega Single-Crystal Investigation, Hirshfeld Surface Analysis, and DFT Study of Third-Order NLO Properties of Unsymmetrical Acyl Thiourea Derivatives ACS Omega 2-(2-nitrobenzylidene)hydrazinyl]thiazole-4-carboxylate II) Schiff base complex: Synthesis, spectral characterization, crystal structure analysis, Hirshfeld surface investigation, theoretical studies, and antibacterial activity CrystEngComm</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Substituted piperidine as a novel lead molecule for the treatment of Parkinson&apos;s disease: Synthesis, crystal structure, hirshfeld surface analysis, and molecular modeling</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Khan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">U</forename><surname>Rehman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Alsfouk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Ejaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Channar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Saeed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ghafoor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ujan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">U</forename><surname>Mughal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kumar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Yousuf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hökelek</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.molstruc.2022.133350</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Struct</title>
+		<imprint>
+			<biblScope unit="page">133350</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Densely substituted piperidines as a new class of elastase inhibitors: Synthesis and molecular modeling studies</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Hamdani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Khan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Saeed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">A</forename><surname>Larik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hameed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Channar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Ahmad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">U</forename><surname>Mughal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Abbas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">U</forename><surname>Amin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Ghumro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Maitlo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hassan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Raza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S.-Y</forename><surname>Seo</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/ardp.201900061</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Arch. Pharm</title>
+		<imprint>
+			<biblScope unit="volume">352</biblScope>
+			<date type="published" when="2019">2019. 1900061</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Integrating space group determination and structure solution</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Shelxt</surname></persName>
+		</author>
+		<idno type="DOI">10.1107/s2053273314085623</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr., Sect. A: Found. Adv</title>
+		<imprint>
+			<biblScope unit="page" from="70" to="C1437" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<monogr>
+		<title level="m" type="main">Crystal structure refinement withSHELXL</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Sheldrick</surname></persName>
+		</author>
+		<idno type="DOI">10.1107/s2053229614024218</idno>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr., Sect. C: Struct. Chem</title>
+		<imprint>
+			<biblScope unit="volume">71</biblScope>
+			<biblScope unit="page" from="3" to="8" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">WinGXandORTEP for Windows: an update</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Farrugia</surname></persName>
+		</author>
+		<idno type="DOI">10.1107/s0021889812029111</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Appl. Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="849" to="854" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<monogr>
+		<title level="m" type="main">Structure validation in chemical crystallography</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Spek</surname></persName>
+		</author>
+		<idno type="DOI">10.1107/s090744490804362x</idno>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr., Sect. D: Biol. Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">65</biblScope>
+			<biblScope unit="page" from="148" to="155" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Mercury 4.0: From visualization to analysis, design and prediction</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">F</forename><surname>Macrae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Sovago</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Cottrell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">T</forename><surname>Galek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Mccabe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Pidcock</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Platings</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">P</forename><surname>Shields</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Stevens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Towler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Wood</surname></persName>
+		</author>
+		<idno type="DOI">10.1107/s1600576719014092</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Appl. Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page" from="226" to="235" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Design, synthesis, crystal structures, computational studies, in vitro and in silico monoamine oxidase-A&amp;B inhibitory activity of two novel S-benzyl dithiocarbamates</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Khan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Hamdani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Ahmed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Rashid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hameed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A A</forename><surname>Ibrahim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Iqbal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Granados</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Macías</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Macedas</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.molstruc.2022.133317</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Struct</title>
+		<imprint>
+			<biblScope unit="page">133317</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Structure of Mpro from SARS-CoV-2 and discovery of its inhibitors</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Jin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Du</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Deng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Duan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>You</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">W</forename><surname>Guddat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Xiao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Qin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Rao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Yang</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41586-020-2223-y</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">582</biblScope>
+			<biblScope unit="page" from="289" to="293" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<monogr>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dallakyan</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Mgltools</surname></persName>
+		</author>
+		<title level="m">Reference Source</title>
+		<imprint>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Trott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Olson</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jcc.21334</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comput. Chem</title>
+		<imprint>
+			<biblScope unit="page">455</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Density functional theory (DFT) as a powerful tool for designing new organic corrosion inhibitors. Part 1: an overview</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Obot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Macdonald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Gasem</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.corsci.2015.01.037</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Corros. Sci</title>
+		<imprint>
+			<biblScope unit="volume">99</biblScope>
+			<biblScope unit="page" from="1" to="30" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Exploring the new potential antiviral constituents of Moringa oliefera for SARS-COV-2 pathogenesis: An in silico molecular docking and dynamic studies</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Muhammad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Hassan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Al-Sehemi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Shakir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Khan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Irfan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Iqbal</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cplett.2021.138379</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Phys. Lett</title>
+		<imprint>
+			<biblScope unit="page">138379</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Exploring the potential of novel phenolic compounds as potential therapeutic candidates against SARS-CoV-2, using quantum chemistry, molecular docking and dynamic studies</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Muhammad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Shafiq-Urrehman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Bibi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Abbasi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Al-Sehemi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">Q</forename><surname>Chaudhary</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">Q</forename><surname>Bai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Muhammad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Saba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Khera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Al-Sehemi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Algarni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Iqbal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">Y</forename><surname>Alshahrani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Chaudhry</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/08927022.2022.2072840</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Bioorg. Med. Chem. Lett</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page">1163</biblScope>
+			<date type="published" when="2021">2021, 43, 128079. 2022</date>
+		</imprint>
+	</monogr>
+	<note>Virtual screening of potential inhibitor against breast cancer-causing estrogen receptor alpha (ERα): molecular docking and dynamic simulations Mol. Simul</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<author>
+			<persName><forename type="first">K</forename><surname>Selvaraj</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Daoud</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Alarifi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Idhayadhulla</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Tel-Cu-Nps</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Catalyst</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/catal10121442</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Derivatives as Potential Inhibiters of Tyrosinase Enzymes and Their Investigation in Kinetic, Molecular Docking, and Cytotoxicity Studies</title>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page">1442</biblScope>
+		</imprint>
+	</monogr>
+	<note>Catalysts</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">pkCSM: predicting small-molecule pharmacokinetic and toxicity properties using graphbased signatures</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Pires</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">L</forename><surname>Blundell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Ascher</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jmedchem.5b00104?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="page" from="4066" to="4072" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

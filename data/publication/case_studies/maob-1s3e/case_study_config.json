@@ -1,0 +1,50 @@
+{
+    "case_study_id":  "maob-1s3e",
+    "case_study_root":  "data/publication/case_studies/maob-1s3e",
+    "figures_directory":  "figures",
+    "frozen_benchmark_policy":  "do_not_modify",
+    "input_directory":  "input",
+    "literature_pdf_paths":  [
+                                 "input/maob_article1.pdf",
+                                 "input/maob_article2.pdf",
+                                 "input/maob_article3.pdf",
+                                 "input/maob_article4.pdf"
+                             ],
+    "literature_files":  [
+                             "input/maob_article1.pdf",
+                             "input/maob_article2.pdf",
+                             "input/maob_article3.pdf",
+                             "input/maob_article4.pdf"
+                         ],
+    "notes":  [
+                  "Isolated publication case-study configuration.",
+                  "Known binding residues and ligands are post-hoc only.",
+                  "Frozen benchmark outputs must not be modified."
+              ],
+    "production_expected_residues_policy":  "not_configured",
+    "requested_pdb":  "1S3E",
+    "stage8_output_directory":  "stage8",
+    "structure_path":  "input/1S3E.pdb",
+    "target_config":  {
+                          "expected_residues":  [
+
+                                                ],
+                          "gene_symbol":  "MAOB",
+                          "retrospective_ligand_metadata":  {
+
+                                                            },
+                          "target_aliases":  [
+                                                 "MAOB",
+                                                 "Monoamine oxidase B",
+                                                 "MAO-B",
+                                                 "monoamine oxidase B"
+                                             ],
+                          "target_id":  "maob-1s3e",
+                          "target_name":  "Monoamine oxidase B",
+                          "target_sequence":  null,
+                          "target_sequence_id":  null,
+                          "uniprot_id":  "P27338"
+                      },
+    "validation_directory":  "validation",
+    "validation_metadata_policy":  "post_hoc_only"
+}

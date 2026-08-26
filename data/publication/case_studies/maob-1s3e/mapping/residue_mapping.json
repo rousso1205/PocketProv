@@ -1,0 +1,656 @@
+{
+  "mappings": [
+    {
+      "ambiguity_flag": true,
+      "candidate_mappings": [
+        {
+          "chain_id": "A",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "GLU84",
+          "residue_name": "GLU",
+          "residue_number": 84,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "B",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "GLU84",
+          "residue_name": "GLU",
+          "residue_number": 84,
+          "sequence_alignment_position": null
+        }
+      ],
+      "insertion_code": null,
+      "literature_residue_name": "GLU",
+      "literature_residue_number": 84,
+      "mapped_chain": null,
+      "mapped_normalized_label": null,
+      "mapped_pdb_residue_name": null,
+      "mapped_pdb_residue_number": null,
+      "mapping_confidence": null,
+      "mapping_method": null,
+      "mapping_status": "ambiguous",
+      "mapping_warnings": [
+        "accepted_direct_numbering_fallback",
+        "multiple compatible chain mappings"
+      ],
+      "normalized_literature_label": "GLU84",
+      "residue_identity_agreement": null,
+      "sequence_alignment_position": null,
+      "source_unique_residue": {
+        "catalytic_or_functional_support": false,
+        "computational_support": false,
+        "conflicts": [],
+        "crystallographic_support": false,
+        "evidence_record_ids": [
+          "evidence-0004-0005"
+        ],
+        "evidence_records": [
+          {
+            "article_id": "maob-1s3e-article-0004",
+            "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0004-0005",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "GLU",
+            "residue_number": 84,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Glu84",
+            "section_title": "Indanones",
+            "source_filename": "maob_article4.pdf",
+            "source_text": "A hydrogen bond formed between the amide group and Glu84.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Monoamine oxidase B",
+            "warnings": []
+          }
+        ],
+        "evidence_types": [
+          "ligand_or_substrate_contact"
+        ],
+        "experimental_methods": [],
+        "explicitly_reported_chains": [],
+        "ligand_or_substrate_contact_support": true,
+        "mutagenesis_support": false,
+        "normalized_label": "GLU84",
+        "regulatory_or_allosteric_support": false,
+        "residue_name": "GLU",
+        "residue_number": 84,
+        "review_support": false,
+        "source_sections": [
+          "Indanones"
+        ],
+        "support_category": "primary_experimental",
+        "supporting_article_count": 1,
+        "supporting_article_ids": [
+          "maob-1s3e-article-0004"
+        ],
+        "target_id": "maob-1s3e",
+        "total_mentions": 1,
+        "unique_residue_id": "maob-1s3e:GLU84",
+        "warnings": []
+      },
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "unique_residue_id": "maob-1s3e:GLU84"
+    },
+    {
+      "ambiguity_flag": true,
+      "candidate_mappings": [
+        {
+          "chain_id": "A",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "CYS172",
+          "residue_name": "CYS",
+          "residue_number": 172,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "B",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "CYS172",
+          "residue_name": "CYS",
+          "residue_number": 172,
+          "sequence_alignment_position": null
+        }
+      ],
+      "insertion_code": null,
+      "literature_residue_name": "CYS",
+      "literature_residue_number": 172,
+      "mapped_chain": null,
+      "mapped_normalized_label": null,
+      "mapped_pdb_residue_name": null,
+      "mapped_pdb_residue_number": null,
+      "mapping_confidence": null,
+      "mapping_method": null,
+      "mapping_status": "ambiguous",
+      "mapping_warnings": [
+        "accepted_direct_numbering_fallback",
+        "multiple compatible chain mappings"
+      ],
+      "normalized_literature_label": "CYS172",
+      "residue_identity_agreement": null,
+      "sequence_alignment_position": null,
+      "source_unique_residue": {
+        "catalytic_or_functional_support": false,
+        "computational_support": true,
+        "conflicts": [],
+        "crystallographic_support": false,
+        "evidence_record_ids": [
+          "evidence-0004-0003",
+          "evidence-0004-0004",
+          "evidence-0004-0009",
+          "evidence-0004-0015",
+          "evidence-0004-0020"
+        ],
+        "evidence_records": [
+          {
+            "article_id": "maob-1s3e-article-0004",
+            "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0004-0003",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "CYS",
+            "residue_number": 172,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Cys172",
+            "section_title": "Chromones",
+            "source_filename": "maob_article4.pdf",
+            "source_text": "Moreover, the authors discussed an atypical hydrogen bond of the 2C-carbonyl group with the thiol moiety of Cys172; however, the latter interaction did not inflict any alterations.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Monoamine oxidase B",
+            "warnings": []
+          },
+          {
+            "article_id": "maob-1s3e-article-0004",
+            "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0004-0004",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "CYS",
+            "residue_number": 172,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Cys172",
+            "section_title": "Chromones",
+            "source_filename": "maob_article4.pdf",
+            "source_text": "Moreover, the authors discussed an atypical hydrogen bond of the 2C-carbonyl group with the thiol moiety of Cys172; however, the latter interaction did not inflict any alterations.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Monoamine oxidase B",
+            "warnings": []
+          },
+          {
+            "article_id": "maob-1s3e-article-0004",
+            "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0004-0009",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "CYS",
+            "residue_number": 172,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Cys172",
+            "section_title": "8 Figure 8 .",
+            "source_filename": "maob_article4.pdf",
+            "source_text": "The obtained data show that the top solutions situated their coumarin moiety in the polar region of the substrate cavity (Figure9).Moreover, a hydrogen bond between the carbonyl group of most compounds and Cys172 was observed.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Monoamine oxidase B",
+            "warnings": []
+          },
+          {
+            "article_id": "maob-1s3e-article-0004",
+            "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0004-0015",
+            "evidence_type": "computational_only",
+            "experimental_method": "computational modeling",
+            "residue_name": "CYS",
+            "residue_number": 172,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Cys172",
+            "section_title": "9 . Figure 9 .",
+            "source_filename": "maob_article4.pdf",
+            "source_text": "It demonstrated a crucial p-interaction with Tyr398 and hydrogen bond with Cys172.In a recent study, our research group[85] validated a docking protocol of novel coumarins utilizing GOLD 5.3 as the docking software.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Monoamine oxidase B",
+            "warnings": []
+          },
+          {
+            "article_id": "maob-1s3e-article-0004",
+            "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0004-0020",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "CYS",
+            "residue_number": 172,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Cys172",
+            "section_title": "9 . Figure 9 .",
+            "source_filename": "maob_article4.pdf",
+            "source_text": "Moreover, the complex was further supported by a hydrogen bond between Cys172 and the oxygen atom of the lactone ring (Figure10).Rauhamaki et al.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Monoamine oxidase B",
+            "warnings": []
+          }
+        ],
+        "evidence_types": [
+          "computational_only",
+          "ligand_or_substrate_contact"
+        ],
+        "experimental_methods": [
+          "computational modeling"
+        ],
+        "explicitly_reported_chains": [],
+        "ligand_or_substrate_contact_support": true,
+        "mutagenesis_support": false,
+        "normalized_label": "CYS172",
+        "regulatory_or_allosteric_support": false,
+        "residue_name": "CYS",
+        "residue_number": 172,
+        "review_support": false,
+        "source_sections": [
+          "8 Figure 8 .",
+          "9 . Figure 9 .",
+          "Chromones"
+        ],
+        "support_category": "mixed",
+        "supporting_article_count": 1,
+        "supporting_article_ids": [
+          "maob-1s3e-article-0004"
+        ],
+        "target_id": "maob-1s3e",
+        "total_mentions": 5,
+        "unique_residue_id": "maob-1s3e:CYS172",
+        "warnings": []
+      },
+      "support_category": "mixed",
+      "supporting_article_count": 1,
+      "unique_residue_id": "maob-1s3e:CYS172"
+    },
+    {
+      "ambiguity_flag": true,
+      "candidate_mappings": [
+        {
+          "chain_id": "A",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "TYR188",
+          "residue_name": "TYR",
+          "residue_number": 188,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "B",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "TYR188",
+          "residue_name": "TYR",
+          "residue_number": 188,
+          "sequence_alignment_position": null
+        }
+      ],
+      "insertion_code": null,
+      "literature_residue_name": "TYR",
+      "literature_residue_number": 188,
+      "mapped_chain": null,
+      "mapped_normalized_label": null,
+      "mapped_pdb_residue_name": null,
+      "mapped_pdb_residue_number": null,
+      "mapping_confidence": null,
+      "mapping_method": null,
+      "mapping_status": "ambiguous",
+      "mapping_warnings": [
+        "accepted_direct_numbering_fallback",
+        "multiple compatible chain mappings"
+      ],
+      "normalized_literature_label": "TYR188",
+      "residue_identity_agreement": null,
+      "sequence_alignment_position": null,
+      "source_unique_residue": {
+        "catalytic_or_functional_support": false,
+        "computational_support": false,
+        "conflicts": [],
+        "crystallographic_support": false,
+        "evidence_record_ids": [
+          "evidence-0004-0007"
+        ],
+        "evidence_records": [
+          {
+            "article_id": "maob-1s3e-article-0004",
+            "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0004-0007",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "TYR",
+            "residue_number": 188,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Tyr188",
+            "section_title": "Koch et al.",
+            "source_filename": "maob_article4.pdf",
+            "source_text": "Moreover, the OH-group of Tyr188 forms a hydrogen bond with the carbonyl group of the ligand.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Monoamine oxidase B",
+            "warnings": []
+          }
+        ],
+        "evidence_types": [
+          "ligand_or_substrate_contact"
+        ],
+        "experimental_methods": [],
+        "explicitly_reported_chains": [],
+        "ligand_or_substrate_contact_support": true,
+        "mutagenesis_support": false,
+        "normalized_label": "TYR188",
+        "regulatory_or_allosteric_support": false,
+        "residue_name": "TYR",
+        "residue_number": 188,
+        "review_support": false,
+        "source_sections": [
+          "Koch et al."
+        ],
+        "support_category": "primary_experimental",
+        "supporting_article_count": 1,
+        "supporting_article_ids": [
+          "maob-1s3e-article-0004"
+        ],
+        "target_id": "maob-1s3e",
+        "total_mentions": 1,
+        "unique_residue_id": "maob-1s3e:TYR188",
+        "warnings": []
+      },
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "unique_residue_id": "maob-1s3e:TYR188"
+    },
+    {
+      "ambiguity_flag": true,
+      "candidate_mappings": [
+        {
+          "chain_id": "A",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ILE199",
+          "residue_name": "ILE",
+          "residue_number": 199,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "B",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "ILE199",
+          "residue_name": "ILE",
+          "residue_number": 199,
+          "sequence_alignment_position": null
+        }
+      ],
+      "insertion_code": null,
+      "literature_residue_name": "ILE",
+      "literature_residue_number": 199,
+      "mapped_chain": null,
+      "mapped_normalized_label": null,
+      "mapped_pdb_residue_name": null,
+      "mapped_pdb_residue_number": null,
+      "mapping_confidence": null,
+      "mapping_method": null,
+      "mapping_status": "ambiguous",
+      "mapping_warnings": [
+        "accepted_direct_numbering_fallback",
+        "multiple compatible chain mappings"
+      ],
+      "normalized_literature_label": "ILE199",
+      "residue_identity_agreement": null,
+      "sequence_alignment_position": null,
+      "source_unique_residue": {
+        "catalytic_or_functional_support": false,
+        "computational_support": false,
+        "conflicts": [],
+        "crystallographic_support": false,
+        "evidence_record_ids": [
+          "evidence-0004-0001",
+          "evidence-0004-0002"
+        ],
+        "evidence_records": [
+          {
+            "article_id": "maob-1s3e-article-0004",
+            "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0004-0001",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "ILE",
+            "residue_number": 199,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Ile199",
+            "section_title": "Structure and Active Site of MAO-B",
+            "source_filename": "maob_article4.pdf",
+            "source_text": "Furthermore, it has been discussed that Ile199 acts as a \"gate\", and the alterations of open/close state are driven by the presence of a ligand.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Monoamine oxidase B",
+            "warnings": []
+          },
+          {
+            "article_id": "maob-1s3e-article-0004",
+            "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0004-0002",
+            "evidence_type": "ligand_or_substrate_contact",
+            "experimental_method": null,
+            "residue_name": "ILE",
+            "residue_number": 199,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Ile199",
+            "section_title": "Structure and Active Site of MAO-B",
+            "source_filename": "maob_article4.pdf",
+            "source_text": "In general, it has been hypothesized that when a ligand is absent, Ile199 is in the closed conformation, and it physically blocks the space between the two cavities [55].",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Monoamine oxidase B",
+            "warnings": []
+          }
+        ],
+        "evidence_types": [
+          "ligand_or_substrate_contact"
+        ],
+        "experimental_methods": [],
+        "explicitly_reported_chains": [],
+        "ligand_or_substrate_contact_support": true,
+        "mutagenesis_support": false,
+        "normalized_label": "ILE199",
+        "regulatory_or_allosteric_support": false,
+        "residue_name": "ILE",
+        "residue_number": 199,
+        "review_support": false,
+        "source_sections": [
+          "Structure and Active Site of MAO-B"
+        ],
+        "support_category": "primary_experimental",
+        "supporting_article_count": 1,
+        "supporting_article_ids": [
+          "maob-1s3e-article-0004"
+        ],
+        "target_id": "maob-1s3e",
+        "total_mentions": 2,
+        "unique_residue_id": "maob-1s3e:ILE199",
+        "warnings": []
+      },
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "unique_residue_id": "maob-1s3e:ILE199"
+    },
+    {
+      "ambiguity_flag": true,
+      "candidate_mappings": [
+        {
+          "chain_id": "A",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "TYR398",
+          "residue_name": "TYR",
+          "residue_number": 398,
+          "sequence_alignment_position": null
+        },
+        {
+          "chain_id": "B",
+          "confidence": 0.5,
+          "insertion_code": null,
+          "method": "direct_numbering_without_target_sequence",
+          "normalized_label": "TYR398",
+          "residue_name": "TYR",
+          "residue_number": 398,
+          "sequence_alignment_position": null
+        }
+      ],
+      "insertion_code": null,
+      "literature_residue_name": "TYR",
+      "literature_residue_number": 398,
+      "mapped_chain": null,
+      "mapped_normalized_label": null,
+      "mapped_pdb_residue_name": null,
+      "mapped_pdb_residue_number": null,
+      "mapping_confidence": null,
+      "mapping_method": null,
+      "mapping_status": "ambiguous",
+      "mapping_warnings": [
+        "accepted_direct_numbering_fallback",
+        "multiple compatible chain mappings"
+      ],
+      "normalized_literature_label": "TYR398",
+      "residue_identity_agreement": null,
+      "sequence_alignment_position": null,
+      "source_unique_residue": {
+        "catalytic_or_functional_support": false,
+        "computational_support": true,
+        "conflicts": [],
+        "crystallographic_support": false,
+        "evidence_record_ids": [
+          "evidence-0004-0014"
+        ],
+        "evidence_records": [
+          {
+            "article_id": "maob-1s3e-article-0004",
+            "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+            "chain_id": null,
+            "confidence": 0.0,
+            "evidence_id": "evidence-0004-0014",
+            "evidence_type": "computational_only",
+            "experimental_method": "computational modeling",
+            "residue_name": "TYR",
+            "residue_number": 398,
+            "residue_owner": "target_protein",
+            "residue_owner_confidence": 0.9,
+            "residue_owner_reason": "target_article_or_section_active_site_context",
+            "residue_raw": "Tyr398",
+            "section_title": "9 . Figure 9 .",
+            "source_filename": "maob_article4.pdf",
+            "source_text": "It demonstrated a crucial p-interaction with Tyr398 and hydrogen bond with Cys172.In a recent study, our research group[85] validated a docking protocol of novel coumarins utilizing GOLD 5.3 as the docking software.",
+            "status": "accepted",
+            "target_attributed": true,
+            "target_attribution_status": "target_attributed",
+            "target_mapping_eligible": true,
+            "target_name": "Monoamine oxidase B",
+            "warnings": []
+          }
+        ],
+        "evidence_types": [
+          "computational_only"
+        ],
+        "experimental_methods": [
+          "computational modeling"
+        ],
+        "explicitly_reported_chains": [],
+        "ligand_or_substrate_contact_support": false,
+        "mutagenesis_support": false,
+        "normalized_label": "TYR398",
+        "regulatory_or_allosteric_support": false,
+        "residue_name": "TYR",
+        "residue_number": 398,
+        "review_support": false,
+        "source_sections": [
+          "9 . Figure 9 ."
+        ],
+        "support_category": "computational_only",
+        "supporting_article_count": 1,
+        "supporting_article_ids": [
+          "maob-1s3e-article-0004"
+        ],
+        "target_id": "maob-1s3e",
+        "total_mentions": 1,
+        "unique_residue_id": "maob-1s3e:TYR398",
+        "warnings": []
+      },
+      "support_category": "computational_only",
+      "supporting_article_count": 1,
+      "unique_residue_id": "maob-1s3e:TYR398"
+    }
+  ]
+}

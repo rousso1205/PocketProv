@@ -1,0 +1,33 @@
+{
+  "geometry_rank_of_ligand_best_candidate": 1,
+  "grid_ligand_coverage": {
+    "reason": null,
+    "value": 1.0
+  },
+  "known_site_residue_recall": {
+    "reason": null,
+    "value": 0.0
+  },
+  "leakage_audit_passed": true,
+  "ligand_atom_count": 14,
+  "ligand_best_candidate": "pocket1",
+  "ligand_identity": "RHP:A:601",
+  "pdb_id": "1S3E",
+  "production_rank_of_ligand_best_candidate": 1,
+  "rank_improvement": 0,
+  "selected_pocket": "pocket1",
+  "selected_pocket_alpha_sphere_coverage": {
+    "reason": null,
+    "value": 0.5701754385964912
+  },
+  "selected_pocket_equals_ligand_best": true,
+  "selected_pocket_ligand_coverage": {
+    "reason": null,
+    "value": 1.0
+  },
+  "target_id": "maob-1s3e",
+  "warnings": [
+    "ligand_coordinates_not_used_for_steps_1_to_10",
+    "retrospective_validation_only"
+  ]
+}

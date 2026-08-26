@@ -1,0 +1,3581 @@
+{
+  "grid_points": [
+    {
+      "index": 1,
+      "source_alpha_sphere_id": "pocket1:sphere:70",
+      "x": 44.4,
+      "y": 157.711,
+      "z": 30.47
+    },
+    {
+      "index": 2,
+      "source_alpha_sphere_id": "pocket1:sphere:70",
+      "x": 44.4,
+      "y": 157.711,
+      "z": 31.97
+    },
+    {
+      "index": 3,
+      "source_alpha_sphere_id": "pocket1:sphere:68",
+      "x": 44.4,
+      "y": 159.211,
+      "z": 28.97
+    },
+    {
+      "index": 4,
+      "source_alpha_sphere_id": "pocket1:sphere:20",
+      "x": 44.4,
+      "y": 159.211,
+      "z": 30.47
+    },
+    {
+      "index": 5,
+      "source_alpha_sphere_id": "pocket1:sphere:20",
+      "x": 44.4,
+      "y": 159.211,
+      "z": 31.97
+    },
+    {
+      "index": 6,
+      "source_alpha_sphere_id": "pocket1:sphere:67",
+      "x": 44.4,
+      "y": 159.211,
+      "z": 33.47
+    },
+    {
+      "index": 7,
+      "source_alpha_sphere_id": "pocket1:sphere:36",
+      "x": 44.4,
+      "y": 160.711,
+      "z": 28.97
+    },
+    {
+      "index": 8,
+      "source_alpha_sphere_id": "pocket1:sphere:20",
+      "x": 44.4,
+      "y": 160.711,
+      "z": 30.47
+    },
+    {
+      "index": 9,
+      "source_alpha_sphere_id": "pocket1:sphere:17",
+      "x": 44.4,
+      "y": 160.711,
+      "z": 31.97
+    },
+    {
+      "index": 10,
+      "source_alpha_sphere_id": "pocket1:sphere:21",
+      "x": 44.4,
+      "y": 160.711,
+      "z": 33.47
+    },
+    {
+      "index": 11,
+      "source_alpha_sphere_id": "pocket1:sphere:70",
+      "x": 44.4,
+      "y": 162.211,
+      "z": 28.97
+    },
+    {
+      "index": 12,
+      "source_alpha_sphere_id": "pocket1:sphere:20",
+      "x": 44.4,
+      "y": 162.211,
+      "z": 30.47
+    },
+    {
+      "index": 13,
+      "source_alpha_sphere_id": "pocket1:sphere:17",
+      "x": 44.4,
+      "y": 162.211,
+      "z": 31.97
+    },
+    {
+      "index": 14,
+      "source_alpha_sphere_id": "pocket1:sphere:5",
+      "x": 44.4,
+      "y": 162.211,
+      "z": 33.47
+    },
+    {
+      "index": 15,
+      "source_alpha_sphere_id": "pocket1:sphere:23",
+      "x": 45.9,
+      "y": 157.711,
+      "z": 28.97
+    },
+    {
+      "index": 16,
+      "source_alpha_sphere_id": "pocket1:sphere:20",
+      "x": 45.9,
+      "y": 157.711,
+      "z": 30.47
+    },
+    {
+      "index": 17,
+      "source_alpha_sphere_id": "pocket1:sphere:17",
+      "x": 45.9,
+      "y": 157.711,
+      "z": 31.97
+    },
+    {
+      "index": 18,
+      "source_alpha_sphere_id": "pocket1:sphere:21",
+      "x": 45.9,
+      "y": 157.711,
+      "z": 33.47
+    },
+    {
+      "index": 19,
+      "source_alpha_sphere_id": "pocket1:sphere:34",
+      "x": 45.9,
+      "y": 159.211,
+      "z": 27.47
+    },
+    {
+      "index": 20,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 45.9,
+      "y": 159.211,
+      "z": 28.97
+    },
+    {
+      "index": 21,
+      "source_alpha_sphere_id": "pocket1:sphere:17",
+      "x": 45.9,
+      "y": 159.211,
+      "z": 30.47
+    },
+    {
+      "index": 22,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 45.9,
+      "y": 159.211,
+      "z": 31.97
+    },
+    {
+      "index": 23,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 45.9,
+      "y": 159.211,
+      "z": 33.47
+    },
+    {
+      "index": 24,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 45.9,
+      "y": 159.211,
+      "z": 34.97
+    },
+    {
+      "index": 25,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 45.9,
+      "y": 160.711,
+      "z": 27.47
+    },
+    {
+      "index": 26,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 45.9,
+      "y": 160.711,
+      "z": 28.97
+    },
+    {
+      "index": 27,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 45.9,
+      "y": 160.711,
+      "z": 30.47
+    },
+    {
+      "index": 28,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 45.9,
+      "y": 160.711,
+      "z": 31.97
+    },
+    {
+      "index": 29,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 45.9,
+      "y": 160.711,
+      "z": 33.47
+    },
+    {
+      "index": 30,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 45.9,
+      "y": 160.711,
+      "z": 34.97
+    },
+    {
+      "index": 31,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 45.9,
+      "y": 162.211,
+      "z": 27.47
+    },
+    {
+      "index": 32,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 45.9,
+      "y": 162.211,
+      "z": 28.97
+    },
+    {
+      "index": 33,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 45.9,
+      "y": 162.211,
+      "z": 30.47
+    },
+    {
+      "index": 34,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 45.9,
+      "y": 162.211,
+      "z": 31.97
+    },
+    {
+      "index": 35,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 45.9,
+      "y": 162.211,
+      "z": 33.47
+    },
+    {
+      "index": 36,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 45.9,
+      "y": 162.211,
+      "z": 34.97
+    },
+    {
+      "index": 37,
+      "source_alpha_sphere_id": "pocket1:sphere:20",
+      "x": 45.9,
+      "y": 163.711,
+      "z": 28.97
+    },
+    {
+      "index": 38,
+      "source_alpha_sphere_id": "pocket1:sphere:17",
+      "x": 45.9,
+      "y": 163.711,
+      "z": 30.47
+    },
+    {
+      "index": 39,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 45.9,
+      "y": 163.711,
+      "z": 31.97
+    },
+    {
+      "index": 40,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 45.9,
+      "y": 163.711,
+      "z": 33.47
+    },
+    {
+      "index": 41,
+      "source_alpha_sphere_id": "pocket1:sphere:5",
+      "x": 45.9,
+      "y": 163.711,
+      "z": 34.97
+    },
+    {
+      "index": 42,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 47.4,
+      "y": 154.711,
+      "z": 28.97
+    },
+    {
+      "index": 43,
+      "source_alpha_sphere_id": "pocket1:sphere:33",
+      "x": 47.4,
+      "y": 154.711,
+      "z": 30.47
+    },
+    {
+      "index": 44,
+      "source_alpha_sphere_id": "pocket1:sphere:33",
+      "x": 47.4,
+      "y": 156.211,
+      "z": 27.47
+    },
+    {
+      "index": 45,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 47.4,
+      "y": 156.211,
+      "z": 28.97
+    },
+    {
+      "index": 46,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 47.4,
+      "y": 156.211,
+      "z": 30.47
+    },
+    {
+      "index": 47,
+      "source_alpha_sphere_id": "pocket1:sphere:23",
+      "x": 47.4,
+      "y": 156.211,
+      "z": 31.97
+    },
+    {
+      "index": 48,
+      "source_alpha_sphere_id": "pocket1:sphere:26",
+      "x": 47.4,
+      "y": 157.711,
+      "z": 27.47
+    },
+    {
+      "index": 49,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 47.4,
+      "y": 157.711,
+      "z": 28.97
+    },
+    {
+      "index": 50,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 47.4,
+      "y": 157.711,
+      "z": 30.47
+    },
+    {
+      "index": 51,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 157.711,
+      "z": 31.97
+    },
+    {
+      "index": 52,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 157.711,
+      "z": 33.47
+    },
+    {
+      "index": 53,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 47.4,
+      "y": 159.211,
+      "z": 27.47
+    },
+    {
+      "index": 54,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 47.4,
+      "y": 159.211,
+      "z": 28.97
+    },
+    {
+      "index": 55,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 159.211,
+      "z": 30.47
+    },
+    {
+      "index": 56,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 159.211,
+      "z": 31.97
+    },
+    {
+      "index": 57,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 159.211,
+      "z": 33.47
+    },
+    {
+      "index": 58,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 159.211,
+      "z": 34.97
+    },
+    {
+      "index": 59,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 47.4,
+      "y": 160.711,
+      "z": 25.97
+    },
+    {
+      "index": 60,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 47.4,
+      "y": 160.711,
+      "z": 27.47
+    },
+    {
+      "index": 61,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 47.4,
+      "y": 160.711,
+      "z": 28.97
+    },
+    {
+      "index": 62,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 160.711,
+      "z": 30.47
+    },
+    {
+      "index": 63,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 160.711,
+      "z": 31.97
+    },
+    {
+      "index": 64,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 160.711,
+      "z": 33.47
+    },
+    {
+      "index": 65,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 160.711,
+      "z": 34.97
+    },
+    {
+      "index": 66,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 160.711,
+      "z": 36.47
+    },
+    {
+      "index": 67,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 47.4,
+      "y": 162.211,
+      "z": 25.97
+    },
+    {
+      "index": 68,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 47.4,
+      "y": 162.211,
+      "z": 27.47
+    },
+    {
+      "index": 69,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 47.4,
+      "y": 162.211,
+      "z": 28.97
+    },
+    {
+      "index": 70,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 162.211,
+      "z": 30.47
+    },
+    {
+      "index": 71,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 162.211,
+      "z": 31.97
+    },
+    {
+      "index": 72,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 162.211,
+      "z": 33.47
+    },
+    {
+      "index": 73,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 162.211,
+      "z": 34.97
+    },
+    {
+      "index": 74,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 162.211,
+      "z": 36.47
+    },
+    {
+      "index": 75,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 47.4,
+      "y": 163.711,
+      "z": 27.47
+    },
+    {
+      "index": 76,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 47.4,
+      "y": 163.711,
+      "z": 28.97
+    },
+    {
+      "index": 77,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 163.711,
+      "z": 30.47
+    },
+    {
+      "index": 78,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 163.711,
+      "z": 31.97
+    },
+    {
+      "index": 79,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 163.711,
+      "z": 33.47
+    },
+    {
+      "index": 80,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 47.4,
+      "y": 163.711,
+      "z": 34.97
+    },
+    {
+      "index": 81,
+      "source_alpha_sphere_id": "pocket1:sphere:65",
+      "x": 47.4,
+      "y": 165.211,
+      "z": 30.47
+    },
+    {
+      "index": 82,
+      "source_alpha_sphere_id": "pocket1:sphere:17",
+      "x": 47.4,
+      "y": 165.211,
+      "z": 31.97
+    },
+    {
+      "index": 83,
+      "source_alpha_sphere_id": "pocket1:sphere:5",
+      "x": 47.4,
+      "y": 165.211,
+      "z": 33.47
+    },
+    {
+      "index": 84,
+      "source_alpha_sphere_id": "pocket1:sphere:101",
+      "x": 48.9,
+      "y": 151.711,
+      "z": 25.97
+    },
+    {
+      "index": 85,
+      "source_alpha_sphere_id": "pocket1:sphere:101",
+      "x": 48.9,
+      "y": 151.711,
+      "z": 27.47
+    },
+    {
+      "index": 86,
+      "source_alpha_sphere_id": "pocket1:sphere:95",
+      "x": 48.9,
+      "y": 151.711,
+      "z": 28.97
+    },
+    {
+      "index": 87,
+      "source_alpha_sphere_id": "pocket1:sphere:101",
+      "x": 48.9,
+      "y": 153.211,
+      "z": 24.47
+    },
+    {
+      "index": 88,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 48.9,
+      "y": 153.211,
+      "z": 25.97
+    },
+    {
+      "index": 89,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 48.9,
+      "y": 153.211,
+      "z": 27.47
+    },
+    {
+      "index": 90,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 48.9,
+      "y": 153.211,
+      "z": 28.97
+    },
+    {
+      "index": 91,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 48.9,
+      "y": 153.211,
+      "z": 30.47
+    },
+    {
+      "index": 92,
+      "source_alpha_sphere_id": "pocket1:sphere:56",
+      "x": 48.9,
+      "y": 154.711,
+      "z": 24.47
+    },
+    {
+      "index": 93,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 48.9,
+      "y": 154.711,
+      "z": 25.97
+    },
+    {
+      "index": 94,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 48.9,
+      "y": 154.711,
+      "z": 27.47
+    },
+    {
+      "index": 95,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 48.9,
+      "y": 154.711,
+      "z": 28.97
+    },
+    {
+      "index": 96,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 48.9,
+      "y": 154.711,
+      "z": 30.47
+    },
+    {
+      "index": 97,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 48.9,
+      "y": 154.711,
+      "z": 31.97
+    },
+    {
+      "index": 98,
+      "source_alpha_sphere_id": "pocket1:sphere:56",
+      "x": 48.9,
+      "y": 156.211,
+      "z": 24.47
+    },
+    {
+      "index": 99,
+      "source_alpha_sphere_id": "pocket1:sphere:27",
+      "x": 48.9,
+      "y": 156.211,
+      "z": 25.97
+    },
+    {
+      "index": 100,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 48.9,
+      "y": 156.211,
+      "z": 27.47
+    },
+    {
+      "index": 101,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 48.9,
+      "y": 156.211,
+      "z": 28.97
+    },
+    {
+      "index": 102,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 48.9,
+      "y": 156.211,
+      "z": 30.47
+    },
+    {
+      "index": 103,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 48.9,
+      "y": 156.211,
+      "z": 31.97
+    },
+    {
+      "index": 104,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 48.9,
+      "y": 157.711,
+      "z": 27.47
+    },
+    {
+      "index": 105,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 48.9,
+      "y": 157.711,
+      "z": 28.97
+    },
+    {
+      "index": 106,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 48.9,
+      "y": 157.711,
+      "z": 30.47
+    },
+    {
+      "index": 107,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 157.711,
+      "z": 31.97
+    },
+    {
+      "index": 108,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 157.711,
+      "z": 33.47
+    },
+    {
+      "index": 109,
+      "source_alpha_sphere_id": "pocket1:sphere:21",
+      "x": 48.9,
+      "y": 157.711,
+      "z": 34.97
+    },
+    {
+      "index": 110,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 48.9,
+      "y": 159.211,
+      "z": 27.47
+    },
+    {
+      "index": 111,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 48.9,
+      "y": 159.211,
+      "z": 28.97
+    },
+    {
+      "index": 112,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 159.211,
+      "z": 30.47
+    },
+    {
+      "index": 113,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 159.211,
+      "z": 31.97
+    },
+    {
+      "index": 114,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 159.211,
+      "z": 33.47
+    },
+    {
+      "index": 115,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 159.211,
+      "z": 34.97
+    },
+    {
+      "index": 116,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 48.9,
+      "y": 160.711,
+      "z": 25.97
+    },
+    {
+      "index": 117,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 48.9,
+      "y": 160.711,
+      "z": 27.47
+    },
+    {
+      "index": 118,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 160.711,
+      "z": 28.97
+    },
+    {
+      "index": 119,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 160.711,
+      "z": 30.47
+    },
+    {
+      "index": 120,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 160.711,
+      "z": 31.97
+    },
+    {
+      "index": 121,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 160.711,
+      "z": 33.47
+    },
+    {
+      "index": 122,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 160.711,
+      "z": 34.97
+    },
+    {
+      "index": 123,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 160.711,
+      "z": 36.47
+    },
+    {
+      "index": 124,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 48.9,
+      "y": 162.211,
+      "z": 25.97
+    },
+    {
+      "index": 125,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 48.9,
+      "y": 162.211,
+      "z": 27.47
+    },
+    {
+      "index": 126,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 48.9,
+      "y": 162.211,
+      "z": 28.97
+    },
+    {
+      "index": 127,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 162.211,
+      "z": 30.47
+    },
+    {
+      "index": 128,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 162.211,
+      "z": 31.97
+    },
+    {
+      "index": 129,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 162.211,
+      "z": 33.47
+    },
+    {
+      "index": 130,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 162.211,
+      "z": 34.97
+    },
+    {
+      "index": 131,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 162.211,
+      "z": 36.47
+    },
+    {
+      "index": 132,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 48.9,
+      "y": 163.711,
+      "z": 27.47
+    },
+    {
+      "index": 133,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 48.9,
+      "y": 163.711,
+      "z": 28.97
+    },
+    {
+      "index": 134,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 163.711,
+      "z": 30.47
+    },
+    {
+      "index": 135,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 163.711,
+      "z": 31.97
+    },
+    {
+      "index": 136,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 163.711,
+      "z": 33.47
+    },
+    {
+      "index": 137,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 48.9,
+      "y": 163.711,
+      "z": 34.97
+    },
+    {
+      "index": 138,
+      "source_alpha_sphere_id": "pocket1:sphere:65",
+      "x": 48.9,
+      "y": 165.211,
+      "z": 30.47
+    },
+    {
+      "index": 139,
+      "source_alpha_sphere_id": "pocket1:sphere:17",
+      "x": 48.9,
+      "y": 165.211,
+      "z": 31.97
+    },
+    {
+      "index": 140,
+      "source_alpha_sphere_id": "pocket1:sphere:17",
+      "x": 48.9,
+      "y": 165.211,
+      "z": 33.47
+    },
+    {
+      "index": 141,
+      "source_alpha_sphere_id": "pocket1:sphere:66",
+      "x": 50.4,
+      "y": 147.211,
+      "z": 24.47
+    },
+    {
+      "index": 142,
+      "source_alpha_sphere_id": "pocket1:sphere:112",
+      "x": 50.4,
+      "y": 148.711,
+      "z": 24.47
+    },
+    {
+      "index": 143,
+      "source_alpha_sphere_id": "pocket1:sphere:112",
+      "x": 50.4,
+      "y": 148.711,
+      "z": 25.97
+    },
+    {
+      "index": 144,
+      "source_alpha_sphere_id": "pocket1:sphere:108",
+      "x": 50.4,
+      "y": 150.211,
+      "z": 24.47
+    },
+    {
+      "index": 145,
+      "source_alpha_sphere_id": "pocket1:sphere:101",
+      "x": 50.4,
+      "y": 150.211,
+      "z": 25.97
+    },
+    {
+      "index": 146,
+      "source_alpha_sphere_id": "pocket1:sphere:101",
+      "x": 50.4,
+      "y": 150.211,
+      "z": 27.47
+    },
+    {
+      "index": 147,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 50.4,
+      "y": 151.711,
+      "z": 24.47
+    },
+    {
+      "index": 148,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 50.4,
+      "y": 151.711,
+      "z": 25.97
+    },
+    {
+      "index": 149,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 50.4,
+      "y": 151.711,
+      "z": 27.47
+    },
+    {
+      "index": 150,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 50.4,
+      "y": 151.711,
+      "z": 28.97
+    },
+    {
+      "index": 151,
+      "source_alpha_sphere_id": "pocket1:sphere:47",
+      "x": 50.4,
+      "y": 151.711,
+      "z": 30.47
+    },
+    {
+      "index": 152,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 50.4,
+      "y": 153.211,
+      "z": 22.97
+    },
+    {
+      "index": 153,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 50.4,
+      "y": 153.211,
+      "z": 24.47
+    },
+    {
+      "index": 154,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 50.4,
+      "y": 153.211,
+      "z": 25.97
+    },
+    {
+      "index": 155,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 153.211,
+      "z": 27.47
+    },
+    {
+      "index": 156,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 153.211,
+      "z": 28.97
+    },
+    {
+      "index": 157,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 153.211,
+      "z": 30.47
+    },
+    {
+      "index": 158,
+      "source_alpha_sphere_id": "pocket1:sphere:28",
+      "x": 50.4,
+      "y": 153.211,
+      "z": 31.97
+    },
+    {
+      "index": 159,
+      "source_alpha_sphere_id": "pocket1:sphere:45",
+      "x": 50.4,
+      "y": 154.711,
+      "z": 22.97
+    },
+    {
+      "index": 160,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 50.4,
+      "y": 154.711,
+      "z": 24.47
+    },
+    {
+      "index": 161,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 50.4,
+      "y": 154.711,
+      "z": 25.97
+    },
+    {
+      "index": 162,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 154.711,
+      "z": 27.47
+    },
+    {
+      "index": 163,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 154.711,
+      "z": 28.97
+    },
+    {
+      "index": 164,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 154.711,
+      "z": 30.47
+    },
+    {
+      "index": 165,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 154.711,
+      "z": 31.97
+    },
+    {
+      "index": 166,
+      "source_alpha_sphere_id": "pocket1:sphere:16",
+      "x": 50.4,
+      "y": 156.211,
+      "z": 22.97
+    },
+    {
+      "index": 167,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 50.4,
+      "y": 156.211,
+      "z": 24.47
+    },
+    {
+      "index": 168,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 156.211,
+      "z": 25.97
+    },
+    {
+      "index": 169,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 156.211,
+      "z": 27.47
+    },
+    {
+      "index": 170,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 156.211,
+      "z": 28.97
+    },
+    {
+      "index": 171,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 156.211,
+      "z": 30.47
+    },
+    {
+      "index": 172,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 156.211,
+      "z": 31.97
+    },
+    {
+      "index": 173,
+      "source_alpha_sphere_id": "pocket1:sphere:3",
+      "x": 50.4,
+      "y": 157.711,
+      "z": 22.97
+    },
+    {
+      "index": 174,
+      "source_alpha_sphere_id": "pocket1:sphere:13",
+      "x": 50.4,
+      "y": 157.711,
+      "z": 24.47
+    },
+    {
+      "index": 175,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 157.711,
+      "z": 25.97
+    },
+    {
+      "index": 176,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 157.711,
+      "z": 27.47
+    },
+    {
+      "index": 177,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 157.711,
+      "z": 28.97
+    },
+    {
+      "index": 178,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 157.711,
+      "z": 30.47
+    },
+    {
+      "index": 179,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 157.711,
+      "z": 31.97
+    },
+    {
+      "index": 180,
+      "source_alpha_sphere_id": "pocket1:sphere:17",
+      "x": 50.4,
+      "y": 157.711,
+      "z": 33.47
+    },
+    {
+      "index": 181,
+      "source_alpha_sphere_id": "pocket1:sphere:4",
+      "x": 50.4,
+      "y": 159.211,
+      "z": 24.47
+    },
+    {
+      "index": 182,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 50.4,
+      "y": 159.211,
+      "z": 25.97
+    },
+    {
+      "index": 183,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 159.211,
+      "z": 27.47
+    },
+    {
+      "index": 184,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 50.4,
+      "y": 159.211,
+      "z": 28.97
+    },
+    {
+      "index": 185,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 159.211,
+      "z": 30.47
+    },
+    {
+      "index": 186,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 159.211,
+      "z": 31.97
+    },
+    {
+      "index": 187,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 159.211,
+      "z": 33.47
+    },
+    {
+      "index": 188,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 159.211,
+      "z": 34.97
+    },
+    {
+      "index": 189,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 50.4,
+      "y": 160.711,
+      "z": 27.47
+    },
+    {
+      "index": 190,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 50.4,
+      "y": 160.711,
+      "z": 28.97
+    },
+    {
+      "index": 191,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 160.711,
+      "z": 30.47
+    },
+    {
+      "index": 192,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 160.711,
+      "z": 31.97
+    },
+    {
+      "index": 193,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 160.711,
+      "z": 33.47
+    },
+    {
+      "index": 194,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 160.711,
+      "z": 34.97
+    },
+    {
+      "index": 195,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 50.4,
+      "y": 162.211,
+      "z": 27.47
+    },
+    {
+      "index": 196,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 50.4,
+      "y": 162.211,
+      "z": 28.97
+    },
+    {
+      "index": 197,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 162.211,
+      "z": 30.47
+    },
+    {
+      "index": 198,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 162.211,
+      "z": 31.97
+    },
+    {
+      "index": 199,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 162.211,
+      "z": 33.47
+    },
+    {
+      "index": 200,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 162.211,
+      "z": 34.97
+    },
+    {
+      "index": 201,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 50.4,
+      "y": 163.711,
+      "z": 27.47
+    },
+    {
+      "index": 202,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 50.4,
+      "y": 163.711,
+      "z": 28.97
+    },
+    {
+      "index": 203,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 50.4,
+      "y": 163.711,
+      "z": 30.47
+    },
+    {
+      "index": 204,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 163.711,
+      "z": 31.97
+    },
+    {
+      "index": 205,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 163.711,
+      "z": 33.47
+    },
+    {
+      "index": 206,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 50.4,
+      "y": 163.711,
+      "z": 34.97
+    },
+    {
+      "index": 207,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 50.4,
+      "y": 165.211,
+      "z": 30.47
+    },
+    {
+      "index": 208,
+      "source_alpha_sphere_id": "pocket1:sphere:18",
+      "x": 50.4,
+      "y": 165.211,
+      "z": 31.97
+    },
+    {
+      "index": 209,
+      "source_alpha_sphere_id": "pocket1:sphere:18",
+      "x": 50.4,
+      "y": 165.211,
+      "z": 33.47
+    },
+    {
+      "index": 210,
+      "source_alpha_sphere_id": "pocket1:sphere:112",
+      "x": 51.9,
+      "y": 147.211,
+      "z": 22.97
+    },
+    {
+      "index": 211,
+      "source_alpha_sphere_id": "pocket1:sphere:112",
+      "x": 51.9,
+      "y": 147.211,
+      "z": 24.47
+    },
+    {
+      "index": 212,
+      "source_alpha_sphere_id": "pocket1:sphere:112",
+      "x": 51.9,
+      "y": 147.211,
+      "z": 25.97
+    },
+    {
+      "index": 213,
+      "source_alpha_sphere_id": "pocket1:sphere:114",
+      "x": 51.9,
+      "y": 147.211,
+      "z": 27.47
+    },
+    {
+      "index": 214,
+      "source_alpha_sphere_id": "pocket1:sphere:111",
+      "x": 51.9,
+      "y": 148.711,
+      "z": 22.97
+    },
+    {
+      "index": 215,
+      "source_alpha_sphere_id": "pocket1:sphere:108",
+      "x": 51.9,
+      "y": 148.711,
+      "z": 24.47
+    },
+    {
+      "index": 216,
+      "source_alpha_sphere_id": "pocket1:sphere:109",
+      "x": 51.9,
+      "y": 148.711,
+      "z": 25.97
+    },
+    {
+      "index": 217,
+      "source_alpha_sphere_id": "pocket1:sphere:112",
+      "x": 51.9,
+      "y": 148.711,
+      "z": 27.47
+    },
+    {
+      "index": 218,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 51.9,
+      "y": 150.211,
+      "z": 22.97
+    },
+    {
+      "index": 219,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 150.211,
+      "z": 24.47
+    },
+    {
+      "index": 220,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 150.211,
+      "z": 25.97
+    },
+    {
+      "index": 221,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 150.211,
+      "z": 27.47
+    },
+    {
+      "index": 222,
+      "source_alpha_sphere_id": "pocket1:sphere:101",
+      "x": 51.9,
+      "y": 150.211,
+      "z": 28.97
+    },
+    {
+      "index": 223,
+      "source_alpha_sphere_id": "pocket1:sphere:45",
+      "x": 51.9,
+      "y": 151.711,
+      "z": 21.47
+    },
+    {
+      "index": 224,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 151.711,
+      "z": 22.97
+    },
+    {
+      "index": 225,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 151.711,
+      "z": 24.47
+    },
+    {
+      "index": 226,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 151.711,
+      "z": 25.97
+    },
+    {
+      "index": 227,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 151.711,
+      "z": 27.47
+    },
+    {
+      "index": 228,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 151.711,
+      "z": 28.97
+    },
+    {
+      "index": 229,
+      "source_alpha_sphere_id": "pocket1:sphere:27",
+      "x": 51.9,
+      "y": 151.711,
+      "z": 30.47
+    },
+    {
+      "index": 230,
+      "source_alpha_sphere_id": "pocket1:sphere:44",
+      "x": 51.9,
+      "y": 153.211,
+      "z": 21.47
+    },
+    {
+      "index": 231,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 153.211,
+      "z": 22.97
+    },
+    {
+      "index": 232,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 153.211,
+      "z": 24.47
+    },
+    {
+      "index": 233,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 153.211,
+      "z": 25.97
+    },
+    {
+      "index": 234,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 153.211,
+      "z": 27.47
+    },
+    {
+      "index": 235,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 153.211,
+      "z": 28.97
+    },
+    {
+      "index": 236,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 153.211,
+      "z": 30.47
+    },
+    {
+      "index": 237,
+      "source_alpha_sphere_id": "pocket1:sphere:95",
+      "x": 51.9,
+      "y": 153.211,
+      "z": 31.97
+    },
+    {
+      "index": 238,
+      "source_alpha_sphere_id": "pocket1:sphere:44",
+      "x": 51.9,
+      "y": 154.711,
+      "z": 21.47
+    },
+    {
+      "index": 239,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 154.711,
+      "z": 22.97
+    },
+    {
+      "index": 240,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 154.711,
+      "z": 24.47
+    },
+    {
+      "index": 241,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 154.711,
+      "z": 25.97
+    },
+    {
+      "index": 242,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 154.711,
+      "z": 27.47
+    },
+    {
+      "index": 243,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 154.711,
+      "z": 28.97
+    },
+    {
+      "index": 244,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 154.711,
+      "z": 30.47
+    },
+    {
+      "index": 245,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 154.711,
+      "z": 31.97
+    },
+    {
+      "index": 246,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 51.9,
+      "y": 156.211,
+      "z": 22.97
+    },
+    {
+      "index": 247,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 51.9,
+      "y": 156.211,
+      "z": 24.47
+    },
+    {
+      "index": 248,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 156.211,
+      "z": 25.97
+    },
+    {
+      "index": 249,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 156.211,
+      "z": 27.47
+    },
+    {
+      "index": 250,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 156.211,
+      "z": 28.97
+    },
+    {
+      "index": 251,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 156.211,
+      "z": 30.47
+    },
+    {
+      "index": 252,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 156.211,
+      "z": 31.97
+    },
+    {
+      "index": 253,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 51.9,
+      "y": 157.711,
+      "z": 22.97
+    },
+    {
+      "index": 254,
+      "source_alpha_sphere_id": "pocket1:sphere:13",
+      "x": 51.9,
+      "y": 157.711,
+      "z": 24.47
+    },
+    {
+      "index": 255,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 51.9,
+      "y": 157.711,
+      "z": 25.97
+    },
+    {
+      "index": 256,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 157.711,
+      "z": 27.47
+    },
+    {
+      "index": 257,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 157.711,
+      "z": 28.97
+    },
+    {
+      "index": 258,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 157.711,
+      "z": 30.47
+    },
+    {
+      "index": 259,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 157.711,
+      "z": 31.97
+    },
+    {
+      "index": 260,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 51.9,
+      "y": 159.211,
+      "z": 22.97
+    },
+    {
+      "index": 261,
+      "source_alpha_sphere_id": "pocket1:sphere:13",
+      "x": 51.9,
+      "y": 159.211,
+      "z": 24.47
+    },
+    {
+      "index": 262,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 51.9,
+      "y": 159.211,
+      "z": 25.97
+    },
+    {
+      "index": 263,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 159.211,
+      "z": 27.47
+    },
+    {
+      "index": 264,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 159.211,
+      "z": 28.97
+    },
+    {
+      "index": 265,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 51.9,
+      "y": 159.211,
+      "z": 30.47
+    },
+    {
+      "index": 266,
+      "source_alpha_sphere_id": "pocket1:sphere:17",
+      "x": 51.9,
+      "y": 159.211,
+      "z": 31.97
+    },
+    {
+      "index": 267,
+      "source_alpha_sphere_id": "pocket1:sphere:17",
+      "x": 51.9,
+      "y": 159.211,
+      "z": 33.47
+    },
+    {
+      "index": 268,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 51.9,
+      "y": 160.711,
+      "z": 27.47
+    },
+    {
+      "index": 269,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 51.9,
+      "y": 160.711,
+      "z": 28.97
+    },
+    {
+      "index": 270,
+      "source_alpha_sphere_id": "pocket1:sphere:17",
+      "x": 51.9,
+      "y": 160.711,
+      "z": 30.47
+    },
+    {
+      "index": 271,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 51.9,
+      "y": 160.711,
+      "z": 31.97
+    },
+    {
+      "index": 272,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 51.9,
+      "y": 160.711,
+      "z": 33.47
+    },
+    {
+      "index": 273,
+      "source_alpha_sphere_id": "pocket1:sphere:18",
+      "x": 51.9,
+      "y": 160.711,
+      "z": 34.97
+    },
+    {
+      "index": 274,
+      "source_alpha_sphere_id": "pocket1:sphere:40",
+      "x": 51.9,
+      "y": 162.211,
+      "z": 27.47
+    },
+    {
+      "index": 275,
+      "source_alpha_sphere_id": "pocket1:sphere:11",
+      "x": 51.9,
+      "y": 162.211,
+      "z": 28.97
+    },
+    {
+      "index": 276,
+      "source_alpha_sphere_id": "pocket1:sphere:17",
+      "x": 51.9,
+      "y": 162.211,
+      "z": 30.47
+    },
+    {
+      "index": 277,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 51.9,
+      "y": 162.211,
+      "z": 31.97
+    },
+    {
+      "index": 278,
+      "source_alpha_sphere_id": "pocket1:sphere:1",
+      "x": 51.9,
+      "y": 162.211,
+      "z": 33.47
+    },
+    {
+      "index": 279,
+      "source_alpha_sphere_id": "pocket1:sphere:18",
+      "x": 51.9,
+      "y": 162.211,
+      "z": 34.97
+    },
+    {
+      "index": 280,
+      "source_alpha_sphere_id": "pocket1:sphere:42",
+      "x": 51.9,
+      "y": 163.711,
+      "z": 28.97
+    },
+    {
+      "index": 281,
+      "source_alpha_sphere_id": "pocket1:sphere:18",
+      "x": 51.9,
+      "y": 163.711,
+      "z": 30.47
+    },
+    {
+      "index": 282,
+      "source_alpha_sphere_id": "pocket1:sphere:17",
+      "x": 51.9,
+      "y": 163.711,
+      "z": 31.97
+    },
+    {
+      "index": 283,
+      "source_alpha_sphere_id": "pocket1:sphere:18",
+      "x": 51.9,
+      "y": 163.711,
+      "z": 33.47
+    },
+    {
+      "index": 284,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 51.9,
+      "y": 165.211,
+      "z": 28.97
+    },
+    {
+      "index": 285,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 51.9,
+      "y": 165.211,
+      "z": 30.47
+    },
+    {
+      "index": 286,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 51.9,
+      "y": 165.211,
+      "z": 31.97
+    },
+    {
+      "index": 287,
+      "source_alpha_sphere_id": "pocket1:sphere:112",
+      "x": 53.4,
+      "y": 147.211,
+      "z": 22.97
+    },
+    {
+      "index": 288,
+      "source_alpha_sphere_id": "pocket1:sphere:111",
+      "x": 53.4,
+      "y": 147.211,
+      "z": 24.47
+    },
+    {
+      "index": 289,
+      "source_alpha_sphere_id": "pocket1:sphere:111",
+      "x": 53.4,
+      "y": 147.211,
+      "z": 25.97
+    },
+    {
+      "index": 290,
+      "source_alpha_sphere_id": "pocket1:sphere:112",
+      "x": 53.4,
+      "y": 147.211,
+      "z": 27.47
+    },
+    {
+      "index": 291,
+      "source_alpha_sphere_id": "pocket1:sphere:112",
+      "x": 53.4,
+      "y": 148.711,
+      "z": 21.47
+    },
+    {
+      "index": 292,
+      "source_alpha_sphere_id": "pocket1:sphere:106",
+      "x": 53.4,
+      "y": 148.711,
+      "z": 22.97
+    },
+    {
+      "index": 293,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 53.4,
+      "y": 148.711,
+      "z": 24.47
+    },
+    {
+      "index": 294,
+      "source_alpha_sphere_id": "pocket1:sphere:106",
+      "x": 53.4,
+      "y": 148.711,
+      "z": 25.97
+    },
+    {
+      "index": 295,
+      "source_alpha_sphere_id": "pocket1:sphere:109",
+      "x": 53.4,
+      "y": 148.711,
+      "z": 27.47
+    },
+    {
+      "index": 296,
+      "source_alpha_sphere_id": "pocket1:sphere:106",
+      "x": 53.4,
+      "y": 150.211,
+      "z": 21.47
+    },
+    {
+      "index": 297,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 53.4,
+      "y": 150.211,
+      "z": 22.97
+    },
+    {
+      "index": 298,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 53.4,
+      "y": 150.211,
+      "z": 24.47
+    },
+    {
+      "index": 299,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 150.211,
+      "z": 25.97
+    },
+    {
+      "index": 300,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 150.211,
+      "z": 27.47
+    },
+    {
+      "index": 301,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 53.4,
+      "y": 151.711,
+      "z": 21.47
+    },
+    {
+      "index": 302,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 53.4,
+      "y": 151.711,
+      "z": 22.97
+    },
+    {
+      "index": 303,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 151.711,
+      "z": 24.47
+    },
+    {
+      "index": 304,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 151.711,
+      "z": 25.97
+    },
+    {
+      "index": 305,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 151.711,
+      "z": 27.47
+    },
+    {
+      "index": 306,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 151.711,
+      "z": 28.97
+    },
+    {
+      "index": 307,
+      "source_alpha_sphere_id": "pocket1:sphere:95",
+      "x": 53.4,
+      "y": 151.711,
+      "z": 30.47
+    },
+    {
+      "index": 308,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 53.4,
+      "y": 153.211,
+      "z": 21.47
+    },
+    {
+      "index": 309,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 153.211,
+      "z": 22.97
+    },
+    {
+      "index": 310,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 153.211,
+      "z": 24.47
+    },
+    {
+      "index": 311,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 153.211,
+      "z": 25.97
+    },
+    {
+      "index": 312,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 153.211,
+      "z": 27.47
+    },
+    {
+      "index": 313,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 153.211,
+      "z": 28.97
+    },
+    {
+      "index": 314,
+      "source_alpha_sphere_id": "pocket1:sphere:27",
+      "x": 53.4,
+      "y": 153.211,
+      "z": 30.47
+    },
+    {
+      "index": 315,
+      "source_alpha_sphere_id": "pocket1:sphere:44",
+      "x": 53.4,
+      "y": 154.711,
+      "z": 21.47
+    },
+    {
+      "index": 316,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 154.711,
+      "z": 22.97
+    },
+    {
+      "index": 317,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 154.711,
+      "z": 24.47
+    },
+    {
+      "index": 318,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 154.711,
+      "z": 25.97
+    },
+    {
+      "index": 319,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 53.4,
+      "y": 154.711,
+      "z": 27.47
+    },
+    {
+      "index": 320,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 53.4,
+      "y": 154.711,
+      "z": 28.97
+    },
+    {
+      "index": 321,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 53.4,
+      "y": 154.711,
+      "z": 30.47
+    },
+    {
+      "index": 322,
+      "source_alpha_sphere_id": "pocket1:sphere:28",
+      "x": 53.4,
+      "y": 154.711,
+      "z": 31.97
+    },
+    {
+      "index": 323,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 53.4,
+      "y": 156.211,
+      "z": 21.47
+    },
+    {
+      "index": 324,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 53.4,
+      "y": 156.211,
+      "z": 22.97
+    },
+    {
+      "index": 325,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 156.211,
+      "z": 24.47
+    },
+    {
+      "index": 326,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 53.4,
+      "y": 156.211,
+      "z": 25.97
+    },
+    {
+      "index": 327,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 53.4,
+      "y": 156.211,
+      "z": 27.47
+    },
+    {
+      "index": 328,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 53.4,
+      "y": 156.211,
+      "z": 28.97
+    },
+    {
+      "index": 329,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 53.4,
+      "y": 156.211,
+      "z": 30.47
+    },
+    {
+      "index": 330,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 53.4,
+      "y": 156.211,
+      "z": 31.97
+    },
+    {
+      "index": 331,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 53.4,
+      "y": 157.711,
+      "z": 21.47
+    },
+    {
+      "index": 332,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 53.4,
+      "y": 157.711,
+      "z": 22.97
+    },
+    {
+      "index": 333,
+      "source_alpha_sphere_id": "pocket1:sphere:13",
+      "x": 53.4,
+      "y": 157.711,
+      "z": 24.47
+    },
+    {
+      "index": 334,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 53.4,
+      "y": 157.711,
+      "z": 25.97
+    },
+    {
+      "index": 335,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 53.4,
+      "y": 157.711,
+      "z": 27.47
+    },
+    {
+      "index": 336,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 53.4,
+      "y": 157.711,
+      "z": 28.97
+    },
+    {
+      "index": 337,
+      "source_alpha_sphere_id": "pocket1:sphere:10",
+      "x": 53.4,
+      "y": 157.711,
+      "z": 30.47
+    },
+    {
+      "index": 338,
+      "source_alpha_sphere_id": "pocket1:sphere:32",
+      "x": 53.4,
+      "y": 157.711,
+      "z": 31.97
+    },
+    {
+      "index": 339,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 53.4,
+      "y": 159.211,
+      "z": 22.97
+    },
+    {
+      "index": 340,
+      "source_alpha_sphere_id": "pocket1:sphere:13",
+      "x": 53.4,
+      "y": 159.211,
+      "z": 24.47
+    },
+    {
+      "index": 341,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 53.4,
+      "y": 159.211,
+      "z": 25.97
+    },
+    {
+      "index": 342,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 53.4,
+      "y": 159.211,
+      "z": 27.47
+    },
+    {
+      "index": 343,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 53.4,
+      "y": 159.211,
+      "z": 28.97
+    },
+    {
+      "index": 344,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 53.4,
+      "y": 159.211,
+      "z": 30.47
+    },
+    {
+      "index": 345,
+      "source_alpha_sphere_id": "pocket1:sphere:42",
+      "x": 53.4,
+      "y": 159.211,
+      "z": 31.97
+    },
+    {
+      "index": 346,
+      "source_alpha_sphere_id": "pocket1:sphere:75",
+      "x": 53.4,
+      "y": 159.211,
+      "z": 33.47
+    },
+    {
+      "index": 347,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 53.4,
+      "y": 160.711,
+      "z": 24.47
+    },
+    {
+      "index": 348,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 53.4,
+      "y": 160.711,
+      "z": 27.47
+    },
+    {
+      "index": 349,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 53.4,
+      "y": 160.711,
+      "z": 28.97
+    },
+    {
+      "index": 350,
+      "source_alpha_sphere_id": "pocket1:sphere:42",
+      "x": 53.4,
+      "y": 160.711,
+      "z": 30.47
+    },
+    {
+      "index": 351,
+      "source_alpha_sphere_id": "pocket1:sphere:42",
+      "x": 53.4,
+      "y": 160.711,
+      "z": 31.97
+    },
+    {
+      "index": 352,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 53.4,
+      "y": 160.711,
+      "z": 33.47
+    },
+    {
+      "index": 353,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 53.4,
+      "y": 162.211,
+      "z": 27.47
+    },
+    {
+      "index": 354,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 53.4,
+      "y": 162.211,
+      "z": 28.97
+    },
+    {
+      "index": 355,
+      "source_alpha_sphere_id": "pocket1:sphere:42",
+      "x": 53.4,
+      "y": 162.211,
+      "z": 30.47
+    },
+    {
+      "index": 356,
+      "source_alpha_sphere_id": "pocket1:sphere:42",
+      "x": 53.4,
+      "y": 162.211,
+      "z": 31.97
+    },
+    {
+      "index": 357,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 53.4,
+      "y": 162.211,
+      "z": 33.47
+    },
+    {
+      "index": 358,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 53.4,
+      "y": 162.211,
+      "z": 34.97
+    },
+    {
+      "index": 359,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 53.4,
+      "y": 163.711,
+      "z": 27.47
+    },
+    {
+      "index": 360,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 53.4,
+      "y": 163.711,
+      "z": 28.97
+    },
+    {
+      "index": 361,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 53.4,
+      "y": 163.711,
+      "z": 30.47
+    },
+    {
+      "index": 362,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 53.4,
+      "y": 163.711,
+      "z": 31.97
+    },
+    {
+      "index": 363,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 53.4,
+      "y": 163.711,
+      "z": 33.47
+    },
+    {
+      "index": 364,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 53.4,
+      "y": 165.211,
+      "z": 28.97
+    },
+    {
+      "index": 365,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 53.4,
+      "y": 165.211,
+      "z": 30.47
+    },
+    {
+      "index": 366,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 53.4,
+      "y": 165.211,
+      "z": 31.97
+    },
+    {
+      "index": 367,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 53.4,
+      "y": 165.211,
+      "z": 33.47
+    },
+    {
+      "index": 368,
+      "source_alpha_sphere_id": "pocket1:sphere:112",
+      "x": 54.9,
+      "y": 147.211,
+      "z": 22.97
+    },
+    {
+      "index": 369,
+      "source_alpha_sphere_id": "pocket1:sphere:111",
+      "x": 54.9,
+      "y": 147.211,
+      "z": 24.47
+    },
+    {
+      "index": 370,
+      "source_alpha_sphere_id": "pocket1:sphere:112",
+      "x": 54.9,
+      "y": 147.211,
+      "z": 25.97
+    },
+    {
+      "index": 371,
+      "source_alpha_sphere_id": "pocket1:sphere:113",
+      "x": 54.9,
+      "y": 148.711,
+      "z": 21.47
+    },
+    {
+      "index": 372,
+      "source_alpha_sphere_id": "pocket1:sphere:108",
+      "x": 54.9,
+      "y": 148.711,
+      "z": 22.97
+    },
+    {
+      "index": 373,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 54.9,
+      "y": 148.711,
+      "z": 24.47
+    },
+    {
+      "index": 374,
+      "source_alpha_sphere_id": "pocket1:sphere:106",
+      "x": 54.9,
+      "y": 148.711,
+      "z": 25.97
+    },
+    {
+      "index": 375,
+      "source_alpha_sphere_id": "pocket1:sphere:111",
+      "x": 54.9,
+      "y": 148.711,
+      "z": 27.47
+    },
+    {
+      "index": 376,
+      "source_alpha_sphere_id": "pocket1:sphere:111",
+      "x": 54.9,
+      "y": 150.211,
+      "z": 21.47
+    },
+    {
+      "index": 377,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 54.9,
+      "y": 150.211,
+      "z": 22.97
+    },
+    {
+      "index": 378,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 54.9,
+      "y": 150.211,
+      "z": 24.47
+    },
+    {
+      "index": 379,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 54.9,
+      "y": 150.211,
+      "z": 25.97
+    },
+    {
+      "index": 380,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 54.9,
+      "y": 150.211,
+      "z": 27.47
+    },
+    {
+      "index": 381,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 54.9,
+      "y": 151.711,
+      "z": 21.47
+    },
+    {
+      "index": 382,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 54.9,
+      "y": 151.711,
+      "z": 22.97
+    },
+    {
+      "index": 383,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 54.9,
+      "y": 151.711,
+      "z": 24.47
+    },
+    {
+      "index": 384,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 54.9,
+      "y": 151.711,
+      "z": 25.97
+    },
+    {
+      "index": 385,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 54.9,
+      "y": 151.711,
+      "z": 27.47
+    },
+    {
+      "index": 386,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 54.9,
+      "y": 153.211,
+      "z": 21.47
+    },
+    {
+      "index": 387,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 54.9,
+      "y": 153.211,
+      "z": 22.97
+    },
+    {
+      "index": 388,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 54.9,
+      "y": 153.211,
+      "z": 24.47
+    },
+    {
+      "index": 389,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 54.9,
+      "y": 153.211,
+      "z": 25.97
+    },
+    {
+      "index": 390,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 54.9,
+      "y": 153.211,
+      "z": 27.47
+    },
+    {
+      "index": 391,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 54.9,
+      "y": 153.211,
+      "z": 28.97
+    },
+    {
+      "index": 392,
+      "source_alpha_sphere_id": "pocket1:sphere:44",
+      "x": 54.9,
+      "y": 154.711,
+      "z": 21.47
+    },
+    {
+      "index": 393,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 54.9,
+      "y": 154.711,
+      "z": 22.97
+    },
+    {
+      "index": 394,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 54.9,
+      "y": 154.711,
+      "z": 24.47
+    },
+    {
+      "index": 395,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 54.9,
+      "y": 154.711,
+      "z": 25.97
+    },
+    {
+      "index": 396,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 54.9,
+      "y": 154.711,
+      "z": 27.47
+    },
+    {
+      "index": 397,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 54.9,
+      "y": 154.711,
+      "z": 28.97
+    },
+    {
+      "index": 398,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 54.9,
+      "y": 156.211,
+      "z": 21.47
+    },
+    {
+      "index": 399,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 54.9,
+      "y": 156.211,
+      "z": 22.97
+    },
+    {
+      "index": 400,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 54.9,
+      "y": 156.211,
+      "z": 24.47
+    },
+    {
+      "index": 401,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 54.9,
+      "y": 156.211,
+      "z": 25.97
+    },
+    {
+      "index": 402,
+      "source_alpha_sphere_id": "pocket1:sphere:100",
+      "x": 54.9,
+      "y": 156.211,
+      "z": 27.47
+    },
+    {
+      "index": 403,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 54.9,
+      "y": 156.211,
+      "z": 28.97
+    },
+    {
+      "index": 404,
+      "source_alpha_sphere_id": "pocket1:sphere:31",
+      "x": 54.9,
+      "y": 156.211,
+      "z": 30.47
+    },
+    {
+      "index": 405,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 54.9,
+      "y": 157.711,
+      "z": 21.47
+    },
+    {
+      "index": 406,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 54.9,
+      "y": 157.711,
+      "z": 22.97
+    },
+    {
+      "index": 407,
+      "source_alpha_sphere_id": "pocket1:sphere:13",
+      "x": 54.9,
+      "y": 157.711,
+      "z": 24.47
+    },
+    {
+      "index": 408,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 54.9,
+      "y": 157.711,
+      "z": 25.97
+    },
+    {
+      "index": 409,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 54.9,
+      "y": 157.711,
+      "z": 27.47
+    },
+    {
+      "index": 410,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 54.9,
+      "y": 157.711,
+      "z": 28.97
+    },
+    {
+      "index": 411,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 54.9,
+      "y": 157.711,
+      "z": 30.47
+    },
+    {
+      "index": 412,
+      "source_alpha_sphere_id": "pocket1:sphere:43",
+      "x": 54.9,
+      "y": 159.211,
+      "z": 21.47
+    },
+    {
+      "index": 413,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 54.9,
+      "y": 159.211,
+      "z": 22.97
+    },
+    {
+      "index": 414,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 54.9,
+      "y": 159.211,
+      "z": 24.47
+    },
+    {
+      "index": 415,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 54.9,
+      "y": 159.211,
+      "z": 25.97
+    },
+    {
+      "index": 416,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 54.9,
+      "y": 159.211,
+      "z": 27.47
+    },
+    {
+      "index": 417,
+      "source_alpha_sphere_id": "pocket1:sphere:12",
+      "x": 54.9,
+      "y": 159.211,
+      "z": 28.97
+    },
+    {
+      "index": 418,
+      "source_alpha_sphere_id": "pocket1:sphere:77",
+      "x": 54.9,
+      "y": 159.211,
+      "z": 30.47
+    },
+    {
+      "index": 419,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 54.9,
+      "y": 159.211,
+      "z": 31.97
+    },
+    {
+      "index": 420,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 54.9,
+      "y": 159.211,
+      "z": 33.47
+    },
+    {
+      "index": 421,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 54.9,
+      "y": 160.711,
+      "z": 24.47
+    },
+    {
+      "index": 422,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 54.9,
+      "y": 160.711,
+      "z": 28.97
+    },
+    {
+      "index": 423,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 54.9,
+      "y": 160.711,
+      "z": 30.47
+    },
+    {
+      "index": 424,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 54.9,
+      "y": 160.711,
+      "z": 31.97
+    },
+    {
+      "index": 425,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 54.9,
+      "y": 160.711,
+      "z": 33.47
+    },
+    {
+      "index": 426,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 54.9,
+      "y": 160.711,
+      "z": 34.97
+    },
+    {
+      "index": 427,
+      "source_alpha_sphere_id": "pocket1:sphere:78",
+      "x": 54.9,
+      "y": 162.211,
+      "z": 27.47
+    },
+    {
+      "index": 428,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 54.9,
+      "y": 162.211,
+      "z": 28.97
+    },
+    {
+      "index": 429,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 54.9,
+      "y": 162.211,
+      "z": 30.47
+    },
+    {
+      "index": 430,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 54.9,
+      "y": 162.211,
+      "z": 31.97
+    },
+    {
+      "index": 431,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 54.9,
+      "y": 162.211,
+      "z": 33.47
+    },
+    {
+      "index": 432,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 54.9,
+      "y": 162.211,
+      "z": 34.97
+    },
+    {
+      "index": 433,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 54.9,
+      "y": 163.711,
+      "z": 28.97
+    },
+    {
+      "index": 434,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 54.9,
+      "y": 163.711,
+      "z": 30.47
+    },
+    {
+      "index": 435,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 54.9,
+      "y": 163.711,
+      "z": 31.97
+    },
+    {
+      "index": 436,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 54.9,
+      "y": 163.711,
+      "z": 33.47
+    },
+    {
+      "index": 437,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 54.9,
+      "y": 163.711,
+      "z": 34.97
+    },
+    {
+      "index": 438,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 54.9,
+      "y": 165.211,
+      "z": 28.97
+    },
+    {
+      "index": 439,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 54.9,
+      "y": 165.211,
+      "z": 30.47
+    },
+    {
+      "index": 440,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 54.9,
+      "y": 165.211,
+      "z": 31.97
+    },
+    {
+      "index": 441,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 54.9,
+      "y": 165.211,
+      "z": 33.47
+    },
+    {
+      "index": 442,
+      "source_alpha_sphere_id": "pocket1:sphere:111",
+      "x": 56.4,
+      "y": 148.711,
+      "z": 22.97
+    },
+    {
+      "index": 443,
+      "source_alpha_sphere_id": "pocket1:sphere:111",
+      "x": 56.4,
+      "y": 148.711,
+      "z": 24.47
+    },
+    {
+      "index": 444,
+      "source_alpha_sphere_id": "pocket1:sphere:111",
+      "x": 56.4,
+      "y": 148.711,
+      "z": 25.97
+    },
+    {
+      "index": 445,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 56.4,
+      "y": 150.211,
+      "z": 22.97
+    },
+    {
+      "index": 446,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 56.4,
+      "y": 150.211,
+      "z": 24.47
+    },
+    {
+      "index": 447,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 56.4,
+      "y": 150.211,
+      "z": 25.97
+    },
+    {
+      "index": 448,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 56.4,
+      "y": 151.711,
+      "z": 22.97
+    },
+    {
+      "index": 449,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 56.4,
+      "y": 151.711,
+      "z": 24.47
+    },
+    {
+      "index": 450,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 56.4,
+      "y": 151.711,
+      "z": 25.97
+    },
+    {
+      "index": 451,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 56.4,
+      "y": 151.711,
+      "z": 27.47
+    },
+    {
+      "index": 452,
+      "source_alpha_sphere_id": "pocket1:sphere:44",
+      "x": 56.4,
+      "y": 153.211,
+      "z": 21.47
+    },
+    {
+      "index": 453,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 56.4,
+      "y": 153.211,
+      "z": 22.97
+    },
+    {
+      "index": 454,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 56.4,
+      "y": 153.211,
+      "z": 24.47
+    },
+    {
+      "index": 455,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 56.4,
+      "y": 153.211,
+      "z": 25.97
+    },
+    {
+      "index": 456,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 56.4,
+      "y": 153.211,
+      "z": 27.47
+    },
+    {
+      "index": 457,
+      "source_alpha_sphere_id": "pocket1:sphere:44",
+      "x": 56.4,
+      "y": 154.711,
+      "z": 21.47
+    },
+    {
+      "index": 458,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 56.4,
+      "y": 154.711,
+      "z": 22.97
+    },
+    {
+      "index": 459,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 56.4,
+      "y": 154.711,
+      "z": 24.47
+    },
+    {
+      "index": 460,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 56.4,
+      "y": 154.711,
+      "z": 25.97
+    },
+    {
+      "index": 461,
+      "source_alpha_sphere_id": "pocket1:sphere:43",
+      "x": 56.4,
+      "y": 156.211,
+      "z": 21.47
+    },
+    {
+      "index": 462,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 56.4,
+      "y": 156.211,
+      "z": 22.97
+    },
+    {
+      "index": 463,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 56.4,
+      "y": 156.211,
+      "z": 24.47
+    },
+    {
+      "index": 464,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 56.4,
+      "y": 156.211,
+      "z": 25.97
+    },
+    {
+      "index": 465,
+      "source_alpha_sphere_id": "pocket1:sphere:16",
+      "x": 56.4,
+      "y": 156.211,
+      "z": 27.47
+    },
+    {
+      "index": 466,
+      "source_alpha_sphere_id": "pocket1:sphere:43",
+      "x": 56.4,
+      "y": 157.711,
+      "z": 21.47
+    },
+    {
+      "index": 467,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 56.4,
+      "y": 157.711,
+      "z": 22.97
+    },
+    {
+      "index": 468,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 56.4,
+      "y": 157.711,
+      "z": 24.47
+    },
+    {
+      "index": 469,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 56.4,
+      "y": 157.711,
+      "z": 25.97
+    },
+    {
+      "index": 470,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 56.4,
+      "y": 159.211,
+      "z": 22.97
+    },
+    {
+      "index": 471,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 56.4,
+      "y": 159.211,
+      "z": 24.47
+    },
+    {
+      "index": 472,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 56.4,
+      "y": 159.211,
+      "z": 25.97
+    },
+    {
+      "index": 473,
+      "source_alpha_sphere_id": "pocket1:sphere:78",
+      "x": 56.4,
+      "y": 159.211,
+      "z": 30.47
+    },
+    {
+      "index": 474,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 56.4,
+      "y": 159.211,
+      "z": 31.97
+    },
+    {
+      "index": 475,
+      "source_alpha_sphere_id": "pocket1:sphere:74",
+      "x": 56.4,
+      "y": 159.211,
+      "z": 33.47
+    },
+    {
+      "index": 476,
+      "source_alpha_sphere_id": "pocket1:sphere:78",
+      "x": 56.4,
+      "y": 160.711,
+      "z": 28.97
+    },
+    {
+      "index": 477,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 56.4,
+      "y": 160.711,
+      "z": 30.47
+    },
+    {
+      "index": 478,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 56.4,
+      "y": 160.711,
+      "z": 31.97
+    },
+    {
+      "index": 479,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 56.4,
+      "y": 160.711,
+      "z": 33.47
+    },
+    {
+      "index": 480,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 56.4,
+      "y": 160.711,
+      "z": 34.97
+    },
+    {
+      "index": 481,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 56.4,
+      "y": 162.211,
+      "z": 28.97
+    },
+    {
+      "index": 482,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 56.4,
+      "y": 162.211,
+      "z": 30.47
+    },
+    {
+      "index": 483,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 56.4,
+      "y": 162.211,
+      "z": 31.97
+    },
+    {
+      "index": 484,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 56.4,
+      "y": 162.211,
+      "z": 33.47
+    },
+    {
+      "index": 485,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 56.4,
+      "y": 162.211,
+      "z": 34.97
+    },
+    {
+      "index": 486,
+      "source_alpha_sphere_id": "pocket1:sphere:77",
+      "x": 56.4,
+      "y": 163.711,
+      "z": 28.97
+    },
+    {
+      "index": 487,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 56.4,
+      "y": 163.711,
+      "z": 30.47
+    },
+    {
+      "index": 488,
+      "source_alpha_sphere_id": "pocket1:sphere:49",
+      "x": 56.4,
+      "y": 163.711,
+      "z": 31.97
+    },
+    {
+      "index": 489,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 56.4,
+      "y": 163.711,
+      "z": 33.47
+    },
+    {
+      "index": 490,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 56.4,
+      "y": 163.711,
+      "z": 34.97
+    },
+    {
+      "index": 491,
+      "source_alpha_sphere_id": "pocket1:sphere:77",
+      "x": 56.4,
+      "y": 165.211,
+      "z": 30.47
+    },
+    {
+      "index": 492,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 56.4,
+      "y": 165.211,
+      "z": 31.97
+    },
+    {
+      "index": 493,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 56.4,
+      "y": 165.211,
+      "z": 33.47
+    },
+    {
+      "index": 494,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 57.9,
+      "y": 151.711,
+      "z": 24.47
+    },
+    {
+      "index": 495,
+      "source_alpha_sphere_id": "pocket1:sphere:102",
+      "x": 57.9,
+      "y": 153.211,
+      "z": 24.47
+    },
+    {
+      "index": 496,
+      "source_alpha_sphere_id": "pocket1:sphere:89",
+      "x": 57.9,
+      "y": 154.711,
+      "z": 22.97
+    },
+    {
+      "index": 497,
+      "source_alpha_sphere_id": "pocket1:sphere:89",
+      "x": 57.9,
+      "y": 154.711,
+      "z": 24.47
+    },
+    {
+      "index": 498,
+      "source_alpha_sphere_id": "pocket1:sphere:91",
+      "x": 57.9,
+      "y": 156.211,
+      "z": 22.97
+    },
+    {
+      "index": 499,
+      "source_alpha_sphere_id": "pocket1:sphere:43",
+      "x": 57.9,
+      "y": 156.211,
+      "z": 24.47
+    },
+    {
+      "index": 500,
+      "source_alpha_sphere_id": "pocket1:sphere:43",
+      "x": 57.9,
+      "y": 157.711,
+      "z": 22.97
+    },
+    {
+      "index": 501,
+      "source_alpha_sphere_id": "pocket1:sphere:15",
+      "x": 57.9,
+      "y": 157.711,
+      "z": 24.47
+    },
+    {
+      "index": 502,
+      "source_alpha_sphere_id": "pocket1:sphere:74",
+      "x": 57.9,
+      "y": 160.711,
+      "z": 30.47
+    },
+    {
+      "index": 503,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 57.9,
+      "y": 160.711,
+      "z": 31.97
+    },
+    {
+      "index": 504,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 57.9,
+      "y": 160.711,
+      "z": 33.47
+    },
+    {
+      "index": 505,
+      "source_alpha_sphere_id": "pocket1:sphere:94",
+      "x": 57.9,
+      "y": 162.211,
+      "z": 28.97
+    },
+    {
+      "index": 506,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 57.9,
+      "y": 162.211,
+      "z": 30.47
+    },
+    {
+      "index": 507,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 57.9,
+      "y": 162.211,
+      "z": 31.97
+    },
+    {
+      "index": 508,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 57.9,
+      "y": 162.211,
+      "z": 33.47
+    },
+    {
+      "index": 509,
+      "source_alpha_sphere_id": "pocket1:sphere:77",
+      "x": 57.9,
+      "y": 163.711,
+      "z": 30.47
+    },
+    {
+      "index": 510,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 57.9,
+      "y": 163.711,
+      "z": 31.97
+    },
+    {
+      "index": 511,
+      "source_alpha_sphere_id": "pocket1:sphere:73",
+      "x": 57.9,
+      "y": 163.711,
+      "z": 33.47
+    }
+  ]
+}

@@ -1,0 +1,3985 @@
+{
+  "metrics": [
+    {
+      "accepted": false,
+      "druggability_score": 0.981,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 4,
+          "recall": 1.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 4,
+          "recall": 1.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": 0.3448275862068966,
+      "fpocket_native_rank": 1,
+      "fpocket_score": -1.0,
+      "jaccard": 0.20833333333333334,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 1,
+      "matched_article_fraction": 1.0,
+      "matched_article_ids": [
+        "maob-1s3e-article-0004"
+      ],
+      "matched_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ],
+      "matched_residue_count": 5,
+      "metric_unavailable_reasons": {},
+      "pocket_id": "pocket1",
+      "pocket_only_residue_count": 19,
+      "pocket_residue_count": 24,
+      "precision": 0.20833333333333334,
+      "rankable": true,
+      "recall": 1.0,
+      "rejection_reason": "jaccard_below_threshold",
+      "unmatched_mapped_literature_residues": []
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.98,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 4,
+          "recall": 1.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 4,
+          "recall": 1.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": 0.33333333333333337,
+      "fpocket_native_rank": 2,
+      "fpocket_score": -1.0,
+      "jaccard": 0.2,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 1,
+      "matched_article_fraction": 1.0,
+      "matched_article_ids": [
+        "maob-1s3e-article-0004"
+      ],
+      "matched_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ],
+      "matched_residue_count": 5,
+      "metric_unavailable_reasons": {},
+      "pocket_id": "pocket2",
+      "pocket_only_residue_count": 20,
+      "pocket_residue_count": 25,
+      "precision": 0.2,
+      "rankable": true,
+      "recall": 1.0,
+      "rejection_reason": "jaccard_below_threshold",
+      "unmatched_mapped_literature_residues": []
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.327,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 3,
+      "fpocket_score": 0.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket3",
+      "pocket_only_residue_count": 16,
+      "pocket_residue_count": 16,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.028,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 1,
+          "recall": 0.25,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 1,
+          "recall": 0.25,
+          "unavailable_reason": null
+        }
+      },
+      "f1": 0.09523809523809523,
+      "fpocket_native_rank": 4,
+      "fpocket_score": 0.0,
+      "jaccard": 0.05,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 1,
+      "matched_article_fraction": 1.0,
+      "matched_article_ids": [
+        "maob-1s3e-article-0004"
+      ],
+      "matched_literature_residues": [
+        "maob-1s3e:TYR188"
+      ],
+      "matched_residue_count": 1,
+      "metric_unavailable_reasons": {},
+      "pocket_id": "pocket4",
+      "pocket_only_residue_count": 15,
+      "pocket_residue_count": 16,
+      "precision": 0.0625,
+      "rankable": true,
+      "recall": 0.2,
+      "rejection_reason": "jaccard_below_threshold",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.032,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 1,
+          "recall": 0.25,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 1,
+          "recall": 0.25,
+          "unavailable_reason": null
+        }
+      },
+      "f1": 0.09523809523809523,
+      "fpocket_native_rank": 5,
+      "fpocket_score": 0.0,
+      "jaccard": 0.05,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 1,
+      "matched_article_fraction": 1.0,
+      "matched_article_ids": [
+        "maob-1s3e-article-0004"
+      ],
+      "matched_literature_residues": [
+        "maob-1s3e:TYR188"
+      ],
+      "matched_residue_count": 1,
+      "metric_unavailable_reasons": {},
+      "pocket_id": "pocket5",
+      "pocket_only_residue_count": 15,
+      "pocket_residue_count": 16,
+      "precision": 0.0625,
+      "rankable": true,
+      "recall": 0.2,
+      "rejection_reason": "jaccard_below_threshold",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 6,
+      "fpocket_score": 3.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket6",
+      "pocket_only_residue_count": 9,
+      "pocket_residue_count": 9,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.003,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 7,
+      "fpocket_score": -2.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket7",
+      "pocket_only_residue_count": 19,
+      "pocket_residue_count": 19,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.0,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 8,
+      "fpocket_score": 3.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket8",
+      "pocket_only_residue_count": 9,
+      "pocket_residue_count": 9,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 9,
+      "fpocket_score": 0.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket9",
+      "pocket_only_residue_count": 11,
+      "pocket_residue_count": 11,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 1,
+          "recall": 0.25,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 1,
+          "recall": 0.25,
+          "unavailable_reason": null
+        }
+      },
+      "f1": 0.14285714285714285,
+      "fpocket_native_rank": 10,
+      "fpocket_score": -1.0,
+      "jaccard": 0.07692307692307693,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 1,
+      "matched_article_fraction": 1.0,
+      "matched_article_ids": [
+        "maob-1s3e-article-0004"
+      ],
+      "matched_literature_residues": [
+        "maob-1s3e:GLU84"
+      ],
+      "matched_residue_count": 1,
+      "metric_unavailable_reasons": {},
+      "pocket_id": "pocket10",
+      "pocket_only_residue_count": 8,
+      "pocket_residue_count": 9,
+      "precision": 0.1111111111111111,
+      "rankable": true,
+      "recall": 0.2,
+      "rejection_reason": "jaccard_below_threshold",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.003,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 11,
+      "fpocket_score": 0.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket11",
+      "pocket_only_residue_count": 15,
+      "pocket_residue_count": 15,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 1,
+          "recall": 0.25,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 1,
+          "recall": 0.25,
+          "unavailable_reason": null
+        }
+      },
+      "f1": 0.14285714285714285,
+      "fpocket_native_rank": 12,
+      "fpocket_score": -1.0,
+      "jaccard": 0.07692307692307693,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 1,
+      "matched_article_fraction": 1.0,
+      "matched_article_ids": [
+        "maob-1s3e-article-0004"
+      ],
+      "matched_literature_residues": [
+        "maob-1s3e:GLU84"
+      ],
+      "matched_residue_count": 1,
+      "metric_unavailable_reasons": {},
+      "pocket_id": "pocket12",
+      "pocket_only_residue_count": 8,
+      "pocket_residue_count": 9,
+      "precision": 0.1111111111111111,
+      "rankable": true,
+      "recall": 0.2,
+      "rejection_reason": "jaccard_below_threshold",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.0,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 13,
+      "fpocket_score": 0.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket13",
+      "pocket_only_residue_count": 10,
+      "pocket_residue_count": 10,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 14,
+      "fpocket_score": 1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket14",
+      "pocket_only_residue_count": 7,
+      "pocket_residue_count": 7,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.139,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 15,
+      "fpocket_score": 1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket15",
+      "pocket_only_residue_count": 19,
+      "pocket_residue_count": 19,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.002,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 16,
+      "fpocket_score": 0.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket16",
+      "pocket_only_residue_count": 11,
+      "pocket_residue_count": 11,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.013,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 17,
+      "fpocket_score": 0.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket17",
+      "pocket_only_residue_count": 15,
+      "pocket_residue_count": 15,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.476,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 18,
+      "fpocket_score": 2.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket18",
+      "pocket_only_residue_count": 21,
+      "pocket_residue_count": 21,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 19,
+      "fpocket_score": -2.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket19",
+      "pocket_only_residue_count": 7,
+      "pocket_residue_count": 7,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 20,
+      "fpocket_score": 1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket20",
+      "pocket_only_residue_count": 7,
+      "pocket_residue_count": 7,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.002,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 21,
+      "fpocket_score": 0.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket21",
+      "pocket_only_residue_count": 13,
+      "pocket_residue_count": 13,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 22,
+      "fpocket_score": -1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket22",
+      "pocket_only_residue_count": 5,
+      "pocket_residue_count": 5,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 23,
+      "fpocket_score": -2.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket23",
+      "pocket_only_residue_count": 7,
+      "pocket_residue_count": 7,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.003,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 24,
+      "fpocket_score": -2.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket24",
+      "pocket_only_residue_count": 19,
+      "pocket_residue_count": 19,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.004,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 25,
+      "fpocket_score": -1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket25",
+      "pocket_only_residue_count": 7,
+      "pocket_residue_count": 7,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.003,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 26,
+      "fpocket_score": -1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket26",
+      "pocket_only_residue_count": 7,
+      "pocket_residue_count": 7,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.002,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 27,
+      "fpocket_score": 0.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket27",
+      "pocket_only_residue_count": 13,
+      "pocket_residue_count": 13,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 28,
+      "fpocket_score": -2.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket28",
+      "pocket_only_residue_count": 6,
+      "pocket_residue_count": 6,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 1,
+          "recall": 0.25,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 1,
+          "recall": 0.25,
+          "unavailable_reason": null
+        }
+      },
+      "f1": 0.15384615384615385,
+      "fpocket_native_rank": 29,
+      "fpocket_score": -1.0,
+      "jaccard": 0.08333333333333333,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 1,
+      "matched_article_fraction": 1.0,
+      "matched_article_ids": [
+        "maob-1s3e-article-0004"
+      ],
+      "matched_literature_residues": [
+        "maob-1s3e:GLU84"
+      ],
+      "matched_residue_count": 1,
+      "metric_unavailable_reasons": {},
+      "pocket_id": "pocket29",
+      "pocket_only_residue_count": 7,
+      "pocket_residue_count": 8,
+      "precision": 0.125,
+      "rankable": true,
+      "recall": 0.2,
+      "rejection_reason": "jaccard_below_threshold",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 30,
+      "fpocket_score": 0.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket30",
+      "pocket_only_residue_count": 4,
+      "pocket_residue_count": 4,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 31,
+      "fpocket_score": 0.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket31",
+      "pocket_only_residue_count": 11,
+      "pocket_residue_count": 11,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 32,
+      "fpocket_score": 1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket32",
+      "pocket_only_residue_count": 9,
+      "pocket_residue_count": 9,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 33,
+      "fpocket_score": -2.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket33",
+      "pocket_only_residue_count": 6,
+      "pocket_residue_count": 6,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.0,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 34,
+      "fpocket_score": 1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket34",
+      "pocket_only_residue_count": 6,
+      "pocket_residue_count": 6,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.0,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 35,
+      "fpocket_score": 1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket35",
+      "pocket_only_residue_count": 6,
+      "pocket_residue_count": 6,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 36,
+      "fpocket_score": 0.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket36",
+      "pocket_only_residue_count": 11,
+      "pocket_residue_count": 11,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.0,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 37,
+      "fpocket_score": -1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket37",
+      "pocket_only_residue_count": 9,
+      "pocket_residue_count": 9,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.025,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 38,
+      "fpocket_score": 2.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket38",
+      "pocket_only_residue_count": 11,
+      "pocket_residue_count": 11,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 39,
+      "fpocket_score": 1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket39",
+      "pocket_only_residue_count": 6,
+      "pocket_residue_count": 6,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.002,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 40,
+      "fpocket_score": 3.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket40",
+      "pocket_only_residue_count": 18,
+      "pocket_residue_count": 18,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.0,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 41,
+      "fpocket_score": 2.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket41",
+      "pocket_only_residue_count": 5,
+      "pocket_residue_count": 5,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 1,
+          "recall": 0.25,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 1,
+          "recall": 0.25,
+          "unavailable_reason": null
+        }
+      },
+      "f1": 0.15384615384615385,
+      "fpocket_native_rank": 42,
+      "fpocket_score": -1.0,
+      "jaccard": 0.08333333333333333,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 1,
+      "matched_article_fraction": 1.0,
+      "matched_article_ids": [
+        "maob-1s3e-article-0004"
+      ],
+      "matched_literature_residues": [
+        "maob-1s3e:GLU84"
+      ],
+      "matched_residue_count": 1,
+      "metric_unavailable_reasons": {},
+      "pocket_id": "pocket42",
+      "pocket_only_residue_count": 7,
+      "pocket_residue_count": 8,
+      "precision": 0.125,
+      "rankable": true,
+      "recall": 0.2,
+      "rejection_reason": "jaccard_below_threshold",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 43,
+      "fpocket_score": 1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket43",
+      "pocket_only_residue_count": 9,
+      "pocket_residue_count": 9,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.002,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 44,
+      "fpocket_score": 3.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket44",
+      "pocket_only_residue_count": 18,
+      "pocket_residue_count": 18,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.0,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 45,
+      "fpocket_score": -1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket45",
+      "pocket_only_residue_count": 5,
+      "pocket_residue_count": 5,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.041,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 46,
+      "fpocket_score": 2.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket46",
+      "pocket_only_residue_count": 12,
+      "pocket_residue_count": 12,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.0,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 47,
+      "fpocket_score": -1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket47",
+      "pocket_only_residue_count": 5,
+      "pocket_residue_count": 5,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.0,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 48,
+      "fpocket_score": 2.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket48",
+      "pocket_only_residue_count": 5,
+      "pocket_residue_count": 5,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.0,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 49,
+      "fpocket_score": -1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket49",
+      "pocket_only_residue_count": 6,
+      "pocket_residue_count": 6,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.0,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 50,
+      "fpocket_score": 0.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket50",
+      "pocket_only_residue_count": 8,
+      "pocket_residue_count": 8,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.001,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 51,
+      "fpocket_score": 0.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket51",
+      "pocket_only_residue_count": 4,
+      "pocket_residue_count": 4,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.0,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 52,
+      "fpocket_score": 1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket52",
+      "pocket_only_residue_count": 9,
+      "pocket_residue_count": 9,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    },
+    {
+      "accepted": false,
+      "druggability_score": 0.0,
+      "evidence_subgroups": {
+        "catalytic_functional": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "crystallographic": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "ligand_contact": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        },
+        "multi_article_ge2": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "multi_article_ge3": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "mutagenesis": {
+          "available_mapped_residues": 0,
+          "matched_residues": 0,
+          "recall": null,
+          "unavailable_reason": "no_mapped_residues_in_subgroup"
+        },
+        "primary_experimental": {
+          "available_mapped_residues": 4,
+          "matched_residues": 0,
+          "recall": 0.0,
+          "unavailable_reason": null
+        }
+      },
+      "f1": null,
+      "fpocket_native_rank": 53,
+      "fpocket_score": 1.0,
+      "jaccard": 0.0,
+      "mapped_literature_residue_count": 5,
+      "matched_article_count": 0,
+      "matched_article_fraction": 0.0,
+      "matched_article_ids": [],
+      "matched_literature_residues": [],
+      "matched_residue_count": 0,
+      "metric_unavailable_reasons": {
+        "f1": "precision_plus_recall_is_zero"
+      },
+      "pocket_id": "pocket53",
+      "pocket_only_residue_count": 9,
+      "pocket_residue_count": 9,
+      "precision": 0.0,
+      "rankable": false,
+      "recall": 0.0,
+      "rejection_reason": "no_matching_literature_residues",
+      "unmatched_mapped_literature_residues": [
+        "maob-1s3e:CYS172",
+        "maob-1s3e:GLU84",
+        "maob-1s3e:ILE199",
+        "maob-1s3e:TYR188",
+        "maob-1s3e:TYR398"
+      ]
+    }
+  ]
+}

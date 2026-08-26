@@ -1,0 +1,1360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Dual Reversible Coumarin Inhibitors Mutually Bound to Monoamine Oxidase B and Acetylcholinesterase Crystal Structures</title>
+				<funder ref="#_U55bAgf">
+					<orgName type="full">European Community&apos;s Seventh Framework Programme</orgName>
+				</funder>
+				<funder ref="#_sECHuVv">
+					<orgName type="full">Fondazione Cariplo</orgName>
+				</funder>
+				<funder ref="#_UdHXk76">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_3KC2rGQ">
+					<orgName type="full">Italian Ministry of Education, University and Research (MIUR</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">European Synchrotron Radiation Facility</orgName>
+					<orgName type="abbreviated">ESRF</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2026-08-22">22 August 2026</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Fredrik</forename><surname>Ekström</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Andrea</forename><surname>Gottinger</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Nina</forename><surname>Forsgren</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Marco</forename><surname>Catto</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Luca</forename><forename type="middle">G</forename><surname>Iacovino</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Leonardo</forename><surname>Pisani</surname></persName>
+							<email>leonardo.pisani@uniba.it</email>
+						</author>
+						<author>
+							<persName><forename type="first">Claudia</forename><surname>Binda</surname></persName>
+							<email>claudia.binda@unipv.it</email>
+						</author>
+						<author>
+							<persName><forename type="first">Med</forename><surname>Acs</surname></persName>
+						</author>
+						<author>
+							<persName><surname>Chem</surname></persName>
+						</author>
+						<author>
+							<persName><surname>Lett</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>XXX, XXX-XXX</roleName><surname>Xxxx</surname></persName>
+						</author>
+						<author>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Biology and Biotechnology</orgName>
+								<orgName type="institution">University of Pavia</orgName>
+								<address>
+									<postCode>27100</postCode>
+									<settlement>Pavia</settlement>
+									<country>Italy;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Pharmacy-Pharmaceutical Sciences</orgName>
+								<orgName type="institution">University of Bari &quot;Aldo Moro&quot;</orgName>
+								<address>
+									<postCode>70125</postCode>
+									<settlement>Bari</settlement>
+									<country>Italy;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Biology and Biotechnology</orgName>
+								<orgName type="laboratory">Andrea Gottinger</orgName>
+								<orgName type="institution" key="instit1">Swedish Defence Research Agency</orgName>
+								<orgName type="institution" key="instit2">CBRN Defence and Security</orgName>
+								<address>
+									<postCode>901 82</postCode>
+									<settlement>Umeå</settlement>
+									<country key="SE">Sweden</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff3">
+								<orgName type="institution">University of Pavia</orgName>
+								<address>
+									<postCode>27100</postCode>
+									<settlement>Pavia</settlement>
+									<country key="IT">Italy</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Pharmacy-Pharmaceutical Sciences</orgName>
+								<orgName type="institution" key="instit1">Swedish Defence Research Agency</orgName>
+								<orgName type="institution" key="instit2">CBRN Defence and Security</orgName>
+								<address>
+									<postCode>901 82</postCode>
+									<settlement>Umeå</settlement>
+									<country key="SE">Sweden</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff5">
+								<orgName type="department">Department of Biology and Biotechnology</orgName>
+								<orgName type="institution">University of Bari &quot;Aldo Moro&quot;</orgName>
+								<address>
+									<postCode>70125</postCode>
+									<settlement>Bari</settlement>
+									<country>Italy;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff6">
+								<orgName type="department">FoRx Therapeutics AG</orgName>
+								<orgName type="institution">University of Pavia</orgName>
+								<address>
+									<postCode>27100</postCode>
+									<settlement>Pavia</settlement>
+									<country>Italy;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff7">
+								<orgName type="institution">Novartis Pharma AG</orgName>
+								<address>
+									<addrLine>WSJ-350.3.04 Lichtstrasse 35</addrLine>
+									<postCode>4056</postCode>
+									<settlement>Basel</settlement>
+									<country key="CH">Switzerland</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Dual Reversible Coumarin Inhibitors Mutually Bound to Monoamine Oxidase B and Acetylcholinesterase Crystal Structures</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2026-08-22">22 August 2026</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">8D9F44122F9A1BF05337D304025619D0</idno>
+					<idno type="DOI">10.1021/acsmedchemlett.2c00001</idno>
+					<note type="submission">Received: January 3, 2022 Accepted: February 15, 2022</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-08-26T01:38+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Monoamine oxidase</term>
+					<term>Acetylcholinesterase</term>
+					<term>Multitarget inhibitor</term>
+					<term>Tight-binding</term>
+					<term>Alzheimer&apos;s disease</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Multitarget directed ligands (MTDLs) represent a promising frontier in tackling the complexity of multifactorial pathologies. The synergistic inhibition of monoamine oxidase B (MAO B) and acetylcholinesterase (AChE) is believed to provide a potentiated effect in the treatment of Alzheimer's disease. Among previously reported micromolar or sub-micromolar coumarinbearing dual inhibitors, compound 1 returned a tight-binding inhibition of MAO B (K i = 4.5 μM) and a +5.5 °C increase in the enzyme T m value. Indeed, the X-ray crystal structure revealed that binding of 1 produces unforeseen conformational changes at the MAO B entrance cavity. Interestingly, 1 showed great shape complementarity with the AChE enzymatic gorge, being deeply buried from the catalytic anionic subsite (CAS) to the peripheral anionic subsite (PAS) and causing significant structural changes in the active site. These findings provide structural templates for further development of dual MAO B and AChE inhibitors.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>P olypharmacological protocols that are based on drug cocktails have entered the clinical practice to treat complex pathological conditions such as cancer <ref type="bibr" target="#b2">1</ref> and cardiovascular diseases, <ref type="bibr">2</ref> whose onset and progression build on multiple molecular mechanisms. A multifaceted landscape of cellular processes is shared by many neurodegenerative diseases (NDs), such as oxidative stress, biometals imbalance, protein misfolding, and aggregation that have been observed in brains affected by Alzheimer's (AD) or Parkinson's disease (PD). <ref type="bibr" target="#b4">3,</ref><ref type="bibr" target="#b5">4</ref> Unfortunately, despite huge efforts engaging several potential drug targets, no curative treatment has been made available thus far. <ref type="bibr" target="#b6">5,</ref><ref type="bibr" target="#b7">6</ref> In the last two decades, medicinal chemistry programs focused on NDs shifted from the wellestablished "one drug-one target" paradigm to the attractive and promising multitarget directed ligands (MTDLs) strategy. <ref type="bibr" target="#b8">7,</ref><ref type="bibr" target="#b9">8</ref> Multipotent drugs, ideally not promiscuous <ref type="bibr" target="#b10">9</ref> and intentionally designed to modulate at least two relevant targets, <ref type="bibr" target="#b11">10,</ref><ref type="bibr" target="#b12">11</ref> may benefit from additive and/or synergistic activities. The choice of networked targets is a crucial step to be addressed by phenotypic screening, system biology, and in silico technologies. A web-based survey of scientific literature revealed the impact of multitargeting drugs as a topic growing at exponential rate in more recent years.</p><p>Within the plethora of unpaired neuronal mechanisms proposed as druggable targets for AD, <ref type="bibr" target="#b13">12</ref> the discovery of ladostigil <ref type="bibr" target="#b14">13</ref> signed a milestone in studying the dual-targeting inhibition of acetylcholinesterase (AChE) and monoamine oxidases (MAOs). This dual-acting prototype inhibitor was endowed with a covalent mechanism of action (pseudoirreversible for AChE, irreversible for MAO). Two decades after the launch of ladostigil, AChE/MAO is still one of the most relevant target combinations, addressed with both covalent and reversible inhibitors proposed to combat AD.</p><p>AChE regulates cholinergic transmission at the synaptic levels by hydrolyzing the neurotransmitter acetylcholine (ACh). Actually, AD treatment mainly involves the administration of orally active AChE inhibitors exerting merely palliative, symptomatic relief. <ref type="bibr" target="#b15">14</ref> Monoamine oxidases A and B (MAO A and B) are enzymes cleaving the C α -N bond of several arylalkylamines (including xenobiotics and neurotransmitters such as dopamine) upon a FAD-dependent oxidative deamination reaction. <ref type="bibr" target="#b16">15</ref> MAO A and B are validated drug targets for depression and for PD, respectively, whereas, more recently, a renewed interest in these enzymes arose from their role in cardiac senescence <ref type="bibr" target="#b17">16</ref> and other age-related disorders, as for AD. <ref type="bibr" target="#b18">[17]</ref><ref type="bibr" target="#b19">[18]</ref><ref type="bibr" target="#b20">[19]</ref> Over the years, much attention has been given to both AChE and MAO B in the context of dual-target inhibitors for AD treatment, as inferred by the number of X-ray crystallographic structures retrieved within the Protein Data Bank (PDB) comprising apo states and binary complexes (from different species in the case of AChE) with covalent or reversible inhibitors. However, few X-ray structures described the binding mode of multimodal compounds targeting MAO B (covalently) or AChE (reversibly), whereas to our knowledge this is the first study reporting the binding poses of two dual reversible coumarin-based AChE-MAO B inhibitors (1 and 2, Figure <ref type="figure" target="#fig_0">1</ref>) <ref type="bibr" target="#b21">20,</ref><ref type="bibr" target="#b23">21</ref> on the crystal structures of both enzymes.</p><p>Coumarin is a nature-inspired, privileged scaffold that has been differently decorated in the search of single-and multitargeting inhibitors of AChE and MAO by several research groups. <ref type="bibr" target="#b24">[22]</ref><ref type="bibr" target="#b25">[23]</ref><ref type="bibr">[24]</ref> Both 1 and 2 (racemic mixture or enantiopure samples) were previously identified as dualtargeting hits by some of us. As for coumarin 1, a design-in approach inspired the introduction of the pendant Nmethylbenzylamine moiety to the 7-benzyloxycoumarin framework (known as MAO B hitter) with the aim of improving AChE inhibition. <ref type="bibr" target="#b21">20</ref> Compound 2 was discovered by hybridizing the coumarin nucleus with the donepezil-based Nbenzylpiperidine template. <ref type="bibr" target="#b23">21</ref> For all inhibitors, by using commercial sources of MAO and AChE enzymes, the IC 50 values were in the micromolar or sub-micromolar range (Table <ref type="table" target="#tab_0">1</ref>). This observation prompted us to investigate in more detail the inhibition mechanism and binding mode of 1 and 2 relative to their dual enzyme targets using purified recombinant forms of human MAO B and mouse AChE. The latter shares 88% sequence identity with the human enzyme. <ref type="bibr" target="#b26">25</ref> In our contribution to the field, we reported the crystal structure complexes with human MAO B of single-targeting compounds. <ref type="bibr" target="#b27">26</ref> Therefore, we first undertook a thorough kinetic analysis of MAO B inhibition by 1 and 2 to provide a comparative evaluation. Recombinant human MAO B was expressed in Pichia pastoris and purified as detergentsolubilized samples. <ref type="bibr" target="#b28">27</ref> We performed steady-state kinetic measurements to determine the K i values of these compounds by using the time-course spectrophotometric horseradishperoxidase-coupled assay and benzylamine as substrate. Initial velocity values measured at different substrate and inhibitor concentrations were fitted to the Michaelis-Menten equation by the program GraphPad Prism 5. For 1, (±)-2, (-)-2, and   (+)-2 the best fit (i.e., yielding a R 2 value proximal to 1.0) was obtained with a competitive inhibition model. The K i values of (±)-2, (-)-2, and (+)-2 were all in the sub-micromolar range with (+)-2 giving the lowest value (0.093 μM), which is in agreement with the previously determined IC 50 values (Table <ref type="table" target="#tab_0">1</ref>). In the case of inhibitor 1, it was observed that each assay measurement (absorbance as a function of time) featured a profile displaying a short window of linearity and reaching a plateau in few minutes, which was uncommon for MAO B and was not detected for compounds 2 (racemate and enantiomers). To probe whether this effect might be related to a tight-binding mode of inhibition previously observed with chromone inhibitors, <ref type="bibr" target="#b29">28</ref> we measured IC 50 values at different enzyme concentrations (at 0.333 mM benzylamine substrate concentration) following well-established protocols <ref type="bibr" target="#b30">29</ref> and using the same spectrophotometric assay employed for K i determination. Indeed, a linear increase of IC 50 values was observed (Figure <ref type="figure" target="#fig_1">2A</ref>) indicating that 1 is a competitive tightbinding inhibitor of MAO B. An analogous experiment carried out with (±)-2 revealed that IC 50 values are not significantly influenced by enzyme concentration, suggesting that this compound is a purely competitive inhibitor (data not shown). Next, to determine an accurate tight-binding K i value for 1, we plotted the ratio between v i and v 0 initial enzyme velocities as a function of the inhibitor concentration (Figure <ref type="figure" target="#fig_1">2B</ref>). We fitted the data to the Morrison equation <ref type="bibr" target="#b30">29</ref> (eq 1): = -[ ] + [ ] + -[ ] + [ ] + -[ ][ ] [ ] v v K K 1 ( E I ) ( E I ) 4 E I 2 E i 0 i app i app 2</p><p>where v i and v 0 are the initial velocity with and without inhibitor 1, respectively, whereas [E] is enzyme concentration and [I] is inhibitor concentration. The term K i app is the apparent inhibition constant that was used to determine the real inhibition constant (K i ) for competitive tight-binding of inhibitor 1 (4.5 μM, Table <ref type="table" target="#tab_0">1</ref>) by using eq 2:  The tight-binding K i for inhibitor 1 is one order of magnitude higher than that initially obtained by fitting the data to the Michaelis-Menten equation for competitive inhibition (0.77 μM). As many tight-binding inhibitors are known to feature a slow onset of inhibition that may be significantly affected by the presence of the enzyme substrate, we investigated the binding mode of these dual-target ligands by biophysical approaches. We carried out a thermal-shift assay to probe the thermostability of MAO B in the presence of the inhibitors compared to the free enzyme by using a TychoTMNT.6 system (NanoTemper Technologies GmbH). The measurements follow the unfolding process of proteins by detecting the intrinsic fluorescence of aromatic residues, rather than using dyes that proved unsuccessful for membrane proteins including MAO B. By using this approach, we determined the melting temperature (T m ) values, which are 56.7 ± 0.2 °C for the free enzyme and 62.2 ± 0.1, 57.7 ± 0.1, and 58.6 ± 0.1 °C for inhibitors 1, (+)-2, and (-)-2, respectively (Figure <ref type="figure" target="#fig_2">3</ref>). Therefore, all ligands had a stabilizing effect by increasing the enzyme T m but 1 determined a remarkable +5.5 °C shift, which was in agreement with its tight-binding inhibition mechanism.</p><formula xml:id="formula_1">= + [ ] K K K 1 S i app i m i k j j j j j y { z z z z z (<label>2</label></formula><formula xml:id="formula_2">)</formula><p>Crystallographic studies were carried out to unravel the binding mode of the dual-target inhibitors to human MAO B. The structures of MAO B in complex with 1 and (+)-2 were solved at 2.3 and 2.1 Å resolution, respectively (Figure <ref type="figure" target="#fig_3">4</ref> and   Active site residues are colored accordingly to highlight structural differences (oxygen and nitrogen atoms are in red and blue, respectively, as in the previous figures). For the sake of clarity, water molecules were removed.</p><p>Table <ref type="table" target="#tab_1">2</ref>). The (+)-2 enantiomer was selected because it displayed a slightly lower K i with respect to the (-) analogue and the racemic mixture. No significant differences between chain A and chain B present in the asymmetric unit of either structures were observed (rmsd values for the C α atoms between the two chains are 0.26 and 0.28 Å for the structures in complex with 1 and (+)-2, respectively). In the case of the MAO B-(+)-2 complex, the electron density of the inhibitor piperidine ring was slightly better in monomer B with respect to A although the general conformation of the inhibitor bound to the enzyme active site was the same. We will henceforth refer to monomer A for the description of the structures.</p><p>The electron density map of both structures was of good quality and allowed us to unambiguously identify the position of inhibitors 1 and (+)-2 in the hydrophobic cavity of MAO B (Figure <ref type="figure" target="#fig_3">4B</ref> and <ref type="figure">C</ref>). The coumarin moiety is bound in front of the flavin ring with the coumarin lactone-group pointing upward in proximity of Phe343 and Lys296. In the structure of MAO B in complex with 1, the hydroxymethyl substituent at C4 lies between the Tyr398-Tyr435 pair forming the "aromatic sandwich" found in other flavin-dependent amine oxidases. <ref type="bibr" target="#b31">31</ref> Instead, (+)-2 binds slightly more distant from the flavin, in the exact position found for the coumarin inhibitors previously studied by our group (Figure <ref type="figure" target="#fig_5">5</ref>). This is likely due to the length of 1 and its peculiar binding mode to MAO B active site. The bis-N-benzylamine moiety is wedged into a pocket of the entrance cavity adopting a hook conformation that was never observed in other MAO B structures (Figure <ref type="figure" target="#fig_3">4B</ref>). This binding mode induce significant structural adjustments of the residues lining this portion of the active site (Figure <ref type="figure" target="#fig_5">5</ref>). Phe103 and Trp119, which belong to the surface loop giving access to the enzyme cavity, are displaced by the terminal aromatic ring of 1, and, in turn, the side chains of His115 and Leu164 adopt a different conformation. As a result, the shape of the cavity, whose plasticity has been so far limited to the open/closed switch of Ile199 leading to the bipartite architecture of the MAO B active site, <ref type="bibr" target="#b32">32</ref> is in this case conserved in proximity of the flavin but significantly transformed nearby the protein surface (Figure <ref type="figure" target="#fig_3">4B</ref>). Compound (+)-2 binds similarly to the previously studied coumarin inhibitors (Figure <ref type="figure" target="#fig_5">5</ref>). Unfortunately, no clear electron density was observed for the terminal aromatic ring of (+)-2 that, together with the piperidine ring, forms the donepezil-inspired moiety targeting AChE. The possibility that the inhibitor was previously oxidized by the enzyme at the tertiary amino group was ruled out by high resolution mass analysis (Q-TOF, data not shown), which suggests that this part of the inhibitor molecule is disordered. In addition, the exact configuration of the chiral center within the piperidine ring could not be determined because the electron density is compatible with either R or S. We tentatively modeled the inhibitor in the R configuration because it corresponds to the best fit with the ring in chair conformation.</p><p>The IC 50 values for 1, (+)-2, and (-)-2, which were also measured on purified mouse AChE (Table <ref type="table" target="#tab_0">1</ref>), are in agreement with those obtained with the human enzyme, validating the mouse enzyme as a proper model for this dualtarget analysis. The structures of mouse AChE (hereafter indicated simply as AChE) were determined to a resolution of 2.6 and 2.5 Å for the complex with 1 and (+)-2, respectively (Table <ref type="table" target="#tab_1">2</ref>). The asymmetric unit contains two copies of AChE with similar quality of the electron density map, and we will refer to monomer A for description of the structure (Figure <ref type="figure" target="#fig_6">6A</ref>). The electron density maps clearly defined the entire binding mode of 1 (Figure <ref type="figure" target="#fig_6">6B</ref>), whereas in the case of (+)-2 only the coumarin moiety could be modeled (Figure <ref type="figure" target="#fig_6">6C</ref>). Nevertheless, the structures unambiguously show that 1 and (+)-2 have two distinct binding modes (Figure <ref type="figure" target="#fig_6">6D</ref>). In particular, as shown in Figure <ref type="figure" target="#fig_6">6A</ref>, 1 behaves as a dual-binding site inhibitor occupying both the PAS and the CAS. This is relevant because 1 combines the blockade of ACh degradation with the occupancy of PAS whose chaperone-like activity accelerates β-amyloid deposition into oligomers. <ref type="bibr" target="#b15">14</ref> The structure of 1 in complex with AChE shows nearly parallel arene-arene interactions involving the coumarin moiety of 1 in a sandwich-like binding with both the phenol ring of Tyr124 and the indole ring of Trp286. The coumarin CO group may form a hydrogen bond to the main chain nitrogen of Ser298 (O•••N distance of 2.8 Å). The binding of the coumarin group is facilitated by a significant structural change of Trp286, similar to previously reported for other ligands such as the oxime HI-6. <ref type="bibr" target="#b33">33</ref> The para-xylyl moiety of 1 is in contact distance to the hydroxyl group of Tyr124 and also forms π-π stacking interactions with the aromatic rings of Phe338 and Tyr341. The phenol ring of Tyr337 is slightly shifted and rotated to accommodate the tertiary amino group of 1, whereas the terminal aromatic ring forms parallel arene-arene interactions with the indole of Trp86.</p><p>In contrast to the deeply buried binding pose of 1, the structure of the complex between (+)-2 and AChE shows a shallow mode of binding with the coumarin ring system forming parallel displaced arene-arene interactions with the indole of Trp286 and Tyr341 side chain (Figure <ref type="figure" target="#fig_6">6C</ref> and <ref type="figure">D</ref>). The lactone carbonyl of (+)-2 is found at hydrogen bonding distance to the main chain nitrogen of Phe295 (O•••N distance of 3.0 Å). The conformation of Trp286 is nearly identical to the conformation found in the apo structure of AChE (PDB code 1J06). The linker, the piperidine ring, and the terminal benzylic moiety of (+)-2 are directed toward the bulk solvent, not defined by the electron density map and consequently not modeled in the final structure.</p><p>In summary, the present study provides a structural template for the rational design of dual AChE-MAO B reversible inhibitors containing a coumarin moiety. Compounds (±)-2, (-)-2, and (+)-2 showed MAO B binding affinity similar to that of the previously studied coumarin analogues <ref type="bibr" target="#b27">26</ref> (K i in the 0.1-0.4 μM range), and also the interaction with the enzyme active site is well conserved (Figure <ref type="figure" target="#fig_5">5</ref>). In particular, the coumarin ring is lodged in close contact to the flavin in a similar fashion, with the main difference residing in the donepezil-inspired basic chain that is partly disordered and likely sprouting out of the cavity (Figure <ref type="figure" target="#fig_3">4C</ref>). This partially defined binding mode is even more pronounced in AChE with (+)-2 bound with the coumarin ring near the surface of the protein without any significant conformational change in the surrounding residues with respect to the free enzyme (Figure <ref type="figure" target="#fig_6">6C</ref>). Instead, compound 1 is fully visible and shows a better fitting within the binding pockets of both MAO B and AChE, but at the expense of significant conformational changes in the active site of the enzymes. In MAO B, the coumarin moiety and the linker of 1 are forced to stay longitudinal by the rigid enzyme cavity and the terminal aromatic ring is accommodated in a niche of the entrance cavity rather than protruding out of the protein surface as observed with (+)-2 (Figure <ref type="figure" target="#fig_3">4A</ref>). This unusual binding is allowed by conformational changes of the residues in the rear of the cavity (His115, Trp119, Phe103; Figure <ref type="figure" target="#fig_5">5A</ref>). Likewise, in AChE, inhibitor 1 is fully buried in the protein structure, adopting a U-shaped conformation allowed by the structural change of Trp286 and Tyr337 side chains (Figure <ref type="figure" target="#fig_6">6B</ref>). The binding affinity of 1 to AChE is indeed 1 order of magnitude better than that of (+)-2 (Table <ref type="table" target="#tab_0">1</ref>), whereas in the case of MAO B the two compounds display similar IC 50 values but compound 1 shows a tight-binding mode of inhibition. In conclusion, this study provides the basis to develop dual-target MAO B/AChE inhibitors based on the coumarin/donepezil scaffolds with different structural details that may be used to modulate the binding affinity to the enzymes.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1.Chemical structure of 7-[(4-{[benzyl(methyl)amino]methyl}benzyl)oxy]-4-(hydroxymethyl)-2H-chromen-2-one (1, as hydrochloride) and 7-[(1-benzylpiperidin-3-yl)methoxy]-3,4-dimethyl-2H-chromen-2-one (2)in either its racemic mixture (hydrochloride) or as enantiopure forms (free bases).</figDesc><graphic coords="2,153.47,60.44,299.96,67.98" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Inhibition of human MAO B by inhibitor 1. (A) Linear increase of IC 50 values determined at different enzyme concentrations, indicating a tight-binding mode of inhibition. (B) Plot of enzyme velocity (v i and v 0 are the initial velocity values in presence and absence of inhibitor 1, respectively) as a function of inhibitor concentration. The data points were fitted to the Morrison equation (see text).</figDesc><graphic coords="2,147.80,335.45,311.24,111.12" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. Thermal shift assays to probe the effect of 1, (+)-2, and (-)-2 inhibitors on human MAO B. The ratio between fluorescence at 350 and 330 nm (detecting Trp and Tyr residues, respectively, getting exposed upon protein unfolding) is plotted as a function of increasing temperature. Continuous black line indicates free MAO B enzyme (values on the left axis), whereas the dashed, dotted, and continuous gray lines correspond to samples of MAO B in the presence of 1, (+)-2, and (-)-2, respectively (values on the right axis). (A) Thermal stability curves plotted as normalized fluorescence signal. (B) Graphs displaying the first derivative of the sigmoidal curves showed in panel A, whose peak maximum numbers correspond to the unfolding temperature values (T m ).</figDesc><graphic coords="3,124.78,60.44,357.34,116.28" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. Crystal structures of human MAO B in complex with the dual-target inhibitors. (A) Ribbon diagram of the MAO B overall dimeric structure (in gray) showing inhibitor 1 (in stick style, with carbon, oxygen, and nitrogen atoms in green, red, and blue, respectively) bound within the substrate-binding domain. The FAD cofactor is represented as sticks with carbon atoms in yellow. Chain A is the monomer on the left. (B)Close-up view of the MAO B active site in complex with 1. The orientation of the molecule is rotated about 90°around a perpendicular axis with respect to Figure4A (monomer A). Color code is as in Figure4A, with active site residues drawn with carbon atoms in gray. Water molecules are depicted as red spheres and hydrogen bonds are indicated as dashed lines. The enzyme hydrophobic cavity is represented as gray semitransparent surface). The refined 2F O -F C electron density for 1 and FAD (contoured at 1.2 σ) is shown in blue chickenwire mode. (C) Close-up view of the MAO B active site in complex with (+)-2 bound in the enzyme cavity (carbon atoms in cyan). The protein overall fold (not shown) is essentially identical to that of the structure in complex with 1 displayed in Figure4A. The aromatic ring of the N-benzylpiperidine moiety lacks electron density and was omitted from the structure. All figures of crystal structures were produced with Pymol.30    </figDesc><graphic coords="3,52.44,257.44,502.07,155.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>aR</head><figDesc>sym = Σ|I i -⟨I⟩|/ΣI i , where I i is the intensity of the ith observation and ⟨I⟩ is the mean intensity of the reflection. b Values in parentheses are for reflections in the highest resolution shell. c As in previous human MAO-B structures, one molecule of the Zwittergent 3-12 detergent (used in crystallization experiments) is partly visible in the electron density of each of the two protein monomers present in the asymmetric unit. d R cryst = Σ| F obs -F calc |/Σ|F obs |, where F obs and F calc are the observed and calculated structure factor amplitudes, respectively. R cryst and R free were calculated using the working and test (randomly chosen reflections) sets, respectively.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. Structural comparison of 1 and (+)-2 with other coumarin inhibitors previously studied. 26 Superposition of the MAO B active site structures in complex with 1 (green) and (+)-2 (cyan) onto that in complex with (A) 7-(3-chlorobenzyloxy)-4-carboxaldehyde-coumarin (PDB code 2V60) and (B) 7-(3-chlorobenzyloxy)-4-(methylamino)methyl-coumarin (PDB code 2V61), drawn in magenta in their respective panels.Active site residues are colored accordingly to highlight structural differences (oxygen and nitrogen atoms are in red and blue, respectively, as in the previous figures). For the sake of clarity, water molecules were removed.</figDesc><graphic coords="4,98.36,409.49,410.12,130.79" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Figure 6 .</head><label>6</label><figDesc>Figure 6. Crystal structures of mouse AChE in complex with 1 and (+)-2. (A) Ribbon diagram of the AChE dimer (in gray) showing the binding of inhibitor 1 (green) in proximity to the CAS and the PAS of the enzyme. Atom color code is as in Figure 4. Zoomed view of the binding of 1 in green (B) and (+)-2 in cyan (C) with potential hydrogen bonds depicted as dashed lines and the Fo-Fc simulated annealing electron density omit map shown at a contour level of 3σ shown in blue. (D) Superposition of the structures of AChE in complex with 1 (green) and (+)-2 (cyan) and the free enzyme (i.e., with no inhibitor bound, PDB code 1J06, in magenta). For the sake of clarity, residue labels were omitted.</figDesc><graphic coords="5,71.49,60.44,463.92,340.27" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 .</head><label>1</label><figDesc>Inhibition of MAO B and AChE Enzymes by Compounds 1 and 2 (K i and IC 50 Values, Both Expressed as μM)</figDesc><table><row><cell></cell><cell>MAO B</cell><cell></cell><cell>AChE</cell><cell></cell></row><row><cell></cell><cell>human</cell><cell></cell><cell>human</cell><cell>mouse</cell></row><row><cell></cell><cell>K i a</cell><cell>IC 50 b,c</cell><cell>IC 50 d</cell><cell>IC 50 e</cell></row><row><cell>1</cell><cell>4.5 ± 0.2 f</cell><cell>0.010 ± 0.002</cell><cell>0.12 ± 0.01 c</cell><cell>0.40 ± 0.03</cell></row><row><cell>(+)-2</cell><cell>0.093 ± 0.015</cell><cell>0.023 ± 0.003</cell><cell>1.6 ± 0.1</cell><cell>1.5 ± 0.1</cell></row><row><cell>(-)-2</cell><cell>0.19 ± 0.02</cell><cell>0.19 ± 0.08</cell><cell>1.3 ± 0.2</cell><cell>0.70 ± 0.05</cell></row><row><cell>(±)-2</cell><cell>0.13 ± 0.02</cell><cell>0.030 ± 0.005</cell><cell>1.4 ± 0.3</cell><cell>n.d.</cell></row></table><note><p>a Spectrophotometric experiments through HRP-coupled assay applied on purified recombinant enzyme. b Fluorescence method (kynuramine) applied on recombinant enzyme from commercial sources. c IC 50 values have been already reported in the literature. 1,2 d Spectrophotometric Ellman's method applied on recombinant enzyme from commercial sources. e Spectrophotometric Ellman's method applied on purified recombinant enzyme. f Tight-binding K i determined by Morrison equation (see text).</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2 .</head><label>2</label><figDesc>Data Collection and Refinement Statistics for the Target Enzymes Crystal Structures in Complex with 1 and (+)-2</figDesc><table><row><cell>human MAO B</cell><cell></cell><cell>mouse AChE</cell><cell></cell></row><row><cell>1</cell><cell>(+)-2</cell><cell>1</cell><cell>(+)-2</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>https://doi.org/10.1021/acsmedchemlett.2c00001 ACS Med. Chem. Lett. XXXX, XXX, XXX-XXX</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>Downloaded from pubs. acs. org/ amclct/ article-pdf/ 13/ 3/ 499/ 11876161/ ml2c00001. pdf by guest on 22 August 2026</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_2"><p>https://doi.org/10.1021/acsmedchemlett.2c00001</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>■ ACKNOWLEDGMENTS</head><p>We thank the <rs type="funder">European Synchrotron Radiation Facility (ESRF)</rs>, the <rs type="institution" subtype="infrastructure">Swiss Light Source (SLS) and MAXIV</rs> for providing beam time and assistance and the <rs type="funder">European Community's Seventh Framework Programme</rs> (FP7/2007-2013) under BioStruct-X (Grants <rs type="grantNumber">7551</rs> and <rs type="grantNumber">10205</rs>) for funding synchrotron trips.</p></div>
+			</div>
+			<div type="funding">
+<div><head>Funding</head><p>This work was supported by <rs type="funder">Fondazione Cariplo</rs> (Grant No. <rs type="grantNumber">2014-0672</rs> to C.B.) and by the <rs type="funder">Italian Ministry of Education, University and Research (MIUR</rs>, "<rs type="programName">Dipartimenti di Eccellenza Program 2018-2022 -Dept</rs>. of <rs type="institution">Biology and Biotechnology L. Spallanzani", University of Pavia</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_U55bAgf">
+					<idno type="grant-number">7551</idno>
+				</org>
+				<org type="funding" xml:id="_UdHXk76">
+					<idno type="grant-number">10205</idno>
+				</org>
+				<org type="funding" xml:id="_sECHuVv">
+					<idno type="grant-number">2014-0672</idno>
+				</org>
+				<org type="funding" xml:id="_3KC2rGQ">
+					<orgName type="program" subtype="full">Dipartimenti di Eccellenza Program 2018-2022 -Dept</orgName>
+				</org>
+			</listOrg>
+
+			<listOrg type="infrastructure">
+				<org type="infrastructure">					<orgName type="extracted">Swiss Light Source (SLS) and MAXIV</orgName>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Notes</head><p>The authors declare no competing financial interest.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author Contributions</head><p>† F.E. and A.G. contributed equally to this work. The manuscript was written through contributions of all authors. Conceived the project: L.P. and C.B. Performed experiments: L.P., F.E., M.C., A.G., N.F., and L.G.I. Analyzed data: C.B., L.P., F.E., M.C., A.G., N.F., and L.G.I. Prepared the manuscript: L.P., C.B., and F.E. All authors have given approval to the final version of the manuscript.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>■ ASSOCIATED CONTENT</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>* sı Supporting Information</head><p>The Supporting Information is available free of charge at <ref type="url" target="https://pubs.acs.org/doi/10.1021/acsmedchemlett.2c00001?goto=supporting-info">https://pubs.acs.org/doi/10.1021/acsmedchemlett.2c00001</ref>.</p><p>Experimental details and protocols on protein expression and purification, inhibition and binding studies, X-ray crystallography (<ref type="url" target="https://pubs.acs.org/doi/suppl/10.1021/acsmedchemlett.2c00001/suppl_file/ml2c00001_si_001.pdf">PDF</ref>)</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<monogr>
+		<title level="m" type="main">Alzheimer&apos;s disease; PD, Parkinson&apos;s disease; MTDL, multitarget directed ligands</title>
+		<author>
+			<persName><surname>Ad</surname></persName>
+		</author>
+		<imprint>
+			<publisher>MAO</publisher>
+		</imprint>
+	</monogr>
+	<note>monoamine oxidase</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<monogr>
+		<title level="m" type="main">AChE, acetylcholinesterase; CAS, catalytic anionic subsite; PAS, peripheral anionic subsite ■ REFERENCES</title>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Combination Therapy in Combating Cancer</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Mokhtari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">S</forename><surname>Homayouni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Baluch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Morgatskaya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kumar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Das</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Yeger</surname></persName>
+		</author>
+		<idno type="DOI">10.18632/oncotarget.16723</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Oncotarget</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="38022" to="38043" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Preventing Cardiovascular Disease in the 21st Century: Therapeutic and Preventive Implications of Current Evidence</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Daviglus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Lloyd-Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pirzada</surname></persName>
+		</author>
+		<idno type="DOI">10.2165/00129784-200606020-00003</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Am. J. Cardiovasc. Drugs</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="87" to="101" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Mucke</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/461895a</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">461</biblScope>
+			<biblScope unit="page" from="895" to="897" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Alzheimer&apos;s Disease: Strategies for Disease Modification</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Citron</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrd2896</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Drug Discovery</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="387" to="398" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Lessons Learned from Alzheimer Disease: Clinical Trials with Negative Outcomes</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cummings</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/cts.12491</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clin. Transl. Sci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="147" to="152" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<monogr>
+		<title level="m" type="main">Rights&quot; of Precision Drug Development for Alzheimer&apos;s Disease. Alzheimer&apos;s Res. Ther</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cummings</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Feldman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Scheltens</surname></persName>
+		</author>
+		<author>
+			<persName><surname>The</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s13195-019-0529-5</idno>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">76</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">From Magic Bullets to Designed Multiple Ligands</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Morphy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Rankovic</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S1359-6446(04)03163-0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Drug Discovery Today</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="641" to="651" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">From Combinations to Multitarget-directed Ligands: A Continuum in Alzheimer&apos;s Disease Polypharmacology</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Albertini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Salerno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Sena Murteira Pinheiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Bolognesi</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/med.21699</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Med. Res. Rev</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="2606" to="2633" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Harnessing Polypharmacology with Medicinal Chemistry</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Bolognesi</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acsmedchemlett.9b00039?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">ACS Med. Chem. Lett</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="273" to="275" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Polypharmacology by Design: A Medicinal Chemist&apos;s Perspective on Multitargeting Compounds</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Proschak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Stark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Merk</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jmedchem.8b00760?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="420" to="444" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<monogr>
+		<title level="m" type="main">Multi-Target Therapeutics: When the Whole Is Greater than the Sum of the Parts. Drug Discovery Today</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">R</forename><surname>Zimmermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lehár</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">T</forename><surname>Keith</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.drudis.2006.11.008</idno>
+		<imprint>
+			<date type="published" when="2007">2007</date>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="34" to="42" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Multi-Target-Directed Ligands To Combat Neurodegenerative Diseases</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cavalli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Bolognesi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Minarini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rosini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Tumiatti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Recanatini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Melchiorre</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/jm7009364?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="page" from="347" to="372" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Novel Dual Inhibitors of AChE and MAO Derived from Hydroxy Aminoindan and Phenethylamine as Potential Treatment for Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sterling</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Herzig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Goren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Finkelstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Lerner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Goldenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Miskolczi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Molnar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Rantal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Tamas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Toth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Zagyva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Zekany</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Finberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Lavian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gross</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Friedman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Razin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Krais</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Chorev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Youdim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Weinstock</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/jm020120c?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="5260" to="5279" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Amyloid-Cholinesterase Interactions. Implications for Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">C</forename><surname>Inestrosa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Dinamarca</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Alvarez</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1742-4658.2007.06238.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">FEBS J</title>
+		<imprint>
+			<biblScope unit="volume">275</biblScope>
+			<biblScope unit="page" from="625" to="632" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Edmondson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">Monoamine</forename><surname>Binda</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Oxidases</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-981-10-7757-9_5</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Subcell. Biochem</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="117" to="139" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Rational Redesign of Monoamine Oxidase A into a Dehydrogenase to Probe ROS in Cardiac Aging</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Iacovino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Manzella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Resta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Vanoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Rotilio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Pisani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Edmondson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Parini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mattevi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mialet-Perez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Binda</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acschembio.0c00366?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">ACS Chem. Biol</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="1795" to="1800" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Activated MAO-B in the Brain of Alzheimer Patients, Demonstrated by [11C]-L-Deprenyl Using Whole Hemisphere Autoradiography</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Gulyás</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Pavlova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Kása</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Gulya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Bakota</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Várszegi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Keller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Horváth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Nag</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Hermecz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Magyar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Halldin</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuint.2010.10.013</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurochem. Int</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="page" from="60" to="68" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Close Correlation of Monoamine Oxidase Activity with Progress of Alzheimer&apos;s Disease in Mice, Observed by in Vivo Two-Photon Imaging</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Baik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Cho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M.-Y</forename><surname>Cha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Sailor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Mook-Jung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">H</forename><surname>Ahn</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acscentsci.6b00309?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">ACS Cent. Sci</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="967" to="975" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Monoamine Oxidase B Is Elevated in Alzheimer Disease Neurons, Is Associated with γ-Secretase and Regulates Neuronal Amyloid β-Peptide Levels</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Schedin-Weiss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Inoue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Hromadkova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Teranishi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">G</forename><surname>Yamamoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Wiehager</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Bogdanovic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Winblad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sandebring-Matton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Frykman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">O</forename><surname>Tjernberg</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s13195-017-0279-1</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Alzheimer&apos;s Res. Ther</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">57</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">R</forename><surname>Farina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Pisani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Catto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Nicolotti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Gadaleta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Denora</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Soto-Otero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Mendez-Alvarez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Passos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Muncipinto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Altomare</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nurisso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P.-A</forename><surname>Carrupt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Carotti</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jmedchem.5b00599?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Structure-Based Design and Optimization of Multitarget-Directed</title>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Chromen-2-One Derivatives as Potent Inhibitors of Monoamine Oxidase B and Cholinesterases</title>
+		<author>
+			<persName><forename type="first">H -</forename></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jmedchem.5b00599?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="page" from="5561" to="5578" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Exploring Basic Tail Modifications of Coumarin-Based Dual Acetylcholinesterase-Monoamine Oxidase B Inhibitors: Identification of Water-Soluble, Brain-Permeant Neuroprotective Multitarget Agents</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Pisani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Farina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Catto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Iacobazzi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Nicolotti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Cellamare</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">F</forename><surname>Mangiatordi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Denora</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">R</forename><surname>Soto-Otero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Siragusa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Altomare</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Carotti</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jmedchem.6b00562?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="page" from="6791" to="6806" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Synthesis and evaluation of 7-substituted coumarin derivatives as multimodal monoamine oxidase-B and cholinesterase inhibitors for the treatment of Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Joubert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">B</forename><surname>Foka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">P</forename><surname>Repsold</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Oliver</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Kapp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">F</forename><surname>Malan</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.ejmech.2016.09.041</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">125</biblScope>
+			<biblScope unit="page" from="853" to="864" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Coumarin-dithiocarbamate hybrids as novel multitarget AChE and MAO-B inhibitors against Alzheimer&apos;s disease: Design, synthesis and biological evaluation</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Pisani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Catto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>De Palma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Farina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Cellamare</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Altomare</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-S</forename><surname>Lan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Jin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S.-S</forename><surname>Xie</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bioorg.2018.09.010</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Bioorganic Chemistry</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="512" to="528" />
+			<date type="published" when="2017">2017. 2018</date>
+		</imprint>
+	</monogr>
+	<note>Discovery of Potent Dual Binding Site Acetylcholinesterase Inhibitors via Homo-and Heterodimerization of Coumarin-Based Moieties ChemMedChem</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Targeting Acetylcholinesterase: Identification of Chemical Leads by High Throughput Screening, Structure Determination and Molecular Modeling</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Berg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Andersson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Artursson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hörnberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A.-K</forename><surname>Tunemalm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Linusson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ekström</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0026039</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<date type="published" when="2011">2011. 26039</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Structures of Human Monoamine Oxidase B Complexes with Selective Noncovalent Inhibitors: Safinamide and Coumarin Analogs</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Binda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Pisani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Caccia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Carotti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Salvati</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Edmondson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mattevi</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/jm070677y?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="5848" to="5852" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">High-Level Expression of Human Liver Monoamine Oxidase A in Pichia Pastoris: Comparison with the Enzyme Expressed in Saccharomyces Cerevisiae</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Hubálek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Newton-Vinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Edmondson</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/prep.2001.1546</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Protein Expr. Purif</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="152" to="162" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Tight-Binding Inhibition of Human Monoamine Oxidase B by Chromone Analogs: A Kinetic, Crystallographic, and Biological Analysis</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Reis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Manzella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Cagide</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mialet-Perez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Uriarte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Parini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Borges</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Binda</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jmedchem.8b00357?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="4203" to="4212" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Tight Binding Inhibitors</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Copeland</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Enzymes</title>
+		<title level="s">The PyMOL Molecular Graphics System</title>
+		<imprint>
+			<publisher>John Wiley &amp; Sons, Inc.: New York</publisher>
+			<date type="published" when="2003">2003</date>
+			<biblScope unit="page" from="305" to="317" />
+		</imprint>
+	</monogr>
+	<note>ver. 2.0; Schrodinger, LLC</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Structure-Function Relationships in Flavoenzyme-Dependent Amine Oxidations</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Binda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mattevi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Edmondson</surname></persName>
+		</author>
+		<idno type="DOI">10.1074/jbc.R200005200</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">277</biblScope>
+			<biblScope unit="page" from="23973" to="23976" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Molecular and Mechanistic Properties of the Membrane-Bound Mitochondrial Monoamine Oxidases</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Edmondson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Binda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Upadhyay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mattevi</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/bi900413g?urlappend=%3Fref%3DPDF&amp;jav=VoR&amp;rel=cite-as</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="4220" to="4230" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Crystal Structures of Acetylcholinesterase in Complex with HI-6, Ortho-7 and Obidoxime: Structural Basis for Differences in the Ability to Reactivate Tabun Conjugates</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ekström</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">P</forename><surname>Pang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Boman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Artursson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Akfur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Börjegren</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bcp.2006.05.027</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biochem. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">72</biblScope>
+			<biblScope unit="page" from="597" to="607" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

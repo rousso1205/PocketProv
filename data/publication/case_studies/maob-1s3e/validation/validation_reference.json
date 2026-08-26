@@ -1,0 +1,38 @@
+{
+    "target_id":  "maob-1s3e",
+    "pdb_id":  "1S3E",
+    "reference_type":  "ligand_and_known_site",
+    "ligand":  {
+                   "residue_name":  "RHP",
+                   "chain_id":  "A",
+                   "residue_number":  601,
+                   "insertion_code":  null
+               },
+    "known_site_residues":  [
+                                {
+                                    "residue_name":  "ILE",
+                                    "residue_number":  199,
+                                    "chain_id":  "A",
+                                    "insertion_code":  null,
+                                    "provenance":  "MAOB active-site literature evidence"
+                                },
+                                {
+                                    "residue_name":  "TYR",
+                                    "residue_number":  398,
+                                    "chain_id":  "A",
+                                    "insertion_code":  null,
+                                    "provenance":  "MAOB active-site literature evidence"
+                                },
+                                {
+                                    "residue_name":  "TYR",
+                                    "residue_number":  435,
+                                    "chain_id":  "A",
+                                    "insertion_code":  null,
+                                    "provenance":  "MAOB aromatic cage literature evidence"
+                                }
+                            ],
+    "known_site_residue_provenance":  "Post-hoc validation only; not used for production ranking",
+    "post_hoc_only":  true,
+    "scientific_use":  "retrospective_validation_only",
+    "notes":  "RHP ligand and known-site residues are retrospective validation only and must not influence production matching, ranking, or grid generation. FAD is a cofactor and is not used as the primary ligand-validation reference."
+}

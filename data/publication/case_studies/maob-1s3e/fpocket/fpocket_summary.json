@@ -1,0 +1,38 @@
+{
+  "duration_seconds": 534.76103590001,
+  "errors": [],
+  "execution_command": [
+    "docker",
+    "run",
+    "--rm",
+    "-v",
+    "fpocket/docker_work:/workdir",
+    "fpocket/fpocket:4.2.3",
+    "fpocket",
+    "-f",
+    "<absolute-path>/1S3E.pdb"
+  ],
+  "execution_configuration": {
+    "docker_image": "fpocket/fpocket:4.2.3",
+    "extra_arguments": [],
+    "runner_mode": "docker",
+    "timeout_seconds": 900.0
+  },
+  "fpocket_execution_success": true,
+  "fpocket_provenance": "docker:fpocket/fpocket:4.2.3",
+  "fpocket_version": null,
+  "generated_at": "2026-08-26T01:51:58+00:00",
+  "highest_druggability_score": 0.981,
+  "highest_native_fpocket_score": 3.0,
+  "median_pocket_residue_count": 9.0,
+  "median_pocket_volume": 269.392,
+  "pocket_with_largest_volume": "pocket40",
+  "requested_pdb": "1S3E",
+  "structure_checksum_sha256": "ae590a67cbaad1be3c45253808e1b8511fdbd7601c864fe116cf178572d1a163",
+  "target_id": "maob-1s3e",
+  "total_alpha_spheres_across_all_candidates": 2041,
+  "total_parsing_failures": 0,
+  "total_pockets_detected": 53,
+  "total_pockets_parsed_successfully": 53,
+  "warnings": []
+}

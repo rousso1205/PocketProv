@@ -1,0 +1,18 @@
+[
+  {
+    "artifact_id": "grid:maob-1s3e_pocket1_grid:csv",
+    "artifact_type": "csv",
+    "generated_by": "pocket_platform.grid",
+    "path": "grid\\grid_points.csv",
+    "provenance": "final grid CSV export",
+    "sha256": "f8a25f0c6b4761bb722e80045affa1264ffa52b13f6544bfecd9a735cbd98d04"
+  },
+  {
+    "artifact_id": "grid:maob-1s3e_pocket1_grid:pdb",
+    "artifact_type": "pdb",
+    "generated_by": "pocket_platform.grid",
+    "path": "grid\\grid_points.pdb",
+    "provenance": "final grid PDB-like export",
+    "sha256": "0abb564c46b4c1248cf9e4c0186caa4ee53c99bd211db4305e150ff2b46bb766"
+  }
+]

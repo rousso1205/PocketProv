@@ -1,0 +1,106 @@
+{
+  "candidate_comparison": {
+    "geometry_rank_of_ligand_best": 1,
+    "ligand_best_candidate_id": "pocket1",
+    "ligand_best_candidate_metric": 1.0,
+    "ligand_best_candidate_status": "identified",
+    "production_rank_of_ligand_best": 1,
+    "rank_improvement": 0,
+    "rank_improvement_definition": "fpocket_native_rank_minus_production_rank",
+    "selected_pocket_equals_ligand_best": true,
+    "warnings": []
+  },
+  "known_site_validation": {
+    "integrated_known_site_recall": {
+      "reason": null,
+      "value": 0.0
+    },
+    "known_site_residue_count": 3,
+    "known_site_residues_recovered_by_selected_pocket": 3,
+    "known_site_residues_represented_in_literature_evidence": 0,
+    "known_site_residues_represented_in_literature_pocket_intersection": 0,
+    "literature_known_site_recall": {
+      "reason": null,
+      "value": 0.0
+    },
+    "residues": [
+      {
+        "recovered_by_selected_pocket": true,
+        "represented_in_literature_evidence": false,
+        "represented_in_literature_pocket_intersection": false,
+        "residue": {
+          "chain_id": "A",
+          "insertion_code": null,
+          "provenance": "MAOB active-site literature evidence",
+          "residue_name": "ILE",
+          "residue_number": 199
+        }
+      },
+      {
+        "recovered_by_selected_pocket": true,
+        "represented_in_literature_evidence": false,
+        "represented_in_literature_pocket_intersection": false,
+        "residue": {
+          "chain_id": "A",
+          "insertion_code": null,
+          "provenance": "MAOB active-site literature evidence",
+          "residue_name": "TYR",
+          "residue_number": 398
+        }
+      },
+      {
+        "recovered_by_selected_pocket": true,
+        "represented_in_literature_evidence": false,
+        "represented_in_literature_pocket_intersection": false,
+        "residue": {
+          "chain_id": "A",
+          "insertion_code": null,
+          "provenance": "MAOB aromatic cage literature evidence",
+          "residue_name": "TYR",
+          "residue_number": 435
+        }
+      }
+    ],
+    "selected_pocket_known_site_recall": {
+      "reason": null,
+      "value": 1.0
+    }
+  },
+  "ligand_vs_final_grid": {
+    "distance_definition": "nearest_grid_point_center_distance_angstrom",
+    "grid_coverage_distance_threshold": 1.5,
+    "grid_point_count": 511,
+    "ligand_atom_count": 14,
+    "ligand_atoms_inside_grid_bounds": 14,
+    "ligand_atoms_outside_grid_bounds": 0,
+    "ligand_box_coverage": {
+      "reason": null,
+      "value": 1.0
+    },
+    "ligand_grid_spatial_coverage": {
+      "reason": null,
+      "value": 1.0
+    },
+    "mean_ligand_to_nearest_grid_point_distance": 0.7350195068118459,
+    "median_ligand_to_nearest_grid_point_distance": 0.7722414487703017,
+    "minimum_ligand_to_grid_point_distance": 0.3359240985699164
+  },
+  "ligand_vs_selected_pocket": {
+    "distance_definition": "nearest_alpha_sphere_surface_distance_angstrom",
+    "ligand_atom_count": 14,
+    "ligand_to_pocket_spatial_coverage": {
+      "reason": null,
+      "value": 1.0
+    },
+    "mean_ligand_to_nearest_alpha_sphere_distance": 0.0,
+    "median_ligand_to_nearest_alpha_sphere_distance": 0.0,
+    "minimum_ligand_to_alpha_sphere_distance": 0.0,
+    "selected_pocket_alpha_sphere_count": 114,
+    "selected_pocket_alpha_sphere_coverage": {
+      "reason": null,
+      "value": 0.5701754385964912
+    }
+  },
+  "production_impact": "none",
+  "scientific_use": "retrospective_validation_only"
+}

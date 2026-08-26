@@ -1,0 +1,17 @@
+pocket_id,unique_residue_id,mapped_chain,mapped_residue_name,mapped_residue_number,insertion_code,support_category,supporting_article_count,evidence_types,supporting_article_ids
+pocket1,maob-1s3e:CYS172,A,CYS,172,,mixed,1,computational_only;ligand_or_substrate_contact,maob-1s3e-article-0004
+pocket1,maob-1s3e:GLU84,A,GLU,84,,primary_experimental,1,ligand_or_substrate_contact,maob-1s3e-article-0004
+pocket1,maob-1s3e:ILE199,A,ILE,199,,primary_experimental,1,ligand_or_substrate_contact,maob-1s3e-article-0004
+pocket1,maob-1s3e:TYR188,A,TYR,188,,primary_experimental,1,ligand_or_substrate_contact,maob-1s3e-article-0004
+pocket1,maob-1s3e:TYR398,A,TYR,398,,computational_only,1,computational_only,maob-1s3e-article-0004
+pocket2,maob-1s3e:CYS172,A,CYS,172,,mixed,1,computational_only;ligand_or_substrate_contact,maob-1s3e-article-0004
+pocket2,maob-1s3e:GLU84,A,GLU,84,,primary_experimental,1,ligand_or_substrate_contact,maob-1s3e-article-0004
+pocket2,maob-1s3e:ILE199,A,ILE,199,,primary_experimental,1,ligand_or_substrate_contact,maob-1s3e-article-0004
+pocket2,maob-1s3e:TYR188,A,TYR,188,,primary_experimental,1,ligand_or_substrate_contact,maob-1s3e-article-0004
+pocket2,maob-1s3e:TYR398,A,TYR,398,,computational_only,1,computational_only,maob-1s3e-article-0004
+pocket4,maob-1s3e:TYR188,A,TYR,188,,primary_experimental,1,ligand_or_substrate_contact,maob-1s3e-article-0004
+pocket5,maob-1s3e:TYR188,A,TYR,188,,primary_experimental,1,ligand_or_substrate_contact,maob-1s3e-article-0004
+pocket10,maob-1s3e:GLU84,A,GLU,84,,primary_experimental,1,ligand_or_substrate_contact,maob-1s3e-article-0004
+pocket12,maob-1s3e:GLU84,A,GLU,84,,primary_experimental,1,ligand_or_substrate_contact,maob-1s3e-article-0004
+pocket29,maob-1s3e:GLU84,A,GLU,84,,primary_experimental,1,ligand_or_substrate_contact,maob-1s3e-article-0004
+pocket42,maob-1s3e:GLU84,A,GLU,84,,primary_experimental,1,ligand_or_substrate_contact,maob-1s3e-article-0004

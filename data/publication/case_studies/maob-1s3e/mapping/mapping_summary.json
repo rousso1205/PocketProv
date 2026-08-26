@@ -1,0 +1,20 @@
+{
+  "ambiguous_residues": 5,
+  "counts_by_mapping_status": {
+    "ambiguous": 5
+  },
+  "generated_at": "2026-08-26T01:38:46+00:00",
+  "identity_mismatches": 0,
+  "mapped_residues": 0,
+  "mapped_residues_supported_by_at_least_2_articles": 0,
+  "mapped_residues_with_crystallographic_support": 0,
+  "mapped_residues_with_mutagenesis_support": 0,
+  "mapped_residues_with_primary_experimental_support": 0,
+  "mapping_errors": 0,
+  "mapping_rate": 0.0,
+  "mapping_rate_definition": "mapped unique literature residues / total mappable unique literature residues",
+  "target_id": "maob-1s3e",
+  "total_unique_literature_residues": 5,
+  "unmapped_residues": 0,
+  "warnings": []
+}

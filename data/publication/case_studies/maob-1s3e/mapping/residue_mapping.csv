@@ -1,0 +1,6 @@
+unique_residue_id,literature_residue_name,literature_residue_number,normalized_literature_label,supporting_article_count,support_category,mapping_status,mapped_chain,mapped_pdb_residue_name,mapped_pdb_residue_number,insertion_code,mapped_normalized_label,residue_identity_agreement,mapping_method,sequence_alignment_position,mapping_confidence,ambiguity_flag,candidate_mappings,mapping_warnings
+maob-1s3e:GLU84,GLU,84,GLU84,1,primary_experimental,ambiguous,,,,,,,,,,true,A:GLU84;B:GLU84,accepted_direct_numbering_fallback;multiple compatible chain mappings
+maob-1s3e:CYS172,CYS,172,CYS172,1,mixed,ambiguous,,,,,,,,,,true,A:CYS172;B:CYS172,accepted_direct_numbering_fallback;multiple compatible chain mappings
+maob-1s3e:TYR188,TYR,188,TYR188,1,primary_experimental,ambiguous,,,,,,,,,,true,A:TYR188;B:TYR188,accepted_direct_numbering_fallback;multiple compatible chain mappings
+maob-1s3e:ILE199,ILE,199,ILE199,1,primary_experimental,ambiguous,,,,,,,,,,true,A:ILE199;B:ILE199,accepted_direct_numbering_fallback;multiple compatible chain mappings
+maob-1s3e:TYR398,TYR,398,TYR398,1,computational_only,ambiguous,,,,,,,,,,true,A:TYR398;B:TYR398,accepted_direct_numbering_fallback;multiple compatible chain mappings

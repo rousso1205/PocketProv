@@ -1,0 +1,22 @@
+{
+  "evaluable": true,
+  "generated_at": "2026-08-26T02:09:59+00:00",
+  "ligand_overlay_available": true,
+  "output_files": {
+    "README": "figures/README.md",
+    "figure_asset_summary": "figures/figure_asset_summary.json",
+    "panel_a_structure": "figures/panel_a_structure.pml",
+    "panel_b_literature_structure_correspondence": "figures/panel_b_literature_structure_correspondence.pml",
+    "panel_c_candidate_pockets": "figures/panel_c_candidate_pockets.pml",
+    "panel_d_selected_pocket": "figures/panel_d_selected_pocket.pml",
+    "panel_e_docking_grid": "figures/panel_e_docking_grid.pml",
+    "panel_f_retrospective_validation": "figures/panel_f_retrospective_validation.pml",
+    "supplementary_mapping_flow": "figures/supplementary_mapping_flow.mmd",
+    "supplementary_mapping_notes": "figures/supplementary_mapping_notes.md"
+  },
+  "panel_count": 6,
+  "requested_pdb": "1S3E",
+  "selected_pocket_id": "pocket1",
+  "target_id": "maob-1s3e",
+  "warnings": []
+}

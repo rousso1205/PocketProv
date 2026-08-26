@@ -1,0 +1,675 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Crystal structure of human monoamine oxidase B, a drug target enzyme monotopically inserted into the mitochondrial outer membrane</title>
+				<funder ref="#_Uep68JD">
+					<orgName type="full">National Institute of General Medical Sciences</orgName>
+				</funder>
+				<funder ref="#_BUtnwuf">
+					<orgName type="full">MIUR (FIRB</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2004-03-03">3 March 2004</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Claudia</forename><surname>Binda</surname></persName>
+							<email>binda@ipvgen.unipv.it</email>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Genetics and Microbiology</orgName>
+								<orgName type="institution">University of Pavia</orgName>
+								<address>
+									<addrLine>via Abbiategrasso 207</addrLine>
+									<postCode>27100</postCode>
+									<settlement>Pavia</settlement>
+									<country key="IT">Italy</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Frantisek</forename><surname>Huba ¤lek B</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Departments of Biochemistry and Chemistry</orgName>
+								<orgName type="institution">Emory University</orgName>
+								<address>
+									<addrLine>Clifton Road 1510</addrLine>
+									<postCode>30322</postCode>
+									<settlement>Atlanta</settlement>
+									<region>GA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Min</forename><surname>Li</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Departments of Biochemistry and Chemistry</orgName>
+								<orgName type="institution">Emory University</orgName>
+								<address>
+									<addrLine>Clifton Road 1510</addrLine>
+									<postCode>30322</postCode>
+									<settlement>Atlanta</settlement>
+									<region>GA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Dale</forename><forename type="middle">E</forename><surname>Edmondson</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Departments of Biochemistry and Chemistry</orgName>
+								<orgName type="institution">Emory University</orgName>
+								<address>
+									<addrLine>Clifton Road 1510</addrLine>
+									<postCode>30322</postCode>
+									<settlement>Atlanta</settlement>
+									<region>GA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">;</forename><surname>Ãã</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Andrea</forename><surname>Mattevi</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Genetics and Microbiology</orgName>
+								<orgName type="institution">University of Pavia</orgName>
+								<address>
+									<addrLine>via Abbiategrasso 207</addrLine>
+									<postCode>27100</postCode>
+									<settlement>Pavia</settlement>
+									<country key="IT">Italy</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Fritz</forename><surname>Winkler</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Andreas</forename><surname>Engel</surname></persName>
+						</author>
+						<title level="a" type="main">Crystal structure of human monoamine oxidase B, a drug target enzyme monotopically inserted into the mitochondrial outer membrane</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2004-03-03">3 March 2004</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">CF65947E4B44FB2E7719567C32F56AF1</idno>
+					<idno type="DOI">10.1016/S0014-5793(04)00209-1</idno>
+					<note type="submission">Received 4 December 2003; accepted 4 February 2004</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-08-26T01:38+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Human monoamine oxidase B structure</term>
+					<term>Mitochondrial membrane</term>
+					<term>Monotopic</term>
+					<term>Flavin</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Monoamine oxidase B (MAO B) is an outer mitochondrial membrane protein that oxidizes arylalkylamine neurotransmitters and has been a valuable drug target for many neurological disorders. The 1.7 A î resolution structure of human MAO B shows the enzyme is dimeric with a C-terminal transmembrane helix protruding from each monomer and anchoring the protein to the membrane. This helix departs perpendicularly from the base of the structure in a di¡erent way with respect to other monotopic membrane proteins. Several apolar loops exposed on the protein surface are located in proximity of the C-terminal helix, providing additional membrane-binding interactions. One of these loops (residues 99^112) also functions in opening and closing the MAO B active site cavity, which suggests that the membrane may have a role in controlling substrate binding.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p>Eukaryotic monoamine oxidases (MAOs) catalyze the oxidative deamination of primary and secondary aromatic amines to imines, with concomitant reduction of oxygen to hydrogen peroxide. In mammals two isoforms of this enzyme have been identi¢ed as separate gene products, namely MAO A and MAO B <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b1">2]</ref>. The physiological roles of MAOs are related to the nature of their substrates. MAO A preferentially oxidizes the neurotransmitter serotonin and exhibits overlapping speci¢city with MAO B with adrenaline and dopamine. MAO B is most active with other arylalkylamines such as benzylamine, thus participating in the metabolism of exogenous amines to prevent their possible function as false neurotransmitters. MAOs are involved in depression and in a number of neurodegenerative disorders such as Parkinson's disease and, therefore, are well-known targets for drug treatment of these pathological conditions <ref type="bibr" target="#b2">[3]</ref>. <ref type="bibr">MAO</ref> A and MAO B are integral outer mitochondrial membrane proteins <ref type="bibr" target="#b3">[4]</ref>. Controlled proteolysis experiments suggest that these enzymes may be distributed in di¡erent orientations with respect to the membrane <ref type="bibr" target="#b4">[5]</ref>, although the exact orientation for each isozyme remains to be ¢rmly established. Although the signals that mediate targeting and insertion of proteins into the outer mitochondrial membrane are poorly understood, MAOs have common features with other outer membrane mitochondrial proteins in that they have a C-terminal non-cleavable targeting signal sequence which is inserted into the membrane without proteolytic maturation <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b6">7]</ref>. Sequence analysis predicts that the C-terminal 32 amino acids (residues 489^520) form a transmembrane helix that anchors the protein to the mitochondrial membrane. Truncations at di¡erent levels of the C-terminus a¡ect MAO B catalytic activity, which implies that this portion of the protein is important not only for membrane binding but also for enzyme functionality and stability <ref type="bibr" target="#b7">[8]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">The three-dimensional structure of human MAO B</head><p>We initially described the structure of human MAO B at 3.0 A î resolution (PDB code 1GOS) <ref type="bibr" target="#b8">[9]</ref>. The structure was solved by X-ray crystallography using two crystal forms that were obtained under the same conditions with two different detergents (lauryldimethylamine oxide and Zwittergent 3^12). Crystal quality dramatically improved when the enzyme was crystallized in the presence of di¡erent competitive inhibitors. High resolution X-ray data (up to 1.7 A î ) were collected and the coordinates of MAO B have been re¢ned in a number of complexes with reversible and irreversible inhibitors (PDB codes 1OJA, 1OJB, 1OJC, 1OJD, and 1OJ9) <ref type="bibr" target="#b9">[10]</ref>.</p><p>The crystal structure of MAO B (520 amino acids) reveals a dimeric enzyme (Fig. <ref type="figure" target="#fig_0">1A</ref>). Each monomer consists of a solvent-exposed globular structure (residues 1^488) anchored to the membrane by a C-terminal hydrophobic K-helix (residues 489^500). The solvent-exposed part of the protein resembles the structure of other £avin-dependent enzymes consisting of an FAD-binding domain (colored in blue in Fig. <ref type="figure" target="#fig_0">1A</ref>) and a substrate-binding domain (in red in Fig. <ref type="figure" target="#fig_0">1A</ref>). The latter domain accommodates a 700 A î 3 large cavity that originates from one side of the protein surface and extends deep into the protein, reaching the re face of the £avin cofactor. Analysis of the structure in complex with reversible and irreversible inhibitors revealed that this cavity forms the active site of this enzyme <ref type="bibr" target="#b9">[10]</ref>. The MAO B dimer is identical in both crystal forms and involves a signi¢cant fraction of the protein surface (15% of the monomer accessible surface). These structural data predict that MAO B exists as a dimer in its membrane-bound form. Current kinetic data show the respective active sites are independent which is consistent with the en-trances to the two active site cavities being located opposite with respect to the dimer interface (Fig. <ref type="figure" target="#fig_0">1A</ref>).</p><p>In each MAO B monomer an extended loop (residues 4614 88) originates from the FAD-binding domain and connects the main body of the protein to the C-terminal K-helix (in green in Fig. <ref type="figure" target="#fig_0">1A</ref>). The conformation of this loop is stabilized by a number of interactions with the amino acid side chains of both substrate-and cofactor-binding domains. This loop leads to the C-terminal hydrophobic helix that departs perpendicularly from the base of each monomer. Most remarkably, the helical axis is parallel to the dimer two-fold axis (Fig. <ref type="figure" target="#fig_0">1A</ref>). This suggests that the dimer is oriented with its axis perpendicular to the plane of the membrane, with the C-terminal helices rooted into the bilayer. This model is in agreement with hydropathy plots (MPEx, <ref type="url" target="http://blanco.biomol.uci.edu/mpex">http://blanco.biomol.uci.edu/  mpex</ref>) that identify residues 489^515 with signi¢cant free energy values for transmembrane segments. The side chain of Arg494 is properly oriented to establish electrostatic interactions with the polar head groups of the membrane phospholipids (Fig. <ref type="figure" target="#fig_0">1B</ref>). In the dimeric structure, the transmembrane helices are too far from each other to establish any direct interactions.</p><p>The MAO B substrate-binding domain bears some solventexposed hydrophobic sites (Pro109^Ile110, Trp157) that are in close proximity to the C-terminal helix and therefore are likely to be involved in membrane binding (Fig. <ref type="figure" target="#fig_0">1B</ref>). Indeed, it has been shown that truncations of the C-terminal tail (residues 461^520) at di¡erent levels do not prevent a partial binding of MAO B to the membrane <ref type="bibr" target="#b7">[8]</ref>. These data agree with hydropathy plots that identify additional segments with free energy values compatible with these polypeptide stretches being at the bilayer interface. These hydrophobic patches may help to create a more rigid orientation of the protein to the membrane surface.</p><p>The full-length MAO B (520 amino acids) was used for crystallization in the presence of di¡erent inhibitors. In all structures the electron density is interrupted at Thr500, implying that residues 501^520 are disordered in the crystals. In the outer mitochondrial membrane, the disordered residues are predicted to extend the C-terminal helix such that it can span the membrane, with the last ¢ve residues (516^520) being exposed on the opposite side with respect to the main body of the protein (Fig. <ref type="figure" target="#fig_1">2</ref>, right panel). However, another possibility is that the last 20 residues, rather than extending the transmembrane helix, may turn back to position the C-terminus on the same side of the outer membrane surface where the main body of the MAO B dimer is located (Fig. <ref type="figure" target="#fig_1">2</ref>, left panel). So far, no experimental evidence is available to distinguish between these two models. Interestingly, a small two-residue deletion with respect to MAO B (deletion of residues 5015 02 in MAO B) is observed in the sequence of the highly homologous MAO A isozyme. A chimera of MAO B in which the C-terminus (residues 393^520) was replaced with the MAO A C-terminus (residues 402^527) shows no catalytic activity <ref type="bibr" target="#b10">[11]</ref> which suggests the MAO A C-terminus cannot function in protein folding and/or membrane insertion in the place of the MAO B sequence. These di¡erences suggest that the regular path of the C-terminal helix may be interrupted at residue 500. The relationship between the mitochondrial outer membrane localization and physiological roles of MAOs remains to be elucidated. Other amine oxidases such as polyamine oxidase are not membrane proteins <ref type="bibr" target="#b11">[12]</ref>. The crystal structure shows that the active site of MAO B is located in the globular part of the protein. This raises the question of why MAOs are membrane-bound. In the MAO B dimer, the substrate-binding site of each monomer faces the membrane surface and partly interacts with it (Fig. <ref type="figure" target="#fig_0">1A</ref>). In particular, loop 99^112, which functions as a gate to the active site cavity, is expected to be partly embedded in the membrane (Fig. <ref type="figure" target="#fig_0">1B</ref>). The membrane may have a role in controlling the function of this loop in gating the active site. In this regard it is important to point out that the protonated amino group of MAO B substrates may be attracted to the membrane surface and to the catalytic site by electrostatic interactions with the negatively charged phosphate head groups. These considerations would imply that the membrane may have a role in increasing the local substrate concentration at the active site of MAO by electrostatic interactions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Comparison with other monotopic membrane proteins</head><p>MAOs are classi¢ed as integral membrane proteins because digestion of membrane phospholipids is needed for detergent extraction of the protein from its membrane environment <ref type="bibr" target="#b12">[13]</ref>. The high resolution crystal structure of human MAO B provides the basis for a model consisting of a soluble globular core anchored to the membrane through a hydrophobic C-terminal helix that protrudes perpendicularly from the base of the structure. To date no other structures with similar membrane-binding domains have been described. Among monotopic membrane proteins the structures of prostaglandin H 2 synthase and of squalene cyclase have been solved. Prostaglandin H 2 synthase (also known as cyclooxygenase) is characterized by three amphipathic helices that lie approximately in a plane at the base of the structure, creating an extensive hydrophobic surface that interacts with the membrane hydrophobic core <ref type="bibr" target="#b13">[14,</ref><ref type="bibr" target="#b14">15]</ref>. The squalene cyclase structure shows a very similar architecture with an K-helix together with three loops forming a large non-polar plateau encircled by a ring of positively charged amino acids <ref type="bibr" target="#b15">[16,</ref><ref type="bibr" target="#b16">17]</ref>. In MAO B the C-terminal helix is perpendicular to the plane of the membrane and hydrophobic amino acids are distributed along the helix, with only one positively charged residue, Arg494, whose side chain points towards the membrane polar heads.</p><p>Another monotopic membrane protein whose structure has been recently described is fatty acid amide hydrolase <ref type="bibr" target="#b17">[18]</ref>, which is predicted to have an N-terminal transmembrane domain. The structure of a truncated form of this protein (lacking the N-terminal portion) reveals a dimeric enzyme. Two K-helices at the base of each monomer could interact with the membrane in a manner similar to what is found in prostaglandin H 2 synthase and squalene cyclase. At opposite sides of the dimer two long N-terminal helices run parallel to the molecular two-fold axis, with each N-terminus situated in a position appropriate to be preceded by the predicted transmembrane helix in the intact enzyme. This putative N-terminal transmembrane helix could reinforce the membrane interactions of the two helices at the base of the protein.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Conclusions</head><p>Few structures of monotopic membrane proteins are known. The MAO B structure reveals the presence of a Cterminal hydrophobic K-helix that is oriented properly for transmembrane insertion, while the other monotopic structures are characterized by amphipathic helices that face the base of the protein on one side and the membrane on the other. In this respect, MAO B is presently unique among the structurally characterized monotopic membrane proteins.  <ref type="figure" target="#fig_0">1A</ref>. The gray square represents the membrane, while the two possible conformations of the C-terminal part are depicted as gray cylinders. In the right panel the helix is suggested to span the entire bilayer; in the left panel another hypothesis is proposed in which the helix is interrupted, with the polypeptide chain turning back with the C-terminus positioned on the same side of the membrane with respect to the main body of the protein.</p><p>All pictures have been produced with the programs Molscript <ref type="bibr" target="#b18">[19]</ref> and Raster3D <ref type="bibr" target="#b19">[20]</ref>.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc>Fig. 1. Three-dimensional structure of human MAO B. A: Structure of MAO B dimer bound to the phospholipid bilayer. Each monomer has a two-domain overall topology, consisting of the FADbinding domain in blue and the substrate-binding domain in red. The amino-and carboxy-termini of each monomer are highlighted as 'N' and 'C', respectively. The FAD cofactor is represented in yellow ball-and-stick. The C-terminal membrane-binding region is depicted in green. In each monomer the active site cavity is colored in light blue. B: The C-terminal transmembrane helix and the neighboring apolar sites involved in membrane binding. The secondary structures are colored as in A. Residue side chains are in ball-andstick representation, with carbon atoms represented in black, nitrogens in blue, oxygens in red. The gray line is indicative of the upper boundary of the membrane but it is not intended to represent the exact depth of protein insertion into the membrane.</figDesc><graphic coords="2,44.50,56.62,235.23,453.20" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc>Fig.2. Proposed hypotheses for the structure of the C-terminal tail (residues 500^520). MAO B dimer is represented as in Fig.1A. The gray square represents the membrane, while the two possible conformations of the C-terminal part are depicted as gray cylinders. In the right panel the helix is suggested to span the entire bilayer; in the left panel another hypothesis is proposed in which the helix is interrupted, with the polypeptide chain turning back with the C-terminus positioned on the same side of the membrane with respect to the main body of the protein.All pictures have been produced with the programs Molscript<ref type="bibr" target="#b18">[19]</ref> and Raster3D<ref type="bibr" target="#b19">[20]</ref>.</figDesc><graphic coords="3,124.10,56.62,339.88,201.43" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>18733468, 2004, 3, Downloaded from https://febs.onlinelibrary.wiley.com/doi/10.1016/S0014-5793(04)00209-1, Wiley Online Library on [22/08/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><p>Acknowledgements: This work was supported by grants from the <rs type="funder">National Institute of General Medical Sciences</rs> (<rs type="grantNumber">GM-29433</rs>) and the <rs type="funder">MIUR (FIRB</rs> and <rs type="grantNumber">COFIN02</rs>). A.M. and C.B. acknowledge support from a <rs type="grantName">P¢zer Technology Development Support grant</rs>. We thank <rs type="person">Ms. Milagros Aldeco</rs> for her technical contribution to this project.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_Uep68JD">
+					<idno type="grant-number">GM-29433</idno>
+				</org>
+				<org type="funding" xml:id="_BUtnwuf">
+					<idno type="grant-number">COFIN02</idno>
+					<orgName type="grant-name">P¢zer Technology Development Support grant</orgName>
+				</org>
+			</listOrg>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W J</forename><surname>Bach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">C</forename><surname>Lan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Johnson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">W</forename><surname>Abell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Bembenek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Kwan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">H</forename><surname>Seeburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Shih</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">85</biblScope>
+			<biblScope unit="page">4938</biblScope>
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Shih</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Ridd</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page">217</biblScope>
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Cesura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pletscher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Prog. Drug Res</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page">97</biblScope>
+			<date type="published" when="1712">1992. 1712</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Greenawalt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Schnaitman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cell Biol</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page">179</biblScope>
+			<date type="published" when="1970">1970</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">P</forename><surname>Urban</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Andersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">P</forename><surname>Hsu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Pompon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">FEBS Lett</title>
+		<imprint>
+			<biblScope unit="volume">286</biblScope>
+			<biblScope unit="page">146</biblScope>
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mitoma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ito</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biochem</title>
+		<imprint>
+			<biblScope unit="volume">111</biblScope>
+			<biblScope unit="page">24</biblScope>
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><surname>Mihara</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BioEssays</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page">371</biblScope>
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">I</forename><surname>Rebrin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Geha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Shih</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">276</biblScope>
+			<biblScope unit="page" from="29499" to="29506" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">C</forename><surname>Binda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Newton-Vinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Hubalek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Edmondson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mattevi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">26</biblScope>
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<monogr>
+		<author>
+			<persName><forename type="first">C</forename><surname>Binda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Hubalek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Restelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Edmondson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mattevi</surname></persName>
+		</author>
+		<title level="m">Proc. Natl. Acad. Sci. USA 100</title>
+		<meeting>Natl. Acad. Sci. USA 100</meeting>
+		<imprint>
+			<date type="published" when="2003">2003</date>
+			<biblScope unit="volume">97509</biblScope>
+			<biblScope unit="page">755</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-F</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Shih</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurochem</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="page">803</biblScope>
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">C</forename><surname>Binda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mattevi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Edmondson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">277</biblScope>
+			<biblScope unit="page" from="23973" to="23976" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">P</forename><surname>Newton-Vinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Hubalek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Edmondson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Protein Expr. Purif</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page">345</biblScope>
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">D</forename><surname>Picot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Loll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Garavito</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">367</biblScope>
+			<biblScope unit="page">49</biblScope>
+			<date type="published" when="1994">1994. 2432</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Kurumbail</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Stevens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Gierse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Mcdonald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Stegeman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Pak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Gildehaus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Miyashiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Penning</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Seibert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">C</forename><surname>Isakson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">C</forename><surname>Stallings</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">384</biblScope>
+			<biblScope unit="page">648</biblScope>
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">U</forename><surname>Wendt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Poralla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Schulz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">277</biblScope>
+			<biblScope unit="page" from="1811" to="1815" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">U</forename><surname>Wendt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Lenhart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Schulz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Biol</title>
+		<imprint>
+			<biblScope unit="volume">286</biblScope>
+			<biblScope unit="page">187</biblScope>
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Bracey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Hanson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Masuda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Stevens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">F</forename><surname>Cravatt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">298</biblScope>
+			<date type="published" when="2002">2002. 1793^1796</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J J</forename><surname>Kraulis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">) Appl. Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page">950</biblScope>
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Merritt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Bacon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Methods Enzymol</title>
+		<imprint>
+			<biblScope unit="volume">277</biblScope>
+			<biblScope unit="page">524</biblScope>
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

@@ -1,0 +1,65 @@
+{
+  "article_qc_counts": {
+    "maob-1s3e-article-0001": {
+      "ambiguous_unresolved_residues": 29,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 0,
+      "raw_residue_mentions": 29,
+      "substrate_peptide_residues": 0,
+      "target_mapping_eligible_residues": 0,
+      "target_protein_residues": 0
+    },
+    "maob-1s3e-article-0002": {
+      "ambiguous_unresolved_residues": 8,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 1,
+      "raw_residue_mentions": 8,
+      "substrate_peptide_residues": 0,
+      "target_mapping_eligible_residues": 0,
+      "target_protein_residues": 0
+    },
+    "maob-1s3e-article-0003": {
+      "ambiguous_unresolved_residues": 8,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 0,
+      "raw_residue_mentions": 8,
+      "substrate_peptide_residues": 0,
+      "target_mapping_eligible_residues": 0,
+      "target_protein_residues": 0
+    },
+    "maob-1s3e-article-0004": {
+      "ambiguous_unresolved_residues": 72,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 27,
+      "raw_residue_mentions": 82,
+      "substrate_peptide_residues": 0,
+      "target_mapping_eligible_residues": 10,
+      "target_protein_residues": 10
+    }
+  },
+  "articles_available": 4,
+  "articles_processed": 4,
+  "articles_with_at_least_one_residue_record": 4,
+  "evidence_counts_by_article": {
+    "maob-1s3e-article-0001": 29,
+    "maob-1s3e-article-0002": 8,
+    "maob-1s3e-article-0003": 8,
+    "maob-1s3e-article-0004": 82
+  },
+  "evidence_counts_by_evidence_type": {
+    "computational_only": 48,
+    "ligand_or_substrate_contact": 16,
+    "uncertain": 63
+  },
+  "evidence_counts_by_experimental_method": {
+    "X-ray crystallography": 17,
+    "computational modeling": 38
+  },
+  "generated_at": "2026-08-26T01:38:46+00:00",
+  "rejected_or_uncertain_residue_mentions": 117,
+  "successfully_normalized_residue_mentions": 28,
+  "target_attributed_evidence_records": 10,
+  "target_id": "maob-1s3e",
+  "total_residue_mentions": 127,
+  "warnings": []
+}

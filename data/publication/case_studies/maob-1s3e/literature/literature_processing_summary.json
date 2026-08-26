@@ -1,0 +1,21 @@
+{
+  "article_ids": [
+    "maob-1s3e-article-0001",
+    "maob-1s3e-article-0002",
+    "maob-1s3e-article-0003",
+    "maob-1s3e-article-0004"
+  ],
+  "generated_at": "2026-08-26T01:37:19+00:00",
+  "grobid_success_rate": 1.0,
+  "mean_sections_per_successfully_parsed_article": 43.75,
+  "pdfs_configured": 4,
+  "pdfs_failed": 0,
+  "pdfs_found": 4,
+  "pdfs_successfully_parsed": 4,
+  "requested_structure": "1S3E",
+  "target_id": "maob-1s3e",
+  "total_figure_captions": 126,
+  "total_parsed_sections": 175,
+  "total_table_captions": 0,
+  "warnings": []
+}

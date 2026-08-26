@@ -1,0 +1,27 @@
+{
+  "candidates_matching_mutagenesis_supported_residue": 0,
+  "candidates_matching_primary_experimental_residue": 8,
+  "candidates_matching_residues_from_at_least_2_articles": 0,
+  "candidates_with_at_least_one_literature_residue_match": 8,
+  "evidence_unavailable_for_overlap_count": 0,
+  "generated_at": "2026-08-26T02:04:46+00:00",
+  "jaccard_acceptance_threshold": 0.5,
+  "mapped_literature_residue_count": 5,
+  "mapped_literature_residues_not_matched_by_any_pocket": 0,
+  "maximum_f1": 0.3448275862068966,
+  "maximum_f1_pocket_id": "pocket1",
+  "maximum_jaccard": 0.20833333333333334,
+  "maximum_jaccard_pocket_id": "pocket1",
+  "maximum_precision": 0.20833333333333334,
+  "maximum_precision_pocket_id": "pocket1",
+  "maximum_recall": 1.0,
+  "maximum_recall_pocket_id": "pocket2",
+  "rankable_candidates": 8,
+  "target_id": "maob-1s3e",
+  "terminology": "evidence_correspondence_not_retrospective_validation",
+  "total_fpocket_candidates": 53,
+  "warnings": [
+    "ambiguous_equivalent_chain_mappings_evaluated_without_resolution",
+    "overlap_metrics_count_unique_literature_residue_identities"
+  ]
+}

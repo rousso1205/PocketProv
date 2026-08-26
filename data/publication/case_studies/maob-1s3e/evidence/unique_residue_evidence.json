@@ -1,0 +1,1621 @@
+{
+  "unique_residues": [
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0004-0005"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "maob-1s3e-article-0004",
+          "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0004-0005",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "GLU",
+          "residue_number": 84,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "Glu84",
+          "section_title": "Indanones",
+          "source_filename": "maob_article4.pdf",
+          "source_text": "A hydrogen bond formed between the amide group and Glu84.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Monoamine oxidase B",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "GLU84",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "GLU",
+      "residue_number": 84,
+      "review_support": false,
+      "source_sections": [
+        "Indanones"
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "maob-1s3e-article-0004"
+      ],
+      "target_id": "maob-1s3e",
+      "total_mentions": 1,
+      "unique_residue_id": "maob-1s3e:GLU84",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": true,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0004-0003",
+        "evidence-0004-0004",
+        "evidence-0004-0009",
+        "evidence-0004-0015",
+        "evidence-0004-0020"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "maob-1s3e-article-0004",
+          "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0004-0003",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "CYS",
+          "residue_number": 172,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "Cys172",
+          "section_title": "Chromones",
+          "source_filename": "maob_article4.pdf",
+          "source_text": "Moreover, the authors discussed an atypical hydrogen bond of the 2C-carbonyl group with the thiol moiety of Cys172; however, the latter interaction did not inflict any alterations.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Monoamine oxidase B",
+          "warnings": []
+        },
+        {
+          "article_id": "maob-1s3e-article-0004",
+          "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0004-0004",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "CYS",
+          "residue_number": 172,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "Cys172",
+          "section_title": "Chromones",
+          "source_filename": "maob_article4.pdf",
+          "source_text": "Moreover, the authors discussed an atypical hydrogen bond of the 2C-carbonyl group with the thiol moiety of Cys172; however, the latter interaction did not inflict any alterations.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Monoamine oxidase B",
+          "warnings": []
+        },
+        {
+          "article_id": "maob-1s3e-article-0004",
+          "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0004-0009",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "CYS",
+          "residue_number": 172,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "Cys172",
+          "section_title": "8 Figure 8 .",
+          "source_filename": "maob_article4.pdf",
+          "source_text": "The obtained data show that the top solutions situated their coumarin moiety in the polar region of the substrate cavity (Figure9).Moreover, a hydrogen bond between the carbonyl group of most compounds and Cys172 was observed.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Monoamine oxidase B",
+          "warnings": []
+        },
+        {
+          "article_id": "maob-1s3e-article-0004",
+          "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0004-0015",
+          "evidence_type": "computational_only",
+          "experimental_method": "computational modeling",
+          "residue_name": "CYS",
+          "residue_number": 172,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "Cys172",
+          "section_title": "9 . Figure 9 .",
+          "source_filename": "maob_article4.pdf",
+          "source_text": "It demonstrated a crucial p-interaction with Tyr398 and hydrogen bond with Cys172.In a recent study, our research group[85] validated a docking protocol of novel coumarins utilizing GOLD 5.3 as the docking software.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Monoamine oxidase B",
+          "warnings": []
+        },
+        {
+          "article_id": "maob-1s3e-article-0004",
+          "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0004-0020",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "CYS",
+          "residue_number": 172,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "Cys172",
+          "section_title": "9 . Figure 9 .",
+          "source_filename": "maob_article4.pdf",
+          "source_text": "Moreover, the complex was further supported by a hydrogen bond between Cys172 and the oxygen atom of the lactone ring (Figure10).Rauhamaki et al.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Monoamine oxidase B",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "computational_only",
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [
+        "computational modeling"
+      ],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "CYS172",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "CYS",
+      "residue_number": 172,
+      "review_support": false,
+      "source_sections": [
+        "8 Figure 8 .",
+        "9 . Figure 9 .",
+        "Chromones"
+      ],
+      "support_category": "mixed",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "maob-1s3e-article-0004"
+      ],
+      "target_id": "maob-1s3e",
+      "total_mentions": 5,
+      "unique_residue_id": "maob-1s3e:CYS172",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0004-0007"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "maob-1s3e-article-0004",
+          "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0004-0007",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "TYR",
+          "residue_number": 188,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "Tyr188",
+          "section_title": "Koch et al.",
+          "source_filename": "maob_article4.pdf",
+          "source_text": "Moreover, the OH-group of Tyr188 forms a hydrogen bond with the carbonyl group of the ligand.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Monoamine oxidase B",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "TYR188",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "TYR",
+      "residue_number": 188,
+      "review_support": false,
+      "source_sections": [
+        "Koch et al."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "maob-1s3e-article-0004"
+      ],
+      "target_id": "maob-1s3e",
+      "total_mentions": 1,
+      "unique_residue_id": "maob-1s3e:TYR188",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0004-0001",
+        "evidence-0004-0002"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "maob-1s3e-article-0004",
+          "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0004-0001",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "ILE",
+          "residue_number": 199,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "Ile199",
+          "section_title": "Structure and Active Site of MAO-B",
+          "source_filename": "maob_article4.pdf",
+          "source_text": "Furthermore, it has been discussed that Ile199 acts as a \"gate\", and the alterations of open/close state are driven by the presence of a ligand.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Monoamine oxidase B",
+          "warnings": []
+        },
+        {
+          "article_id": "maob-1s3e-article-0004",
+          "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0004-0002",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "ILE",
+          "residue_number": 199,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "Ile199",
+          "section_title": "Structure and Active Site of MAO-B",
+          "source_filename": "maob_article4.pdf",
+          "source_text": "In general, it has been hypothesized that when a ligand is absent, Ile199 is in the closed conformation, and it physically blocks the space between the two cavities [55].",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Monoamine oxidase B",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "ILE199",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "ILE",
+      "residue_number": 199,
+      "review_support": false,
+      "source_sections": [
+        "Structure and Active Site of MAO-B"
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "maob-1s3e-article-0004"
+      ],
+      "target_id": "maob-1s3e",
+      "total_mentions": 2,
+      "unique_residue_id": "maob-1s3e:ILE199",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": true,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0004-0014"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "maob-1s3e-article-0004",
+          "article_title": "Structure-Based Design of Novel MAO-B Inhibitors: A Review",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0004-0014",
+          "evidence_type": "computational_only",
+          "experimental_method": "computational modeling",
+          "residue_name": "TYR",
+          "residue_number": 398,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "Tyr398",
+          "section_title": "9 . Figure 9 .",
+          "source_filename": "maob_article4.pdf",
+          "source_text": "It demonstrated a crucial p-interaction with Tyr398 and hydrogen bond with Cys172.In a recent study, our research group[85] validated a docking protocol of novel coumarins utilizing GOLD 5.3 as the docking software.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Monoamine oxidase B",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "computational_only"
+      ],
+      "experimental_methods": [
+        "computational modeling"
+      ],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": false,
+      "mutagenesis_support": false,
+      "normalized_label": "TYR398",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "TYR",
+      "residue_number": 398,
+      "review_support": false,
+      "source_sections": [
+        "9 . Figure 9 ."
+      ],
+      "support_category": "computational_only",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "maob-1s3e-article-0004"
+      ],
+      "target_id": "maob-1s3e",
+      "total_mentions": 1,
+      "unique_residue_id": "maob-1s3e:TYR398",
+      "warnings": []
+    }
+  ],
+  "unresolved_records": [
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0001",
+      "residue_raw": "proteins",
+      "source_text": "Furthermore, molecular docking analysis was computationally performed to see the potential intermolecular interactions between the selected proteins and FTEAA.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0002",
+      "residue_raw": "proteins",
+      "source_text": "The binding interaction energies are found to be -8.8 and -9.6 kcal/mol for the proteins MAO-B (PDB ID: 2V5Z) and MAO-A (PDB ID: 2Z5X), respectively.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0003",
+      "residue_raw": "values",
+      "source_text": "These reasonably good binding energies (more negative values) indicate the efficient associations between the FTEAA and target proteins.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0004",
+      "residue_raw": "proteins",
+      "source_text": "These reasonably good binding energies (more negative values) indicate the efficient associations between the FTEAA and target proteins.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0005",
+      "residue_raw": "proteins",
+      "source_text": "FTEAA and proteins interact in a variety of ways, like conventional hydrogen bonds, carbon-hydrogen bonds, alkyl, \u03c0-alkyl, and halide interactions.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0006",
+      "residue_raw": "serine",
+      "source_text": "1,2 In addition, piperidines have widespread pharmacological applications as antibacterial, antifungal, anticancer, anti-tuberculosis, elastase inhibitors, antiobesity, antianalgesic, acetylcholine serine protease inhibitor, antihypertensive, antidepressant, neuroprotective, and antipsychotics.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0007",
+      "residue_raw": "protease",
+      "source_text": "1,2 In addition, piperidines have widespread pharmacological applications as antibacterial, antifungal, anticancer, anti-tuberculosis, elastase inhibitors, antiobesity, antianalgesic, acetylcholine serine protease inhibitor, antihypertensive, antidepressant, neuroprotective, and antipsychotics.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0008",
+      "residue_raw": "properties",
+      "source_text": "29 The properties of the single crystal depend on the packing of molecules and noncovalent interactions that interlinked the molecules with each other.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0009",
+      "residue_raw": "proteins",
+      "source_text": "The FTEAA was analyzed after the docking that was carried out with two of the selected proteins, 2V5Z and 2Z5X.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0010",
+      "residue_raw": "proteins",
+      "source_text": "The docking studies gave rise to nine different conformational modes in which FTEAA could fit into the binding pocket of proteins.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0011",
+      "residue_raw": "value",
+      "source_text": "However, for the analysis of resulting interactions of FTEAA, its binding mode with the lowest root mean square deviation value was preferred over others.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0012",
+      "residue_raw": "proteins",
+      "source_text": "The binding energies were -8.8 and -9.6 kcal/mol for proteins 2V5Z and 2Z5X, respectively (see Table 5).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0013",
+      "residue_raw": "values",
+      "source_text": "These reasonably good binding energies (more negative values) indicate the effective docking process and efficient associations between the FTEAA and proteins.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0014",
+      "residue_raw": "process",
+      "source_text": "These reasonably good binding energies (more negative values) indicate the effective docking process and efficient associations between the FTEAA and proteins.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0015",
+      "residue_raw": "proteins",
+      "source_text": "These reasonably good binding energies (more negative values) indicate the effective docking process and efficient associations between the FTEAA and proteins.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0016",
+      "residue_raw": "protein",
+      "source_text": "The docking interaction visualization results of the FTEAA with the 2V5Z protein have been verified and shown in Figure 11.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0017",
+      "residue_raw": "validated",
+      "source_text": "The structure of FTEAA was validated with NMR ( 1 H and 13 C), Fourier-transform infrared (FT-IR) spectroscopy, and single-crystal XRD analysis.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0018",
+      "residue_raw": "propensity",
+      "source_text": "The supramolecular environment is elaborated by HS analysis, from which it is inferred that the H-F/F-H contact is a noteworthy donor to the crystal packing, and the O-H contact has a higher propensity to make the crystal packing interactions relative to other contacts.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0019",
+      "residue_raw": "values",
+      "source_text": "FTEAA is found to be an effective inhibitor of both monoamine oxidase A and B with IC 50 values of 0.52 \u00b1 0.03 and 1.02 \u00b1 0.11 \u03bcM.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0020",
+      "residue_raw": "proteins",
+      "source_text": "53 The MGL Tools were used to prepare the proteins for molecular docking analysis.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0021",
+      "residue_raw": "process",
+      "source_text": "56 The FTEAA was prepared in the PDBQT format in the MGL tool, and torsions were set by converting rotatable bonds into nonrotatable ones so that the FTEAA could not undergo structural variation or bond modification during the docking process.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0022",
+      "residue_raw": "method",
+      "source_text": "Some further details for molecular docking method-ology can be seen from our previous work with similar types of calculations.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0023",
+      "residue_raw": "proteins",
+      "source_text": "The prepared proteins and FTEAA were subjected to molecular docking using Autodock Vina 4.2.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0024",
+      "residue_raw": "protein",
+      "source_text": "Interactions of the FTEAA with the 2V5Z protein; (a) overview of FTEAA adjustment in the binding pocket of protein with interacting residues, where green lines show hydrogen bond interactions between FTEAA and amino acid residues of 2V5Z; (b) 3-D diagram of the focused view having FTEAA and protein residues around it; (c) clear view having various residues and FTEAA interactions in a 2-dimensional illustration.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0025",
+      "residue_raw": "protein",
+      "source_text": "Interactions of the FTEAA with the 2V5Z protein; (a) overview of FTEAA adjustment in the binding pocket of protein with interacting residues, where green lines show hydrogen bond interactions between FTEAA and amino acid residues of 2V5Z; (b) 3-D diagram of the focused view having FTEAA and protein residues around it; (c) clear view having various residues and FTEAA interactions in a 2-dimensional illustration.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0026",
+      "residue_raw": "protein",
+      "source_text": "Interactions of the FTEAA with the 2V5Z protein; (a) overview of FTEAA adjustment in the binding pocket of protein with interacting residues, where green lines show hydrogen bond interactions between FTEAA and amino acid residues of 2V5Z; (b) 3-D diagram of the focused view having FTEAA and protein residues around it; (c) clear view having various residues and FTEAA interactions in a 2-dimensional illustration.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0027",
+      "residue_raw": "protein",
+      "source_text": "Interactions of FTEAA with the 2Z5X protein; (a) overview of FTEAA adjustment in the binding pocket of the protein with interacting residues, where green lines show hydrogen bond interactions between FTEAA and amino acid residues of 2Z5X; (b) 3-D diagram of the focused view having FTEAA and protein residues around it and interaction distances; (c) 2-D diagram of the clear view has various residues and FTEAA interactions.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0028",
+      "residue_raw": "protein",
+      "source_text": "Interactions of FTEAA with the 2Z5X protein; (a) overview of FTEAA adjustment in the binding pocket of the protein with interacting residues, where green lines show hydrogen bond interactions between FTEAA and amino acid residues of 2Z5X; (b) 3-D diagram of the focused view having FTEAA and protein residues around it and interaction distances; (c) 2-D diagram of the clear view has various residues and FTEAA interactions.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0001",
+      "evidence_id": "evidence-0001-0029",
+      "residue_raw": "protein",
+      "source_text": "Interactions of FTEAA with the 2Z5X protein; (a) overview of FTEAA adjustment in the binding pocket of the protein with interacting residues, where green lines show hydrogen bond interactions between FTEAA and amino acid residues of 2Z5X; (b) 3-D diagram of the focused view having FTEAA and protein residues around it and interaction distances; (c) 2-D diagram of the clear view has various residues and FTEAA interactions.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0002",
+      "evidence_id": "evidence-0002-0001",
+      "residue_raw": "Arg494",
+      "source_text": "In MAO B the C-terminal helix is perpendicular to the plane of the membrane and hydrophobic amino acids are distributed along the helix, with only one positively charged residue, Arg494, whose side chain points towards the membrane polar heads.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "target_attribution_rejected",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0002",
+      "evidence_id": "evidence-0002-0002",
+      "residue_raw": "protein",
+      "source_text": "Several apolar loops exposed on the protein surface are located in proximity of the C-terminal helix, providing additional membrane-binding interactions.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0002",
+      "evidence_id": "evidence-0002-0003",
+      "residue_raw": "proximity",
+      "source_text": "Several apolar loops exposed on the protein surface are located in proximity of the C-terminal helix, providing additional membrane-binding interactions.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0002",
+      "evidence_id": "evidence-0002-0004",
+      "residue_raw": "providing",
+      "source_text": "Several apolar loops exposed on the protein surface are located in proximity of the C-terminal helix, providing additional membrane-binding interactions.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0002",
+      "evidence_id": "evidence-0002-0005",
+      "residue_raw": "protein",
+      "source_text": "Truncations at di\u00a1erent levels of the C-terminus a\u00a1ect MAO B catalytic activity, which implies that this portion of the protein is important not only for membrane binding but also for enzyme functionality and stability [8].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0002",
+      "evidence_id": "evidence-0002-0006",
+      "residue_raw": "provides",
+      "source_text": "The high resolution crystal structure of human MAO B provides the basis for a model consisting of a soluble globular core anchored to the membrane through a hydrophobic C-terminal helix that protrudes perpendicularly from the base of the structure.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0002",
+      "evidence_id": "evidence-0002-0007",
+      "residue_raw": "through",
+      "source_text": "The high resolution crystal structure of human MAO B provides the basis for a model consisting of a soluble globular core anchored to the membrane through a hydrophobic C-terminal helix that protrudes perpendicularly from the base of the structure.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0002",
+      "evidence_id": "evidence-0002-0008",
+      "residue_raw": "protrudes",
+      "source_text": "The high resolution crystal structure of human MAO B provides the basis for a model consisting of a soluble globular core anchored to the membrane through a hydrophobic C-terminal helix that protrudes perpendicularly from the base of the structure.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0003",
+      "evidence_id": "evidence-0003-0001",
+      "residue_raw": "value",
+      "source_text": "Among previously reported micromolar or sub-micromolar coumarinbearing dual inhibitors, compound 1 returned a tight-binding inhibition of MAO B (K i = 4.5 \u03bcM) and a +5.5 \u00b0C increase in the enzyme T m value.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0003",
+      "evidence_id": "evidence-0003-0002",
+      "residue_raw": "produces",
+      "source_text": "Indeed, the X-ray crystal structure revealed that binding of 1 produces unforeseen conformational changes at the MAO B entrance cavity.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0003",
+      "evidence_id": "evidence-0003-0003",
+      "residue_raw": "values",
+      "source_text": "(A) Linear increase of IC 50 values determined at different enzyme concentrations, indicating a tight-binding mode of inhibition.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0003",
+      "evidence_id": "evidence-0003-0004",
+      "residue_raw": "values",
+      "source_text": "(B) Plot of enzyme velocity (v i and v 0 are the initial velocity values in presence and absence of inhibitor 1, respectively) as a function of inhibitor concentration.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0003",
+      "evidence_id": "evidence-0003-0005",
+      "residue_raw": "produced",
+      "source_text": "All figures of crystal structures were produced with Pymol.30",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0003",
+      "evidence_id": "evidence-0003-0006",
+      "residue_raw": "methylamino",
+      "source_text": "26 Superposition of the MAO B active site structures in complex with 1 (green) and (+)-2 (cyan) onto that in complex with (A) 7-(3-chlorobenzyloxy)-4-carboxaldehyde-coumarin (PDB code 2V60) and (B) 7-(3-chlorobenzyloxy)-4-(methylamino)methyl-coumarin (PDB code 2V61), drawn in magenta in their respective panels.Active site residues are colored accordingly to highlight structural differences (oxygen and nitrogen atoms are in red and blue, respectively, as in the previous figures).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0003",
+      "evidence_id": "evidence-0003-0007",
+      "residue_raw": "methyl",
+      "source_text": "26 Superposition of the MAO B active site structures in complex with 1 (green) and (+)-2 (cyan) onto that in complex with (A) 7-(3-chlorobenzyloxy)-4-carboxaldehyde-coumarin (PDB code 2V60) and (B) 7-(3-chlorobenzyloxy)-4-(methylamino)methyl-coumarin (PDB code 2V61), drawn in magenta in their respective panels.Active site residues are colored accordingly to highlight structural differences (oxygen and nitrogen atoms are in red and blue, respectively, as in the previous figures).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0003",
+      "evidence_id": "evidence-0003-0008",
+      "residue_raw": "proximity",
+      "source_text": "(A) Ribbon diagram of the AChE dimer (in gray) showing the binding of inhibitor 1 (green) in proximity to the CAS and the PAS of the enzyme.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0006",
+      "residue_raw": "Tyr326",
+      "source_text": "It was noted that Tyr326 played a major role in the interaction with the ligands.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0008",
+      "residue_raw": "Tyr326",
+      "source_text": "It was noted that Tyr326 played a major role in the interaction with the ligands.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0010",
+      "residue_raw": "Tyr60",
+      "source_text": "The study concluded that the coumarin moiety (Table3, item 2) was in the substrate cavity and further stabilized by binding to Tyr60, Phe343, Tyr398, and Tyr435.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0011",
+      "residue_raw": "Phe343",
+      "source_text": "The study concluded that the coumarin moiety (Table3, item 2) was in the substrate cavity and further stabilized by binding to Tyr60, Phe343, Tyr398, and Tyr435.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0012",
+      "residue_raw": "Tyr398",
+      "source_text": "The study concluded that the coumarin moiety (Table3, item 2) was in the substrate cavity and further stabilized by binding to Tyr60, Phe343, Tyr398, and Tyr435.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0013",
+      "residue_raw": "Tyr435",
+      "source_text": "The study concluded that the coumarin moiety (Table3, item 2) was in the substrate cavity and further stabilized by binding to Tyr60, Phe343, Tyr398, and Tyr435.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0016",
+      "residue_raw": "Leu171",
+      "source_text": "Several hydrophobic interactions with amino residues Leu171, Cys172, Ile199, and Tyr326 were also observed.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0017",
+      "residue_raw": "Cys172",
+      "source_text": "Several hydrophobic interactions with amino residues Leu171, Cys172, Ile199, and Tyr326 were also observed.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0018",
+      "residue_raw": "Ile199",
+      "source_text": "Several hydrophobic interactions with amino residues Leu171, Cys172, Ile199, and Tyr326 were also observed.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0019",
+      "residue_raw": "Tyr326",
+      "source_text": "Several hydrophobic interactions with amino residues Leu171, Cys172, Ile199, and Tyr326 were also observed.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0021",
+      "residue_raw": "Ile199",
+      "source_text": "Binding modes of two sulfonyl isatin derivatives in the active gorge of MAO-B [113].The Ile199 was in the open conformation.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0022",
+      "residue_raw": "Ile199",
+      "source_text": "Binding modes of two sulfonyl isatin derivatives in the active gorge of MAO-B [113].The Ile199 was in the open conformation.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0023",
+      "residue_raw": "Ile199",
+      "source_text": "Binding modes of two sulfonyl isatin derivatives in the active gorge of MAO-B [113].The Ile199 was in the open conformation.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0024",
+      "residue_raw": "Tyr398",
+      "source_text": "The N-benzylpiperidine moiety was in the substrate cavity where \u03c0-\u03c0 stacking between the benzene ring and Tyr398 was examined.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0025",
+      "residue_raw": "Tyr398",
+      "source_text": "The N-benzylpiperidine moiety was in the substrate cavity where \u03c0-\u03c0 stacking between the benzene ring and Tyr398 was examined.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0026",
+      "residue_raw": "Tyr398",
+      "source_text": "The coumarin moiety was orientated in the substrate cavity between Tyr398 and Tyr435.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0027",
+      "residue_raw": "Tyr435",
+      "source_text": "The coumarin moiety was orientated in the substrate cavity between Tyr398 and Tyr435.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "ambiguous_target_attribution",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0028",
+      "residue_raw": "providing",
+      "source_text": "The utilization of molecular docking, as a helping tool for SBVS, is providing essential data about the poses and the occurring interactions between ligands and target molecules.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0029",
+      "residue_raw": "provided",
+      "source_text": "Moreover, a modest table for rapid revision of the revised works including the structures of the reported inhibitors together with the utilized docking software and the PDB codes of the crystal targets applied in each study is provided.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0030",
+      "residue_raw": "progression",
+      "source_text": "Hence, compounds with MAO-B antagonizing activity exert a potential activity in the progression of AD.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0031",
+      "residue_raw": "proposed",
+      "source_text": "Initially, the binding connections between a receptor and a ligand were based on the proposed \"key-lock\" theory [19].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0032",
+      "residue_raw": "protocols",
+      "source_text": "Nevertheless, the primary docking protocols employed a shape-fitting approach, which is plausible, considering the underdeveloped computational hardware at that time [21].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0033",
+      "residue_raw": "program",
+      "source_text": "The rigid geometric algorithm was the first to be implemented in the docking program developed by Kuntz et al.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0034",
+      "residue_raw": "protocols",
+      "source_text": "The development of flexible docking protocols has been declared as a suitable solution for these problems; however, the exponen-tial increase in the computational efforts hindered the utilization of flexible simulations [23].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0035",
+      "residue_raw": "problems",
+      "source_text": "The development of flexible docking protocols has been declared as a suitable solution for these problems; however, the exponen-tial increase in the computational efforts hindered the utilization of flexible simulations [23].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0036",
+      "residue_raw": "protocol",
+      "source_text": "Monte Carlo, in-site combinatorial search, ligand buildup, and site mapping with fragment assembly are the current approaches for a flexible ligand docking protocol.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0037",
+      "residue_raw": "programs",
+      "source_text": "Over the last 25 years, numerous docking programs have been developed and applied in the virtual screening processes.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0038",
+      "residue_raw": "processes",
+      "source_text": "Over the last 25 years, numerous docking programs have been developed and applied in the virtual screening processes.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0039",
+      "residue_raw": "serves",
+      "source_text": "The search for minimum ligand-receptor energy serves as a foundation in the establishment of docking software.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0040",
+      "residue_raw": "program",
+      "source_text": "Each docking program is constructed out of one or several searching and scoring algorithms.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0041",
+      "residue_raw": "series",
+      "source_text": "After generating a series of poses in the active site of the receptor, the docking program scores all the solutions, considering the occurred interactions.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0042",
+      "residue_raw": "program",
+      "source_text": "After generating a series of poses in the active site of the receptor, the docking program scores all the solutions, considering the occurred interactions.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0043",
+      "residue_raw": "proper",
+      "source_text": "The utilization of a proper scoring function is a major factor for the success of the simulation, since the latter evaluates the poses of the ligand in the receptor and provides corresponding fitness scores which are then ranked.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0044",
+      "residue_raw": "provides",
+      "source_text": "The utilization of a proper scoring function is a major factor for the success of the simulation, since the latter evaluates the poses of the ligand in the receptor and provides corresponding fitness scores which are then ranked.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0045",
+      "residue_raw": "three",
+      "source_text": "The analyses postulated the appearance of three functional domains identified as entrance cavity, substrate pocket, and \"aromatic cage\" (Figure 1) [52].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0046",
+      "residue_raw": "promotes",
+      "source_text": "The authors have noted possible polarization of the amine lone pair and, thus, increased nucleophilicity which promotes activated ligand.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0047",
+      "residue_raw": "protocols",
+      "source_text": "Various PDB structures have been applied in the reported docking protocols.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0048",
+      "residue_raw": "validated",
+      "source_text": "Interestingly, the 3-phenylcoumarins were reversed in the active site compared to the validated co-crystallized ligands.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0049",
+      "residue_raw": "validated",
+      "source_text": "Interestingly, the 3-phenylcoumarins were reversed in the active site compared to the validated co-crystallized ligands.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0050",
+      "residue_raw": "proposes",
+      "source_text": "In addition, some indanones have shown significant MAO-B inhibitory capacity which proposes a prominent anti-Alzheimer activity [98].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0051",
+      "residue_raw": "prominent",
+      "source_text": "In addition, some indanones have shown significant MAO-B inhibitory capacity which proposes a prominent anti-Alzheimer activity [98].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0052",
+      "residue_raw": "proposes",
+      "source_text": "In addition, some indanones have shown significant MAO-B inhibitory capacity which proposes a prominent anti-Alzheimer activity [98].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0053",
+      "residue_raw": "prominent",
+      "source_text": "In addition, some indanones have shown significant MAO-B inhibitory capacity which proposes a prominent anti-Alzheimer activity [98].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0054",
+      "residue_raw": "protocols",
+      "source_text": "Recent docking protocols are discussed below.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0055",
+      "residue_raw": "protocols",
+      "source_text": "have utilized molecular docking protocols for the most active novel pyrazole derivative (Table 6, item 1) in the active sites of MAO-B and AChE [104].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0056",
+      "residue_raw": "protocols",
+      "source_text": "A major drawback in the docking protocols of xanthines derivatives is the absence of X-ray MAO-B structures with co-crystallized xanthine derivatives.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0057",
+      "residue_raw": "protocols",
+      "source_text": "All the docking protocols utilized the X-ray structure of MAO-B with co-crystallized safinamide considering some similarities to the purinedione core [111].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0058",
+      "residue_raw": "phenyl",
+      "source_text": "3,5-Disubstituted 2-pyrazoline derivatives (Table 6, item 4), with a phenyl moiety, were synthesized, and a molecular docking protocol was applied towards the crystal structure of MAO-A [107].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0059",
+      "residue_raw": "protocol",
+      "source_text": "3,5-Disubstituted 2-pyrazoline derivatives (Table 6, item 4), with a phenyl moiety, were synthesized, and a molecular docking protocol was applied towards the crystal structure of MAO-A [107].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0060",
+      "residue_raw": "protocols",
+      "source_text": "A major drawback in the docking protocols of xanthines derivatives is the absence of X-ray MAO-B structures with co-crystallized xanthine derivatives.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0061",
+      "residue_raw": "protocols",
+      "source_text": "All the docking protocols utilized the X-ray structure of MAO-B with co-crystallized safinamide considering some similarities to the purinedione core [111].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0062",
+      "residue_raw": "promising",
+      "source_text": "[113] designed 1,3-substituted xanthines (Table 7, item 2) and the subsequent docking showed promising adenosine-and monoamine-oxidase-blocking abilities.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0063",
+      "residue_raw": "protein",
+      "source_text": "Schrodinger Suites was used for the ligand and protein preparation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0064",
+      "residue_raw": "protocol",
+      "source_text": "The grid box of the protocol followed the coordinates of the safinamide in the active site of MAO-B.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0065",
+      "residue_raw": "phenyl",
+      "source_text": "In one of which the substituted phenyl group has been pointing towards the entrance cavity and the second one which has shown that the ligand was in close vicinity to FAD.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0066",
+      "residue_raw": "promising",
+      "source_text": "[113] designed 1,3-substituted xanthines (Table 7, item 2) and the subsequent docking showed promising adenosine-and monoamine-oxidase-blocking abilities.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0067",
+      "residue_raw": "protein",
+      "source_text": "Schrodinger Suites was used for the ligand and protein preparation.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0068",
+      "residue_raw": "protocol",
+      "source_text": "The grid box of the protocol followed the coordinates of the safinamide in the active site of MAO-B.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0069",
+      "residue_raw": "protocol",
+      "source_text": "Tripathi and Ayyannan discussed the docking protocol of novel 2-amino-6-nitrobenzothiazole hydrazone derivatives (Table 8, item 3) [118].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0070",
+      "residue_raw": "programs",
+      "source_text": "All cited papers specified the docking programs and the PDB codes of the corresponding X-ray structures.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0071",
+      "residue_raw": "protocols",
+      "source_text": "Self-and cross-docking was frequently applied to assess the accuracy of the docking protocols.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0072",
+      "residue_raw": "protein",
+      "source_text": "The Schr\u00f6dinger suite was used for protein preparation, and eight molecules of water were preserved in the active site of MAO-B.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0073",
+      "residue_raw": "methylamino",
+      "source_text": "Molecular operating environment (MOE) software was applied for the docking study, and hMAO-B crystal structure with co-crystallized 7-(3-chlorobenzyloxy)-4-(methylamino)methylcoumarin (PDB: 2V61) was used.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0074",
+      "residue_raw": "methylamino",
+      "source_text": "The software utilized in that research was Accelrys \u00ae Discovery Studio \u00ae V3.1.1, and an X-ray of MAO-B with the cocrystallized selective inhibitor (7-(3-chlorobenzyloxy)-4-(methylamino) methyl coumarin) was taken from PDB.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0075",
+      "residue_raw": "methyl",
+      "source_text": "The software utilized in that research was Accelrys \u00ae Discovery Studio \u00ae V3.1.1, and an X-ray of MAO-B with the cocrystallized selective inhibitor (7-(3-chlorobenzyloxy)-4-(methylamino) methyl coumarin) was taken from PDB.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0076",
+      "residue_raw": "promising",
+      "source_text": "After the initial in vitro determination of MAO-B activity, two compounds showed promising antagonism towards the enzyme and were further evaluated.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0077",
+      "residue_raw": "promising",
+      "source_text": "The most promising compounds were synthesized and assessed in vivo for MAO-B activity.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0078",
+      "residue_raw": "phenyl",
+      "source_text": "From the computational study, the importance of the 3-phenyl moiety of the coumarins for the MAO-B inhibitory activity was analyzed.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0079",
+      "residue_raw": "phenyl",
+      "source_text": "3,5-Disubstituted 2-pyrazoline derivatives (Table6, item 4), with a phenyl moiety, were synthesized, and a molecular docking protocol was applied towards the crystal structure of MAO-A[107].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0080",
+      "residue_raw": "protocol",
+      "source_text": "3,5-Disubstituted 2-pyrazoline derivatives (Table6, item 4), with a phenyl moiety, were synthesized, and a molecular docking protocol was applied towards the crystal structure of MAO-A[107].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0081",
+      "residue_raw": "protocol",
+      "source_text": "A drastic reduction in the MAO-B activity was observed when isatin was in the entrance cavity.Tripathi and Ayyannan discussed the docking protocol of novel 2-amino-6-nitroben-",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "maob-1s3e-article-0004",
+      "evidence_id": "evidence-0004-0082",
+      "residue_raw": "protocol",
+      "source_text": "A drastic reduction in the MAO-B activity was observed when isatin was in the entrance cavity.Tripathi and Ayyannan discussed the docking protocol of novel 2-amino-6-nitrobenzothiazole hydrazone derivatives (Table8, item 3)[118].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    }
+  ]
+}

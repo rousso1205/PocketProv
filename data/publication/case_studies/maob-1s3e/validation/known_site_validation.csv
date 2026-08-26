@@ -1,0 +1,4 @@
+residue_name,chain_id,residue_number,insertion_code,provenance,recovered_by_selected_pocket,represented_in_literature_evidence,represented_in_literature_pocket_intersection
+ILE,A,199,,MAOB active-site literature evidence,true,false,false
+TYR,A,398,,MAOB active-site literature evidence,true,false,false
+TYR,A,435,,MAOB aromatic cage literature evidence,true,false,false
