@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import shutil
 import tempfile
 from datetime import UTC, datetime
@@ -21,7 +22,7 @@ from pocket_platform.validation.case_study_config import PublicationCaseStudyCon
 
 PANEL_FILES = [
     "panel_a_structure.pml",
-    "panel_b_literature_residues.pml",
+    "panel_b_literature_structure_correspondence.pml",
     "panel_c_candidate_pockets.pml",
     "panel_d_selected_pocket.pml",
     "panel_e_docking_grid.pml",
@@ -73,20 +74,29 @@ def run_case_study_figure_export(
     context = _FigureContext(config=config, case_root=case_root, figures_root=figures_root)
     outputs = {
         "panel_a_structure": "figures/panel_a_structure.pml",
-        "panel_b_literature_residues": "figures/panel_b_literature_residues.pml",
+        "panel_b_literature_structure_correspondence": (
+            "figures/panel_b_literature_structure_correspondence.pml"
+        ),
         "panel_c_candidate_pockets": "figures/panel_c_candidate_pockets.pml",
         "panel_d_selected_pocket": "figures/panel_d_selected_pocket.pml",
         "panel_e_docking_grid": "figures/panel_e_docking_grid.pml",
         "panel_f_retrospective_validation": "figures/panel_f_retrospective_validation.pml",
+        "supplementary_mapping_flow": "figures/supplementary_mapping_flow.mmd",
+        "supplementary_mapping_notes": "figures/supplementary_mapping_notes.md",
         "figure_asset_summary": "figures/figure_asset_summary.json",
         "README": "figures/README.md",
     }
     _write_text(figures_root / "panel_a_structure.pml", _panel_a(context))
-    _write_text(figures_root / "panel_b_literature_residues.pml", _panel_b(context))
+    _write_text(
+        figures_root / "panel_b_literature_structure_correspondence.pml",
+        _panel_b(context),
+    )
     _write_text(figures_root / "panel_c_candidate_pockets.pml", _panel_c(context))
     _write_text(figures_root / "panel_d_selected_pocket.pml", _panel_d(context))
     _write_text(figures_root / "panel_e_docking_grid.pml", _panel_e(context))
     _write_text(figures_root / "panel_f_retrospective_validation.pml", _panel_f(context))
+    _write_text(figures_root / "supplementary_mapping_flow.mmd", _supplementary_mapping_flow())
+    _write_text(figures_root / "supplementary_mapping_notes.md", _supplementary_mapping_notes())
 
     warnings = _figure_warnings(context)
     summary = CaseStudyFigureSummary(
@@ -158,25 +168,27 @@ def _panel_a(context: _FigureContext) -> str:
 
 def _panel_b(context: _FigureContext) -> str:
     lines = [
-        *_pml_header_lines(context, "Panel B - literature residues"),
+        *_pml_header_lines(context, "Panel B - literature-to-structure correspondence"),
         f"load {context.structure_path_for_pml}, protein",
         "hide everything",
         "show cartoon, protein",
         "color gray80, protein",
+        "# Literature-supported residue correspondences are shown with mapping status preserved.",
+        "# Ambiguous equivalent-chain correspondences are not unique chain assignments.",
     ]
     residue_selectors = _mapped_residue_selectors(context.mapping)
     if residue_selectors:
         selection = " or ".join(residue_selectors)
         lines.extend(
             [
-                f"select literature_residues, {selection}",
-                "show sticks, literature_residues",
-                "color red, literature_residues",
-                "label literature_residues and name CA, resn + resi",
+                f"select literature_correspondence, {selection}",
+                "show sticks, literature_correspondence",
+                "color red, literature_correspondence",
+                "label literature_correspondence and name CA, resn + resi",
             ]
         )
     else:
-        lines.append("# Mapped literature residues unavailable.")
+        lines.append("# Literature-to-structure residue correspondences unavailable.")
     lines.extend([CAMERA_PLACEHOLDER, ""])
     return "\n".join(lines)
 
@@ -299,11 +311,72 @@ def _mapped_residue_selectors(payload: dict[str, Any]) -> list[str]:
         status = str(item.get("mapping_status") or item.get("status") or "")
         if status and status not in {"mapped", "ambiguous"}:
             continue
-        residue_number = item.get("mapped_residue_number") or item.get("residue_number")
-        chain_id = item.get("mapped_chain_id") or item.get("chain_id")
+        selectors.extend(_selectors_for_resolved_mapping(item))
+        selectors.extend(_selectors_for_candidate_mappings(item))
+    return sorted(set(selectors))
+
+
+def _selectors_for_resolved_mapping(item: dict[str, Any]) -> list[str]:
+    residue_number = (
+        item.get("mapped_pdb_residue_number")
+        or item.get("mapped_residue_number")
+        or item.get("residue_number")
+    )
+    chain_id = item.get("mapped_chain") or item.get("mapped_chain_id") or item.get("chain_id")
+    if isinstance(residue_number, int) and isinstance(chain_id, str) and chain_id:
+        return [f"(chain {chain_id} and resi {residue_number})"]
+    return []
+
+
+def _selectors_for_candidate_mappings(item: dict[str, Any]) -> list[str]:
+    candidate_mappings = item.get("candidate_mappings")
+    if not isinstance(candidate_mappings, list):
+        return []
+    selectors: list[str] = []
+    for candidate in candidate_mappings:
+        if not isinstance(candidate, dict):
+            continue
+        residue_number = candidate.get("residue_number")
+        chain_id = candidate.get("chain_id")
         if isinstance(residue_number, int) and isinstance(chain_id, str) and chain_id:
             selectors.append(f"(chain {chain_id} and resi {residue_number})")
-    return sorted(set(selectors))
+    return selectors
+
+
+def _supplementary_mapping_flow() -> str:
+    return "\n".join(
+        [
+            "flowchart TD",
+            '    A["Target-attributed literature residues"] --> B["Residue normalization"]',
+            '    B --> C["Structure parsing"]',
+            '    C --> D["Sequence-aware or documented direct-numbering correspondence"]',
+            '    D --> E["Residue identity check"]',
+            '    E --> F["Mapped"]',
+            '    E --> G["Ambiguous"]',
+            '    E --> H["Identity mismatch"]',
+            '    E --> I["Structure missing or unmapped"]',
+            '    F --> J["Direct structural overlap analysis"]',
+            '    G --> K["Preserve compatible candidates without silent chain selection"]',
+            '    K --> L["Ambiguity-aware publication matching"]',
+            "",
+        ]
+    )
+
+
+def _supplementary_mapping_notes() -> str:
+    return "\n".join(
+        [
+            "# Supplementary Residue-Mapping Figure Notes",
+            "",
+            "This asset documents the residue-mapping procedure used to bridge literature ",
+            "evidence and experimental structure coordinates. It is an explanatory figure ",
+            "asset only and does not recompute mapping decisions.",
+            "",
+            "Ambiguous equivalent-chain correspondences should be labelled as ambiguous in ",
+            "the final figure. They must not be described as uniquely mapped residues.",
+            "",
+        ]
+    )
 
 
 def _figure_warnings(context: _FigureContext) -> list[str]:
@@ -404,7 +477,4 @@ def _relative_path(base: Path, target: Path) -> str:
 
 def _looks_absolute(value: str) -> bool:
     normalized = value.replace("\\", "/")
-    drive_letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
-    return normalized.startswith("/") or any(
-        f"{letter}:/" in normalized for letter in drive_letters
-    )
+    return normalized.startswith("/") or re.search(r"(^|[\s\"'])[A-Za-z]:/", normalized) is not None

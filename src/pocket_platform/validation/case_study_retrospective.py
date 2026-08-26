@@ -13,6 +13,7 @@ import hashlib
 import json
 import math
 import os
+import re
 import tempfile
 from pathlib import Path
 from typing import Any, Literal
@@ -1192,7 +1193,4 @@ def _bool(value: bool) -> str:
 
 def _looks_absolute(value: str) -> bool:
     normalized = value.replace("\\", "/")
-    drive_letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
-    return normalized.startswith("/") or any(
-        f"{letter}:/" in normalized for letter in drive_letters
-    )
+    return normalized.startswith("/") or re.search(r"(^|[\s\"'])[A-Za-z]:/", normalized) is not None

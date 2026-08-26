@@ -465,6 +465,195 @@ def test_persisted_outputs_use_relative_paths_and_do_not_touch_frozen_outputs(
     assert after == before
 
 
+def test_scientific_urls_do_not_trip_absolute_path_guard(tmp_path: Path) -> None:
+    config_path = _write_case_config(tmp_path)
+    _write_literature_article(
+        tmp_path,
+        article_id="article-a",
+        filename="paper_a.pdf",
+        cleaned_path="literature/cleaned/article-a.cleaned.txt",
+        text=_cleaned_text(
+            "Article A",
+            {
+                "Results": (
+                    "GSK3B Arg96 forms a ligand contact in the binding pocket. "
+                    "Supplementary material is referenced at https://example.org/data."
+                )
+            },
+        ),
+    )
+
+    result = run_case_study_evidence_extraction(
+        config_path=config_path,
+        generated_at="2026-08-08T00:00:00+00:00",
+    )
+
+    assert len(result.records) == 1
+    assert result.records[0].residue_raw == "Arg96"
+
+
+def test_one_letter_residue_notation_is_normalized_in_target_context(
+    tmp_path: Path,
+) -> None:
+    config_path = _write_case_config(tmp_path)
+    _write_literature_article(
+        tmp_path,
+        article_id="article-a",
+        filename="paper_a.pdf",
+        cleaned_path="literature/cleaned/article-a.cleaned.txt",
+        text=_cleaned_text(
+            "Article A",
+            {
+                "Results": (
+                    "GSK3B activity depends on active site residues D93 and D289. "
+                    "The GSK3B inhibitor binding flap spans Y128-G138."
+                )
+            },
+        ),
+    )
+
+    result = run_case_study_evidence_extraction(
+        config_path=config_path,
+        generated_at="2026-08-08T00:00:00+00:00",
+    )
+
+    by_raw = {record.residue_raw: record for record in result.records}
+    assert by_raw["D93"].residue_name == "ASP"
+    assert by_raw["D93"].residue_number == 93
+    assert by_raw["D289"].residue_name == "ASP"
+    assert by_raw["Y128"].residue_name == "TYR"
+    assert by_raw["G138"].residue_name == "GLY"
+    assert all(record.target_mapping_eligible for record in by_raw.values())
+    assert all(
+        "one_letter_residue_notation_normalized" in record.warnings
+        for record in by_raw.values()
+    )
+
+
+def test_one_letter_residue_notation_requires_target_context(tmp_path: Path) -> None:
+    config_path = _write_case_config(tmp_path)
+    _write_literature_article(
+        tmp_path,
+        article_id="article-a",
+        filename="paper_a.pdf",
+        cleaned_path="literature/cleaned/article-a.cleaned.txt",
+        text=_cleaned_text(
+            "Article A",
+            {"Results": "Active site residues D93 and D289 were mentioned."},
+        ),
+    )
+
+    result = run_case_study_evidence_extraction(
+        config_path=config_path,
+        generated_at="2026-08-08T00:00:00+00:00",
+    )
+
+    assert result.records == []
+
+
+def test_one_letter_inhibitor_names_are_not_residue_records(tmp_path: Path) -> None:
+    config_path = _write_case_config(tmp_path)
+    _write_literature_article(
+        tmp_path,
+        article_id="article-a",
+        filename="paper_a.pdf",
+        cleaned_path="literature/cleaned/article-a.cleaned.txt",
+        text=_cleaned_text(
+            "Article A",
+            {
+                "Results": (
+                    "The BACE1 crystal structure with inhibitor C3 binding was compared "
+                    "with the active site."
+                )
+            },
+        ),
+    )
+
+    result = run_case_study_evidence_extraction(
+        config_path=config_path,
+        generated_at="2026-08-08T00:00:00+00:00",
+    )
+
+    assert all(record.residue_raw != "C3" for record in result.records)
+
+
+def test_section_title_can_anchor_target_for_active_site_residues(tmp_path: Path) -> None:
+    config_path = _write_case_config(tmp_path)
+    _write_literature_article(
+        tmp_path,
+        article_id="article-a",
+        filename="paper_a.pdf",
+        cleaned_path="literature/cleaned/article-a.cleaned.txt",
+        text=_cleaned_text(
+            "Article A",
+            {
+                "Binding of GSK3B to inhibitor": (
+                    "The side chains of Asp32 and Asp228 in the active site are shown."
+                )
+            },
+        ),
+    )
+
+    result = run_case_study_evidence_extraction(
+        config_path=config_path,
+        generated_at="2026-08-08T00:00:00+00:00",
+    )
+
+    by_raw = {record.residue_raw: record for record in result.records}
+    assert by_raw["Asp32"].target_mapping_eligible is True
+    assert by_raw["Asp228"].target_mapping_eligible is True
+
+
+def test_article_title_can_anchor_target_for_active_site_figure_caption(
+    tmp_path: Path,
+) -> None:
+    config_path = _write_case_config(tmp_path)
+    _write_literature_article(
+        tmp_path,
+        article_id="article-a",
+        filename="paper_a.pdf",
+        cleaned_path="literature/cleaned/article-a.cleaned.txt",
+        text=_cleaned_text(
+            "Crystal structure of GSK3B",
+            {"2 FIG. 2": "The side chains of Asp32 and Asp228 in the active site are shown."},
+        ),
+    )
+
+    result = run_case_study_evidence_extraction(
+        config_path=config_path,
+        generated_at="2026-08-08T00:00:00+00:00",
+    )
+
+    by_raw = {record.residue_raw: record for record in result.records}
+    assert by_raw["Asp32"].target_mapping_eligible is True
+    assert by_raw["Asp228"].target_mapping_eligible is True
+
+
+def test_non_positive_residue_numbers_are_not_mapping_eligible(tmp_path: Path) -> None:
+    config_path = _write_case_config(tmp_path)
+    _write_literature_article(
+        tmp_path,
+        article_id="article-a",
+        filename="paper_a.pdf",
+        cleaned_path="literature/cleaned/article-a.cleaned.txt",
+        text=_cleaned_text(
+            "GSK3B inhibitor article",
+            {"Results": "GSK3B Val0 was listed near the inhibitor binding site."},
+        ),
+    )
+
+    result = run_case_study_evidence_extraction(
+        config_path=config_path,
+        generated_at="2026-08-08T00:00:00+00:00",
+    )
+
+    record = result.records[0]
+    assert record.residue_raw == "Val0"
+    assert record.target_mapping_eligible is False
+    assert record.status == "rejected"
+    assert "non_positive_residue_number_rejected" in record.warnings
+
+
 def test_case_config_supports_literature_files_alias() -> None:
     config = gsk3b_8vme_case_study_config()
 

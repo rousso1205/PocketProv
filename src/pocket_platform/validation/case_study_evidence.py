@@ -119,6 +119,45 @@ BINDING_OR_EVIDENCE_CONTEXT = re.compile(
     r"peptide|phosphor\w*|phosphoprimed)\b",
     re.I,
 )
+ONE_LETTER_RESIDUE_NAMES = {
+    "A": "ALA",
+    "R": "ARG",
+    "N": "ASN",
+    "D": "ASP",
+    "C": "CYS",
+    "Q": "GLN",
+    "E": "GLU",
+    "G": "GLY",
+    "H": "HIS",
+    "I": "ILE",
+    "L": "LEU",
+    "K": "LYS",
+    "M": "MET",
+    "F": "PHE",
+    "P": "PRO",
+    "S": "SER",
+    "T": "THR",
+    "W": "TRP",
+    "Y": "TYR",
+    "V": "VAL",
+}
+ONE_LETTER_RESIDUE_PATTERN = re.compile(
+    r"(?<![A-Za-z0-9])(?:(?P<chain>[A-Za-z0-9]):)?"
+    r"(?P<letter>[ARNDCQEGHILKMFPSTWYV])"
+    r"(?P<number>\d{1,4})(?P<insertion_code>[A-Za-z]?)(?![A-Za-z0-9])"
+)
+ONE_LETTER_RANGE_PATTERN = re.compile(
+    r"(?<![A-Za-z0-9])"
+    r"(?P<start_letter>[ARNDCQEGHILKMFPSTWYV])(?P<start_number>\d{1,4})"
+    r"\s*[-\u2010-\u2015]\s*"
+    r"(?P<end_letter>[ARNDCQEGHILKMFPSTWYV])(?P<end_number>\d{1,4})"
+    r"(?![A-Za-z0-9])"
+)
+ONE_LETTER_CONTEXT_PATTERN = re.compile(
+    r"\b(active sites?|binding sites?|inhibitor binding|ligand binding|catalytic|"
+    r"contact|hydrogen bond|flap)\b",
+    re.I,
+)
 CSV_COLUMNS = [
     "evidence_id",
     "article_id",
@@ -352,7 +391,13 @@ def _records_from_article(
         for candidate in discover_residue_candidates(article)
         if candidate.candidate_type == "protein_residue_candidate"
     ]
-    candidates.extend(_context_residue_candidates(article, existing=candidates))
+    candidates.extend(
+        _context_residue_candidates(
+            article,
+            existing=candidates,
+            target_aliases=config.target_config.target_aliases,
+        )
+    )
     candidates.extend(_malformed_residue_candidates(article, start_index=len(candidates) + 1))
     records: list[CaseStudyEvidenceRecord] = []
     for candidate in candidates:
@@ -410,6 +455,32 @@ def _record_from_candidate(
             status="uncertain",
             warnings=warnings,
         )
+    if candidate.residue.residue_number <= 0:
+        warnings.append("non_positive_residue_number_rejected")
+        return CaseStudyEvidenceRecord(
+            evidence_id=evidence_id,
+            article_id=article.metadata.paper_id,
+            source_filename=source_filename,
+            article_title=article.metadata.title,
+            section_title=section_title,
+            source_text=candidate.evidence.text,
+            residue_raw=candidate.source_notation,
+            residue_name=candidate.residue.residue_name,
+            residue_number=candidate.residue.residue_number,
+            target_name=config.target_config.target_name,
+            target_attribution_status="not_applicable",
+            target_attributed=False,
+            residue_owner="unresolved",
+            residue_owner_confidence=0.0,
+            residue_owner_reason="non_positive_residue_number",
+            target_mapping_eligible=False,
+            chain_id=candidate.residue.chain_id,
+            evidence_type="uncertain",
+            experimental_method=method,
+            confidence=0.0,
+            status="rejected",
+            warnings=warnings,
+        )
 
     mention = ExtractedResidueMention(
         mention_id=candidate.candidate_id,
@@ -422,7 +493,7 @@ def _record_from_candidate(
     )
     decision = attributor.attribute_mention(mention)
     owner, owner_confidence, owner_reason = _classify_residue_owner(
-        text=candidate.evidence.text,
+        text=f"{article.metadata.title or ''}. {section_title}. {candidate.evidence.text}",
         residue_raw=candidate.source_notation,
         target_aliases=config.target_config.target_aliases,
         attributor_rejection_reason=decision.rejection_reason,
@@ -438,6 +509,8 @@ def _record_from_candidate(
         warnings.append(decision.rejection_reason or "target_attribution_rejected")
     if owner != "target_protein":
         warnings.append(f"residue_owner_{owner}")
+    if candidate.rule == "case_study_one_letter_residue_context":
+        warnings.append("one_letter_residue_notation_normalized")
     return CaseStudyEvidenceRecord(
         evidence_id=evidence_id,
         article_id=article.metadata.paper_id,
@@ -504,6 +577,7 @@ def _context_residue_candidates(
     article: StructuredArticle,
     *,
     existing: list[ResidueCandidate],
+    target_aliases: list[str],
 ) -> list[ResidueCandidate]:
     candidates: list[ResidueCandidate] = []
     seen = {
@@ -545,7 +619,94 @@ def _context_residue_candidates(
                         ),
                     )
                 )
+            candidates.extend(
+                _one_letter_context_candidates(
+                    clause=clause,
+                    section=section,
+                    existing_count=len(existing),
+                    current_candidates=candidates,
+                    seen=seen,
+                    target_aliases=target_aliases,
+                )
+            )
     return candidates
+
+
+def _one_letter_context_candidates(
+    *,
+    clause: str,
+    section: StructuredSection,
+    existing_count: int,
+    current_candidates: list[ResidueCandidate],
+    seen: set[tuple[str, str, str]],
+    target_aliases: list[str],
+) -> list[ResidueCandidate]:
+    if not _one_letter_clause_is_target_context(clause, target_aliases):
+        return []
+    candidates: list[ResidueCandidate] = []
+    for match in ONE_LETTER_RESIDUE_PATTERN.finditer(clause):
+        source_notation = (
+            f"{match.group('chain')}:" if match.group("chain") else ""
+        ) + f"{match.group('letter')}{match.group('number')}{match.group('insertion_code') or ''}"
+        if not _one_letter_candidate_is_likely_residue(clause, source_notation):
+            continue
+        key = (source_notation, section.section_id, clause)
+        if key in seen:
+            continue
+        seen.add(key)
+        residue_name = ONE_LETTER_RESIDUE_NAMES[match.group("letter").upper()]
+        candidates.append(
+            ResidueCandidate(
+                candidate_id=(
+                    "one-letter-candidate-"
+                    f"{existing_count + len(current_candidates) + len(candidates) + 1:04d}"
+                ),
+                candidate_type="protein_residue_candidate",
+                source_notation=source_notation,
+                evidence=EvidenceSpan(
+                    text=clause,
+                    source_id=section.section_id,
+                    section_title=section.title,
+                ),
+                rule="case_study_one_letter_residue_context",
+                residue=ResidueIdentity(
+                    residue_name=residue_name,
+                    residue_number=int(match.group("number")),
+                    chain_id=match.group("chain"),
+                    insertion_code=match.group("insertion_code") or None,
+                ),
+            )
+        )
+    return candidates
+
+
+def _one_letter_clause_is_target_context(clause: str, target_aliases: list[str]) -> bool:
+    normalized_clause = _normalize_target_alias_text(clause)
+    target_pattern = _target_alias_regex(target_aliases)
+    return bool(
+        ONE_LETTER_CONTEXT_PATTERN.search(normalized_clause)
+        and re.search(target_pattern, normalized_clause, re.I)
+        and (
+            ONE_LETTER_RESIDUE_PATTERN.search(normalized_clause)
+            or ONE_LETTER_RANGE_PATTERN.search(normalized_clause)
+        )
+    )
+
+
+def _one_letter_candidate_is_likely_residue(clause: str, source_notation: str) -> bool:
+    notation = re.escape(source_notation)
+    return not bool(
+        re.search(
+            rf"\b(?:inhibitor|compound|ligand|structure|system|assay|instrument)\s+{notation}\b",
+            clause,
+            re.I,
+        )
+        or re.search(
+            rf"\b{notation}\s+(?:system|assay|instrument|compound|inhibitor|ligand)\b",
+            clause,
+            re.I,
+        )
+    )
 
 
 def _article_from_cleaned_text(
@@ -826,6 +987,12 @@ def _classify_residue_owner(
         target_aliases
     ):
         return "other_protein", 0.9, "explicit_non_target_residue_owner"
+    if (
+        re.search(target_pattern, normalized_text, re.I)
+        and ONE_LETTER_CONTEXT_PATTERN.search(normalized_text)
+        and re.search(residue_pattern, normalized_text, re.I)
+    ):
+        return "target_protein", 0.9, "target_article_or_section_active_site_context"
     for pattern in TARGET_PATTERN_TEMPLATES:
         if re.search(
             _context_pattern(pattern, residue=residue_pattern, target=target_pattern),
@@ -977,6 +1144,7 @@ def _evidence_clauses(text: str) -> list[str]:
     for clause in extra:
         has_residue_like_token = bool(
             RESIDUE_PATTERN.search(clause) or MALFORMED_RESIDUE_PATTERN.search(clause)
+            or ONE_LETTER_RESIDUE_PATTERN.search(clause)
         )
         if clause not in clauses and has_residue_like_token:
             if BINDING_OR_EVIDENCE_CONTEXT.search(clause):
@@ -986,7 +1154,4 @@ def _evidence_clauses(text: str) -> list[str]:
 
 def _looks_absolute(value: str) -> bool:
     normalized = value.replace("\\", "/")
-    drive_letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
-    return normalized.startswith("/") or any(
-        f"{letter}:/" in normalized for letter in drive_letters
-    )
+    return normalized.startswith("/") or re.search(r"(^|[\s\"'])[A-Za-z]:/", normalized) is not None

@@ -11,6 +11,7 @@ from __future__ import annotations
 import csv
 import json
 import os
+import re
 import tempfile
 from collections import Counter
 from collections.abc import Mapping, Sequence
@@ -705,7 +706,4 @@ def _bool_or_empty(value: bool | None) -> str:
 
 def _looks_absolute(value: str) -> bool:
     normalized = value.replace("\\", "/")
-    drive_letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
-    return normalized.startswith("/") or any(
-        f"{letter}:/" in normalized for letter in drive_letters
-    )
+    return normalized.startswith("/") or re.search(r"(^|[\s\"'])[A-Za-z]:/", normalized) is not None

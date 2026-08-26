@@ -16,13 +16,18 @@ def test_figure_export_writes_pymol_panels_with_palette(tmp_path: Path) -> None:
         generated_at="2026-08-08T00:00:00+00:00",
     )
 
-    panel_b = (result.figures_root / "panel_b_literature_residues.pml").read_text("utf-8")
+    panel_b = (
+        result.figures_root / "panel_b_literature_structure_correspondence.pml"
+    ).read_text("utf-8")
     panel_f = (result.figures_root / "panel_f_retrospective_validation.pml").read_text("utf-8")
     assert "color gray80, protein" in panel_b
-    assert "color red, literature_residues" in panel_b
+    assert "color red, literature_correspondence" in panel_b
+    assert "Ambiguous equivalent-chain correspondences" in panel_b
     assert "CAMERA: set the same camera matrix" in panel_b
     assert "color magenta, retrospective_ligand" in panel_f
     assert "Retrospective ligand overlay only" in panel_f
+    assert (result.figures_root / "supplementary_mapping_flow.mmd").exists()
+    assert (result.figures_root / "supplementary_mapping_notes.md").exists()
     assert str(tmp_path).replace("\\", "/") not in panel_b.replace("\\", "/")
 
 
