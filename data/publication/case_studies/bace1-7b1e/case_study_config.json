@@ -1,0 +1,50 @@
+{
+    "case_study_id":  "bace1-7b1e",
+    "case_study_root":  "data/publication/case_studies/bace1-7b1e",
+    "figures_directory":  "figures",
+    "frozen_benchmark_policy":  "do_not_modify",
+    "input_directory":  "input",
+    "literature_pdf_paths":  [
+                                 "input/bace1_article1.pdf",
+                                 "input/bace1_article2.pdf",
+                                 "input/bace1_article3.pdf",
+                                 "input/bace1_article4.pdf"
+                             ],
+    "literature_files":  [
+                             "input/bace1_article1.pdf",
+                             "input/bace1_article2.pdf",
+                             "input/bace1_article3.pdf",
+                             "input/bace1_article4.pdf"
+                         ],
+    "notes":  [
+                  "Isolated publication case-study configuration.",
+                  "Known binding residues and ligands are post-hoc only.",
+                  "Frozen benchmark outputs must not be modified."
+              ],
+    "production_expected_residues_policy":  "not_configured",
+    "requested_pdb":  "7B1E",
+    "stage8_output_directory":  "stage8",
+    "structure_path":  "input/7B1E.pdb",
+    "target_config":  {
+                          "expected_residues":  [
+
+                                                ],
+                          "gene_symbol":  "BACE1",
+                          "retrospective_ligand_metadata":  {
+
+                                                            },
+                          "target_aliases":  [
+                                                 "BACE1",
+                                                 "Beta-secretase 1",
+                                                 "beta-site APP cleaving enzyme 1",
+                                                 "beta-secretase"
+                                             ],
+                          "target_id":  "bace1-7b1e",
+                          "target_name":  "Beta-secretase 1",
+                          "target_sequence":  null,
+                          "target_sequence_id":  null,
+                          "uniprot_id":  "P56817"
+                      },
+    "validation_directory":  "validation",
+    "validation_metadata_policy":  "post_hoc_only"
+}

@@ -1,0 +1,8 @@
+unique_residue_id,mapped_chain,mapped_residue_name,mapped_residue_number,insertion_code,support_category,supporting_article_count,evidence_types,supporting_article_ids
+bace1-7b1e:GLY177,A,GLY,177,,primary_experimental,1,ligand_or_substrate_contact,bace1-7b1e-article-0001
+bace1-7b1e:GLY178,A,GLY,178,,primary_experimental,1,ligand_or_substrate_contact,bace1-7b1e-article-0001
+bace1-7b1e:ILE175,A,ILE,175,,primary_experimental,1,ligand_or_substrate_contact,bace1-7b1e-article-0001
+bace1-7b1e:ILE176,A,ILE,176,,primary_experimental,1,ligand_or_substrate_contact,bace1-7b1e-article-0001
+bace1-7b1e:MET2,A,MET,2,,primary_experimental,1,ligand_or_substrate_contact,bace1-7b1e-article-0001
+bace1-7b1e:PRO147,A,PRO,147,,primary_experimental,1,ligand_or_substrate_contact,bace1-7b1e-article-0001
+bace1-7b1e:VAL146,A,VAL,146,,primary_experimental,1,ligand_or_substrate_contact,bace1-7b1e-article-0001

@@ -1,0 +1,21 @@
+{
+    "target_id":  "bace1-7b1e",
+    "validation_mode":  "post_hoc_only",
+    "known_pocket_label":  "BACE1 inhibitor pocket / 7B1E SKW ligand",
+    "known_ligand_resnames":  [
+                                  "SKW"
+                              ],
+    "excluded_hetero_resnames":  [
+
+                                 ],
+    "known_site_residues":  [
+                                "Asp32",
+                                "Asp228"
+                            ],
+    "provenance":  {
+                       "structure":  "7B1E.pdb HETATM records",
+                       "case_study":  "bace1-7b1e"
+                   },
+    "scientific_use":  "retrospective_validation_only",
+    "notes":  "SKW ligand and known residues are retrospective validation only and must not influence production matching, ranking, or grid generation."
+}

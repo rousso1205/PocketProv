@@ -1,0 +1,264 @@
+{
+  "generated_artifact_count": 57,
+  "generated_at": "2026-08-22T19:30:39+00:00",
+  "input_pdf_count": 4,
+  "peak_memory_unavailable_reason": "not_recorded_without_invasive_instrumentation",
+  "platform": {
+    "machine": "AMD64",
+    "python": "3.13.13",
+    "release": "11",
+    "system": "Windows"
+  },
+  "publication_reconciliation": {
+    "final_artifact_status": {
+      "case_study_report": {
+        "missing_artifacts": [],
+        "required_artifacts": [
+          "case_study_summary.json",
+          "case_study_report.md"
+        ],
+        "status": "complete"
+      },
+      "evidence_consolidation": {
+        "missing_artifacts": [],
+        "required_artifacts": [
+          "evidence/evidence_consolidation_summary.json"
+        ],
+        "status": "complete"
+      },
+      "evidence_extraction": {
+        "missing_artifacts": [],
+        "required_artifacts": [
+          "evidence/evidence_extraction_summary.json"
+        ],
+        "status": "complete"
+      },
+      "evidence_geometry_matching": {
+        "missing_artifacts": [],
+        "required_artifacts": [
+          "matching/evidence_geometry_summary.json",
+          "matching/evidence_geometry_metrics.json"
+        ],
+        "status": "complete"
+      },
+      "explainable_ranking": {
+        "missing_artifacts": [],
+        "required_artifacts": [
+          "ranking/ranking_summary.json",
+          "ranking/ranking_table.json"
+        ],
+        "status": "complete"
+      },
+      "figure_export": {
+        "missing_artifacts": [],
+        "required_artifacts": [
+          "figures/figure_asset_summary.json"
+        ],
+        "status": "complete"
+      },
+      "fpocket_export": {
+        "missing_artifacts": [],
+        "required_artifacts": [
+          "fpocket/fpocket_summary.json",
+          "fpocket/fpocket_candidates.json"
+        ],
+        "status": "complete"
+      },
+      "grid_generation": {
+        "missing_artifacts": [],
+        "required_artifacts": [
+          "grid/grid_summary.json",
+          "grid/grid_points.json",
+          "grid/docking_box.json"
+        ],
+        "status": "complete"
+      },
+      "literature_ingestion": {
+        "missing_artifacts": [],
+        "required_artifacts": [
+          "literature/literature_processing_summary.json"
+        ],
+        "status": "complete"
+      },
+      "residue_mapping": {
+        "missing_artifacts": [],
+        "required_artifacts": [
+          "mapping/mapping_summary.json",
+          "mapping/residue_mapping.json"
+        ],
+        "status": "complete"
+      },
+      "retrospective_validation": {
+        "missing_artifacts": [],
+        "required_artifacts": [
+          "validation/validation_summary.json"
+        ],
+        "status": "complete"
+      }
+    },
+    "historical_execution_status": "retained",
+    "historical_failures_retained": [
+      {
+        "final_artifact_status": "complete",
+        "historical_status": "failed",
+        "historical_warning": "refusing to write absolute paths",
+        "reconciliation_status": "superseded_by_final_artifacts",
+        "stage_name": "evidence_consolidation"
+      },
+      {
+        "final_artifact_status": "complete",
+        "historical_status": "failed",
+        "historical_warning": "could not load unique residue evidence",
+        "reconciliation_status": "superseded_by_final_artifacts",
+        "stage_name": "residue_mapping"
+      },
+      {
+        "final_artifact_status": "complete",
+        "historical_status": "failed",
+        "historical_warning": "could not load residue_mapping.json",
+        "reconciliation_status": "superseded_by_final_artifacts",
+        "stage_name": "evidence_geometry_matching"
+      },
+      {
+        "final_artifact_status": "complete",
+        "historical_status": "failed",
+        "historical_warning": "could not load evidence_geometry_metrics.json",
+        "reconciliation_status": "superseded_by_final_artifacts",
+        "stage_name": "explainable_ranking"
+      },
+      {
+        "final_artifact_status": "complete",
+        "historical_status": "failed",
+        "historical_warning": "could not load ranking_summary.json",
+        "reconciliation_status": "superseded_by_final_artifacts",
+        "stage_name": "grid_generation"
+      },
+      {
+        "final_artifact_status": "complete",
+        "historical_status": "failed",
+        "historical_warning": "upstream artifacts required for leakage audit are missing: matching/evidence_geometry_metrics.json, ranking/ranking_summary.json, ranking/ranking_table.json, grid/grid_summary.json, grid/grid_points.json, grid/docking_box.json",
+        "reconciliation_status": "superseded_by_final_artifacts",
+        "stage_name": "retrospective_validation"
+      }
+    ],
+    "inconsistencies_found": [
+      "historical_failure_with_complete_final_artifacts:evidence_consolidation",
+      "historical_failure_with_complete_final_artifacts:evidence_geometry_matching",
+      "historical_failure_with_complete_final_artifacts:explainable_ranking",
+      "historical_failure_with_complete_final_artifacts:grid_generation",
+      "historical_failure_with_complete_final_artifacts:residue_mapping",
+      "historical_failure_with_complete_final_artifacts:retrospective_validation",
+      "runtime_explainable_ranking_failure_superseded_by_final_artifacts",
+      "runtime_grid_generation_failure_superseded_by_final_artifacts",
+      "runtime_retrospective_failure_superseded_by_validation_summary"
+    ],
+    "publication_workflow_completion_status": "complete",
+    "reconciled_at": "2026-08-26T02:57:02+00:00",
+    "reconciliation_status": "reconciled",
+    "runtime_duration_policy": "durations are historical attempt measurements and are not rewritten as successful recovered-stage runtimes",
+    "scientific_outputs_policy": "scientific outputs were not recalculated or altered"
+  },
+  "stage_runtimes": [
+    {
+      "duration_seconds": 535.346963,
+      "final_artifact_status": "complete",
+      "historical_execution_status": "succeeded",
+      "reconciliation_status": "consistent_with_final_artifacts",
+      "stage_name": "literature_ingestion",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 1.21103,
+      "final_artifact_status": "complete",
+      "historical_execution_status": "succeeded",
+      "reconciliation_status": "consistent_with_final_artifacts",
+      "stage_name": "evidence_extraction",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.043081,
+      "final_artifact_status": "complete",
+      "historical_execution_status": "failed",
+      "reconciliation_status": "historical_failure_superseded_by_final_artifacts",
+      "stage_name": "evidence_consolidation",
+      "status": "failed",
+      "warning": "refusing to write absolute paths"
+    },
+    {
+      "duration_seconds": 0.001116,
+      "final_artifact_status": "complete",
+      "historical_execution_status": "failed",
+      "reconciliation_status": "historical_failure_superseded_by_final_artifacts",
+      "stage_name": "residue_mapping",
+      "status": "failed",
+      "warning": "could not load unique residue evidence"
+    },
+    {
+      "duration_seconds": 551.455725,
+      "final_artifact_status": "complete",
+      "historical_execution_status": "succeeded",
+      "reconciliation_status": "consistent_with_final_artifacts",
+      "stage_name": "fpocket_export",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.044492,
+      "final_artifact_status": "complete",
+      "historical_execution_status": "failed",
+      "reconciliation_status": "historical_failure_superseded_by_final_artifacts",
+      "stage_name": "evidence_geometry_matching",
+      "status": "failed",
+      "warning": "could not load residue_mapping.json"
+    },
+    {
+      "duration_seconds": 0.115681,
+      "final_artifact_status": "complete",
+      "historical_execution_status": "failed",
+      "reconciliation_status": "historical_failure_superseded_by_final_artifacts",
+      "stage_name": "explainable_ranking",
+      "status": "failed",
+      "warning": "could not load evidence_geometry_metrics.json"
+    },
+    {
+      "duration_seconds": 0.013729,
+      "final_artifact_status": "complete",
+      "historical_execution_status": "failed",
+      "reconciliation_status": "historical_failure_superseded_by_final_artifacts",
+      "stage_name": "grid_generation",
+      "status": "failed",
+      "warning": "could not load ranking_summary.json"
+    },
+    {
+      "duration_seconds": 0.046028,
+      "final_artifact_status": "complete",
+      "historical_execution_status": "failed",
+      "reconciliation_status": "historical_failure_superseded_by_final_artifacts",
+      "stage_name": "retrospective_validation",
+      "status": "failed",
+      "warning": "upstream artifacts required for leakage audit are missing: matching/evidence_geometry_metrics.json, ranking/ranking_summary.json, ranking/ranking_table.json, grid/grid_summary.json, grid/grid_points.json, grid/docking_box.json"
+    },
+    {
+      "duration_seconds": 0.251594,
+      "final_artifact_status": "complete",
+      "historical_execution_status": "succeeded",
+      "reconciliation_status": "consistent_with_final_artifacts",
+      "stage_name": "figure_export",
+      "status": "succeeded",
+      "warning": null
+    },
+    {
+      "duration_seconds": 0.667107,
+      "final_artifact_status": "complete",
+      "historical_execution_status": "succeeded",
+      "reconciliation_status": "consistent_with_final_artifacts",
+      "stage_name": "case_study_report",
+      "status": "succeeded",
+      "warning": null
+    }
+  ],
+  "target_id": "bace1-7b1e",
+  "total_runtime_seconds": 1089.207945
+}

@@ -1,0 +1,94 @@
+{
+  "candidate_comparison": {
+    "geometry_rank_of_ligand_best": 4,
+    "ligand_best_candidate_id": "pocket4",
+    "ligand_best_candidate_metric": 0.625,
+    "ligand_best_candidate_status": "identified",
+    "production_rank_of_ligand_best": 6,
+    "rank_improvement": -2,
+    "rank_improvement_definition": "fpocket_native_rank_minus_production_rank",
+    "selected_pocket_equals_ligand_best": false,
+    "warnings": []
+  },
+  "known_site_validation": {
+    "integrated_known_site_recall": {
+      "reason": null,
+      "value": 0.0
+    },
+    "known_site_residue_count": 2,
+    "known_site_residues_recovered_by_selected_pocket": 0,
+    "known_site_residues_represented_in_literature_evidence": 2,
+    "known_site_residues_represented_in_literature_pocket_intersection": 0,
+    "literature_known_site_recall": {
+      "reason": null,
+      "value": 1.0
+    },
+    "residues": [
+      {
+        "recovered_by_selected_pocket": false,
+        "represented_in_literature_evidence": true,
+        "represented_in_literature_pocket_intersection": false,
+        "residue": {
+          "chain_id": "A",
+          "insertion_code": null,
+          "provenance": "BACE1 active-site literature evidence",
+          "residue_name": "ASP",
+          "residue_number": 32
+        }
+      },
+      {
+        "recovered_by_selected_pocket": false,
+        "represented_in_literature_evidence": true,
+        "represented_in_literature_pocket_intersection": false,
+        "residue": {
+          "chain_id": "A",
+          "insertion_code": null,
+          "provenance": "BACE1 active-site literature evidence",
+          "residue_name": "ASP",
+          "residue_number": 228
+        }
+      }
+    ],
+    "selected_pocket_known_site_recall": {
+      "reason": null,
+      "value": 0.0
+    }
+  },
+  "ligand_vs_final_grid": {
+    "distance_definition": "nearest_grid_point_center_distance_angstrom",
+    "grid_coverage_distance_threshold": 1.5,
+    "grid_point_count": 217,
+    "ligand_atom_count": 24,
+    "ligand_atoms_inside_grid_bounds": 0,
+    "ligand_atoms_outside_grid_bounds": 24,
+    "ligand_box_coverage": {
+      "reason": null,
+      "value": 0.0
+    },
+    "ligand_grid_spatial_coverage": {
+      "reason": null,
+      "value": 0.0
+    },
+    "mean_ligand_to_nearest_grid_point_distance": 22.226250907247834,
+    "median_ligand_to_nearest_grid_point_distance": 22.03930570873389,
+    "minimum_ligand_to_grid_point_distance": 21.00965968310767
+  },
+  "ligand_vs_selected_pocket": {
+    "distance_definition": "nearest_alpha_sphere_surface_distance_angstrom",
+    "ligand_atom_count": 24,
+    "ligand_to_pocket_spatial_coverage": {
+      "reason": null,
+      "value": 0.0
+    },
+    "mean_ligand_to_nearest_alpha_sphere_distance": 22.04534352430332,
+    "median_ligand_to_nearest_alpha_sphere_distance": 21.929016372422936,
+    "minimum_ligand_to_alpha_sphere_distance": 20.764391460087342,
+    "selected_pocket_alpha_sphere_count": 27,
+    "selected_pocket_alpha_sphere_coverage": {
+      "reason": null,
+      "value": 0.0
+    }
+  },
+  "production_impact": "none",
+  "scientific_use": "retrospective_validation_only"
+}

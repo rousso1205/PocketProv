@@ -1,0 +1,1971 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer&apos;s Disease</title>
+				<funder>
+					<orgName type="full">Research Excellence Center for Innovation and Health Products</orgName>
+					<orgName type="abbreviated">RECIHP</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Tassanee</forename><surname>Ongtanasup</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Applied Tai Traditional Medicine</orgName>
+								<orgName type="department" key="dep2">School of Medicine</orgName>
+								<orgName type="institution">Walailak University</orgName>
+								<address>
+									<addrLine>Nakhon Si Tammarat</addrLine>
+									<postCode>80160</postCode>
+									<country>Tailand</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Center of Excellence in Tropical Pathobiology</orgName>
+								<orgName type="institution">Walailak University</orgName>
+								<address>
+									<postCode>80160</postCode>
+									<settlement>Nakhon Si Tammarat</settlement>
+									<country>Tailand</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Komgrit</forename><surname>Eawsakul</surname></persName>
+							<email>komgrit.ea@wu.ac.th</email>
+							<idno type="ORCID">0000-0002-0577-6225</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Applied Tai Traditional Medicine</orgName>
+								<orgName type="department" key="dep2">School of Medicine</orgName>
+								<orgName type="institution">Walailak University</orgName>
+								<address>
+									<addrLine>Nakhon Si Tammarat</addrLine>
+									<postCode>80160</postCode>
+									<country>Tailand</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Research Excellence Center for Innovation and Health Products (RECIHP)</orgName>
+								<orgName type="institution">Walailak University</orgName>
+								<address>
+									<addrLine>Nakhon Si Tammarat</addrLine>
+									<postCode>80160</postCode>
+									<country>Tailand</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer&apos;s Disease</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">D5058A861E839602CBCDF4E62EDCACA8</idno>
+					<idno type="DOI">10.1155/adpp/5528793</idno>
+					<note type="submission">Received 27 August 2024; Accepted 13 March 2025</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-08-23T17:16+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>ADMET</term>
+					<term>Alzheimer&apos;s disease</term>
+					<term>beta-secretase</term>
+					<term>molecular docking</term>
+					<term>molecular dynamics</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Alzheimer's disease (AD) is a neurological condition that causes neurons and axons in the brain to deteriorate over time and in a specifc pattern. Te enzyme beta-secretase-1 (BACE-1) plays a crucial role in the onset and progression of AD. In silico approaches, or computer-aided drug design, have become useful tools for reducing the number of therapeutic candidates that need to be evaluated in human clinical trials. Finding chemicals that bind to BACE-1's active site and inhibit its activity is key for preventing AD. A pharmacophore model was developed in this study based on potent BACE-1 inhibitors previously identifed, and subsequently employed to screen a commercially available compound database for similar compounds. ZINC35883784 was identifed with high binding afnities and hydrogen bonding interactions. Moreover, similar properties to donepezil were found in a compound made by altering the structure of ZINC35883784 called (4R,5R)-2-[1-(2-ethylcyclohexyl)ethyl]-4-hydroxy-5-(4hydroxybutyl)cyclohexanolate (M4). Compounds were tested for interactions with BACE-1 and favorable properties. Binding scores were confrmed after molecular docking. Te assessment of drug-likeness was conducted utilizing Swiss ADME analysis. Molecular dynamics simulations assessed the stability of compound interactions with BACE-1. MMPBSA calculated binding free energy and contribution energy. Results showed that M4 had strong and steady interactions with BACE-1. M4 was also analyzed by predicted NMR and retrosynthesis. However, further experiments are needed to evaluate M4's potential as a BACE-1 inhibitor.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p>Alzheimer's disease (AD) is a progressive and fatal brain disorder that has devastating efects on one's ability to remember, think, and act normally. One of the leading causes of dementia in the elderly is AD, for which there is now no treatment. German physician and neuropathologist Alois Alzheimer discovered the illness in 1906 <ref type="bibr" target="#b0">[1]</ref>. AD is characterized by the buildup of tangles and plaques in the brain, which causes the death of nerve cells and other brain tissue <ref type="bibr">[2]</ref>. As the disease advances, afected individuals may experience challenges in carrying out daily activities and may need assistance with basic self-care. While symptoms of AD typically manifest in one's sixties <ref type="bibr" target="#b2">[3]</ref>, they may also present themselves in one's forties or ffties <ref type="bibr">[4,</ref><ref type="bibr" target="#b4">5]</ref>. Te timely diagnosis and treatment of AD can lead to a signifcant improvement in the quality of life for afected individuals.</p><p>Te risk of developing AD has been linked to many genes. Tis gene provides instructions for making a protein called apolipoprotein E (APOE), which helps move fats across the body's circulatory system. Te APOE gene's E4 allele is the strongest predictor of developing AD <ref type="bibr" target="#b5">[6]</ref>. Tose who have at least one copy of the APOE4 allele in their DNA are at a greater risk for acquiring the disease than those who have no copies. Although having the APOE4 allele increases your risk of developing AD, it is important to note that this is not a certainty <ref type="bibr" target="#b6">[7,</ref><ref type="bibr" target="#b7">8]</ref>. In addition to a family history of AD, additional proteins have been linked to the disease's progression. AD is thought to be caused in part by beta-amyloid (Aβ) and tau. From the amyloid precursor protein (APP), the enzyme beta-secretase (BACE1) generates beta-amyloid (Aβ) <ref type="bibr" target="#b8">[9]</ref>. When it builds up in the brain, it may cause the production of amyloid plaques <ref type="bibr" target="#b9">[10]</ref>, which are thought to contribute to the death of nerve cells and subsequent deterioration in cognitive function that is typical of AD. Te protein tau is crucial for the stability of microtubule-based structures in neurons <ref type="bibr" target="#b10">[11]</ref>. Neurofbrillary tangles, which are aggregation of tau protein, are a major cause of cell death in AD <ref type="bibr" target="#b11">[12]</ref>. AD is also characterized by the presence of these tangles. Although both beta-amyloid (Aβ) and tau proteins are believed to play a role in the pathogenesis of AD, it remains uncertain which of the two is the primary causative factor.</p><p>Tere is presently no treatment for AD that is universally accepted as the gold standard <ref type="bibr" target="#b12">[13,</ref><ref type="bibr" target="#b13">14]</ref>. Te efcacy of a certain medication may vary based on the patient's condition and its stage. Several medications have been shown to be particularly helpful in reducing AD symptoms and improving patients' quality of life. Donepezil, rivastigmine, and galantamine are cholinesterase inhibitors that have been demonstrated to be benefcial in treating mild to moderate AD symptoms <ref type="bibr" target="#b14">[15,</ref><ref type="bibr" target="#b15">16]</ref>. Tese drugs operate by elevating levels of acetylcholine, a crucial neurotransmitter for memory and cognition. N-methyl-D-aspartate (NMDA) receptor antagonist, such as memantine, is also used to treat mild to severe AD <ref type="bibr" target="#b16">[17]</ref>. It functions by adjusting glutamate neurotransmitter activity in the brain, which can minimize dementia symptoms and enhance general performance <ref type="bibr" target="#b17">[18]</ref>. However, cholinesterase inhibitors like donepezil, rivastigmine, and galantamine are used in mild to moderate Alzheimer's treatment, whereas NMDA receptor antagonists like memantine are used in severe instances. Te therapeutic benefts of these drugs are confned to the elevation of acetylcholine levels and regulation of glutamate activity, which are neurotransmitters in the brain. In contrast, BACE1 inhibitors target a distinct element of the illness process. BACE1 is responsible for the initial breakdown of the APP, which leads to the formation of the betaamyloid (Aβ) peptide. Te accumulation of this protein fragment is associated with AD and is believed to contribute to the development of the condition. It has been suggested that BACE1, which catalyzes the frst stage of the APP degradation process, might be a therapeutic target for AD <ref type="bibr" target="#b18">[19,</ref><ref type="bibr" target="#b19">20]</ref>. BACE1 inhibition is hypothesized to decrease betaamyloid (Aβ) formation and so slow or prevent AD development. Tere are several BACE1 inhibitors in clinical studies at the moment. Several of these inhibitors have exhibited promising outcomes in animal research; however, clinical trials are necessary to determine the safety and effcacy of these treatments for AD. While BACE1 inhibitors have shown promise as a treatment for AD, more research is needed to determine whether or not they are safe and effective. AD pathogenesis relies heavily on BACE1, an enzyme that proteolytically cleaves APP into smaller peptides like beta-amyloid (Aβ) peptide. Several drugs that inhibit BACE1 activity have been discovered in recent years. A number of BACE1 inhibitors are now being tested in human therapeutic studies; they include donepezil <ref type="bibr" target="#b20">[21,</ref><ref type="bibr" target="#b21">22]</ref>, verubecestat <ref type="bibr" target="#b22">[23]</ref>, lanabecestat <ref type="bibr" target="#b23">[24]</ref>, elenbecestat <ref type="bibr" target="#b24">[25]</ref>, LY3202626 <ref type="bibr" target="#b25">[26]</ref>, GSK933776 <ref type="bibr" target="#b26">[27]</ref>, and E2609 <ref type="bibr">[28]</ref>.</p><p>In silico approaches are simulation and modeling techniques that are employed in the pharmaceutical development process. Tese techniques can give useful insights into the characteristics and behavior of prospective drug candidates, therefore accelerating and enhancing the process of drug discovery and development <ref type="bibr" target="#b28">[29]</ref><ref type="bibr" target="#b29">[30]</ref><ref type="bibr" target="#b30">[31]</ref><ref type="bibr" target="#b31">[32]</ref><ref type="bibr" target="#b32">[33]</ref><ref type="bibr" target="#b33">[34]</ref>. In this study, in silico approaches are employed for pharmaceutical development due to several key benefts. Firstly, Virtual screening: In silico approaches may be used to efciently and rapidly screen a large number of prospective drug candidates, identifying those with the most promising features for further development. Additionally, these approaches can be used to anticipate the structure of possible drug candidates and their interactions with target proteins, ofering information into how to create medications with the most desirable features. Furthermore, in silico methods may be used to predict the ADME and pharmacodynamics of potential drug candidates, providing important information about the potential for harm or beneft from these medicines. Lastly, these approaches can be used to anticipate the possible toxicity of potential drug candidates, aiding in the identifcation of those with the lowest likelihood of generating adverse side efects. Overall, in silico approaches provide a cost-efective and efcient tool for evaluating new drug candidates and gaining insights into their characteristics and behavior, therefore accelerating and enhancing the drug discovery and development process.</p><p>Terefore, the goal of this research was to use in silico strategies to create new chemicals that selectively inhibit BACE1 with high bioavailability and low toxicity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Materials and Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Pharmacophore Modeling.</head><p>Tis study used the Cav-ityPlus web application (<ref type="url" target="https://www.pkumdl.cn:8000/cavityplus/computation.php">https://www.pkumdl.cn:8000/  cavityplus/computation.php</ref>) <ref type="bibr" target="#b34">[35]</ref> to locate cavities and connection points, predict allosteric sites, and assess the likelihood of covalent ligand binding. It obtained 3D protein models from the PDB database and identifed the amino acid residues that made up the structural structure of the cavity. It used specifc criteria in the cavity search, such as separated minimum depth, maximum abstract limit, and minimum abstract depth. Te program predicted cavity score, pKd, and drug score using experimental binding afnity data. Te CavPharmer application was then used to identify allosteric and possible covalent interactions and search for pharmacophore measurements. CavPharmer generated pharmacophore features such as a hydrophobic core, hydrogen bond donor and acceptor, positive and negative central points, and excluded volume, and was used to improve the more druggable cavity obtained from the cavity search. After identifying the binding site on the BACE-1 protein, the position that was most suitable for binding was selected to design a drug with the highest specifcity for the BACE-1 protein. Tis process can be summarized as follows: the ZINCPharmer <ref type="bibr" target="#b35">[36]</ref> online service (<ref type="url" target="https://zincpharmer.csb.pitt.edu/pharmer.html">https://zincpharmer.csb.  pitt.edu/pharmer.html</ref>) was used to obtain the pharmacophore model for BACE-1, based on its crystallographic structure (PDB ID: 4IVT) and compounds with a specifed target. Te ZINCPharmer program searched the ZINC database for hit compounds using a pharmacophore model developed from the best binding location of BACE-1 as determined by CavityPlus. A pharmacophore is a 3D arrangement of molecular characteristics within a ligand that are deemed essential for optimal binding interactions with the target protein. Te pharmacophore hypotheses were selected according to Lipinski's rule of fve to retrieve a diverse set of small molecules from the ZINC database. Te radius of the hydrogen bond donor/acceptor feature was 1 Å, while that of the hydrophobic feature was 1.5 Å. Following the selection of pharmacophore features, a small-molecule screening was conducted using ZINCPharmer. Te screening results were saved in SDF fle format for further analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Ligand-Protein Interactions.</head><p>Te ligand-targeted enzyme dockings were developed to assess the efectiveness of a compound as a BACE-1 inhibitor (PDB 4IVT) compared to Donepezil, which is a typical treatment for AD. ZINC-Pharmer hit compounds and fve modifed compounds with improved binding were analyzed, and their 3D structures were created using PubChem (<ref type="url" target="https://pubchem.ncbi.nih.gov//edit3/index.html">https://pubchem.ncbi.nih.  gov//edit3/index.html</ref>) (Tables <ref type="table" target="#tab_0">1</ref> and <ref type="table">2</ref>). Te structures were optimized using the UFF force feld in Avogadro 1.2.0 <ref type="bibr" target="#b36">[37]</ref>, and the energy of the 3D molecular structures was reduced using Argus Lab <ref type="bibr" target="#b37">[38]</ref>. Kollman charges were used to calculate the charge of the polar hydrogens that were included in BACE-1. All of the best ligands for binding to BACE-1 were docked into the enzyme's active site with the use of Argus Lab, AutoDock Vina, and AutoDock.</p><p>Te docking was considered efective if the binding energy was lower than or equal to that of Donepezil-BACE1. Te parameters used to estimate the binding energies for the BACE-1 were a 20 × 24 × 24 box with coordinates x � 8.316, y � 29.077, z � 21.788, and a spacing of 0.403. Te exhaustiveness was set to 24 and the grid spacing was 1 Å in AutoDock Vina <ref type="bibr" target="#b38">[39]</ref>. AutoDock was used with a 48 × 58 × 58 box, with the same x, y, and z coordinates as the Vina setting, to confrm the binding afnity. Hydrogen bonding and hydrophobic interactions between the chosen compounds and the BACE-1 pocket were visualized using Discovery Studio.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Molecular Dynamic Simulation.</head><p>MD simulation was used to assess the binding stability of the M4-BACE1 and Donepezil-BACE1 complexes after molecular docking. Te PRODRG service was used to create topological data for protein-ligand complexes <ref type="bibr" target="#b39">[40]</ref>. In order to conduct this study, we utilized the WebGRO <ref type="bibr" target="#b40">[41]</ref> for Macromolecular Simulations program, which solvated the system in a water model, neutralized it, and then added a 0.15 M NaCl salt using the GROMOS96 43a1 force feld settings <ref type="bibr" target="#b41">[42]</ref>. Te steepest descent approach with 5000 steps was utilized, along with constant quantity, volume, temperature (NVT/NPT), and pressure equilibration types, to reduce energy consumption; 1000 ps was chosen as the simulation time, with 1000 frames per simulation, 310 K as the temperature, and 1.0 bar as the pressure <ref type="bibr" target="#b42">[43]</ref>. Te most important simulation parameters were analyzed, including the root-mean-square fuctuation (RMSF), rootmean-square deviation (RMSD), radius of gyration (Rg), and intermolecular H-bonding (H-bonds).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">MM/PB(GB)SA Calculations.</head><p>Te actual binding alignment of the ligands was determined by rescoring docked poses using a web-based tool (accessed on 11 January 2023 at <ref type="url" target="https://cadd.zju.edu.cn/farppi/submit/">https://cadd.zju.edu.cn/farppi/submit/</ref>). Molecular mechanics/Poisson-Boltzmann surface area (MM/PBSA) and molecular generalized Born surface area (MM/GBSA) techniques were used to determine the binding energy of M4-BACE1. Tese methods included PB1, PB3, PB4, GB1, GB2, GB5, and GB6. Diferent varieties of Poisson-Boltzmann computations are indicated by the PB and GB notations <ref type="bibr" target="#b44">[44]</ref>. In order to determine the binding free energies of the M4-BACE1 and Donepezil-BACE1 complexes, the MM/PB(GB) SA technique was applied.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5.">Retrosynthetic Predictions.</head><p>When process chemistry is aided by computation, an active pharmaceutical ingredient (API) can be manufactured in a more efcient, less hazardous, and cheaper manner by utilizing fewer processes and cheaper reactants. Retrosynthetic analysis is a common computational tool used for redesigning chemical synthesis. Tis approach deconstructs the desired chemical into simpler precursor molecules in order to fnd commercially available starting compounds and synthesis routes. In modern retrosynthesis analysis, artifcial intelligence (AI) models are trained on millions of previously analyzed chemical processes. Te use of the CAS SciFinder (<ref type="url" target="https://scifinder.cas.org">https://  scifnder.cas.org</ref>) confrmed the ease with which a fascinating chemical could be synthesized using retrosynthetic analysis <ref type="bibr" target="#b45">[45]</ref>. As a result of retrosyntheses and reactionbased enumeration, the newly synthesized chemicals become more readily available using this method.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.6.">Te Prediction of NMR Chemical Shifts Based on the Structural Compound.</head><p>Accurate chemical shift predictions for proton NMR were achieved through computational analysis. Tis involved creating the structures for each synthesis step using the NMR peak prediction program ChemAxon Reactor 22.13.0 <ref type="bibr" target="#b33">[34]</ref>. To do this, the compound structures from Tables <ref type="table" target="#tab_0">1</ref> and <ref type="table">2</ref> were written as a 2D structure, and these structures were then used for proton NMR spectrum prediction.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.7.">ADME Studies.</head><p>Te ADME study utilized the SWISS ADME predictor <ref type="bibr" target="#b46">[46]</ref>, a free web-based tool that assesses the pharmacokinetics and drug-likeness of small molecules. Te Advances in Pharmacological and Pharmaceutical Sciences Table 2: Te basic information about the structure of modifed compounds from ZINC35883784. tool integrated data from multiple programs, including Lipinski, Ghose, Veber, Egan, and Muegge, to provide information on the drug-likeness of the compounds. Te study aimed to develop compounds that adhere to the rule of druglikeness, which involves meeting criteria such as molecular weight less than 500 g/mol, less than 5 hydrogen bond donors, less than 10 hydrogen bond acceptors, and less than 10 rotatable bonds. When evaluating the lipophilicity of druggable compounds, the Lipinski rule sets a maximum limit of 5, which is determined by taking the logarithm of the ratio of the concentration of the compound in two solvents in an uncharged form. An increase in lipophilicity corresponds to a decrease in log P. Water solubility signifcantly afects a compound's absorption and distribution properties, with poorly soluble compounds being absorbed less efciently. It is recommended that XLOGP3 falls within the range of -0.7 to 6.0 and that the topology polar surface area (TPSA) is between 20 and 130 Å2 <ref type="bibr" target="#b47">[47]</ref>. In addition, solubility is expressed as the base-10 logarithm of the solubility in mol/ L, referred to as Log S. Te optimal Log S distribution for efcient drug uptake and distribution in the body is not higher than 6 <ref type="bibr" target="#b46">[46]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results and Discussion</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Pharmacophore Modeling.</head><p>No research has identifed the optimal binding site for BACE-1 inhibitors. In order to determine the most likely binding site and the matching residues, this investigation made use of the Cavity module of the CavityPlus web server. Eleven anticipated cavities were given in Table <ref type="table" target="#tab_1">3</ref> and Figure <ref type="figure">1</ref>; the one with the highest drug score and maximum druggability (Figure <ref type="figure">1(a)</ref>) was selected for further study. Important pharmacophores and their coordinates are shown in Figure <ref type="figure" target="#fig_2">2</ref> and Table <ref type="table" target="#tab_2">4</ref>; they were calculated using the CavPharmer module of the CavityPlus web server. To guarantee proper absorption and excretion rates, we computationally screened the ZINC database using the pharmacophores, with a molecular weight restriction of 50-500 g/mol <ref type="bibr" target="#b48">[48]</ref>. We identifed the surface of the receptor as an excluded zone to avoid docking-time clashes with protein side chains. Te top two ligand hits were superimposed with the pharmacophore, as illustrated in Table <ref type="table" target="#tab_0">1</ref>, and the ligand with the highest hit score, ZINC35883784, was retrieved and docked to BACE-1. However, the top ligand demonstrated poor bonding when compared to the positive control, prompting adjustments to enhance its inhibition and absorption properties through the gastrointestinal tract and bloodbrain barrier, ultimately optimizing its targeted efectiveness. As a result, we developed and improved fve new structures, as presented in Table <ref type="table">2</ref>.</p><p>At present, the primary objective of treating AD is to identify novel inhibitors of BACE1 capable of impeding the progression of the disease through the suppression of toxic amyloid production and neuronal cell loss induced by BACE1 <ref type="bibr">[49]</ref>. Tus, inhibiting BACE1 is recognized as a promising approach to developing efcacious neuroprotective drugs designed to interact with the BACE1 pocket and mitigate the deleterious consequences of AD. Te in silico approach is a valuable evaluation method for screening a diverse range of target compounds and modifed derivatives to identify potential inhibitors of the BACE1 receptor <ref type="bibr" target="#b50">[50]</ref>. Molecular docking techniques <ref type="bibr" target="#b51">[51]</ref> can expedite the identifcation of promising BACE1 inhibitors by assessing the interaction binding afnities between the target receptor and a wide array of ligands designed by researchers. Tis approach ofers a signifcant advantage over conventional screening methods by facilitating rapid identifcation of potential drug candidates and reducing time and cost expenditures. After analyzing the Zinc database, which encompasses 206,444,075 conformational structures of 21,777,093 compounds, it was determined that only two compounds, namely ZINC35883784 and ZINC19868809, are capable of effectively binding to BACE-1. Table <ref type="table" target="#tab_0">1</ref> reveals that ZINC35883784 exhibits a more desirable RMSD value of 0.438 than ZINC19868809's RMSD value of 0.472, as its conformational structure is more closely associated with BACE1 <ref type="bibr" target="#b52">[52]</ref>. As a result, ZINC35883784, referred to as the "mother compound," was chosen for further investigation and compared to Donepezil's binding through molecular docking.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Ligand-Protein Interactions.</head><p>In the process of creating pharmaceuticals for the treatment of AD, molecular docking is essential for selecting viable candidates based on their binding afnity to the BACE1 receptor target. In order to block the BACE1 receptor, docking experiments were undertaken on the mother compound and fve modifed compounds. Te target BACE1 receptor was docked with six ligand molecules, and their binding afnity was ranked. GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table <ref type="table" target="#tab_1">3</ref>. Based on the most negative number (highest binding energy), the ligand with the strongest binding afnity was determined <ref type="bibr" target="#b53">[53]</ref>. Te binding afnity of the ligands was compared to that of donepezil using comparative analysis (Table <ref type="table" target="#tab_3">5</ref>). Te binding interactions of six compounds (the mother compound and fve modifed compounds) with the BACE1 receptor ranged from -6.6 to -7.5 kcal/mol.</p><p>Te binding afnity scores of the hit compounds for suppressing the BACE1 receptor, including the positive control donepezil, are shown in Table <ref type="table" target="#tab_3">5</ref>. Donepezil, with a binding afnity score of -7.7 ± 0.86 and a p-value less than 0.05, is the most promising hit chemical for suppressing the BACE1 receptor, according to the data. Te modifed molecules M1 (-7.4 ± 1.12 kcal/mol), M2 (-7.3 ± 1.39 kcal/ mol), M3 (-7.3 ± 1.06 kcal/mol), M4 (-7.5 ± 1.56 kcal/mol), and M5 (-7.3 ± 1.64 kcal/mol) showed high binding afnity. Remarkably, M4 and donepezil displayed equivalent binding afnity scores, with nonsignifcant p-values (p � 1), indicating that both drugs had comparable binding capabilities to BACE1. <ref type="bibr" target="#b5">6</ref> Advances in Pharmacological and Pharmaceutical Sciences    Advances in Pharmacological and Pharmaceutical Sciences Te present study aimed to identify the amino acid interactions between the BACE1 receptor and the most promising ligands, as presented in Figures <ref type="figure">3</ref> and <ref type="figure" target="#fig_6">4</ref>. As shown in Table <ref type="table" target="#tab_3">5</ref>, all of the drugs tested exhibited binding activity in the optimal drug-binding site (position 1: Figure <ref type="figure">1(a)</ref>). In particular, Compound M exhibited binding to six hydrogen bond residues, including SER-2, GLY90, ASN92, and HIS145 amino acid residues, despite the presence of unfavorable donor components in the structure. To enhance the inhibitory efcacy of BACE1, unsuitable structural components were eliminated, resulting in the generation of fve novel modifed structures illustrated in Figures <ref type="figure" target="#fig_6">4(a)</ref>, 4(b), 4(c), 4(d), 4(e). Following the implementation of structural modifcations, it was discovered that the resultant modifed compound structure demonstrated superior binding to BACE1, as indicated in Table <ref type="table" target="#tab_3">5</ref>. It was determined that M4, possessing a binding energy value of -7.5 ± 1.56 kcal/mol comparable to that of Donepezil, represents the most favorable structure for BACE1 inhibition. Of note, as depicted in Figure <ref type="figure" target="#fig_6">4</ref>(d), M4 compound structure that is capable of forming hydrogen bonds with BACE1 at four specifc positions, namely SER-2, GLU1, HIS89, and ASN92. In contrast, no hydrogen bonding interactions were observed for Donepezil as shown in Figure <ref type="figure">3(a)</ref>. Based on these fndings, it is reasonable to conclude that the structurally modifed M4 is a viable candidate for inhibiting BACE1. However, there is currently a lack of information regarding the potential neuroprotective efects of the modifed compound structure, and further investigation is required in this regard. Moreover, there exists no direct evidence to support the neuroprotection activity of this modifed structure. In accordance with the fndings presented in Figure <ref type="figure" target="#fig_6">4</ref>, it has been ascertained that the cyclohexane-1,4-diol structure represents a crucial confguration for the formation of hydrogen bonds with BACE1, incorporating the critical binding positions of SER-2, GLU1, GLY90, and ASN92. As a result, it is reasonable to deduce that the cyclohexane-1,4-diol structure constitutes a compound framework that holds potential for the development of drugs aimed at conferring neuroprotective efects through the inhibition of BACE1. Nonetheless, it is imperative to conduct further investigations regarding the stability of the binding through the use of molecular dynamics.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Molecular Dynamic Simulation.</head><p>Te investigation of molecular dynamics is a valuable tool for gaining insight into the structure, relationships, and dynamics of biological macromolecules <ref type="bibr" target="#b54">[54]</ref>. Te results presented in Figure <ref type="figure" target="#fig_7">5(a)</ref> indicate that, prior to 25 ns, the RMSD values for both the BACE1:M4 and BACE1:donepezil complexes were unstable and fuctuated around their equilibrium values until the end of the simulation session. Specifcally, the mean values for the RMSD values of the BACE1:M4 complex and BACE1: donepezil complex were 0.241 ± 0.033 and 0.278 ± 0.043, respectively, and they fuctuated around these values. Te BACE1:M4 complex's surprisingly steady RMSD value throughout the molecular dynamics simulation suggested that the complex had reached equilibrium <ref type="bibr" target="#b55">[55,</ref><ref type="bibr" target="#b56">56]</ref>. Te BACE1:donepezil complex, on the other hand, had a greater RMSD value, indicating that its structure was less stable. As shown in Figure <ref type="figure" target="#fig_7">5</ref>(b), M4 and donepezil both increased the RMSF value, an indication of residue fexibility <ref type="bibr" target="#b57">[57]</ref>. Te BACE1:M4 complex had a smaller oscillation pattern   HIS 145 SER -2 (a) Figure 4: Continued.</p><p>10 Advances in Pharmacological and Pharmaceutical Sciences 3152, 2025, 1, Downloaded from <ref type="url" target="https://onlinelibrary.wiley.com/doi/10.1155/adpp/5528793">https://onlinelibrary.wiley.com/doi/10.1155/adpp/5528793</ref>, Wiley Online Library on [22/08/2026]. See the Terms and Conditions (<ref type="url" target="https://onlinelibrary.wiley.com/terms-and-conditions">https://onlinelibrary.wiley.com/terms-and-conditions</ref>) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License Advances in Pharmacological and Pharmaceutical Sciences 11 throughout the simulation (0.164 ± 0.177 nm) compared to the BACE1:donepezil complex (0.177 ± 0.076 nm), indicating that the BACE1:M4 complex experienced fewer movements.</p><p>Figure <ref type="figure" target="#fig_7">5</ref>(d) shows the results of an investigation of BACE1's compactness using its Rg factor when in the presence of M4 and donepezil. Te oscillation of the Rg factor was found to be 2.055 ± 0.013 nm for the BACE1: donepezil complex and 2.080 ± 0.013 nm for the BACE1:M4 complex. Similar structural alterations occurred throughout the simulation for both the BACE1:M4 complex and the BACE1:donepezil complex, as shown in Figure <ref type="figure" target="#fig_7">5(d</ref>). Tis radius of gyration is consistent with a comparable level of compactness <ref type="bibr" target="#b58">[58]</ref> between the BACE1:M4 complex and the BACE1:donepezil complex. As can be observed in Figure <ref type="figure" target="#fig_7">5</ref>(c), hydrogen bonds were also studied for both complexes (BACE1:M4 and BACE1:donepezil) since they are an important factor in protein stability <ref type="bibr" target="#b59">[59]</ref>. During the course of the simulation, three and two hydrogen bonds were seen in the BACE1:M4 and BACE1:donepezil complexes, respectively. Te hydrogen bonding analysis suggests that the BACE1:M4 complex is more stable than the BACE1: donepezil complex.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">MM/PB(GB)SA Calculations.</head><p>To investigate binding structures thoroughly, FarPPI <ref type="bibr" target="#b60">[60]</ref> employs the MM/GBSA method to assess the binding free energy of a ligand-protein complex at the level of individual residues. According to the fndings of the MM/GBSA calculations, the binding afnity between the ligand and the target protein molecule has increased. Our analysis demonstrates that BACE1 has a greater afnity for binding to M4 than donepezil. FarPPI is able to recognize optimal binding conformations and estimate the appropriate free binding energy scores. Important residues at the binding interface of ligand-protein complexes have been identifed by using the per-residue energy decomposition process intrinsic to the MM/GBSA approach. Table <ref type="table" target="#tab_4">6</ref> depicts the free binding energy rescoring profles for M4 and donepezil bound to BACE1 in our investigation, which indicate the strength of the binding relationship. Te MM/GBSA approach has proven to be quite efective for rescoring post-docking analytical results. Te MM-PB (GB)SA method is efective for predicting binding energies and displaying precise binding structures. Te results of the MM-PBSA calculations, as shown in Table <ref type="table" target="#tab_4">6</ref>, suggest that the mean and standard deviation of the binding energy between BACE1 and each ligand are in agreement with the results of previous docking and MD simulations. Importantly, M4 exhibited a more favorable binding behavior to BACE1 than donepezil, as shown by lower binding energies. In terms of MM-PBSA binding energy, our results indicate that M4 is a good option for the development of competitive inhibitors of BACE1, since it demonstrated the most promising results.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.5.">Retrosynthetic Analysis and Structural Verifcation Using NMR.</head><p>Te structure of M4 compound was synthesized through a 6-step process as follows. In step 1, (6R)-6ethenyl-10-hydroxy-3-methylidenedec-1-en-4-olate was synthesized through the reaction previously described by Machara et al. <ref type="bibr" target="#b61">[61]</ref>. Te synthesis of (6R)-6-ethenyl-10hydroxy-3-methylidenedec-1-en-4-olate was achieved through a multistep process. In the frst step, 6-(chloromagnesio)-3-methylideneocta-1,7-dien-4-olate (1 M solution in THF, 4.2 mL; 4.2 mmol) was added dropwise to a solution of CuCl (0.009 g; 0.09 mmol) and 4-bromo-1butanol (0.53 g; 1.85 mmol) in tetrahydrofuran (5 mL) to form an intermediate species that subsequently underwent nucleophilic substitution by the bromo substituent of the 4bromo-1-butanol molecule, resulting in the formation of (6R)-6-ethenyl-10-hydroxy-3-methylidenedec-1-en-4-olate (Figure <ref type="figure">6(a)</ref>) at room temperature. After 4 h of stirring, the reaction mixture was quenched with aqueous NH 4 Cl and extracted with ethyl acetate to remove the inorganic byproducts and neutralize any residual reactive species. Te extraction of the reaction mixture with ethyl acetate allowed for the isolation of the desired product from the reaction mixture. Te washing of the organic layer with brine served to remove any remaining inorganic impurities. Te concentration of the mixture in vacuo was likely used to remove the solvent and concentrate the product for further purifcation. Last but not least, (6R)-6-ethenyl-10-hydroxy-3-   OH OH OH OH H 2 C H 2 C CH 2 CH 2 (a) Figure 7: Continued. Advances in Pharmacological and Pharmaceutical Sciences methylidenedec-1-en-4-olate was isolated in its purest form by separating the residue using column chromatography with cyclohexane/ethyl acetate as the eluent. Overall, this multistep process was successful in synthesizing (6R)-6ethenyl-10-hydroxy-3-methylidenedec-1-en-4-olate, which can be characterized by NMR spectroscopy, and the spectrum is shown in Figure <ref type="figure">6</ref>(b) Ten, it allowed the formation of (6R)-6-ethenyl-10-hydroxy-3-methylidenedec-1-en-4olate necessary for step 2 in the synthesis. In step 2, (5R)-5-(4-hydroxybutyl)-2-methylidenecyclohex-3-en-1-olate was synthesized through the reaction previously described by Selander et al. <ref type="bibr" target="#b62">[62]</ref>. It involved a multistep process that was carried out to obtain the desired product as shown in Figure <ref type="figure" target="#fig_10">7(a)</ref>.</p><p>In this instance, a ring-closing metathesis reaction was performed on the molecule utilizing Grubbs's secondgeneration catalyst. Te following actions comprised this stage: Under an argon environment, (6R)-6-ethenyl-10hydroxy-3-methylidenedec-1-en-4-olate was dissolved frst. After adding the Grubbs second-generation catalyst, the mixture was agitated for 2 h at 40 °C. Tis was a crucial stage since it provided the way for the production of a cyclic molecule through a ring-closing metathesis reaction. Te solvent was then evaporated from the reaction mixture, leaving behind the crude product. Finally, the product was purifed by column chromatography, which involved the separation of diferent components in the mixture based on their chemical properties. Overall, the successful completion of this step was a critical milestone in the synthesis of (6R)-6ethenyl-10-hydroxy-3-methylidenedec-1-en-4-olate, it can be characterized by NMR spectroscopy, and the spectrum is shown in Figure <ref type="figure" target="#fig_10">7</ref>(b) Ten, it allowed the formation of the cyclic compound necessary for step 3 in the synthesis.</p><p>In step 3, (4R,5R)-4-hydroxy-5-(4-hydroxybutyl)-2methylidenecyclohexan-1-olate was synthesized through the reaction previously described by Rarig, Scheideman, and Vedejs <ref type="bibr" target="#b63">[63]</ref>. It involved a multistep process that was carried out to obtain the desired product as shown in Figure <ref type="figure" target="#fig_11">8(a)</ref>. Te synthesis of (4R,5R)-4-hydroxy-5-(4-hydroxybutyl)-2-methylidenecyclohexan-1-olate can be achieved through a series of reactions. In the frst step, the (6R)-6-ethenyl-10-hydroxy-3methylidenedec-1-en-4-olate is added to a solution of THF at 0 °C containing excess THF•BH3 for reducing alkynes to alkenes. Tis reaction mixture is stirred for 2 h, and then treated with premixed 20% NaOH to destroy any remaining BH3, which can interfere with subsequent steps. Te next step involves the addition of 35% H 2 O 2 dropwise to the mixture to oxidize the borane byproduct to yield the corresponding alcohol. Te reaction mixture is then transferred to a separatory funnel containing brine, and the product is extracted with Et2O. MgSO 4 is used to dry the mixed organic layers. Silica gel chromatography using 15% EtOAc in hexane is used to purify the product after the organic layers have been concentrated under decreased pressure. Overall, this multistep process was successful in synthesizing (4R,5R)-4-hydroxy-5-(4-hydroxybutyl)-2-methylidenecyclohexan-1-olate, which can be characterized by NMR spectroscopy, and the spectrum is shown in Figure <ref type="figure" target="#fig_3">8</ref>(b) Ten, it allowed the formation of (4R,5R)-4-hydroxy-5-(4-hydroxybutyl)-2-methylidenecyclohexan-1-olate necessary for step 4 in the synthesis.</p><p>In step 4, (2E,4R,5R)-2-ethylidene-4-hydroxy-5-(4hydroxybutyl)cyclohexan-1-olate was synthesized through the reaction previously described by Zhang et al. <ref type="bibr" target="#b64">[64]</ref>. In Figure <ref type="figure" target="#fig_12">9</ref>(a) Te synthesis of (2E,4R,5R)-2-ethylidene-4hydroxy-5-(4-hydroxybutyl)cyclohexan-1-olate can be successfully done by synthesis and purifcation of a propylene derivative using Hoveyda-Grubbs second catalyst. Te propylene derivative was synthesized by dissolving propylene (54 mg, 0.32 mmol), (4R,5R)-4-hydroxy-5-(4hydroxybutyl)-2-methylidenecyclohexan-1-olate (412 mg, 3.21 mmol), and Hoveyda-Grubbs second catalyst (40 mg, 0.064 mmol) in degassed DCM (1 mL) in three fasks within an argon-flled glovebox. Te solution of propylene was then heated to 40 °C. Te solution of (4R,5R)-4-hydroxy-5-(4hydroxybutyl)-2-methylidenecyclohexan-1-olate and Hoveyda-Grubbs second catalyst was added every 5 min into the solution of propylene through respective syringe at the same time in fve portions of 0.2 mL each. After the complete addition of (4R,5R)-4-hydroxy-5-(4-hydroxybutyl)-2-methylidenecyclohexan-1-olate and Hoveyda-Grubbs second catalyst, the mixture was stirred for 5 min. After that, low pressure was used to eliminate the solvent. Silica gel column chromatography with PE:EA (1:1) as the eluent was used to refne the initial crude residue. NMR analysis, as shown in Figure <ref type="figure" target="#fig_12">9</ref>(b), validated the structure of the produced chemical. Ten, it allowed the formation of (2E,4R,5R)-2-ethylidene-4hydroxy-5-(4-hydroxybutyl)cyclohexan-1-olate necessary for step 5 in the synthesis. (ppm) 4.97 (m, 2H-1), 4.91 (m, 1H-2), 3.79 (s, 1H-3), 3.66 (o, 1H-4), 3.65 (t, 1H-5), 3.54 (t, 1H-6), 3.25 (s, 1H-7), 2.39 (o, 2H-8), 2.03 (o, 2H-9), 1.86 (q, 1H-10), 1.75 (n, 1H-11), 1.68 (p, 1H-12), 1.61 (m, 1H-13), 1.60 (n, 1H-14), 1.56 (sx, 1H-15), 1.50 (q, 2H-16), 1.37 (p, 1H-17), 1.16 (sx, 1H-18). <ref type="bibr" target="#b15">16</ref> Advances in Pharmacological and Pharmaceutical Sciences In step 5, (4R,5R)-2-[1-(2-ethylphenyl)ethyl]-4-hydroxy-5-(4-hydroxybutyl)cyclohexan-1-olate was synthesized through the reaction previously described by Spino, Gund, and Nadeau <ref type="bibr" target="#b65">[65]</ref>. Te synthesis of a (4R,5R)-2-[1-(2ethylphenyl)ethyl]-4-hydroxy-5-(4-hydroxybutyl)cyclohexan-1-olate using various organic synthesis techniques is shown in Figure <ref type="figure" target="#fig_13">10</ref>(a). To begin, 100 mg (0.45 mmol) of (2E,4R,5R)-2ethylidene-4-hydroxy-5-(4-hydroxybutyl)cyclohexan-1-olate was dissolved in 0.5 mL of THF and cooled to 0 °C. Te reaction mixture was then heated to 80 °C for 2 h while a solution of 9-borabicyclononane (1.04 mL, 0.52 mmol) was gently added. To a cooled mixture of 1-bromo-2-ethylbenzene (47 μL, 0.45 mmol), THF (3 mL), and 2 M aqueous solution of potassium carbonate (347 μL, 0.69 mmol), 12 mg of tetrakis(triphenylphosphine)palladium(0) was added. After 18 h of refuxing, water (10 mL) was added to the resulting mixture as it cooled to room temperature. Te phases were separated, and 20 mL of diethyl ether was used to extract the aqueous phase three times. Following fltration and drying over anhydrous magnesium sulfate, the organic phases were evaporated at low pressure. Te next step was fash chromatography on silica gel purifcation, with the crude product eluting with a combination of ethyl acetate and hexanes (1:200 to 1:50). Tis yielded Advances in Pharmacological and Pharmaceutical Sciences 17 (4R,5R)-2-[1-(2-ethylphenyl)ethyl]-4-hydroxy-5-(4-hydroxybutyl)cyclohexan-1-olate. NMR analysis, as shown in Figure <ref type="figure" target="#fig_13">10</ref>(b), validated the structure of the produced chemical. Ten, it allowed the formation of (4R,5R)-2-[1-(2ethylphenyl)ethyl]-4-hydroxy-5-(4-hydroxybutyl)cyclohexan-1-olate necessary for step 6 in the synthesis. In step 6, the last step of the synthesis of the desired compound, (4R,5R)-2-[1-(2-ethylcyclohexyl)ethyl]-4-hydroxy-5-(4-hydroxybutyl)cyclohexan-1-olate (M4) was obtained using a previously described reaction by Snider, Lobera, and Marien <ref type="bibr" target="#b66">[66]</ref>. To carry out this reaction, (4R,5R)-2-[1-(2ethylphenyl)ethyl]-4-hydroxy-5-(4-hydroxybutyl) cyclohexan-1-olate (2.0 mg) was combined with 5% Rh/Al 2 O 3 catalyst (12 mg), which was used to promote the desired chemical reaction. Rhodium, a transition metal known for its ability to activate hydrogen gas and facilitate hydrogenation reactions, was used in the catalyst. Acetic acid (66 μL) was added to help solubilize the starting material and to assist in the activation of the catalyst, along with EtOH (1.1 mL) to provide a suitable reaction environment. After that, the mixture was mixed for 24 h while pressurized with H 2 (60 psi). Once the reaction was complete, the mixture was fltered through Celite to get rid of any remaining catalyst. Te M4 product (Figure <ref type="figure" target="#fig_14">11(a)</ref>) was obtained by concentrating the fltrate. NMR analysis was used to verify the synthesized compound's structure, as indicated in Figure <ref type="figure" target="#fig_14">11(b)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.6.">ADME Studies.</head><p>Te analysis suggests that the M and modifed structures (M1-M5) have good gastrointestinal absorption, except for M. When compared to Donepezil, which is well absorbed in the gastrointestinal system and can penetrate the blood-brain barrier, three compounds out of (ppm) 7.36 (o, 1H-1), 7.30 (sx, 1H-2), 7.28 (m, 1H-3), 7.20 (sx, 1H-4), 3.79 (s, 1H-5), 3.65 (t, 1H-6), 3.54 (t, 2H-7), 3.48 (o, 1H-8), 3.25 (s, 1H-9), 2.88 (m, 1H-10), 2.57 (o, 1H-11), 2.53 (o, 1H-12), 2.05 (m, 1H-13), 1.85 (q, 1H-14), 1.75 (n, 1H-15), 1.74 (q, 1H-16), 1.68 (p, 1H-17), 1.60 (n, 2H-18), 1.52 (sx, 1H-19), 1.38 (q, 1H-20), 1.37 (p, 1H-21), 1.27 (q, 1H-22), 1.19 (t, 3H-23), 1.13 (sx, 1H-24), 0.99 (d, 3H-25). <ref type="bibr" target="#b17">18</ref> Advances in Pharmacological and Pharmaceutical Sciences the fve studied, including M1, M4, and M5, exhibit blood-brain barrier penetration, as shown in Table <ref type="table" target="#tab_5">7</ref>. Additionally, when considering suitable properties such as lipophilicity (based on the XLOGP3 value), the appropriate range is between -0.7 and 6.0, and all studied compounds are within this range except for M. Te suitable range for TPSA is between 20 and 130 Å2 , and all studied compounds fall within this range except for M. Te optimal Log S distribution for Advances in Pharmacological and Pharmaceutical <ref type="bibr">Sciences 19</ref> efcient drug uptake and distribution in the body is not higher than 6, and all studied compounds have a value less than 6, indicating that these compounds can distribute well in the body. Te drug-likeness analysis indicates that all modifed compounds are suitable for drug synthesis. Overall, based on the analysis, it was found that M1, M4, and M5 are suitable for body absorption and can penetrate the bloodbrain barrier, indicating their potential as a treatment for AD.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Conclusion</head><p>Te present study utilized receptor-based pharmacophore modeling to identify the optimal binding site and essential pharmacophores for BACE-1 inhibitors. To accomplish this, the Cavity module of the CavityPlus web server was employed to predict the most likely binding site, while the CavPharmer module was utilized to ascertain the essential pharmacophores and their corresponding coordinates. After that, we performed a virtual screen of the ZINC database and docked the best ligand hit, ZINC35883784, onto BACE-1. However, when compared to the positive control, the binding afnity of this ligand was found to be insufcient, necessitating modifcations to enhance its inhibitory and absorption capabilities. Tis led to the creation and improvement of fve new compounds. Tis study has important implications for the development of BACE-1 inhibitors as a therapy for AD. Inhibiting BACE1 is a potential new direction for research into treatments for AD. Potential inhibitors of BACE1 may be screened computationally using in silico molecular docking. Trough molecular docking, ZINC35883784 was shown to be a potential inhibitor in this work, and structural adjustments were then conducted to increase its potency. M4, the most efective of the changed structures, inhibited BACE1 activity with a binding afnity that rivaled that of the approved drug Donepezil. However, more research is needed to determine its neuroprotective benefts. In conclusion, molecular docking is a fast and costefective method for discovering new treatments for AD. Understanding the structure, relationships, and movements of biological macromolecules requires the use of molecular dynamics simulation. Te RMSD value for the BACE1:M4 complex was found to be stable, indicating that the complex had reached equilibrium; in contrast, the RMSD value for the BACE1:donepezil complex was more variable. Furthermore, the BACE1:M4 complex showed less oscillation and fewer fuctuations than the BACE1:donepezil complex, indicating that it sufered fewer structural changes. Te BACE1:M4 complex was found to be as compact as the BACE1:donepezil complex, as measured by the Rg factor, and was shown to be more stable than the BACE1:donepezil complex, as measured by the hydrogen bonding study. Tese results have promising implications for the creation of medications that specifcally target BACE1 in the treatment of AD. Insights into the binding afnities of M4 and donepezil to BACE1 were gained via the use of MM/GBSA and MM-PBSA calculations in this investigation. Based on our fndings, M4 is a good option for the development of competitive BACE1 inhibitors since it has a higher binding afnity to BACE1 than donepezil. Te M4 molecule was synthesized in six stages, with the frst being the synthesis of (6R)-6-ethenyl-10-hydroxy-3-methylidenedec-1-en-4-olate. Te cyclization in step 2 was crucial for subsequent steps, and the reduction of alkynes to alkenes and purifcation through silica gel chromatography in step 4 was critical for the process. Finally, M4 was obtained by combining (4R,5R)-2-[1-(2ethylphenyl)ethyl]-4-hydroxy-5-(4-hydroxybutyl) cyclohexan-1-olate with 5% Rh/Al2O3 catalyst, acetic acid, and EtOH, and shaking the resulting mixture under H2 (60 psi) for 24 h. Troughout the process, NMR spectroscopy was used to confrm the identity and purity of the synthesized compounds. Based on the analysis conducted, it has been demonstrated that M1, M4, and M5 possess favorable physicochemical and pharmacokinetic properties, making them potential candidates for the treatment of AD. Tese compounds display optimal parameters for gastrointestinal absorption, lipophilicity, and TPSA values, as well as an appropriate Log S distribution, all of which are critical for efcient drug uptake and distribution in the body. Moreover, these compounds exhibit the ability to cross the blood-brain barrier, which is essential for treating AD. Te drug-likeness </p><note type="other">20</note><p>Advances in Pharmacological and Pharmaceutical Sciences analysis indicates that these compounds are suitable for drug synthesis. Following a thorough evaluation of the pharmacodynamic efects of BACE1 inhibition and the pharmacokinetic properties pertaining to the drug's absorption within the body, the preliminary results indicate that M4 demonstrates promise as a potential therapeutic candidate for the treatment of AD. However, further investigation is imperative to comprehensively ascertain the safety and efcacy profles of M4. Building upon our computational fndings, our next step will be to synthesize M4 following the retrosynthetic pathway we have outlined. Tis experimental phase will allow us to validate our in silico results and further assess the potential of M4 as a BACE1 inhibitor for AD treatment.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>[C@@H](C1C(CC(C(�O) C1�C(C2CC(�C(C)C)C3)O) C(C)�O)C)O)C(C)C (10S)-2-acetyl-9, 10-dihydroxy-4-methyl-5-(propan-2-yl) -7-(propan-2-ylidene)-1,2,3,4,4a,5,6, 7,8,8a,10,10a-dodeca hydroanthracen-1-one M2 C([H]) ([C@H]3[C@@H]([C@@H] 2CC1C(C(CCC1)OC)C(�O)C2C(C3)[O-]) O)(CCC(C)O)C(C)C (3S,4S,4aR)-4-hydroxy-3-(6-hydroxy-2-methyl heptan-3-yl)-8-methoxy-9-oxo-tetradecahydro anthracen-1-olate M3 C([H]) ([C@H]2[C@@H](CC(C (C1C(CCCC1)OC)�O) C(C2)[O-])O)CCCO (4S,5S)-4-hydroxy-5-(4-hydroxybutyl)-2-(2-methoxycyclohexane carbonyl)cyclohexan-1-olate M4 C([C@H]2[C@@H](C([H]) C(C(C1CCCCC1CC) C)C(C2)[O-])O)CCCO (4S,5S)-2-[1-(2-ethyl cyclohexyl)ethyl]-4-hydroxy-5-(4-hydroxy butyl) cyclohexan-1-olate M5 C([C@H]2[C@@H](C([H])\C(�C(/C1CCCCC1)C)C(C2) [O-])O)CCCO (2E)-2-(1-cyclohexyl ethylidene)-4hydroxy-5-(4-hydroxybutyl) cyclohexan-1-olate Advances in Pharmacological and Pharmaceutical Sciences 5</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>- 31 - 15 - 12 -Figure 1 :</head><label>3115121</label><figDesc>Figure 1: Mapping the covalent-binding site and topography of cavities in the beta-secretase (PDB ID: 4ivt) using cavityplus: a comprehensive analysis of high (a)-to-low (k) prediction max Pkd cavities and all pocket binding sites (l) of BACE1.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 2 :</head><label>2</label><figDesc>Figure 2: Maximizing ligand binding afnity through identifcation of high-afnity pharmacophores and pocket binding coordinates: insights from pocket binding site 1.</figDesc><graphic coords="8,186.57,486.24,227.12,204.64" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>8</head><label>8</label></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 3 :Figure 4</head><label>34</label><figDesc>Figure 3: Insights into ligand-receptor binding interactions of (a) donepezil and (b) (1R,3Z,4aS,12R,12aR)-3-[amino (hydroxy)methylidene]-1-(dimethyl amino)-4a,7-dihydroxy-12,12a-dimethyl-11-methylidene-2,4,6-trioxo-1,2,3,4,4a,6,11,11a,12,12a-decahydrotetracen-5-olate with BACE1: a ligand-receptor binding simulation using Discovery Studio Visualizer.</figDesc><graphic coords="10,311.47,568.60,158.85,119.92" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><figDesc>Figure 4: Continued.</figDesc><graphic coords="11,309.31,495.99,160.91,139.96" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Figure 4 :</head><label>4</label><figDesc>Figure4: Te Discovery Studio Visualizer was utilized to conduct a simulated ligand-receptor interaction analysis for the beta-site amyloid precursor protein cleaving enzyme 1 (BACE1) with fve diferent ligands, namely (a) M1, (b) M2, (c) M3, (d) M4, and (e) M5. Te resulting ligand-receptor complex was then visualized in three dimensions (left), with the critical residues being marked in the 2D representation of the ligand-receptor interaction (right).</figDesc><graphic coords="12,297.60,84.54,163.37,171.28" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Figure 5 :</head><label>5</label><figDesc>Figure 5: RMSD, RMSF, the total number of hydrogen bonds, and Rg analysis of (red) donepezil and (black) M4 complexes with BACE1 for 50 ns MD simulations. (a) Root-mean-square deviation (RMSD) of Ca atoms. (b) Values of the RMSF for the alpha carbon throughout the entire simulation. (c) Numbers of all H-bonds throughout the simulation. (d) Radius gyration (Rg) throughout the entire simulation.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>Figure 6 :Figure 7 :</head><label>67</label><figDesc>Figure 6: (a) Chemical reactions of (6R)-6-ethenyl-10-hydroxy-3-methylidenedec-1-en-4-olate on a chemical level. (b) 1 H-NMR spectrum:(ppm) 6.54 (m, 1H-1), 5.82 (q, 2H-2), 5.71 (o, 1H-3), 5.46 (d, 2H-4), 5.12 (q, 1H-5), 5.02 (q, 1H-6), 4.99 (m, 1H-7), 3.65 (t, 1H-8), 3.54 (t, 1H-9), 3.25 (s, 1H-10), 2.09 (m, 2H-11), 1.79 (q, 1H-12), 1.75 (n, 1H-13), 1.68 (p, 1H-14), 1.60 (n, 1H-15), 1.56 (sx, 2H-16), 1.43 (q, 1H-17), 1.37 (p, 1H-18), 1.17 (sx, 1H-19).</figDesc><graphic coords="14,92.86,177.41,431.21,314.44" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><head>14</head><label>14</label></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><head>Figure 7 :</head><label>7</label><figDesc>Figure 7: (a) Chemical reactions of (5R)-5-(4-hydroxybutyl)-2-methylidenecyclohex-3-en-1-olate. (b) 1 H-NMR spectrum: (ppm) 6.40 (q, 1H-1), 5.93 (m, 1H-2), 5.27 (q, 2H-3), 5.02 (m, 1H-4), 3.65 (t, 1H-5), 3.54 (t, 1H-6), 3.25 (s, 1H-7), 2.23 (m, 2H-8), 1.89 (q, 1H-9), 1.75 (n, 1H-10), 1.68 (p, 1H-11), 1.60 (n, 1H-12), 1.58 (sx, 1H-13), 1.53 (q, 1H-14), 1.37 (p, 1H-15), 1.19 (sx, 1H-16).</figDesc><graphic coords="15,108.77,73.65,439.65,189.88" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_11"><head>Figure 8 :</head><label>8</label><figDesc>Figure 8: (a) Chemical reactions of (4R,5R)-4-hydroxy-5-(4-hydroxybutyl)-2-methylidenecyclohexan-1-olate. (b) 1 H-NMR spectrum: (ppm) 4.97 (m, 2H-1), 4.91 (m, 1H-2), 3.79 (s, 1H-3), 3.66 (o, 1H-4), 3.65 (t, 1H-5), 3.54 (t, 1H-6), 3.25 (s, 1H-7), 2.39 (o, 2H-8), 2.03 (o, 2H-9), 1.86 (q, 1H-10), 1.75 (n, 1H-11), 1.68 (p, 1H-12), 1.61 (m, 1H-13), 1.60 (n, 1H-14), 1.56 (sx, 1H-15), 1.50 (q, 2H-16), 1.37 (p, 1H-17), 1.16 (sx, 1H-18).</figDesc><graphic coords="16,88.31,171.74,440.27,326.08" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_12"><head>Figure 9 :</head><label>9</label><figDesc>Figure 9: (a) Chemical reactions of (2E,4R,5R)-2-ethylidene-4-hydroxy-5-(4-hydroxybutyl)cyclohexan-1-olate. (b) 1 H-NMR spectrum: (ppm) 5.82 (m, 1H-1), 4.93 (o, 1H-2), 3.79 (s, 1H-3), 3.65 (t, 1H-4), 3.61 (o, 1H-5), 3.54 (t, 1H-6), 3.25 (s, 2H-7), 2.38 (q, 2H-8), 2.02 (q, 1H-9), 1.82 (d, 3H-10), 1.75 (n, 1H-11), 1.68 (p, 1H-12), 1.60 (n, 1H-13), 1.58 (m, 1H-14), 1.54 (sx, 1H-15), 1.46(q, 1H-16), 1.37 (p, 1H-17), 1.14 (sx, 1H-18).</figDesc><graphic coords="17,88.54,171.72,439.85,327.64" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_13"><head>Figure 10 :</head><label>10</label><figDesc>Figure10: (a) Chemical reactions of (4R,5R)-2-[1-(2-ethylphenyl)ethyl]-4-hydroxy-5-(4-hydroxybutyl) cyclohexan-1-olate. (b) 1 H-NMR spectrum: (ppm) 7.36 (o, 1H-1), 7.30 (sx, 1H-2), 7.28 (m, 1H-3), 7.20 (sx, 1H-4), 3.79 (s, 1H-5), 3.65 (t, 1H-6), 3.54 (t, 2H-7), 3.48 (o, 1H-8), 3.25 (s, 1H-9), 2.88 (m, 1H-10), 2.57 (o, 1H-11), 2.53 (o, 1H-12), 2.05 (m, 1H-13), 1.85 (q, 1H-14), 1.75 (n, 1H-15), 1.74 (q, 1H-16), 1.68 (p, 1H-17), 1.60 (n, 2H-18), 1.52 (sx, 1H-19), 1.38 (q, 1H-20), 1.37 (p, 1H-21), 1.27 (q, 1H-22), 1.19 (t, 3H-23), 1.13 (sx, 1H-24), 0.99 (d, 3H-25).</figDesc><graphic coords="18,86.94,179.54,443.15,262.36" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_14"><head>Figure 11 :</head><label>11</label><figDesc>Figure 11: (a) Chemical reactions of (4R,5R)-2-[1-(2-ethylcyclohexyl)ethyl]-4-hydroxy-5-(4-hydroxybutyl) cyclohexan-1-olate. (b) 1 H-NMR spectrum: (ppm) 3.79 (s, 1H-1), 3.65 (t, 1H-2), 3.54 (t, 1H-3), 3.47 (o, 1H-4), 3.30 (o, 1H-5), 3.25 (s, 1H-6), 1.75 (sx, 2H-7), 1.74 (n, 1H-8), 1.71 (p, 1H-9), 1.68 (q, 1H-10), 1.67 (p, 1H-11), 1.66 (m, 1H-12), 1.60 (n, 1H-13), 1.59 (m, 1H-14), 1.58 (sx, 1H-15), 1.48 (sx, 1H-16), 1.46 (m, 1H-17), 1.37 (p, 1H-18), 1.34 (m, 1H-19), 1.31 (q, 1H-20), 1.30 (o, 1H-21), 1.23 (n, 1H-22), 1.19 (o, 1H-23), 1.18 (sx, 1H-24), 1.16 (q, 1H-25), 1.10 (o, 1H-26), 0.91 (d, 3H-27), 0.85 (t, 3H-28).</figDesc><graphic coords="19,88.75,181.72,439.44,352.72" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 :</head><label>1</label><figDesc>Te basic information about the structure of compounds ZINC35883784 and ZINC19868809.</figDesc><table><row><cell>ZINC35883784</cell></row><row><cell>ZINC ID</cell></row></table><note><p>[amino (hydroxy)methylidene]-1-(dimethyl amino)-4a,7-dihydroxy-12, 12a-dimethyl-11-methylidene-2,4, 6-trioxo-1,2,3,4,4a,6,11,11a,12,12a-decahydrotetracen-5-olate (1R,4aR,11R,12R,12aS)-3-carbamoyl-1-(dimethylamino)-7, 12-dihydroxy-4a,11-dimethyl-4,6-dioxo-1,4,4a,6,11, 11a,12, 12a-octahydrotetracene-2,5-bis(olate)</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 3 :</head><label>3</label><figDesc>Predicted cavity analysis, druggability score, and amino acid residues mapping of BACE1.</figDesc><table><row><cell>Residues</cell><cell></cell></row><row><cell>Drug score</cell><cell></cell></row><row><cell>Pred. avg pKd</cell><cell>5.64</cell></row><row><cell>Pred. max pKd</cell><cell>8.80</cell></row><row><cell>No</cell><cell>1</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 4 :</head><label>4</label><figDesc>Structural determination of cavity 1 in BACE1 and its 3D coordinates for selective ligand binding.</figDesc><table><row><cell>Pharmacophore</cell><cell>X</cell><cell>Y</cell><cell>Z</cell><cell>Radius</cell></row><row><cell>H-bond donor center (POK 2.N)</cell><cell>2.50</cell><cell>26.00</cell><cell>24.50</cell><cell>1.00</cell></row><row><cell>H-bond root (POK 3.F)</cell><cell>3.35</cell><cell>24.29</cell><cell>26.52</cell><cell>1.50</cell></row><row><cell>H-bond acceptor center (POK 2.O)</cell><cell>8.00</cell><cell>34.00</cell><cell>26.00</cell><cell>1.00</cell></row><row><cell>H-bond root (POK 3.F)</cell><cell>7.58</cell><cell>36.38</cell><cell>26.02</cell><cell>1.50</cell></row><row><cell>Hydrophobic center (POK 2.C)</cell><cell>10.00</cell><cell>32.50</cell><cell>26.50</cell><cell>1.50</cell></row><row><cell>Hydrophobic center (POK 2.C)</cell><cell>7.50</cell><cell>28.00</cell><cell>27.00</cell><cell>1.50</cell></row><row><cell>H-bond donor center (POK 2.N)</cell><cell>8.50</cell><cell>34.00</cell><cell>26.50</cell><cell>1.00</cell></row><row><cell>H-bond root (POK 3.F)</cell><cell>7.58</cell><cell>36.38</cell><cell>26.02</cell><cell>1.50</cell></row><row><cell>H-bond donor center (POK 2.N)</cell><cell>8.50</cell><cell>28.50</cell><cell>29.00</cell><cell>1.00</cell></row><row><cell>H-bond root (POK 3.F)</cell><cell>9.31</cell><cell>26.60</cell><cell>30.23</cell><cell>1.50</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 5 :</head><label>5</label><figDesc>Calculations of binding energy value, p-value signifcance, number of hydrogen bonds, and interacting residues in inhibitors of BACE1 using computational docking methods (AutoDock, ArgusLab, and AutoDock Vina).</figDesc><table><row><cell>Ligand</cell><cell cols="3">Binding energy (kcal/mol) AutoDock ArgusLab Vina</cell><cell>Avg. binding energy (kcal/mol)</cell><cell>p-value</cell><cell>No. of H-bond</cell><cell>Interacting residues</cell></row><row><cell>Donepezil</cell><cell>-7.97</cell><cell>-8.34</cell><cell>-6.7</cell><cell>-7.7 ± 0.86</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Original</cell><cell>-6.81</cell><cell>-6.62</cell><cell>-6.3</cell><cell>-6.6 ± 0.26</cell><cell>0.9135</cell><cell>6</cell><cell>SER-2, GLY90, ASN92, HIS145</cell></row><row><cell>M1</cell><cell>-7.04</cell><cell>-8.65</cell><cell>-6.5</cell><cell>-7.4 ± 1.12</cell><cell>0.9999</cell><cell>1</cell><cell>SER-2</cell></row><row><cell>M2</cell><cell>-7.51</cell><cell>-8.56</cell><cell>-5.8</cell><cell>-7.3 ± 1.39</cell><cell>0.9997</cell><cell>4</cell><cell>SER-2, GLU1, ASN92, HIS145</cell></row><row><cell>M3</cell><cell>-7.32</cell><cell>-8.33</cell><cell>-6.2</cell><cell>-7.3 ± 1.06</cell><cell>0.9995</cell><cell>5</cell><cell>SER-2, GLU1, HIS89, ASN92</cell></row><row><cell>M4</cell><cell>-7.7</cell><cell>-9.02</cell><cell>-5.9</cell><cell>-7.5 ± 1.56</cell><cell>1</cell><cell>4</cell><cell>SER-2, GLU1, HIS89, ASN92</cell></row><row><cell>M5</cell><cell>-6.48</cell><cell>-9.17</cell><cell>-6.2</cell><cell>-7.3 ± 1.64</cell><cell>0.9997</cell><cell>4</cell><cell>SER-2, GLU1, GLY90, ASN92</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 6 :</head><label>6</label><figDesc>Calculation of binding free energy (in kcal/mol) using MM/PB(GB)SA for the complexes of donepezil-BACE1 and M4-BACE1. Downloaded from https://onlinelibrary.wiley.com/doi/10.1155/adpp/5528793, Wiley Online Library on [22/08/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License</figDesc><table><row><cell>MM/PB(GB)SA</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_5"><head>Table 7 :</head><label>7</label><figDesc>Comparison of Swiss ADME pharmacokinetics predictions for six potential BACE1 inhibitor ligands and donepezil.</figDesc><table><row><cell>Properties</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>3152, 2025, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1155/adpp/5528793, Wiley Online Library on [22/08/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>Advances in Pharmacological and Pharmaceutical Sciences</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p>Te authors would like to acknowledge that this research was conducted at the <rs type="funder">Research Excellence Center for Innovation and Health Products (RECIHP)</rs> under <rs type="institution">Walailak University</rs>, for providing the necessary laboratory facilities for conducting the experiments.</p><p>No artifcial intelligence (AI) tools or systems were used in the preparation and writing of this work.</p></div>
+			</div>
+			
+			<div type="funding">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Funding</head><p>Te authors declare that no funding or fnancial support was received from any organization, institution, or individual for the research, authorship, or publication of this article.</p></div>
+			</div>
+
+
+			<listOrg type="funding">
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data Availability Statement</head><p>All relevant data for this research are provided in the manuscript.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflicts of Interest</head><p>Te authors declare no conficts of interest.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author Contributions</head><p>Tassanee Ongtanasup and Komgrit Eawsakul wrote the original draft, investigated the study, proposed the methodology, performed formal analysis, reviewed and edited the manuscript, performed data curation, provided resources and software, performed project administration, and conceptualized the study. All the authors have read and agreed to the published version of the manuscript. All research, analysis, and writing were conducted manually by the authors.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Alois Alzheimer-Alzheimer Disease</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Shampo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Kyle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>Steensma</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Mayo Clinic Proceedings</title>
+		<imprint>
+			<publisher>Elsevier</publisher>
+			<date type="published" when="2013">2013</date>
+			<biblScope unit="page">155</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Neuronal Cell Death in Neurodegenerative Diseases: Recurring Temes Around Protein Handling</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Gorman</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1582-4934.2008.00402.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1582-4934.2008.00402.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Cellular and Molecular Medicine</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">6A</biblScope>
+			<biblScope unit="page" from="2263" to="2280" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Clinical Aspects of Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zvěřová</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.clinbiochem.2019.04.015</idno>
+		<ptr target="https://doi.org/10.1016/" />
+	</analytic>
+	<monogr>
+		<title level="j">Clinical Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">72</biblScope>
+			<biblScope unit="page" from="3" to="6" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Translating Cell Biology Into Terapeutic Advances in Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Selkoe</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/399a023</idno>
+		<ptr target="https://doi.org/10.1038/399a023" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">399</biblScope>
+			<biblScope unit="issue">6738</biblScope>
+			<biblScope unit="page" from="23" to="A31" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Variable Phenotype of Alzheimer&apos;s Disease With Spastic Paraparesis</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Karlstrom</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">S</forename><surname>Brooks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B J</forename><surname>Kwok</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1471-4159.2007.05038.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1471-4159.2007.05038.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neurochemistry</title>
+		<imprint>
+			<biblScope unit="volume">104</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="573" to="583" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">APOE ε4 Lowers Age at Onset and Is a High Risk Factor for Alzheimer&apos;s Disease; A Case Control Study from Central Norway</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Sando</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Melquist</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cannon</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/1471-2377-8-9</idno>
+		<ptr target="https://doi.org/10.1186/1471-2377-8-9" />
+	</analytic>
+	<monogr>
+		<title level="j">BMC Neurology</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="9" to="16" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">ApoE-4 and Age at Onset of Alzheimer&apos;s Disease: Te NIMH Genetics Initiative</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Blacker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Haines</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Rodes</surname></persName>
+		</author>
+		<idno type="DOI">10.1212/wnl.48.1.139</idno>
+		<ptr target="https://" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="139" to="147" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Expanding the Association Between the APOE Gene and the Risk of Alzheimer&apos;s Disease: Possible Roles for APOE Promoter Polymorphisms and Alterations in APOE Transcription</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Laws</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Hone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Gandy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">N</forename><surname>Martins</surname></persName>
+		</author>
+		<idno type="DOI">10.1046/j.1471-4159.2003.01615.x</idno>
+		<ptr target="https://doi.org/10.1046/j.1471-4159.2003.01615.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neurochemistry</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1215" to="1236" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Transcriptional Regulation of BACE1, the β-Amyloid Precursor Protein β-Secretase, by Sp1</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Christensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Qing</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Lehman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Philipsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Song</surname></persName>
+		</author>
+		<idno type="DOI">10.1128/mcb.24.2.865-874.2004</idno>
+		<ptr target="https://doi.org/10.1128/mcb.24.2.865-874.2004" />
+	</analytic>
+	<monogr>
+		<title level="j">Molecular and Cellular Biology</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="865" to="874" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Increased Plasma Beta-Secretase 1 May Predict Conversion to Alzheimer&apos;s Disease Dementia in Individuals With Mild Cognitive Impairment</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Sun</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.biopsych.2017.02.007</idno>
+		<ptr target="https://doi.org/10.1016/j.biopsych.2017.02.007" />
+	</analytic>
+	<monogr>
+		<title level="j">Biological Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">83</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="447" to="455" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Tau in Physiology and Pathology</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Mandelkow</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrn.2015.1</idno>
+		<ptr target="https://doi.org/10.1038/nrn.2015.1" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature Reviews Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="22" to="35" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Accumulation of Abnormally Phosphorylated τ Precedes the Formation of Neurofbrillary Tangles in Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Bancher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Brunner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lassmann</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0006-8993(89)91396-6</idno>
+		<ptr target="https://doi.org/10.1016/0006-8993" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Research</title>
+		<imprint>
+			<biblScope unit="volume">477</biblScope>
+			<biblScope unit="issue">1-2</biblScope>
+			<biblScope unit="page" from="91396" to="91396" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Pharmacotherapy Evolution in Alzheimer&apos;s Disease: Current Framework and Relevant Directions</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Miculas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Negru</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Bungau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Behl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S U</forename><surname>Hassan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Tit</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/cells12010131</idno>
+		<ptr target="https://doi.org/10.3390/cells12010131" />
+	</analytic>
+	<monogr>
+		<title level="j">Cells</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">131</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">RETRACTED: Modality Feature Fusion Based Alzheimer&apos;s Disease Prognosis</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mishra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Dutta</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.ijleo.2022.170347</idno>
+		<ptr target="https://doi.org/10.1016/j.ijleo.2022.170347" />
+	</analytic>
+	<monogr>
+		<title level="j">Optik</title>
+		<imprint>
+			<biblScope unit="volume">272</biblScope>
+			<biblScope unit="page">170347</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">An Update on the Utility and Safety of Cholinesterase Inhibitors for the Treatment of Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Haake</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Friedman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Chakkamparambil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">T</forename><surname>Grossberg</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/14740338.2020.1721456</idno>
+		<ptr target="https://doi.org/10.1080/14740338.2020.1721456" />
+	</analytic>
+	<monogr>
+		<title level="j">Expert Opinion on Drug Safety</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="147" to="157" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Cholinesterase Inhibitors for Patients with Alzheimer&apos;s Disease: Systematic Review of Randomised Clinical Trials</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kaduszkiewicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Zimmermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-P</forename><surname>Beck-Bornholdt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Van Den Bussche</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/bmj.331.7512.321</idno>
+		<ptr target="https://doi.org/10.1136/bmj.331.7512.321" />
+	</analytic>
+	<monogr>
+		<title level="j">J Bmj</title>
+		<imprint>
+			<biblScope unit="volume">331</biblScope>
+			<biblScope unit="issue">7512</biblScope>
+			<biblScope unit="page" from="321" to="327" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">N-Methyl D-Aspartate (NMDA) Receptor Antagonists and Memantine Treatment for Alzheimer&apos;s Disease, Vascular Dementia and Advances in Pharmacological and Pharmaceutical Sciences 21 3152</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Olivares</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Deshpande</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shi</surname></persName>
+		</author>
+		<idno type="DOI">10.2174/156720512801322564</idno>
+		<idno>22/08/2026</idno>
+		<ptr target="https://doi.org/10.2174/156720512801322564" />
+	</analytic>
+	<monogr>
+		<title level="m">See the Terms and Conditions</title>
+		<imprint>
+			<date type="published" when="2012">2025. 2012</date>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="746" to="758" />
+		</imprint>
+	</monogr>
+	<note>Online Library for rules of use; OA articles are governed by the applicable Creative Commons License Parkinson&apos;s Disease Wiley Online Library</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Imaging of Glutamate Neurotransmitter Alterations in Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Haris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nath</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Cai</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/nbm.2875</idno>
+		<ptr target="https://doi.org/10.1002/nbm.2875" />
+	</analytic>
+	<monogr>
+		<title level="j">NMR in Biomedicine</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="386" to="391" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">BACE1 Function and Inhibition: Implications of Intervention in the Amyloid Pathway of Alzheimer&apos;s Disease Pathology</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Koelsch</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/molecules22101723</idno>
+		<ptr target="https://doi.org/10.3390/molecules22101723" />
+	</analytic>
+	<monogr>
+		<title level="j">Molecules</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page">1723</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Te Cell Adhesion Protein P-Selectin Glycoprotein Ligand-1 is a Substrate for the Aspartyl Protease BACE1</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">F</forename><surname>Lichtenthaler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>-I. Dominguez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">G</forename><surname>Westmeyer</surname></persName>
+		</author>
+		<idno type="DOI">10.1074/jbc.m303861200</idno>
+		<ptr target="https://doi.org/10.1074/jbc.m303861200" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Biological Chemistry</title>
+		<imprint>
+			<biblScope unit="volume">278</biblScope>
+			<biblScope unit="issue">49</biblScope>
+			<biblScope unit="page" from="48713" to="48719" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Protein Expression of BACE1 is Downregulated by Donepezil in Alzheimer&apos;s Disease Platelets</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Sarno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Talib</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">P G</forename><surname>Joaquim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M D F</forename><surname>Bram</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">F</forename><surname>Gattaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">V</forename><surname>Forlenza</surname></persName>
+		</author>
+		<idno type="DOI">10.3233/jad-160813</idno>
+		<ptr target="https://doi.org/10.3233/jad-160813" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Alzheimer&apos;s Disease</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1445" to="1451" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Multifunctional Donepezil Analogues as Cholinesterase and BACE1 Inhibitors</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">D</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">Y</forename><surname>Fosso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Garneau-Tsodikova</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/molecules23123252</idno>
+		<ptr target="https://doi.org/10.3390/molecules23123252" />
+	</analytic>
+	<monogr>
+		<title level="j">Molecules</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page">3252</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Te BACE1 Inhibitor Verubecestat (MK-8931) Reduces CNS β-Amyloid in Animal Models and in Alzheimer&apos;s Disease Patients</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Kennedy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Stamford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Chen</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/scitranslmed.aad9704</idno>
+		<ptr target="https://doi.org/10.1126/scitranslmed.aad9704" />
+	</analytic>
+	<monogr>
+		<title level="j">Science Translational Medicine</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">363</biblScope>
+			<biblScope unit="page" from="363" to="150" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">BACE1 Inhibitor Lanabecestat (AZD3293) in a Phase 1 Study of Healthy Japanese Subjects: Pharmacokinetics and Efects on Plasma and Cerebrospinal Fluid Aβ Peptides</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Sakamoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Matsuki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Matsuguma</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jcph.950</idno>
+		<ptr target="https://" />
+	</analytic>
+	<monogr>
+		<title level="j">Te Journal of Clinical Pharmacology</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1460" to="1471" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">A Close Look at BACE1 Inhibitors for Alzheimer&apos;s Disease Treatment</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Das</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Yan</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s40263-019-00613-7</idno>
+		<ptr target="https://doi.org/10.1007/s40263-019-00613-7" />
+	</analytic>
+	<monogr>
+		<title level="j">CNS Drugs</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="251" to="263" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Investigational BACE Inhibitors for the Treatment of Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">P</forename><surname>Imbimbo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Watling</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/13543784.2019.1683160</idno>
+		<ptr target="https://doi.org/10.1080/13543784.2019.1683160" />
+	</analytic>
+	<monogr>
+		<title level="j">Expert Opinion on Investigational Drugs</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="967" to="975" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Terapeutic Strategies for Alzheimer&apos;s Disease in Clinical Trials</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Godyń</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Jończyk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Panek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Malawska</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.pharep.2015.07.006</idno>
+		<ptr target="https://doi.org/" />
+	</analytic>
+	<monogr>
+		<title level="j">Pharmacological Reports</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="127" to="138" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">BACE1 Inhibitor Drugs in Clinical Trials for Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Vassar</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s13195-014-0089-7</idno>
+		<ptr target="https://doi.org/10.1186/s13195-014-0089-7" />
+	</analytic>
+	<monogr>
+		<title level="j">Research &amp; Terapy</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="89" to="103" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+	<note>Alzheimer&apos;s</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Computational Study and In Vitro Alpha-Glucosidase Inhibitory Efects of Medicinal Plants From a Tai Folk Remedy</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Eawsakul</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Panichayupakaranant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ongtanasup</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Warinhomhoun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Noonong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J H</forename><surname>Bunluepuech</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.heliyon.2021.e08078</idno>
+		<ptr target="https://doi.org/10.1016/j.heliyon.2021" />
+	</analytic>
+	<monogr>
+		<title level="j">Heliyon</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page">8078</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Preparation and Characterization of MUC-30-Loaded Polymeric Micelles Against MCF-7 Cell Lines Using Molecular Docking Methods and In Vitro Study</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Nasongkla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Tuchinda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Munyoo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Eawsakul</surname></persName>
+		</author>
+		<idno type="DOI">10.1155/2021/5597681</idno>
+		<ptr target="https://doi.org/10.1155/2021/5597681" />
+	</analytic>
+	<monogr>
+		<title level="j">Evidence-based Complementary and Alternative Medicine</title>
+		<imprint>
+			<biblScope unit="volume">2021</biblScope>
+			<biblScope unit="page" from="1" to="9" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ongtanasup</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Prommee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Jampa</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/plants11141835</idno>
+		<ptr target="https://doi.org/10.3390/plants11141835" />
+	</analytic>
+	<monogr>
+		<title level="m">Te Cholesterol-Modulating Efect of the New Herbal Medicinal Recipe from Yellow Vine (Coscinium fenestratum (Goetgh.)), Ginger (Zingiber ofcinale Roscoe.), and Safower (Carthamus tinctorius L.) on Suppressing PCSK9 Expression to Upregulate LDLR Expression in HepG2 Cells</title>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">1835</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">for the Discovery of a Novel COVID-19 Drug</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ongtanasup</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wanmasae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Srisang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Manaspon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Net-Anong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Eawsakul</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.sjbs.2022.103389</idno>
+		<ptr target="https://doi.org/10.1016/j.sjbs.2022.103389" />
+	</analytic>
+	<monogr>
+		<title level="m">Silico Investigation of ACE2 and the Main Protease of SARS-CoV-2 With Phytochemicals From Myristica Fragrans</title>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page">103389</biblScope>
+		</imprint>
+	</monogr>
+	<note>Houtt.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Alpha-Glucosidase Inhibitory Activities of Astilbin Contained in Bauhinia Strychnifolia Craib. Stems: an Investigation by In Silico and In Vitro Studies</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Eawsakul</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ongtanasup</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Ngamdokmai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Bunluepuech</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12906-023-03857-5</idno>
+		<ptr target="https://doi.org/10.1186/s12906-023-03857-5" />
+	</analytic>
+	<monogr>
+		<title level="j">BMC Complementary Medicine and Terapies</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="25" to="40" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Homology Modeling, Molecular Docking, Molecular Dynamic Simulation, and Drug-Likeness of the Modifed Alpha-Mangostin against the β-Tubulin Protein of Acanthamoeba Keratitis</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ongtanasup</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mazumder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Dwivedi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Eawsakul</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/molecules27196338</idno>
+		<ptr target="https://doi.org/10.3390/molecules27196338" />
+	</analytic>
+	<monogr>
+		<title level="j">Molecules</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">19</biblScope>
+			<biblScope unit="page">6338</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">CavityPlus: A Web Server for Protein Cavity Detection With Pharmacophore Modelling, Allosteric Site Identifcation and Covalent Ligand Binding Ability Prediction</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Hu</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/nar/gky380</idno>
+		<ptr target="https://doi.org/10.1093/nar/gky380" />
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Research</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="374" to="W379" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">ZINCPharmer: Pharmacophore Search of the ZINC Database</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Koes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Camacho</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/nar/gks378</idno>
+		<ptr target="https://doi.org/10.1093/nar/gks378" />
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Research</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="409" to="W414" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">In Silico Molecular Docking Analysis of Karanjin Against Alzheimer&apos;s and Parkinson&apos;s Diseases as a Potential Natural Lead Molecule for New Drug Design, Development and Terapy</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gnanaraj</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sekar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fuloria</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/molecules27092834</idno>
+		<ptr target="https://doi.org/10.3390/molecules27092834" />
+	</analytic>
+	<monogr>
+		<title level="j">Molecules</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page">2834</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Computational Study on the Geometry Optimization and Excited-State Properties of Ribofavin by ArgusLab 4.0. 1</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hafeez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Naz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Naeem</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Bano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Akhtar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pakistan journal of pharmaceutical sciences</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="487" to="493" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Computational Protein-Ligand Docking and Virtual Drug Screening With the AutoDock Suite</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Forli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Huey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Pique</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Sanner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Goodsell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Olson</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nprot.2016.051</idno>
+		<ptr target="https://doi.org/10.1038/nprot.2016.051" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature Protocols</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="905" to="919" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">PRODRG: A Tool for High-Troughput Crystallography of Protein-Ligand Complexes</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Schüttelkopf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Van Aalten</surname></persName>
+		</author>
+		<idno type="DOI">10.1107/s0907444904011679</idno>
+		<ptr target="https://doi.org/10.1107/s0907444904011679" />
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallographica Section D Biological Crystallography</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1355" to="1363" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">WebGro: A Web-Based Soybean Management Decision Support System</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">O</forename><surname>Paz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Batchelor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Pedersen</surname></persName>
+		</author>
+		<idno type="DOI">10.2134/agronj2004.1771</idno>
+		<ptr target="https://doi.org/10.2134/agronj2004.1771" />
+	</analytic>
+	<monogr>
+		<title level="j">Agronomy Journal</title>
+		<imprint>
+			<biblScope unit="volume">96</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1771" to="1779" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Novel Multi Epitope-Based Vaccine against Monkeypox Virus: Vaccinomic Approach</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Shantier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">I</forename><surname>Mustafa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">H</forename><surname>Abdelmoneim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Fadl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Elbager</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Makhawi</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41598-022-20397-z</idno>
+		<ptr target="https://doi.org/10.1038/s41598-022-20397-z" />
+	</analytic>
+	<monogr>
+		<title level="j">Scientifc Reports</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">15983</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<monogr>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Omar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Koparir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Sarac</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Koparir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Safn</surname></persName>
+		</author>
+		<title level="m">A Novel Coumarin-Triazole-Tiophene Hybrid: Synthesis, Characterization, ADMET Prediction, Molecular Docking and Molecular Dynamics Studies With a Series of SARS-CoV</title>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title/>
+		<idno type="DOI">10.1007/s12039-022-02127-0</idno>
+		<ptr target="https://doi.org/10.1007/s12039-022-02127-0" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Chemical Sciences</title>
+		<imprint>
+			<biblScope unit="volume">135</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">6</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note>Proteins</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">fastDRH: A Webserver to Predict and Analyze Protein-Ligand Complexes Based on Molecular Docking and MM/PB (GB) SA Computation</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Pan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Sun</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bib/bbac201</idno>
+		<ptr target="https://doi.org/10.1093/bib/bbac201" />
+	</analytic>
+	<monogr>
+		<title level="j">Briefngs in Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page">201</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Strategies for Chemical Reaction Searching in SciFinder</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">D</forename><surname>Ridley</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ci0003808</idno>
+		<ptr target="https://doi.org/10.1021/ci0003808" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Chemical Information and Computer Sciences</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="1077" to="1084" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">SwissADME: A Free Web Tool to Evaluate Pharmacokinetics, Drug-Likeness and Medicinal Chemistry Friendliness of Small Molecules</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Daina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Michielin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Zoete</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/srep42717</idno>
+		<ptr target="https://doi.org/10.1038/srep42717" />
+	</analytic>
+	<monogr>
+		<title level="j">Scientifc Reports</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">42717</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Anti-Lung Cancer Drug Discovery Approaches by Polysaccharides: an In Silico Study, Quantum Calculation and Molecular Dynamics Study</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Kobir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ahmed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A H</forename><surname>Roni</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/07391102.2022.2110156</idno>
+		<ptr target="https://doi.org/10.1080/07391102.2022.2110156" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Biomolecular Structure and Dynamics</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">14</biblScope>
+			<biblScope unit="page" from="6616" to="6632" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Drug Metabolites and Teir Efects on the Development of Adverse Reactions: Revisiting Lipinski&apos;s Rule of Five</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Chagas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Moss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Alisaraie</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.ijpharm.2018.07.046</idno>
+		<ptr target="https://doi.org/" />
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Pharmaceutics</title>
+		<imprint>
+			<biblScope unit="volume">549</biblScope>
+			<biblScope unit="issue">1-2</biblScope>
+			<biblScope unit="page" from="133" to="149" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">BACE1 Inhibitors: Current Status and Future Directions in Treating Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">M</forename><surname>Moussa-Pacha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Abdin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Omar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Alniss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Al-Tel</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/med.21622</idno>
+		<ptr target="https://doi.org/10.1002/med.21622" />
+	</analytic>
+	<monogr>
+		<title level="j">Medicinal Research Reviews</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="339" to="384" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Design, Synthesis, Biological Activity Evaluation and In Silico Studies of New Nicotinohydrazide Derivatives as Multi-Targeted Inhibitors for Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Tok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">N</forename><surname>Saglık</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Özkay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">A</forename><surname>Kaplancıklı</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Koçyigit-Kaymakçıoglu</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.molstruc.2022.133441</idno>
+		<ptr target="https://doi.org/10.1016/j.molstruc.2022.133441" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Molecular Structure</title>
+		<imprint>
+			<biblScope unit="volume">1265</biblScope>
+			<biblScope unit="page">133441</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">A Method for Induced-Fit Docking, Scoring, and Ranking of Flexible Ligands. Application to Peptidic and Pseudopeptidic β-secretase (BACE 1) Inhibitors</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Moitessier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Terrien</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hanessian</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/jm050138y</idno>
+		<ptr target="https://doi.org/10.1021/jm050138y" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Medicinal Chemistry</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="issue">20</biblScope>
+			<biblScope unit="page" from="5885" to="5894" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Comparative Analysis of Protein-Bound Ligand Conformations With Respect to Catalyst&apos;s Conformational Space Subsampling Algorithms</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kirchmair</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Laggner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Wolber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Langer</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ci049753l</idno>
+		<ptr target="https://doi.org/10.1021/ci049753l" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Chemical Information and Modeling</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="422" to="430" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Understanding Noncovalent Interactions: Ligand Binding Energy and Catalytic Efciency From Ligand-Induced Reductions in Motion Within Receptors and Enzymes</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Stephens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>. O'brien</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zhou</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/anie.200300644</idno>
+		<ptr target="https://doi.org/10.1002/anie.200300644" />
+	</analytic>
+	<monogr>
+		<title level="j">Angewandte Chemie International Edition</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="page" from="6596" to="6616" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Molecular Dynamics Simulations: Advances and Applications</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hospital</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Goñi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Orozco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Gelpí</surname></persName>
+		</author>
+		<idno type="DOI">10.2147/aabc.s70333</idno>
+		<ptr target="https://doi.org/10.2147/aabc.s70333" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics and Chemistry: AABC</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="37" to="47" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+	<note>Advances and Applications in</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Is an Intuitive Convergence Defnition of Molecular Dynamics Simulations Solely Based on the Root Mean Square Deviation Possible?</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Knapp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Frantal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Cibena</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Schreiner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bauer</surname></persName>
+		</author>
+		<idno type="DOI">10.1089/cmb.2010.0237</idno>
+		<ptr target="https://doi.org/10.1089/cmb.2010.0237" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Computational Biology</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="997" to="1005" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Identifcation of NEK7 Inhibitors: Structure Based Virtual Screening, Molecular Docking, Density Functional Teory Calculations and Molecular Dynamics Simulations</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Aziz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Ejaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">M</forename><surname>Rehman</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/07391102.2022.2113563</idno>
+		<ptr target="https://doi.org/10.1080/07391102.2022.2113563" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Biomolecular Structure and Dynamics</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">14</biblScope>
+			<biblScope unit="page" from="6894" to="6908" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Structural Flexibility and Protein Adaptation to Temperature: Molecular Dynamics Analysis of Malate Dehydrogenases of Marine Molluscs</title>
+		<author>
+			<persName><forename type="first">Y.-W</forename><surname>Dong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M.-L</forename><surname>Liao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X.-L</forename><surname>Meng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">N</forename><surname>Somero</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.1718910115</idno>
+		<ptr target="https://doi.org/10.1073/pnas.1718910115" />
+	</analytic>
+	<monogr>
+		<title level="j">Proceedings of the National Academy of Sciences</title>
+		<imprint>
+			<biblScope unit="volume">115</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1274" to="1279" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Radius of Gyration as an Indicator of Protein Structure Compactness</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">Y</forename><surname>Lobanov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Bogatyreva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Galzitskaya</surname></persName>
+		</author>
+		<idno type="DOI">10.1134/s0026893308040195</idno>
+		<ptr target="https://doi.org/10.1134/s0026893308040195" />
+	</analytic>
+	<monogr>
+		<title level="j">Molecular Biology</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="623" to="628" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Insights into the Molecular Mechanisms of Protein-Ligand Interactions by Molecular Docking and Molecular Dynamics Simulation: A Case of Oligopeptide Binding Protein</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Chen</surname></persName>
+		</author>
+		<idno type="DOI">10.1155/2018/3502514</idno>
+		<ptr target="https://doi.org/10.1155/2018/3502514" />
+	</analytic>
+	<monogr>
+		<title level="j">Computational and Mathematical Methods in Medicine</title>
+		<imprint>
+			<biblScope unit="volume">2018</biblScope>
+			<biblScope unit="page" from="1" to="12" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">farPPI: A Webserver for Accurate Prediction of Protein-Ligand Binding Structures for Small-Molecule PPI Inhibitors by MM/PB (GB) SA Methods</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Li</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/bty879</idno>
+		<ptr target="https://doi.org/10.1093/bioinformatics/bty879" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1777" to="1779" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<author>
+			<persName><forename type="first">A</forename><surname>Machara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Křivánek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Dolejšová</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jnatprod.8b00632</idno>
+		<ptr target="https://doi.org/10.1021/acs.jnatprod.8b00632" />
+	</analytic>
+	<monogr>
+		<title level="m">Identifcation and Enantiodivergent Synthesis of (5 Z, 9 S)-tetradec-5-en-9olide, a Queen-Specifc Volatile of the Termite Silvestritermes Minutus</title>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="page" from="2266" to="2274" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Petasis Borono-Mannich Reaction and Allylation of Carbonyl Compounds via Transient Allyl Boronates Generated by Palladium-Catalyzed Substitution of Allyl Alcohols. An Effcient One-Pot Route to Stereodefned α-amino Acids and Homoallyl Alcohols</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Selander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kipke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sebelius</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Szabo</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ja074917a</idno>
+		<ptr target="https://doi.org/10.1021/ja074917a" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of the American Chemical Society</title>
+		<imprint>
+			<biblScope unit="volume">129</biblScope>
+			<biblScope unit="issue">44</biblScope>
+			<biblScope unit="page" from="13723" to="13731" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Oxygen-Directed Intramolecular Hydroboration</title>
+		<author>
+			<persName><forename type="first">R.-A</forename><forename type="middle">F</forename><surname>Rarig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Scheideman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Vedejs</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ja800402g</idno>
+		<ptr target="https://doi.org/10.1021/ja800402g" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of the American Chemical Society</title>
+		<imprint>
+			<biblScope unit="volume">130</biblScope>
+			<biblScope unit="page" from="9182" to="9183" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Concise, Scalable and Enantioselective Total Synthesis of Prostaglandins</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gao</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41557-021-00706-1</idno>
+		<ptr target="https://doi.org/10.1038/s41557-021-00706-1" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature Chemistry</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="692" to="697" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">A Chiral Cyclohexanone Linked to Polystyrene for Solid-Phase Synthesis of Chiral α-Carbonyls</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Spino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">G</forename><surname>Gund</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Nadeau</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/cc049859t</idno>
+		<ptr target="https://doi.org/10.1021/cc049859t" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Combinatorial Chemistry</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="345" to="352" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Stereocontrol in the EtAlCl2-Induced Cyclization of Chiral γ, δ-Unsaturated Methyl Ketones to Form Cyclopentanones</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">B</forename><surname>Snider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lobera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Marien</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/jo034561v</idno>
+		<ptr target="https://doi.org/10.1021/jo034561v" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Organic Chemistry</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="issue">16</biblScope>
+			<biblScope unit="page" from="6451" to="6454" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

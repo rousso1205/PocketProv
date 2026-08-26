@@ -1,0 +1,33 @@
+{
+  "geometry_rank_of_ligand_best_candidate": 4,
+  "grid_ligand_coverage": {
+    "reason": null,
+    "value": 0.0
+  },
+  "known_site_residue_recall": {
+    "reason": null,
+    "value": 0.0
+  },
+  "leakage_audit_passed": true,
+  "ligand_atom_count": 24,
+  "ligand_best_candidate": "pocket4",
+  "ligand_identity": "SKW:A:501",
+  "pdb_id": "7B1E",
+  "production_rank_of_ligand_best_candidate": 6,
+  "rank_improvement": -2,
+  "selected_pocket": "pocket20",
+  "selected_pocket_alpha_sphere_coverage": {
+    "reason": null,
+    "value": 0.0
+  },
+  "selected_pocket_equals_ligand_best": false,
+  "selected_pocket_ligand_coverage": {
+    "reason": null,
+    "value": 0.0
+  },
+  "target_id": "bace1-7b1e",
+  "warnings": [
+    "ligand_coordinates_not_used_for_steps_1_to_10",
+    "retrospective_validation_only"
+  ]
+}

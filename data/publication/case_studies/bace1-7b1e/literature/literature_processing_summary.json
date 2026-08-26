@@ -1,0 +1,21 @@
+{
+  "article_ids": [
+    "bace1-7b1e-article-0001",
+    "bace1-7b1e-article-0002",
+    "bace1-7b1e-article-0003",
+    "bace1-7b1e-article-0004"
+  ],
+  "generated_at": "2026-08-23T17:15:16+00:00",
+  "grobid_success_rate": 1.0,
+  "mean_sections_per_successfully_parsed_article": 25.75,
+  "pdfs_configured": 4,
+  "pdfs_failed": 0,
+  "pdfs_found": 4,
+  "pdfs_successfully_parsed": 4,
+  "requested_structure": "7B1E",
+  "target_id": "bace1-7b1e",
+  "total_figure_captions": 42,
+  "total_parsed_sections": 103,
+  "total_table_captions": 0,
+  "warnings": []
+}

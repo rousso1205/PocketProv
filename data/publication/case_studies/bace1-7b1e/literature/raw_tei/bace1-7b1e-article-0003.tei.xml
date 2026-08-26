@@ -1,0 +1,2718 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">D3R grand challenge 4: blind prediction of protein-ligand poses, affinity rankings, and relative binding free energies</title>
+				<funder ref="#_cGXerRd">
+					<orgName type="full">United States Department of Energy</orgName>
+				</funder>
+				<funder ref="#_uKReAKt">
+					<orgName type="full">National Science Foundation</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Actavalon, Inc.</orgName>
+				</funder>
+				<funder ref="#_p5sVH2z #_JNCCq57 #_fJvfksT">
+					<orgName type="full">National Institutes of Health</orgName>
+					<orgName type="abbreviated">NIH</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Conor</forename><forename type="middle">D</forename><surname>Parks</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Drug Design Data Resource</orgName>
+								<orgName type="institution">University of California</orgName>
+								<address>
+									<addrLine>San Diego La Jolla</addrLine>
+									<postCode>92093</postCode>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zied</forename><surname>Gaieb</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Drug Design Data Resource</orgName>
+								<orgName type="institution">University of California</orgName>
+								<address>
+									<addrLine>San Diego La Jolla</addrLine>
+									<postCode>92093</postCode>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Michael</forename><surname>Chiu</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Drug Design Data Resource</orgName>
+								<orgName type="institution">University of California</orgName>
+								<address>
+									<addrLine>San Diego La Jolla</addrLine>
+									<postCode>92093</postCode>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Huanwang</forename><surname>Yang</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Institute for Quantitative Biomedicine</orgName>
+								<orgName type="institution">RCSB Protein Data Bank</orgName>
+								<address>
+									<settlement>Rutgers</settlement>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">San Diego Supercomputer Center</orgName>
+								<orgName type="institution">University of California</orgName>
+								<address>
+									<addrLine>San Diego La Jolla</addrLine>
+									<postCode>92093</postCode>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Chenghua</forename><surname>Shao</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Institute for Quantitative Biomedicine</orgName>
+								<orgName type="institution">RCSB Protein Data Bank</orgName>
+								<address>
+									<settlement>Rutgers</settlement>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">San Diego Supercomputer Center</orgName>
+								<orgName type="institution">University of California</orgName>
+								<address>
+									<addrLine>San Diego La Jolla</addrLine>
+									<postCode>92093</postCode>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">W</forename><forename type="middle">Patrick</forename><surname>Walters</surname></persName>
+							<affiliation key="aff4">
+								<address>
+									<postCode>20139</postCode>
+									<settlement>Relay Therapeutics Cambridge</settlement>
+									<region>MA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Johanna</forename><forename type="middle">M</forename><surname>Jansen</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="institution">Novartis Institutes for BioMedical Research</orgName>
+								<address>
+									<postCode>94608</postCode>
+									<settlement>Emeryville</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Georgia</forename><surname>Mcgaughey</surname></persName>
+							<affiliation key="aff6">
+								<orgName type="institution">Vertex Pharmaceuticals Inc</orgName>
+								<address>
+									<addrLine>50 Northern Ave</addrLine>
+									<postCode>02210</postCode>
+									<settlement>Boston</settlement>
+									<region>MA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Richard</forename><forename type="middle">A</forename><surname>Lewis</surname></persName>
+							<idno type="ORCID">0000-0002-9275-9553</idno>
+							<affiliation key="aff7">
+								<orgName type="institution" key="instit1">Novartis Institutes for BioMedical Research</orgName>
+								<orgName type="institution" key="instit2">Novartis Pharma AG</orgName>
+								<address>
+									<postCode>4002</postCode>
+									<settlement>Basel</settlement>
+									<country key="CH">Switzerland</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Scot</forename><forename type="middle">D</forename><surname>Bembenek</surname></persName>
+							<idno type="ORCID">0000-0002-9275-9553</idno>
+							<affiliation key="aff8">
+								<orgName type="department">Denovicon Therapeutics</orgName>
+								<address>
+									<postCode>92130</postCode>
+									<settlement>San Diego</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mich</forename><forename type="middle">K</forename><surname>Ameriks</surname></persName>
+							<idno type="ORCID">0000-0002-3375-1738</idno>
+							<affiliation key="aff9">
+								<orgName type="institution">Janssen Research &amp; Development</orgName>
+								<address>
+									<postCode>92121</postCode>
+									<settlement>San Diego</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Tara</forename><surname>Mirzadegan</surname></persName>
+							<affiliation key="aff9">
+								<orgName type="institution">Janssen Research &amp; Development</orgName>
+								<address>
+									<postCode>92121</postCode>
+									<settlement>San Diego</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Stephen</forename><forename type="middle">K</forename><surname>Burley</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Institute for Quantitative Biomedicine</orgName>
+								<orgName type="institution">RCSB Protein Data Bank</orgName>
+								<address>
+									<settlement>Rutgers</settlement>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">San Diego Supercomputer Center</orgName>
+								<orgName type="institution">University of California</orgName>
+								<address>
+									<addrLine>San Diego La Jolla</addrLine>
+									<postCode>92093</postCode>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rommie</forename><forename type="middle">E</forename><surname>Amaro</surname></persName>
+							<email>ramaro@ucsd.edu</email>
+							<idno type="ORCID">0000-0002-9275-9553</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Drug Design Data Resource</orgName>
+								<orgName type="institution">University of California</orgName>
+								<address>
+									<addrLine>San Diego La Jolla</addrLine>
+									<postCode>92093</postCode>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff10">
+								<orgName type="department">Department of Chemistry and Biochemistry</orgName>
+								<orgName type="institution">UC San Diego</orgName>
+								<address>
+									<addrLine>La Jolla</addrLine>
+									<postCode>92093-0340</postCode>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Michael</forename><forename type="middle">K</forename><surname>Gilson</surname></persName>
+							<email>mgilson@ucsd.edu</email>
+							<idno type="ORCID">0000-0002-3375-1738</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Drug Design Data Resource</orgName>
+								<orgName type="institution">University of California</orgName>
+								<address>
+									<addrLine>San Diego La Jolla</addrLine>
+									<postCode>92093</postCode>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff11">
+								<orgName type="department">Skaggs School of Pharmacy and Pharmaceutical Sciences</orgName>
+								<orgName type="institution">UC San Diego</orgName>
+								<address>
+									<addrLine>9500 Gilman Drive La Jolla</addrLine>
+									<postCode>MC0751 92093</postCode>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff2">
+								<orgName type="institution">The State University of New Jersey</orgName>
+								<address>
+									<postCode>08903</postCode>
+									<region>New Brunswick NJ</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">D3R grand challenge 4: blind prediction of protein-ligand poses, affinity rankings, and relative binding free energies</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">415F88E7323F8589DBF6E1818EB19476</idno>
+					<idno type="DOI">10.1007/s10822-020-00289-y</idno>
+					<note type="submission">Received: 5 September 2019 / Accepted: 13 January 2020</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-08-23T17:16+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>D3R</term>
+					<term>Docking</term>
+					<term>Scoring</term>
+					<term>Ligand ranking</term>
+					<term>Free-energy</term>
+					<term>Blinded prediction challenge</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The Drug Design Data Resource (D3R) aims to identify best practice methods for computer aided drug design through blinded ligand pose prediction and affinity challenges. Herein, we report on the results of Grand Challenge 4 (GC4). GC4 focused on proteins beta secretase 1 and Cathepsin S, and was run in an analogous manner to prior challenges. In Stage 1, participant ability to predict the pose and affinity of BACE1 ligands were assessed. Following the completion of Stage 1, all BACE1 co-crystal structures were released, and Stage 2 tested affinity rankings with co-crystal structures. We provide an analysis of the results and discuss insights into determined best practice methods.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Drug discovery remains a time consuming and costly venture. Among the central goals of computer aided drug design (CADD) technologies are amelioration of these issues through more rapid and cost effective in silico experiments.</p><p>Given availability of three-dimensional (3D) atomic coordinates of a protein target of interest, two primary activities of CADD programs are to both predict (1) the bound conformation (pose) of candidate ligands, and (2) the binding affinity, or affinity ranking, of those ligands to the target macromolecule <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref>. The CADD community has witnessed an explosion in methodologies and software, which seek to accomplish (1) and (2) . However, these new technologies are rarely if ever compared on an equal footing, instead relying mainly on retrospective benchmark datasets Conor D. Parks and Zied Gaieb Shared first authorship.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Electronic supplementary material</head><p>The online version of this article (<ref type="url" target="https://doi.org/10.1007/s10822-020-00289-y">https ://doi.org/10.1007/s1082 2-020-00289 -y</ref>) contains supplementary material, which is available to authorized users.</p><p>that are subject to bias <ref type="bibr" target="#b39">[40]</ref>, and this remains a challenge for prospective application of these tools.</p><p>To address these challenges, the Drug Design Data Resource (D3R; <ref type="url" target="http://www.drugdesigndata.org">www.drugd esign data.org</ref>) was established. D3R, built upon the prior work of Community Structure Activity Resource (CSAR) <ref type="bibr" target="#b40">[41]</ref><ref type="bibr" target="#b41">[42]</ref><ref type="bibr" target="#b42">[43]</ref><ref type="bibr" target="#b43">[44]</ref>, provides opportunities for blinded prospective methods benchmarking and comparison on hitherto privately-held data sets kindly provided by (primarily) industrial partners. To date, the D3R has conducted four major challenges <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b29">30,</ref><ref type="bibr" target="#b44">45]</ref>. The results of Grand Challenge 4 (GC4) reported herein. In total, GC4 saw our broadest participation levels to date, with 51 unique participants responsible for a total of 407 submissions. Herein, we outline the datasets employed, challenge assessment procedures, and prediction results, while seeking best practices methods for the field. A complementary set of articles from individual challenge participant laboratories accompanies this overview in the present special issue of the Journal of Computer-Aided Molecular Design.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Datasets and subchallenges</head><p>Grand Challenge 4 (GC4) is a blinded prediction challenge with components addressing pose prediction, affinity ranking, and free energy calculations. GC4 is based on two different protein targets, beta secretase 1 (BACE1) and Cathepsin S (CatS). These data sets were generously contributed by Novartis Institutes for Biomedical Research and Janssen Pharmaceuticals, Inc., respectively.</p><p>The BACE1 dataset encompasses 154 small molecule inhibitors with previously undisclosed crystallographic structures. Specifically, the BACE1 challenge included all three challenge components, and was based on 154 BACE1 inhibitors for affinity ranking, 20 for pose prediction, and 34 for free energy computation. Many of the ligands are large and flexible macrocycles. For pose prediction, the 20 ligands constituted a diverse set with many macrocycles. All the ligands bind the same region of the protein, with Fig. <ref type="figure" target="#fig_0">1</ref> providing illustrative views of the binding modes for two of the BACE1 ligands. In total, 19 distinct Bemis-Murcko scaffolds are present in this set. Four of the BACE1 docking ligands are Lipinski rule-of-5 (Ro5) compliant <ref type="bibr" target="#b45">[46]</ref>, and 19 are Veber rule compliant <ref type="bibr" target="#b46">[47]</ref>. We find that the physiochemical properties of BACE1 docking ligands span a diverse range of values: 1.5-7.5 ClogP, 350-670 Da, 3-16 rotatable bonds, for example. Supplementary Fig. <ref type="figure" target="#fig_0">1</ref> presents histograms of the number of heavy atoms, ClogP, molecular weight, number of hydrogen bond acceptors/donors, number of rotatable bonds, number of rings, and topological surface area (TPSA). We next sought to identify how similar the BACE1 docking ligands were to ligands in publicly available BACE1 co-crystal structures. This was done by calculating Tanimoto coefficients to the nearest neighbor ligand (1nn) in the PDB. All Tanimoto coefficients were calculated using ECFP6 Morgan fingerprints (radius = 3, nBits = 1024) with RDKit <ref type="bibr" target="#b47">[48]</ref>. Here, the nearest neighbor ligand is defined to be the ligand with the maximum similarity to the query ligand, and these maximum similarities span a broad range, with a maximum of 0.79, and a minimum of 0.28. Thus, the BACE1 docking ligands spanned a range of similarity to publicly known ligands in co-crystal structures.</p><p>For affinity prediction, the ligand affinities span a three order of magnitude (nM to µM) range of IC50s (Supplementary Fig. <ref type="figure" target="#fig_1">2</ref>), and the BACE1 free energy set involves a scaffold hopping challenge of cyclic (macrocycles) and non-cyclic (linear) compounds, making for a challenging free energy prediction component <ref type="bibr" target="#b48">[49]</ref>. This is illustrated in Fig. <ref type="figure" target="#fig_0">1A</ref>, <ref type="figure">B</ref>. Detailed descriptions of the crystallization conditions for all 20 BACE1 co-crystal structures used in the challenge can be found in the supplementary material of the following literature <ref type="bibr" target="#b49">[50]</ref>; and those of the assay conditions employed for GC4 BACE1 affinity data generation can be found in reference <ref type="bibr" target="#b50">[51]</ref>.</p><p>The CatS dataset constitutes a follow-on challenge to GC3, composed of non-peptidic, non-covalent, small molecule inhibitors with measured binding affinities ranging over three orders of magnitude range (nM to µM) of IC50s for CatS. A histogram of the pIC50 values is provided in Supplementary Fig. <ref type="figure" target="#fig_1">2</ref>. In all, the D3R data set provides 459 CatS inhibitors for affinity ranking, and 39 molecules for free energy prediction. Unlike BACE1, the CatS free energy data set focuses on a single chemical scaffold. A detailed description of the binding assay conditions was published in our previous GC3 publication and a Janssen publication <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b29">30,</ref><ref type="bibr" target="#b44">45,</ref><ref type="bibr" target="#b51">52]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Posing the challenge</head><p>GC4 constitutes the fourth D3R Grand Challenge to date. It followed a similar format to previous challenges <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b29">30,</ref><ref type="bibr" target="#b44">45]</ref>, including pose prediction, affinity ranking, and free energy prediction components. GC4 followed a two-stage format. Since BACE1 is associated with new co-crystal structures, it included pose prediction component in Stage 1 and an affinity ranking and free energy prediction components in both Stages 1 and 2. CatS has no previously undisclosed co-crystal structures and was hence presented in only one stage that only included affinity ranking and free energy prediction. As in GC3, the pose prediction component in Stage 1 was further divided into two substages, wherein structural information was released incrementally to evaluate different aspects of docking. Stage 1a constituted the cross-docking component, in which participants were asked to dock 20 BACE1 ligands whose cocrystal structures were withheld. Participants thus needed to select their own receptors for docking from the Protein Data Bank (PDB) archive (<ref type="url" target="https://www.rcsb.org">www.rcsb.orgwww</ref>.//rcsb.org). Following Stage 1a, all 20 BACE1 co-crystal structures were unblinded, and participants were asked to redock each ligand to its associated crystal structure as part of a self-docking challenge in Stage 1b. In both Stage 1a and 1b, participants were allowed to submit up to 5 poses per ligand, with their "best guess" being designated as "Pose 1." Participants were asked to align their poses to a designated structure to facilitate evaluation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Evaluation of pose and affinity predictions</head><p>Prediction evaluations followed the same procedure as previous Grand Challenges, with all evaluation scripts available on Github (drugdesigndata.org/about/workflows-andscripts). Pose predictions were evaluated in terms of the symmetry-corrected RMSD between predicted and crystallographic poses. These were calculated with the binding site alignment tool in the Maestro Prime Suite (align-binding-sites), where a secondary structure alignment of the full proteins is performed, followed by an alignment of the binding site Cα atoms within 5 Å of the ligand atoms <ref type="bibr" target="#b52">[53]</ref>. The pose prediction evaluation results discussed herein are restricted to Pose 1 RMSDs, unless otherwise noted. Additional statistics, including lowest RMSD ("Closest Pose") and mean pose ("All Poses"), are provided on the D3R website. Affinity predictions were evaluated in terms of the ranking statistics Kendall's τ <ref type="bibr" target="#b53">[54,</ref><ref type="bibr" target="#b54">55]</ref>, Spearman's ρ <ref type="bibr" target="#b55">[56]</ref>, and the centered root-mean-square error (RMSE c ) for the free energy sets, recomputed in 10,000 rounds of resampling with replacement to generate error bars based in experimental uncertainty following the same procedure seen in all previous challenges <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b29">30,</ref><ref type="bibr" target="#b44">45]</ref>. Experimental uncertainties were added to the free energy, ΔG, as a random offset δG drawn from a Gaussian distribution of mean zero and standard deviation RTln(I err ). In this evaluation, the value of I err was set to 2.5, based on the estimated experimental uncertainty. As also noted in previous challenges, two null models were used as performance baselines for ranking ligand potencies <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b29">30,</ref><ref type="bibr" target="#b44">45]</ref>. The null models are ''Mwt'', in which the affinities were ranked by decreasing molecular weight; and "clogP," in which affinities were ranked based on increasing octanol-water partition coefficient estimated computationally by RDKit <ref type="bibr" target="#b47">[48,</ref><ref type="bibr" target="#b56">57]</ref>.</p><p>Machine learning methods were also compared to another null model, a standard random forest regression model, to establish a baseline of performance for machine learning in the context of publicly available data. Using scikit-learn-0.14.1 <ref type="bibr" target="#b57">[58]</ref><ref type="bibr" target="#b58">[59]</ref><ref type="bibr" target="#b59">[60]</ref>, models were built for each target (CatS and BACE1) using publicly available IC50 data from ChEMBL25 <ref type="bibr" target="#b60">[61]</ref> and a concatenated feature vector of Morgan fingerprints (radius = 3, 4096 bits) and other molecular descriptors (molecular weight, the topological polar surface area, number of hydrogen donors, number of hydrogen acceptors, clogP, number of heavy atoms, number of rotatable bonds, and number of rings) built using RDKit <ref type="bibr" target="#b47">[48]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>Grand Challenge 4 (GC4) garnered excellent community participation, with 51 unique participants contributing a total of 407 submissions. Details of the methods employed and of the performance statistics can be found in the supplementary materials. All information, including raw protocol files, identities of participants (for those who are not anonymous), and additional analysis statistics can be found on the D3R website (drugdesigndata.org). Finally, many of the submissions and methods are discussed by those responsible in this special issue.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Pose predictions</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Overview of pose prediction accuracy</head><p>The RMSD statistics of the 20 BACE1 ligands demonstrated excellent pose prediction capabilities, despite the apparent complexity of the ligands (Fig. <ref type="figure" target="#fig_1">2</ref>). In total, 60% of all Stage 1a submissions achieved a median Pose 1 RMSD &lt; 2.5 Å. Few submissions in Grand Challenge 3 (GC3) <ref type="bibr" target="#b29">[30]</ref>, achieved this level of cross docking accuracy. For self-docking, Stage 1b saw 59 out of 71 submissions (83%) obtain a median Pose 1 RMSD &lt; 2.5 Å. Interestingly, the top performing submission in Stage 1a performed as well as the top performing submission in Stage 1b, with a 0.5 median Pose 1 RMSD. Furthermore, the top 10 performing submissions in Stage 1a performed as well as those in Stage 1b.</p><p>When viewed by ligand pose prediction performance as opposed to method performance, we observed no statistically significant variation in the ligand pose prediction performance RMSD metric. Instead, all ligands performed statistically equally well. Per ligand performance statistics are shown in Fig. <ref type="figure" target="#fig_3">3</ref>.</p><p>BACE1 is an extensively studied target, due to its potential role in Alzheimer's disease <ref type="bibr" target="#b61">[62]</ref>. Indeed, over 300 BACE1 crystal structures were present in the PDB at the time of this challenge. In principal then, one possible explanation for excellent performance metrics could be that co-crystal structures were available for highly similar ligands, which could be used to guide the D3R docking exercise. However, we find a wide range of 1nn Tanimoto coefficients between the present ligands and the ligands available in the PDB; thus, if the availability of similar ligand structures were central to success, we should not have seen such similar performance across ligands. In fact, we find that the 1nn distribution is unable to distinguish difficult from easy docking challenges, such as CatS in GC3 <ref type="bibr" target="#b29">[30]</ref>, as all ligands have essentially equivalent RMSD statistics (see above). We note that CatS, the target in GC3 <ref type="bibr" target="#b29">[30]</ref>, had a similar 1nn distribution, yet exhibited  In summary, pose prediction results were of high accuracy across nearly all submissions. Performance was similar across all ligands, despite the wide range of maximumsimilarity ligands available in BACE co-crystal structures in the PDB. Thus, the performance metrics discussed herein suggest that the docking methods themselves performed well.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Analysis by docking methodology</head><p>Our experience shows that multiple docking/cheminformatics software tools produced submissions of comparable accuracy. These software packages include docking software such as AutoDock Vina <ref type="bibr" target="#b62">[63]</ref>, Glide <ref type="bibr" target="#b63">[64,</ref><ref type="bibr" target="#b64">65]</ref>, ICM <ref type="bibr" target="#b65">[66]</ref>, Corina <ref type="bibr" target="#b66">[67]</ref>, Gold <ref type="bibr" target="#b67">[68]</ref>, Cactvs <ref type="bibr" target="#b68">[69]</ref>, Rosetta <ref type="bibr" target="#b69">[70]</ref>, and EFindSite <ref type="bibr" target="#b70">[71]</ref>, and ligand preparation software such as Brikard <ref type="bibr" target="#b71">[72]</ref>, RDKit <ref type="bibr" target="#b47">[48]</ref>, Open Babel <ref type="bibr" target="#b72">[73]</ref> and Maestro <ref type="bibr" target="#b73">[74]</ref>. In addition, almost all submissions in Table <ref type="table" target="#tab_0">1</ref> used more than one type of software package in their workflow, preferring rather to combine multiple docking software packages. New to the list of top performing methods is the application of deep learning from Guowei Wei's group. However, insufficient detail regarding the deep learning methodology was provided in the submitted protocol file to permit elaboration on the method. When viewed by median Pose 1 RMSD, and accounting for the standard deviations in Table <ref type="table" target="#tab_0">1</ref>, it is apparent that all of the methods appear to be statistically similar.</p><p>We note that the docking of cyclic molecules presents a conformational sampling problem for docking <ref type="bibr" target="#b74">[75]</ref>. Participants adopted diverse strategies to address this. For example, both Brikard <ref type="bibr" target="#b71">[72]</ref> and Gold <ref type="bibr" target="#b67">[68]</ref> were used to sample macrocyclic molecules during docking. Elsewhere, AutoDock4 <ref type="bibr" target="#b75">[76]</ref> was used in a workflow that docked ligands in an open conformation and used a linear potential to restore broken bonds. Also, RDKit <ref type="bibr" target="#b47">[48]</ref> and Open Babel <ref type="bibr" target="#b72">[73]</ref> were each used for macrocycle conformer generation.</p><p>A limitation of many docking methods is their inability to account for the fact that different ligands lead to different binding-site conformations <ref type="bibr" target="#b76">[77]</ref><ref type="bibr" target="#b77">[78]</ref><ref type="bibr" target="#b78">[79]</ref>. As noted for "Lessons Learned" in previous D3R GCs, as well as by others  Visual inspection is frequently used to select final poses, with the impact of this having mixed results across previous Grand Challenges <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b29">30,</ref><ref type="bibr" target="#b44">45]</ref>. Six of the top 10 submissions employed visual inspection to select their final pose versus only two of the bottom ten performing submissions. This finding suggests that visual inspection augmented docking accuracy, albeit dependent on the quality of the scientist's intuition and experience, as noted in GC3 <ref type="bibr" target="#b29">[30]</ref> and GC2 <ref type="bibr" target="#b5">[6]</ref>.</p><p>In summary, multiple software packages achieve similar accuracy. The results herein are inconclusive as to whether ligand-guided similarity docking improved performance for the BACE1 ligands. Finally, visual inspection appeared to provide a slight performance benefit.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Affinity predictions</head><p>In this section, we evaluate the accuracy of the predicted ligand-potency rankings and binding free energies for protein targets BACE1 and CatS. Because detailed binding free energy calculations are computationally demanding, these were limited to focused subsets of the ligands, termed Free Energy Sets. BACE1 was presented as a twostage challenge, where new co-crystal structures involving 16 of the challenge ligands were not disclosed to  molecular weight (MW) and the computed logarithm of the partition coefficient between n-octanol and water (CLOGP), as indicated in the axis labels. Receipt IDs labeled by an asterisk did not use the full set of challenge ligands. The error bars are 1σ confidence intervals based on 10,000 bootstrap samples  participants until the opening of Stage 2. This allowed us to probe the performance of structure-based methods in ranking the ligands in the presence and absence of added structural data. For CatS, only one stage was presented, as no previously undisclosed co-crystal structures were available to D3R. However, the CatS data used for GC4 were drawn from a large dataset, provided by Janssen, which was also used in GC3. Thus, it was of interest to see whether the availability of more data and structures, as well as possible improved computational methodology, would lead to improved performance in GC4.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Overview of potency ranking</head><p>As in all previous D3R challenges, the majority of submissions give positive correlations with experimental data across all targets (Figs. <ref type="figure" target="#fig_4">4</ref>, <ref type="figure" target="#fig_5">5</ref>). Here, Kendall's τ reaches values of 0.38 ± 0.05, 0.39 ± 0.05, and 0.54 ± 0.02 for BACE1 Stage 1, BACE1 Stage 2, and CatS, respectively (Table <ref type="table" target="#tab_2">2</ref>). The top methods clearly outperform the molecular weight and clogP null models, which achieve Kendall's τ values of 0.26 ± 0.03 and -0.15 ± 0.03, respectively, for CatS; and 0.31 ± 0.06 and -0.18 ± 0.06, respectively, for BACE1. However, the molecular weight null model does outperform the mean Kendall's τ values across all submissions, for all targets and Stages. The mean Kendall's τs are 0.11, -0.14, and 0.20 for BACE1 Stage1, BACE1 Stage 2, and CatS, respectively. Thus, many methods still underperform the null model, where ligands were simply ranked based on molecular weight. However, we observed a difference in the number of methods outperforming the null models between the two targets. For BACE1, only two or three methods had greater Kendall's τ values than the molecular weight null model, in Stages 1 and 2 respectively, while for CatS, 18 methods outperformed this null model. In this sense, the computational methods performed better for CatS than for BACE1. As CatS was previously provided as a target for Grand Challenge 3 (GC3), we compared the accuracy of predictions herein to those in GC3. The best performing methods in GC4 have a Kendall's τ of 0.54 ± 0.02, compared to 0.45 ± 0.05 in GC3, and the mean Kendall's τ for the top 20% of methods in GC4 is 0.50, compared to 0.38 in GC3 (Fig. <ref type="figure" target="#fig_4">4</ref>). This improvement might result from prior participant experience with GC3, and the availability of the GC3 data to help guide the GC4 calculations. (N.B.: Few participants explicitly mentioned any use of the GC3 data.)</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Analysis by affinity prediction methodology</head><p>We now review the top-performing method for each challenge target and Stage (Figs. <ref type="figure" target="#fig_4">4</ref>, <ref type="figure" target="#fig_5">5</ref>, Table <ref type="table" target="#tab_2">2</ref>). In BACE1 Stage 1, the top performing method clearly outperforms all other methods with a Kendall's τ of 0.38 ± 0.05 (Fig. <ref type="figure" target="#fig_4">4</ref>, Table <ref type="table" target="#tab_2">2</ref>). This submission from the Iorga lab (D3R Receipt ID: h7uaj) used the Gold docking software and Goldscore scoring function <ref type="bibr" target="#b80">[81]</ref>. For BACE1 Stage 2, the top submissions include two methods that perform similarly, with Kendall's τ of 0.39 ± 0.05 (D3R Receipt ID: z3uni) and 0.38 ± 0.05 (D3R Receipt ID: urt76). One, from the Iorga lab, again uses the Gold docking software and Goldscore scoring function; the other, from Accelera, uses docking and affinity tools called SkeleDock and Kdeep, respectively <ref type="bibr" target="#b81">[82]</ref>. For CatS, we received 10 submissions with similar performance around a mean Kendall's τ of 0.51 ± 0.02 (Fig. <ref type="figure" target="#fig_5">5</ref>, Table <ref type="table" target="#tab_2">2</ref>). These methods were submitted from three different groups that presented slight variations of their methods. One submission uses a custom ICM-docking procedure and iterative 3D atomic property field quantitative structure-activity relationships (QSAR) model from Molsoft LLC (D3R Receipt ID: x4svd) <ref type="bibr" target="#b18">[19,</ref><ref type="bibr" target="#b31">32,</ref><ref type="bibr" target="#b82">83,</ref><ref type="bibr" target="#b83">84,</ref><ref type="bibr" target="#b65">66]</ref>. Three submissions from the Evangelidis lab (D3R Receipt IDs: tdcvf, 2v4fk, be0m5) used variations of their DeepScaffOpt method, where an ensemble of deep neural networks was trained on CatS data from ChEMBL. Lastly, six of these submissions are from the Wei lab (D3R Receipt IDs: 0xvrb, 3c8nw, qb2s2, qi5ev, i0rbd, kohoc) and used variations of their topology-based deep learning methods where features were</p><p>Table 2 (continued) Kendall's τ Software Submitter/PI Organization Submission ID 0.52 ag/dg/tdl-bp/schrodinger K. Gao; D. Nguyen/W. Guo-Wei Michigan State University, East Lansing, Mi qb2s2 0.48 ag/dg/tdl-bp/schrodinger D. Nguyen/W. Guo-Wei Michigan State University, East Lansing, Mi qi5ev 0.48 ag/dg/tdl-bp/schrodinger M. Wang; D. Nguyen/W. Guo-Wei Michigan State University, East Lansing, Mi i0rbd 0.48 ag/dg/tdl-bp/schrodinger D. Nguyen/W. Guo-Wei Michigan State University, East Lansing, Mi kohoc See Table <ref type="table" target="#tab_0">1</ref> for details generated by algebraic graphs, differential geometry, and algebraic topology scores <ref type="bibr" target="#b34">[35,</ref><ref type="bibr" target="#b84">[85]</ref><ref type="bibr" target="#b85">[86]</ref><ref type="bibr" target="#b86">[87]</ref><ref type="bibr" target="#b87">[88]</ref><ref type="bibr" target="#b88">[89]</ref>.</p><p>Although fewer than ten submissions used machine learning in GC2, D3R has seen a surge in the development and application of such methods in subsequent challenges. As in GC3, a number of submissions used machine learning in GC4, with 56% of all submissions mentioning use of such methods. Figure <ref type="figure" target="#fig_6">6</ref> shows violin plots of Kendall's τ values for methods that do and do not use machine learning in each of challenge component. Although it is not clear that there is much difference between the two sets of submissions for BACE1, submissions that used machine learning tended to perform better for CatS, with the top performing methods in the "Yes" category outperforming those in the "No" category. It is also important to note that the Kendall's τ values of the machine learning methods (marked Yes in Fig. <ref type="figure" target="#fig_6">6</ref>) have a broader range than those of the other methods (marked No in Fig. <ref type="figure" target="#fig_6">6</ref>). Interestingly, our own random forest regression null model, constructed with ChEMBL data to establish a baseline of performance for machine learning methods, is outperformed by many of the machine learning methods for BACE1 and even for CatS, where one might have expected the large quantity of available data to support a relatively accurate regression model.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Relationship between affinity ranking accuracy and pose prediction</head><p>A recurring question in our GCs has been whether knowledge of crystallographic poses would improve affinity rankings. We compared the ranking evaluations using only the 16 BACE1 ligands for which crystallographic poses were released between the two stages (BACE 1 and BACE 4 to 20, excluding BACE 17 and 18) (Fig. <ref type="figure" target="#fig_7">7</ref>). We observe an increase in Kendall's τs for the top methods from 0.42 ± 0.18 in Stage 1 to 0.57 ± 0.18 in Stage 2; and a significant increase in the number of methods with Kendall's τ greater than or equal to the molecular weight null model of 0.37 ± 0.15 Kendall's τ totaling 2 methods in Stage 1 versus 8 methods in Stage 2. This indicates a general improvement of the accuracy of affinity rankings coinciding with the knowledge of the crystallographic poses of the ligands released in Stage 2. It should be noted that the methods outperforming the molecular weight null model in the whole set for Stage 2 (z3uni, urt76, x0qtn) did not outperform that null model in this subset of 16 ligands, indicating that the benefit of knowing the crystallographic poses is method dependent.</p><p>Another assessment of the importance of structural data can be done by looking at the differences in performance between structure-based and ligand-based approaches for BACE1 and CatS affinity rankings. In BACE1, the only methods outperforming the molecular weight null-model in Stages 1 and 2 are structure-based methods (Fig. <ref type="figure" target="#fig_4">4</ref>). In BACE1 Stage 2, the top-performing methods result in Kendall's τ of 0.39 ± 0.05 and 0.22 ± 0.06 for structurebased and ligand-based methods, respectively. In CatS, both structure-based and ligand-based approaches perform similarly with top-performing Kendall's τs of ~ 0.54 ± 0.02 (Fig. <ref type="figure" target="#fig_5">5</ref>). Thus, the impact of knowing the crystallographic pose on affinity ranking accuracy could be positive for certain targets and with certain methods.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Binding free energy predictions</head><p>In GC4, we evaluated computationally demanding alchemical methods of predicting relative binding free energy <ref type="bibr" target="#b89">[90]</ref><ref type="bibr" target="#b90">[91]</ref><ref type="bibr" target="#b91">[92]</ref><ref type="bibr" target="#b92">[93]</ref><ref type="bibr" target="#b93">[94]</ref><ref type="bibr" target="#b94">[95]</ref> within sets of chemically similar ligands binding two targets: BACE1 (34 ligands) and CatS (39 ligands), respectively. The BACE1 free energy set involves scaffold hopping, while the CatS free energy set includes only one chemical scaffold. Although the challenge was designed to test explicit solvent alchemical free energy methods, as in prior GCs, only one and five methods were of this type, for BACE1 Stage 2 and CatS, respectively, while the rest of the submissions were structure-based and ligand-based scoring methods that provided relative binding free energies between pairs of ligands. When compared with experiment, most of the predictions yield RMSE c values of less than 2 kcal/mol and positive Kendall's tau values (Figs. <ref type="figure" target="#fig_8">8</ref>, <ref type="figure">9</ref>, and Tables <ref type="table" target="#tab_3">3</ref>, <ref type="table">4</ref>). The methods with RMSE c &lt; 2 kcal/ mol have values of Kendall's τ from -0.07 to 0.62, but it is not clear how much this variation reflects random noise versus meaningful differences among the methods, given the small numerical range. For CatS, the top-performing methods include four submissions from two participants in the Simmerling lab using explicit solvent alchemical free energy methods (D3R Receipt IDs: 3gjm2, tkkqh, 53cvi, szgth), where all four methods have a Kendall's τ of ~ 0.62 ± 0.09. Indeed, when assessed with Kendall's τ, these predictions outperformed all other methods, as the next highest value of Kendall's τ is 0.48 ± 0.1. These four predictions also performed well in terms of RMSE c , yielding an average error of 0.5 kcal/mol, which is within statistical error of the top performing method based on this metric (D3R Receipt ID: ar5p6; RMSE c = 0.47 ± 0.08). Unfortunately, the Simmerling lab did not compete in BACE1. For BACE1, the one alchemical free energy method submitted resulted in a less impressive Kendall's τ of -0.1 ± 0.12 and RMSE c of 1.6 ± 0.16.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>D3R aims to provide community-wide prospective studies for rigorous analysis of pose and affinity prediction protocols. To this end, D3R provided GC4 as a venue for participants to evaluate computational methods of their Novel to GC4 was the inclusion of CatS data drawn from a large dataset, provided by Janssen, which was also used in GC3. Thus, it was of interest to see whether the availability of more data and structures, as well as possible improved computational methodology, would lead to improved performance in GC4.</p><p>The pose prediction portion of GC4 consisted of 20 BACE1 ligands of high molecular weight and rotatable bond count. Notwithstanding the complexity of these ligands, docking performance in GC4 was particularly good. Notably, all top ten performing methods achieved a median pose 1 RMSD &lt; 1 Å in both Stages 1a and 1b. Despite having various 1nn Tanimoto coefficients, all BACE1 ligand poses were predicted nearly equally well across both stages. In this case, we observe no link between the predicted pose accuracy and the 1nn Tanimoto coefficient: even with low values for 1nn, one can get good predictive accuracy. Assessing the 1nn distribution at the start of a new project should therefore be considered informative (only) and should not deter from taking on the docking challenge. As seen in prior challenges, submission protocols for top-performing methods used a variety of software. Conversely, we did not find a statistically significant impact of using ligand guided similarity docking as for previous GCs <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b29">30]</ref>. Finally, we do note a small performance benefit from computational docking followed by visual inspection of docked poses, with the result being heavily dependent on the individual operator. With respect to the matter of best practices, the docking statistics reported herein indicate that various approaches and software tools can yield high pose RMSD accuracy.</p><p>Unlike much of what we have seen in prior GCs, the availability of new structural data used in affinity rankings does appear to improve the potency ranking accuracy for BACE1. Many of the submissions evaluated in terms of affinity rank ordering of ligands for which crystallographic poses were provided in Stage 2 show higher Kendall's τs compared to submissions in Stage 1. As CatS was presented as a target in two consecutive challenges, we have also observed an improvement in participant performance for CatS between GC3 and GC4. However, this improvement could not be attributed to either the use of GC3 data, or improvements in methodology for ranking ligand affinity. It is also important to note the continued impact of machine learning methods. Although similar performance was observed for methods utilizing machine learning or not for the BACE1 target, CatS methods that use machine learning tended to perform better than those that did not. The accuracy of affinity ranking methodology appears to be very target-dependent and dependent on specific practitioner and methodology. We cannot at this time propose a general best practices approach for this type of work with respect to incorporation of machine-learning or choosing between structure-based or ligand-based methods and alchemical free energy methods. Both machinelearning and alchemical free energy methods show strong performance in CatS, but not in BACE1.</p><p>Fig. <ref type="figure">9</ref> Kendall's τ ranking correlation coefficients between predicted IC50 rankings and experimental IC50 rankings for the free energy prediction set ligands. See Fig. <ref type="figure" target="#fig_8">8</ref> for details </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1</head><label>1</label><figDesc>Fig. 1 Binding pose from the BACE_10 (A) and BACE_20 (B) co-crystal structures used in GC4</figDesc><graphic coords="2,184.25,554.18,360.00,161.40" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2</head><label>2</label><figDesc>Fig. 2 Top: Box plots of Pose 1 RMSD statistics for all Stage 1a pose prediction submissions. Bottom: Box plots of pose 1 RMSD statistics for all Stage 1b pose prediction submissions. X-axis labels are</figDesc><graphic coords="4,53.86,57.76,487.56,301.56" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><figDesc>3.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 3 A</head><label>3</label><figDesc>Fig. 3 A Box plots of RMSD statistics for each ligand in Stage 1a. B Box plots of RMSD statistics for each ligand in Stage 1b</figDesc><graphic coords="5,184.25,57.76,360.00,372.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 4</head><label>4</label><figDesc>Fig. 4 Kendall's τ ranking correlation coefficients between predicted IC50 rankings and experimental IC50 rankings for the BACE1 dataset in Stages 1 (top) and 2 (bottom). Purple columns are for structurebased scoring methods, red bars are for ligand-based scoring, and green bars are for the null models where ligands are ranked based on</figDesc><graphic coords="8,85.06,57.76,425.16,326.76" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 5</head><label>5</label><figDesc>Fig.<ref type="bibr" target="#b4">5</ref> Kendall's τ ranking correlation coefficients between predicted IC50 rankings and experimental IC50 rankings for the CatS dataset. See Fig.4for details</figDesc><graphic coords="8,56.68,506.45,481.92,175.56" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Fig. 6</head><label>6</label><figDesc>Fig. 6 Violin plots of Kendall's τ between predicted and experimental IC50 rankings for submissions that use machine learning and those that do not in each target dataset: BACE1 Stages 1 and 2, and CATS. Mean, minimum, and maximum Kendall's τ for each dataset are shown by whiskers. Null models based on clogP, molecular weight, and a random forest regression model are shown in green, purple, and orange, respectively. Note that the molecular weight and regression model data points are overlapping for CatS</figDesc><graphic coords="11,53.86,57.76,232.44,165.72" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Fig. 7</head><label>7</label><figDesc>Fig. 7 Kendall's τ ranking correlation coefficients between predicted IC50 rankings and experimental IC50 rankings, at Stages 1 (top) and 2 (bottom) for the BACE1 ligands whose co-crystal structures</figDesc><graphic coords="12,85.06,57.76,425.16,366.36" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>Fig. 8</head><label>8</label><figDesc>Fig. 8 RMSE c values for the compounds in the free energy prediction sets. Purple bars are for structure-based scoring with free energy estimates, red bars are for ligand-based scoring with free energy estimates, and cyan bars are for methods using explicit solvent alchemical free energy simulations. Receipt IDs that resulted in an RMSEc greater than 5 Å have been omitted for clarity. 12, 8, and 5 submissions were omitted in BACE1 Stage 1 (top), BACE1 Stage 2 (middle), and CatS (bottom), respectively. Receipt IDs labeled with an asterisk did not use the full set of FE ligands. The error bars are 1σ confidence intervals based on 10,000 bootstrap samples</figDesc><graphic coords="13,184.25,57.76,360.00,374.28" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><graphic coords="14,184.25,57.76,360.00,369.72" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc>Top-performing pose predictions for BACE1 Stage 1a (A) and Stage 1b (B), based on median Pose 1 RMSD (Å), one strategy to reduce this problem is ligand-guided similarity docking, where receptors co-crystallized with similar ligands to the one under question are selected as the docking receptor. Examination of the protocols provided by participants revealed that all of top-performing methods in Stage 1a used ligand-guided similarity docking, and 8/10 top-performing methods used this approach in Stage 1b. In total, 56/78 submissions in Stage 1a, and 48/71 submissions in Stage 1b, employed ligand-guided similarity docking. To determine impact on performance, we first omitted submissions with a median Pose 1 RMSD &gt; 5 Å to exclude submissions that simply docked to the wrong pocket. We then recorded the mean of the median pose 1 RMSDs for submissions that used ligand-guided similarity docking, and those that did not use ligand-guided similarity docking. Submissions that employed ligand-guided similarity docking had a mean median Pose 1 RMSD of 2.1 ± 1.2 Å. Submissions that did not employ ligand guided similarity docking had a mean median Pose 1 RMSD of 2.0 ± 1.0 Å. The Mann-Whitney U statistic and p-value of these two submission subsets are 311.0 and 0.25 respectively, not allowing us to reject the null hypothesis that these statistics come from the same distribution. Moreover, although 10/10 of the top performing methods in Stage 1a used ligand guided similarity docking, so did 7/10 of the bottom performing methods. In aggregate, these results are inconclusive regarding whether or not ligand-guided similarity docking aided performance in GC4.</figDesc><table><row><cell>Similar ligands Submission ID</cell><cell></cell><cell></cell><cell>Yes 5t302</cell><cell></cell><cell></cell><cell></cell><cell>Yes 0invp</cell><cell></cell><cell></cell><cell></cell><cell>Yes 4 × 5a8</cell><cell>Yes uq8b0</cell><cell>Yes fky0k</cell><cell>Yes 0zdxk</cell><cell></cell><cell></cell><cell></cell><cell>Yes rapwf</cell><cell></cell><cell></cell><cell></cell><cell>Yes xdd3r</cell><cell></cell><cell></cell><cell>Yes qqou3</cell><cell>Yes t3ddc</cell><cell></cell><cell></cell><cell>No 5od5g</cell><cell>Yes 2ieqo</cell><cell></cell><cell></cell><cell></cell><cell>Yes 4myne</cell><cell></cell><cell></cell><cell></cell><cell>Yes mwnwr</cell><cell></cell><cell>Yes qaezm</cell></row><row><cell>Visual</cell><cell>inspec-</cell><cell>tion</cell><cell>Yes</cell><cell></cell><cell></cell><cell></cell><cell>Yes</cell><cell></cell><cell></cell><cell></cell><cell>Yes</cell><cell>Yes</cell><cell>No</cell><cell>No</cell><cell></cell><cell></cell><cell></cell><cell>No</cell><cell></cell><cell></cell><cell></cell><cell>No</cell><cell></cell><cell></cell><cell>Yes</cell><cell>Yes</cell><cell></cell><cell></cell><cell>No</cell><cell>Yes</cell><cell></cell><cell></cell><cell></cell><cell>Yes</cell><cell></cell><cell></cell><cell></cell><cell>Yes</cell><cell></cell><cell>No</cell></row><row><cell>Submitter/PI Organization</cell><cell></cell><cell></cell><cell>K. Gao/G. Wei Michigan State</cell><cell></cell><cell></cell><cell></cell><cell>K. Gao/G. Wei Michigan State</cell><cell></cell><cell></cell><cell></cell><cell>D. Kozakov/D. Kozakov Stony Brook</cell><cell>Anonymous Anonymous</cell><cell>P. Lam/M. Totrov Molsoft</cell><cell>I. Bogdan/I. Bogdan Institut de Chimie des Substances</cell><cell>Naturelles</cell><cell></cell><cell></cell><cell>I. Bogdan/I. Bogdan Institut de Chimie des Substances</cell><cell>Naturelles</cell><cell></cell><cell></cell><cell>H. Park/ University of Washington</cell><cell></cell><cell></cell><cell>A. Rial/G. Fabritiis Accelera</cell><cell>X.Xu/X. Zou University of Missouri-Columbia</cell><cell></cell><cell></cell><cell>L.Polo/M.Totrov Molsoft</cell><cell>K. Gao/G.Wei Michigan State</cell><cell></cell><cell></cell><cell></cell><cell>K. Gao/G.Wei Michigan State</cell><cell></cell><cell></cell><cell></cell><cell>D.Kozakov/D.Kozakov Stonybrook</cell><cell></cell><cell>Anonymous Anonymous</cell></row><row><cell>Median RMSD Mean RMSD SD RMSD Software</cell><cell></cell><cell>(A)</cell><cell>0.55 0.81 0.58 efindsite 1.3, openbabel 2.4.1, dis-</cell><cell>cover studio visualizer 4.5, maestro</cell><cell>10.2, shafts, gaussian 09, amber 16,</cell><cell>homemade deep learning</cell><cell>0.56 0.81 0.57 efindsite 1.3, openbabel 2.4.1, dis-</cell><cell>cover studio visualizer 4.5, maestro</cell><cell>10.2, shafts, gaussian 09, amber 16,</cell><cell>homemade deep learning</cell><cell>0.64 0.77 0.34 brikard, libmol, rdkit, openbabel</cell><cell>0.72 0.94 0.65 rdkit/torch/macromodel</cell><cell>0.74 0.93 0.45 molsoft icm 3.8-7b</cell><cell>0.83 1.46 2.07 cactvs chemoinformatics toolkit</cell><cell>v3.433/schrodinger suite 2018-1/</cell><cell>corina v3.60/ucsf chimera v1.10.2/</cell><cell>gold v5.2</cell><cell>0.83 1.1 0.63 cactvs chemoinformatics toolkit</cell><cell>v3.433/schrodinger suite 2018-1/</cell><cell>corina v3.60/ucsf chimera v1.10.2/</cell><cell>gold v5.2</cell><cell>0.96 1.2 0.8 Rosetta/corina classic, webserver</cell><cell>version/openbabel-2.4.1/antecham-</cell><cell>ber-17.3</cell><cell>1.02 1.33 0.71 htmd1.13.8/acemd2/rdkit2018.03.4</cell><cell>1.02 1.06 0.57 maestro/openeye/mgltools/autodock</cell><cell>vina</cell><cell>(B)</cell><cell>0.56 0.61 0.23 molsoft icm 3.8-7b</cell><cell>0.57 0.84 0.58 efindsite 1.3, openbabel 2.4.1, dis-</cell><cell>cover studio visualizer 4.5, maestro</cell><cell>10.2, shafts, guassian 09, amber 16,</cell><cell>homemade deep learning</cell><cell>0.59 0.85 0.56 efindsite 1.3, openbabel 2.4.1, dis-</cell><cell>cover studio visualizer 4.5, maestro</cell><cell>10.2, shafts, guassian 09, amber 16,</cell><cell>homemade deep learning</cell><cell>0.64 0.76 0.32 brikard, libmol, rdkit, openbabel,</cell><cell>vina, libsampling</cell><cell>0.66 0.84 0.63 rdkit/torch/macromodel</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 1 (</head><label>1</label><figDesc>SD RMSD) of the Pose 1 RMSDs are also provided as measure of scatter. Software lists the software listed by the participants in their protocol files. Submitter/PI: names of submitter and principal investigator (PI) provided with submission. Organization: institution of PI provided with submission. Visual Inspection lists the participant's response to the standard question "Did you use visual inspection to select, eliminate, and/or manually adjust your final predicted poses?" Similar Ligands lists the participant's response to the standard question "Did you use publicly available co-crystal structures of this protein with similar ligands to guide your pose predictions?"</figDesc><table><row><cell></cell><cell>Similar ligands Submission ID</cell><cell></cell><cell></cell><cell>Yes xd07v</cell><cell></cell><cell></cell><cell>Yes bix32</cell><cell>Yes itzv6</cell><cell>Yes ah0e6</cell><cell></cell><cell>Yes nyrou</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>Visual</cell><cell>inspec-</cell><cell>tion</cell><cell>Yes</cell><cell></cell><cell></cell><cell>No</cell><cell>No</cell><cell>Yes</cell><cell></cell><cell>No</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>Submitter/PI Organization</cell><cell></cell><cell></cell><cell>M.Carlos/M.Marti</cell><cell></cell><cell></cell><cell>D.Nguyen/G.Wei Michigan State</cell><cell>D.Nguyen/G.Wei Michigan State</cell><cell>B.Wingert/C.Camacho University of pittsburgh</cell><cell></cell><cell>M.Kadukova/S.Grudinin Inria grenoble, mipt moscow</cell><cell></cell><cell></cell><cell></cell></row><row><cell>continued)</cell><cell>Median RMSD Mean RMSD SD RMSD Software</cell><cell></cell><cell></cell><cell>1.27 moe2016.08/autodock4/ 0.69 1.18</cell><cell>mgltools1.5.7rc1/amber16/ligprep/</cell><cell>rdkit2018-3</cell><cell>1.01 schrodinger/in-house deep learning 0.71 0.92</cell><cell>0.37 schrodinger/in-house deep learning 0.71 0.74</cell><cell>1.92 openbabel 2.3.2 maestro 2018-3 0.74 1.34</cell><cell>prime smina apr 2 2016</cell><cell>0.35 autodock vina with in-house modi-0.76 0.89</cell><cell>fications (convex-pl as a scoring</cell><cell>function), rdkit 2018, scipy, pymol</cell><cell>1.8.4, unreleased version of convex-</cell><cell>pl scoring function</cell><cell>The standard deviations (</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 2</head><label>2</label><figDesc>Top 10 submissions, based on Kendall's τ, for each affinity ranking challenge</figDesc><table><row><cell cols="2">Kendall's τ Software</cell><cell>Submitter/PI</cell><cell>Organization</cell><cell>Submission ID</cell></row><row><cell cols="2">BACE1 Stage 1</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.38</cell><cell>cactvs chemoinformatics toolkit</cell><cell>B. Iorga/B. Iorga</cell><cell>Institut De Chimie Des Substances</cell><cell>h7uaj</cell></row><row><cell></cell><cell>v3.433/schrodinger suite 2018-1/</cell><cell></cell><cell>Naturelles, Cnrs, Gif-Sur-Yvette,</cell><cell></cell></row><row><cell></cell><cell>corina v3.60/ucsf chimera v1.10.2/</cell><cell></cell><cell>France</cell><cell></cell></row><row><cell></cell><cell>gold v5.2</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.33</cell><cell>cactvs chemoinformatics toolkit</cell><cell>B. Iorga/B. Iorga</cell><cell>Institut De Chimie Des Substances</cell><cell>n3s8g</cell></row><row><cell></cell><cell>v3.433/schrodinger suite 2018-1/</cell><cell></cell><cell>Naturelles, Cnrs, Gif-Sur-Yvette,</cell><cell></cell></row><row><cell></cell><cell>corina v3.60/ucsf chimera v1.10.2/</cell><cell></cell><cell>France</cell><cell></cell></row><row><cell></cell><cell>gold v5.2</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.28</cell><cell>openbabel, multiconf-dock and pl-</cell><cell>W. Shin/D. Kihara</cell><cell>Purdue University, Department of</cell><cell>bqw2m</cell></row><row><cell></cell><cell>patchsurfer2</cell><cell></cell><cell>Biological Science</cell><cell></cell></row><row><cell>0.25</cell><cell>python2.7, scikit-learn, rdkit</cell><cell>J. Shamsara/J. Shamsara</cell><cell>Mashhad Unicversity Of Medical</cell><cell>x073s</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Sciences, Mashhad, Iran</cell><cell></cell></row><row><cell>0.23</cell><cell>rdkit (2018.03.4), keras (2.2.2)</cell><cell>J. Yin/A. Shabani</cell><cell>Qulab Inc.</cell><cell>qbia3</cell></row><row><cell>0.22</cell><cell>bcl v3.5, corina v4.1.0</cell><cell>B. Brown/J. Meiler</cell><cell>Vanderbilt University</cell><cell>xik76</cell></row><row><cell>0.22</cell><cell>lead finder 1808</cell><cell>O. Stroganov/Biomoltech inc.</cell><cell>Biomoltech Inc.</cell><cell>e734r</cell></row><row><cell>0.21</cell><cell>bcl v3.5, corina v4.1.0</cell><cell>B. Brown/J. Meiler</cell><cell>Vanderbilt University</cell><cell>y2fc4</cell></row><row><cell>0.21</cell><cell>molsoft icm 3.8-7b</cell><cell>P. lam/M. Totrov</cell><cell>Molsoft, San Diego</cell><cell>4h85h</cell></row><row><cell>0.2</cell><cell>deepscaffopt</cell><cell>T. Evangelidis/T. Evangelidis</cell><cell>Uochb &amp; Ceitec</cell><cell>ep83d</cell></row><row><cell cols="2">BACE1 Stage 2</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.39</cell><cell>htmd1.13.8/rdkit2018.03.4/kdeep</cell><cell>A. Varela Rial/G. De Fabritiis</cell><cell>Acellera</cell><cell>z3uni</cell></row><row><cell>0.38</cell><cell>cactvs chemoinformatics toolkit</cell><cell>B. Iorga/B. Iorga</cell><cell>Institut De Chimie Des Substances</cell><cell>urt76</cell></row><row><cell></cell><cell>v3.433/schrodinger suite 2018-1/</cell><cell></cell><cell>Naturelles, Cnrs, Gif-Sur-Yvette,</cell><cell></cell></row><row><cell></cell><cell>corina v3.60/ucsf chimera v1.10.2/</cell><cell></cell><cell>France</cell><cell></cell></row><row><cell></cell><cell>gold v5.2</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.33</cell><cell>cactvs chemoinformatics toolkit</cell><cell>B. Iorga/B. Iorga</cell><cell>Institut De Chimie Des Substances</cell><cell>x0qtn</cell></row><row><cell></cell><cell>v3.433/schrodinger suite 2018-1/</cell><cell></cell><cell>Naturelles, Cnrs, Gif-Sur-Yvette,</cell><cell></cell></row><row><cell></cell><cell>corina v3.60/ucsf chimera v1.10.2/</cell><cell></cell><cell>France</cell><cell></cell></row><row><cell></cell><cell>gold v5.2</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.3</cell><cell>ag/dg/tdl-bp/schrodinger</cell><cell>K. Gao; D. Nguyen/W. Guo-Wei</cell><cell>Michigan State University, East</cell><cell>tjny7</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Lansing, Mi</cell><cell></cell></row><row><cell>0.3</cell><cell>smina/data-warrior4.7.2/</cell><cell>B. Wang/H. NG</cell><cell>Kansas State University</cell><cell>rnbjh</cell></row><row><cell></cell><cell>pycharmce4.5/sklearn</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.3</cell><cell>rdkit/gnina/smina</cell><cell>P. Francoeur/D. Koes</cell><cell>University of Pittsburgh</cell><cell>jjbys</cell></row><row><cell>0.29</cell><cell>rosetta (pre-release version, git hash</cell><cell cols="2">H. Park/Institute for Protein Design University of Washington</cell><cell>wia0t</cell></row><row><cell></cell><cell>fc616bc278565f41a234093f-</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>1dee53b196432524)/corina classic,</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>webserver version/openbabel-2.4.1/</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>antechamber-17.3</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.28</cell><cell>openbabel, multiconf-dock, and pl-</cell><cell>W. Shin/D. Kihara</cell><cell>Purdue University, Department of</cell><cell>jscxd</cell></row><row><cell></cell><cell>patchsurfer2</cell><cell></cell><cell>Biological Science</cell><cell></cell></row><row><cell>0.24</cell><cell>ag/dg/tdl-bp/schrodinger</cell><cell cols="2">M. Wang; D. Nguyen/W. Guo-Wei Michigan State University, East</cell><cell>jvbjy</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Lansing, Mi</cell><cell></cell></row><row><cell>0.23</cell><cell>ag/dg/tdl-bp/schrodinger</cell><cell cols="2">M. Wang; D. Nguyen/W. Guo-Wei Michigan State University, East</cell><cell>3iqgq</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Lansing, Mi</cell><cell></cell></row><row><cell>CatS</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.54</cell><cell>deepscaffopt</cell><cell>T. Evangelidis/T. Evangelidis</cell><cell>Uochb &amp; Ceitec</cell><cell>tdcvf</cell></row><row><cell>0.54</cell><cell>molsoft icm 3.8-7b</cell><cell>P. lam/M. Totrov</cell><cell>Molsoft, San Diego</cell><cell>x4svd</cell></row><row><cell>0.53</cell><cell>ag/dg/tdl-bp/schrodinger</cell><cell>D. Nguyen/W. Guo-Wei</cell><cell>Michigan State University, East</cell><cell>0xvrb</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Lansing, Mi</cell><cell></cell></row><row><cell>0.53</cell><cell>ag/dg/tdl-bp/schrodinger</cell><cell>K. Gao; D. Nguyen/W. Guo-Wei</cell><cell>Michigan State University, East</cell><cell>3c8nw</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Lansing, Mi</cell><cell></cell></row><row><cell>0.52</cell><cell>deepscaffopt</cell><cell>T. Evangelidis/T. Evangelidis</cell><cell>Uochb &amp; Ceitec</cell><cell>2v4fk</cell></row><row><cell>0.52</cell><cell>deepscaffopt</cell><cell>T. Evangelidis/T. Evangelidis</cell><cell>Uochb &amp; Ceitec</cell><cell>be0m5</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 3</head><label>3</label><figDesc>(continued) Conclusion 1. BACE1 macrocycle inhibitor ligand docking accuracy was of high quality, with all top ten performing methods in both Stages 1a and 1b obtaining median pose 1 RMSD &lt; 2 .0 Å. 2. Multiple methods and software packages (mostly open source) achieved high docking accuracy. 3. Computational methods in affinity ranking prediction performed better for CatS than for BACE1. 4. We see a performance improvement in CatS potency ranking for GC4 versus GC3. 5. Methods that use machine learning tended to perform better for CatS than alternative approaches. 6. Unlike much of what we have seen in prior GCs, the availability of structural data used in structure-based affinity rankings can improve the potency ranking accuracy for BACE1. 7. For CatS, alchemical free energy methods produced greater ranking accuracy than faster, less detailed scoring methods.</figDesc><table><row><cell cols="2">Kendall's τ Software</cell><cell>Submitter/PI</cell><cell>Organization</cell><cell>Submission ID</cell></row><row><cell>0.61</cell><cell>maestro/schrodinger,pmemd.</cell><cell>T. Chuan/C. Simmerling</cell><cell>Stony Brook University</cell><cell>53cvi</cell></row><row><cell></cell><cell>gti,antechamber protein forcefield</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>amber ff14sb ligand forcefield gaff2</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>water model tip3p</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.48</cell><cell>ag/dg/tdl-bp/schrodinger</cell><cell>D. Nguyen/W. Guo-Wei</cell><cell>Michigan State University, East</cell><cell>szgth</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Lansing, Mi</cell><cell></cell></row><row><cell>0.47</cell><cell>ag/dg/tdl-bp/schrodinger</cell><cell>K. Gao; D. Nguyen/W. Guo-Wei</cell><cell>Michigan State University, East</cell><cell>24b03</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Lansing, Mi</cell><cell></cell></row><row><cell>0.45</cell><cell>ag/dg/tdl-bp/schrodinger</cell><cell>K. Gao; D. Nguyen/W. Guo-Wei</cell><cell>Michigan State University, East</cell><cell>qian4</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Lansing, Mi</cell><cell></cell></row><row><cell>0.34</cell><cell>ag/dg/tdl-bp/schrodinger</cell><cell cols="2">M. Wang; D. Nguyen/W. Guo-Wei Michigan State University, East</cell><cell>ar5p6</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Lansing, Mi</cell><cell></cell></row><row><cell>0.33</cell><cell>deepscaffopt</cell><cell>T. Evangelidis/T. Evangelidis</cell><cell>Uochb &amp; Ceitec</cell><cell>jxb8i</cell></row><row><cell>0.3</cell><cell>deepscaffopt</cell><cell>T. Evangelidis/T. Evangelidis</cell><cell>Uochb &amp; Ceitec</cell><cell>ffnbb</cell></row><row><cell cols="2">See Table 3 for details</cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><p>Acknowledgements This work was supported by <rs type="funder">National Institutes of Health (NIH)</rs> Grant <rs type="grantNumber">1U01GM111528</rs> for the Drug Design Data Resource (<rs type="grantNumber">D3R</rs>). We also thank <rs type="person">OpenEye Scientific Software</rs> for generously donating the use of their software. We thank <rs type="person">Prof. William Jorgensen</rs> (<rs type="affiliation">Yale</rs>) for providing valuable insight into the selected free energy sets. The RCSB PDB is jointly funded by the <rs type="funder">National Science Foundation</rs> (<rs type="grantNumber">DBI-1832184</rs>), the <rs type="funder">National Institutes of Health</rs> (<rs type="grantNumber">R01GM133198</rs>), and the <rs type="funder">United States Department of Energy</rs> (<rs type="grantNumber">DE-SC0019749</rs>).The contents of this publication are solely the responsibility of the authors and do not necessarily represent the official views of the federal funding agencies. MKG has an equity interest in, and is a co-founder and scientific advisor of, VeraChem LLC; REA has equity interest in and is a co-founder and scientific advisor of <rs type="funder">Actavalon, Inc.</rs>; and PW has an equity interest in Relay Pharmaceuticals, Inc. We also thank the reviewers for their helpful suggestions.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_p5sVH2z">
+					<idno type="grant-number">1U01GM111528</idno>
+				</org>
+				<org type="funding" xml:id="_uKReAKt">
+					<idno type="grant-number">D3R</idno>
+				</org>
+				<org type="funding" xml:id="_JNCCq57">
+					<idno type="grant-number">DBI-1832184</idno>
+				</org>
+				<org type="funding" xml:id="_fJvfksT">
+					<idno type="grant-number">R01GM133198</idno>
+				</org>
+				<org type="funding" xml:id="_cGXerRd">
+					<idno type="grant-number">DE-SC0019749</idno>
+				</org>
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><note type="other">k4gpy</note><p>See Table <ref type="table" target="#tab_4">3</ref> for details Publisher's Note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 3</head><label>3</label><figDesc>Top 10 submissions, based on Kendall's τ, for each free energy prediction challenge</figDesc><table><row><cell cols="2">Kendall's τ Software</cell><cell>Submitter/PI</cell><cell>Organization</cell><cell>Submission ID</cell></row><row><cell cols="2">BACE1 Stage 1</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.42</cell><cell>amber16, ambertools17, as-ie</cell><cell>J. Bao/J. Zhang</cell><cell>East China Normal University</cell><cell>t4eb6</cell></row><row><cell></cell><cell>(developed by our own labora-</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>tory, doi10.1021/acs.jctc.7b01295)</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>protein forcefield ff14sb ligand</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>forcefield gaff water model tip3p</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.31</cell><cell>rdkit / mgltools/ smina (modified)</cell><cell>R. Quiroga/M. Villarreal</cell><cell>Universidad Nacional De Cordoba</cell><cell>m20gt</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Argentina</cell><cell></cell></row><row><cell>0.28</cell><cell>gromacs, g_mmpbsa, acpype protein</cell><cell>A. Stander/A. Stander</cell><cell>University of Pretoria</cell><cell>cphi3</cell></row><row><cell></cell><cell>forcefield amber ligand forcefield</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>gaff amber14 water model tip3p</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.25</cell><cell>homoligalign, sqm/cosmo protein</cell><cell>T. evangelidis/P. Hobza</cell><cell>Uochb &amp; Ceitec</cell><cell>7 × 3ay</cell></row><row><cell></cell><cell>forcefield amber14sb ligand force-</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>field gaff2 water model tip3p</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.24</cell><cell>homoligalign, sqm/cosmo protein</cell><cell>T. evangelidis/P. Hobza</cell><cell>Uochb &amp; Ceitec</cell><cell>nos76</cell></row><row><cell></cell><cell>forcefield amber14sb ligand force-</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>field gaff2 water model tip3p</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.24</cell><cell>omega 3/datawarrior 4.7.3/smina</cell><cell>B. Wang/H. NG</cell><cell>Kansas State University</cell><cell>ugrpw</cell></row><row><cell></cell><cell>version apr. 29, 2017 with vinardo</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>scoring function/rf-score vs v2</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.21</cell><cell>itscore</cell><cell>X. Xu/X. Zou</cell><cell>University of Missouri-Columbia</cell><cell>ri7k3</cell></row><row><cell>0.17</cell><cell>amber18 for md, amber16 for</cell><cell cols="2">S. Sasmal; L. El Khoury/D. Mobley University of California, Irvine</cell><cell>7f74g</cell></row><row><cell></cell><cell>mmpbsa.py protein forcefield</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>amberff19sb ligand forcefield gaff2</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>water model tip3p</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.16</cell><cell>deepscaffopt</cell><cell>T. Evangelidis/T. Evangelidis</cell><cell>Uochb &amp; Ceitec</cell><cell>xhxwo</cell></row><row><cell>0.14</cell><cell>deepscaffopt</cell><cell>T. Evangelidis/T. Evangelidis</cell><cell>Uochb &amp; Ceitec</cell><cell>fmju8</cell></row><row><cell cols="2">BACE1 Stage 2</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.59</cell><cell>htmd1.13.8/rdkit2018.03.4/kdeep</cell><cell>A. Varela Rial/G. De Fabritiis</cell><cell>Acellera</cell><cell>5 mxnz</cell></row><row><cell>0.42</cell><cell>ag/dg/tdl-bp/schrodinger</cell><cell>K. Gao; D. Nguyen/W. Guo-Wei</cell><cell>Michigan State University, East</cell><cell>8frur</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Lansing, Mi</cell><cell></cell></row><row><cell>0.36</cell><cell>rdkit/gnina/smina</cell><cell>P. Francoeur/D. Koes</cell><cell>University of Pittsburgh</cell><cell>gdczi</cell></row><row><cell>0.31</cell><cell>rdkit/gnina/smina</cell><cell>P. Francoeur/D. Koes</cell><cell>University of Pittsburgh</cell><cell>u2v0p</cell></row><row><cell>0.3</cell><cell>ag/dg/tdl-bp/schrodinger</cell><cell cols="2">M. Wang; D. Nguyen/W. Guo-Wei Michigan State University, East</cell><cell>ae6kd</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Lansing, Mi</cell><cell></cell></row><row><cell>0.29</cell><cell>deepscaffopt</cell><cell>T. Evangelidis/T. Evangelidis</cell><cell>Uochb &amp; Ceitec</cell><cell>0drpa</cell></row><row><cell>0.28</cell><cell>deepscaffopt</cell><cell>T. Evangelidis/T. Evangelidis</cell><cell>Uochb &amp; Ceitec</cell><cell>87eyt</cell></row><row><cell>0.26</cell><cell>ag/dg/tdl-bp/schrodinger</cell><cell>D. Nguyen/W. Guo-Wei</cell><cell>Michigan State University, East</cell><cell>0oaoj</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Lansing, Mi</cell><cell></cell></row><row><cell>0.25</cell><cell>ag/dg/tdl-bp/schrodinger</cell><cell cols="2">M. Wang; D. Nguyen/W. Guo-Wei Michigan State University, East</cell><cell>bxuha</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Lansing, Mi</cell><cell></cell></row><row><cell>0.22</cell><cell>rdkit/gnina/smina</cell><cell>P. Francoeur/D. Koes</cell><cell>University of Pittsburgh</cell><cell>yz8ty</cell></row><row><cell>CatS</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.62</cell><cell>maestro/schrodinger,pmemd.</cell><cell>J. Zou/C. Simmerling</cell><cell>Stony Brook University</cell><cell></cell></row><row><cell></cell><cell>gti,antechamber protein forcefield</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>amber ff14sb ligand forcefield gaff2</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>water model tip3p</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.62</cell><cell>maestro/schrodinger,pmemd.</cell><cell>T. Chuan/C. Simmerling</cell><cell>Stony Brook University</cell><cell>3gjm2</cell></row><row><cell></cell><cell>gti,antechamber protein forcefield</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>amber ff14sb ligand forcefield gaff2</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>water model tip3p</cell><cell></cell><cell></cell><cell></cell></row><row><cell>0.61</cell><cell>maestro/schrodinger,pmemd.</cell><cell>J. Zou/C. Simmerling</cell><cell>Stony Brook University</cell><cell>tkkqh</cell></row><row><cell></cell><cell>gti,antechamber protein forcefield</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>amber ff14sb ligand forcefield gaff2</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>water model tip3p</cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Role of computer-aided drug design in modern drug discovery</title>
+		<author>
+			<persName><forename type="first">Sjy</forename><surname>Macalino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Gosu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Choi</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s12272-015-0640-5</idno>
+		<idno>1227 2-015-0640-5</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">Arch Pharm Res</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="1686" to="1701" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">The many roles of computation in drug discovery</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">L</forename><surname>Jorgensen</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1096361</idno>
+		<ptr target="https://doi.org/10.1126/science" />
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">303</biblScope>
+			<biblScope unit="page">61</biblScope>
+			<date type="published" when="2004">2004. 10963</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Computational methods in drug discovery</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sliwoski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kothiwale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Meiler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">W</forename><surname>Lowe</surname></persName>
+		</author>
+		<idno type="DOI">10.1124/pr.112.007336</idno>
+		<ptr target="https://doi.org/10.1124/pr.112.007336" />
+	</analytic>
+	<monogr>
+		<title level="j">Pharmacol Rev</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="page" from="334" to="395" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Docking screens for novel ligands conferring new biology</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Irwin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Shoichet</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jmedchem.5b02008</idno>
+		<ptr target="https://doi.org/10.1021/acs.jmedchem" />
+	</analytic>
+	<monogr>
+		<title level="j">J Med Chem</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="page">8</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Software and resources for computational medicinal chemistry</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Liao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sitzmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pugliese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Nicklaus</surname></persName>
+		</author>
+		<idno type="DOI">10.4155/fmc.11.63</idno>
+		<ptr target="https://doi.org/10.4155/fmc.11.63Table4" />
+	</analytic>
+	<monogr>
+		<title level="j">Fut Med Chem</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="1057" to="1085" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">D3R Grand Challenge 2: blind prediction of protein-ligand poses, affinity rankings, and relative binding free energies</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Gaieb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Gathiaka</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0088-4</idno>
+		<idno>1082 2-017-0088-4</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="1" to="20" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Using physics-based pose predictions and free energy perturbation calculations to predict binding poses and relative binding affinities for FXR ligands in the D3R Grand Challenge 2</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Athanasiou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Vasilakaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Dellis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Cournia</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0075-9</idno>
+		<ptr target="https://doi.org/10.1007/s10822-017-0075-9" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="21" to="44" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Lessons learned in induced fit docking and metadynamics in the Drug Design Data Resource Grand Challenge 2</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Baumgartner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Evans</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0081-y</idno>
+		<ptr target="https://doi.org/10.1007/s10822-017-0081-y" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="45" to="58" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Prediction of binding poses to FXR using multi-targeted docking combined with molecular dynamics and enhanced sampling</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bhakat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Åberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Söderhjelm</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0074-x</idno>
+		<ptr target="https://doi.org/10.1007/s10822-017-0074-x" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="59" to="73" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Ranking docking poses by graph matching of protein-ligand interactions: lessons learned from the D3R Grand Challenge 2</title>
+		<author>
+			<persName><forename type="first">Silva</forename><surname>Da</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Figueiredo Celestino</forename><surname>Gomes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Da</forename><surname>Silva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bret</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Rognan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0046-1</idno>
+		<ptr target="https://doi.org/" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="75" to="87" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">CDOCKER and $$\ lambda$$λ-dynamics for prospective prediction in D3R Grand Challenge 2</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Hayes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Z</forename><surname>Vilseck</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0050-5</idno>
+		<ptr target="https://doi.org/" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="89" to="102" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Lessons learned from participating in D3R 2016 Grand Challenge 2: compounds targeting the farnesoid X receptor</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Duan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zou</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0082-x</idno>
+		<ptr target="https://doi.org/10.1007/s10822-017-0082-x" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="103" to="111" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Performance of multiple docking and refinement methods in the pose prediction D3R prospective Grand Challenge</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Fradera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Verras</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hu</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0053-2</idno>
+		<idno>1082 2-017-0053-2</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="113" to="127" />
+			<date type="published" when="2016">2018. 2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Workflows and performances in the ranking prediction of 2016 D3R Grand Challenge 2: lessons learned from a collaborative effort</title>
+		<author>
+			<persName><forename type="first">Y-D</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Crespo</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0072-z</idno>
+		<ptr target="https://doi.org/10.1007/s10822-017-0072-z" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="129" to="142" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Binding pose and affinity prediction in the 2016 D3R Grand Challenge 2 using the Wilma-SIE method</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hogues</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Sulea</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Gaudreault</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0071-0</idno>
+		<idno>1082 2-017-0071-0</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="143" to="150" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Docking of small molecules to farnesoid X receptors using AutoDock Vina with the Convex-PL potential: lessons learned from D3R Grand Challenge 2</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kadukova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Grudinin</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0062-1</idno>
+		<idno>1082 2-017-0062-1</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="151" to="162" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">A cross docking pipeline for improving pose prediction and virtual screening performance</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kumar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Kyj</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0048-z</idno>
+		<ptr target="https://doi.org/10.1007/s10822-017-0048-z" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="163" to="173" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Performance of HADDOCK and a simple contact-based protein-ligand binding affinity predictor in the D3R Grand Challenge 2</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Kurkcuoglu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">I</forename><surname>Koukos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Citro</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0049-y</idno>
+		<ptr target="https://doi.org/10.1007/s10822-017-0049-y" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="175" to="185" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Ligand-biased ensemble receptor docking (LigBEnD): a hybrid ligand/receptor structurebased approach</title>
+		<author>
+			<persName><forename type="first">Pc-H</forename><surname>Lam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Abagyan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Totrov</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0058-x</idno>
+		<ptr target="https://doi.org/10.1007/s10822-017-0058-x" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="187" to="198" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Impact of domain knowledge on blinded predictions of binding energies by alchemical free energy calculations</title>
+		<author>
+			<persName><forename type="first">Asjs</forename><surname>Mey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Jiménez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Michel</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0083-9</idno>
+		<idno>1082 2-017-0083-9</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="199" to="210" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Binding affinities of the farnesoid X receptor in the D3R Grand Challenge 2 estimated by free-energy perturbation and docking</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Olsson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">T</forename><surname>García-Sosa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Ryde</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0056-z</idno>
+		<ptr target="https://doi.org/10.1007/s10822-017-0056-z" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="211" to="224" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Protein-ligand docking using FFT based sampling: D3R case study</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Padhorny</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Hall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Mirzaei</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0069-7</idno>
+		<idno>1082 2-017-0069-7</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="225" to="230" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Predicting the affinity of Farnesoid X receptor ligands through a hierarchical ranking protocol: a D3R Grand Challenge 2 case study</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Réau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Langenfeld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J-F</forename><surname>Zagury</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Montes</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0063-0</idno>
+		<idno>1082 2-017-0063-0</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="231" to="238" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Binding free energy predictions of farnesoid X receptor (FXR) agonists using a linear interaction energy (LIE) approach with reliability estimation: application to the D3R Grand Challenge 2</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Rifai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Van Dijk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Npe</forename><surname>Vermeulen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>Geerke</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0055-0</idno>
+		<idno>1082 2-017-0055-0</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="239" to="249" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Combining self-and cross-docking as benchmark tools: the performance of DockBench in the D3R Grand Challenge 2</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Salmaso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sturlese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cuzzolin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Moro</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0051-4</idno>
+		<idno>1082 2-017-0051-4</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="251" to="264" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Relative binding affinity prediction of farnesoid X receptor in the D3R Grand Challenge 2 using FEP+</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Schindler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Rippmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kuhn</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0064-z</idno>
+		<ptr target="https://doi.org/10.1007/s10822-017-0064-z" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="265" to="272" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Blinded evaluation of farnesoid X receptor (FXR) ligands binding using molecular docking and free energy calculations</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Selwa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Elisée</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Zavala</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">I</forename><surname>Iorga</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0054-1</idno>
+		<idno>1082 2-017-0054-1</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="273" to="286" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Optimal affinity ranking for automated virtual screening validated in prospective D3R grand challenges</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Wingert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Oerlemans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Camacho</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0065-y</idno>
+		<ptr target="https://doi.org/10.1007/s10822-017-0065-y" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="287" to="297" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Modern drug design: the implication of using artificial neuronal networks and multiple molecular dynamic simulations</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Yakovenko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Sjm</forename><surname>Jones</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-017-0085-7</idno>
+		<idno>1082 2-017-0085-7</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="299" to="311" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">D3R Grand Challenge 3: blind prediction of protein-ligand poses and affinity rankings</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Gaieb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Parks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Chiu</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-018-0180-4</idno>
+		<idno>1082 2-018-0180-4</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Convolutional neural network scoring and minimization in the D3R 2017 community challenge</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sunseri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>King</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Francoeur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Koes</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-018-0133-y</idno>
+		<ptr target="https://doi.org/10.1007/s10822-018-0133-y" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="19" to="34" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Hybrid receptor structure/ligand-based docking and activity prediction in ICM: development and evaluation in D3R Grand Challenge 3</title>
+		<author>
+			<persName><forename type="first">Pc-H</forename><surname>Lam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Abagyan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Totrov</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-018-0139-5</idno>
+		<idno>1082 2-018-0139-5</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="35" to="46" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Shape similarity guided pose prediction: lessons from D3R Grand Challenge 3</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kumar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Kyj</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-018-0142-x</idno>
+		<ptr target="https://doi.org/10.1007/s10822-018-0142-x" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="47" to="59" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Alchemical Grid Dock (AlGDock) calculations in the D3R Grand Challenge 3</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Xie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Ddl</forename><surname>Minh</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-018-0143-9</idno>
+		<idno>1082 2-018-0143-9</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="61" to="69" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Mathematical deep learning for pose and binding affinity prediction and ranking in D3R Grand Challenges</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">D</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Cang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Wu</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-018-0146-6</idno>
+		<ptr target="https://doi.org/10.1007/s10822-018-0146-6" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="71" to="82" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Protein-ligand pose and affinity prediction: lessons from D3R Grand Challenge 3</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">I</forename><surname>Koukos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">C</forename><surname>Xue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Amjj</forename><surname>Bonvin</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-018-0148-4</idno>
+		<idno>1082 2-018-0148-4</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="83" to="91" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Blinded evaluation of cathepsin S inhibitors from the D3RGC3 dataset using molecular docking and free energy calculations</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Chaput</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Selwa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Elisée</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">I</forename><surname>Iorga</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-018-0161-7</idno>
+		<idno>1082 2-018-0161-7</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="93" to="103" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Calculate protein-ligand binding affinities with the extended linear interaction energy method: application on the Cathepsin S set in the D3R Grand Challenge 3</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">H</forename><surname>Man</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Ji</forename><forename type="middle">B</forename></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-018-0162-6</idno>
+		<ptr target="https://doi.org/10.1007/s10822-018-0162-6" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="105" to="117" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Monte Carlo on the manifold and MD refinement for binding pose prediction of protein-ligand complexes: 2017 D3R Grand Challenge</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ignatov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Alekseenko</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-018-0176-0</idno>
+		<idno>1082 2-018-0176-0</idno>
+		<ptr target="https://doi.org/10.1007/s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="119" to="127" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Most ligand-based classification benchmarks reward memorization rather than generalization</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Wallach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Heifets</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jcim.7b00403</idno>
+		<idno>jcim.7b004 03</idno>
+		<ptr target="https://doi.org/10.1021/acs" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Model</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="page" from="916" to="932" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Lessons learned over four benchmark exercises from the community structure-activity resource</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Carlson</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jcim.6b00182</idno>
+		<ptr target="https://doi.org/10.1021/acs.jcim.6b00182" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Model</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="page" from="951" to="954" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">CSAR 2014: a benchmark exercise using unpublished data from pharma</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Carlson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Damm-Ganamet</forename><surname>Kl</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jcim.5b00523</idno>
+		<ptr target="https://doi.org/10.1021/acs.jcim.5b005" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Model</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="page">23</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">CSAR benchmark exercise 2011-2012: evaluation of results from docking and relative ranking of blinded congeneric series</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Damm-Ganamet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Dunbar</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ci400025f</idno>
+		<ptr target="https://doi.org/10.1021/ci" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Model</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page">25</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">CSAR benchmark exercise 2013: evaluation of results from a combined computational protein design, docking, and scoring/ranking challenge</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Damm-Ganamet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Dunbar</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jcim.5b00387</idno>
+		<ptr target="https://doi.org/10.1021/acs.jcim.5b003" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Model</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="page">87</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">D3R grand challenge 2015: evaluation of protein-ligand pose and affinity predictions</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Gathiaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Chiu</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-016-9946-8</idno>
+		<ptr target="https://doi.org/10.1007/s10822-016-9946-8" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="651" to="668" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Experimental and computational approaches to estimate solubility and permeability in drug discovery and development settings</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Lipinski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Lombardo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">W</forename><surname>Dominy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Feeney</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0169-409X(96)00423-1</idno>
+		<ptr target="https://doi.org/10.1016/S0169-409X" />
+	</analytic>
+	<monogr>
+		<title level="j">Adv Drug Deliv Rev</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">96</biblScope>
+			<biblScope unit="page" from="423" to="424" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Molecular properties that influence the oral bioavailability of drug candidates</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">F</forename><surname>Veber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Johnson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H-Y</forename><surname>Cheng</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/jm020017n</idno>
+		<ptr target="https://doi.org/10.1021/jm020017n" />
+	</analytic>
+	<monogr>
+		<title level="j">J Med Chem</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="2615" to="2623" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<monogr>
+		<title/>
+		<author>
+			<persName><surname>Rdkit</surname></persName>
+		</author>
+		<ptr target="https://www.rdkit.org" />
+		<imprint>
+			<date type="published" when="2019-08-13">2019. 13 Aug 2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Accurate and reliable prediction of the binding affinities of macrocycles to their protein targets</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Deng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wu</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jctc.7b00885</idno>
+		<idno>jctc.7b008 85</idno>
+		<ptr target="https://doi.org/10.1021/acs" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Theory Comput</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="6290" to="6300" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Macrocyclic peptidomimetic β-secretase (BACE-1) inhibitors with activity in vivo</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Machauer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Laumen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Veenstra</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bmcl.2009.01.055</idno>
+		<ptr target="https://doi.org/10.1016/j.bmcl.2009.01.055" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioorg Med Chem Lett</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1366" to="1370" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Structure-based design and synthesis of macroheterocyclic peptidomimetic inhibitors of the aspartic protease β-site amyloid precursor protein cleaving enzyme (BACE)</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hanessian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J-M</forename><surname>Rondeau</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/jm060154a</idno>
+		<ptr target="https://doi.org/10.1021/jm060154a" />
+	</analytic>
+	<monogr>
+		<title level="j">J Med Chem</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="4544" to="4567" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Identification of a potent and selective noncovalent cathepsin S inhibitor</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Thurmond</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Sehon</surname></persName>
+		</author>
+		<idno type="DOI">10.1124/jpet.103.056879</idno>
+		<ptr target="https://doi.org/10.1124/jpet.103.05687" />
+	</analytic>
+	<monogr>
+		<title level="j">J Pharmacol Exp Ther</title>
+		<imprint>
+			<biblScope unit="volume">308</biblScope>
+			<biblScope unit="page">9</biblScope>
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">A hierarchical approach to all-atom protein loop prediction</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Jacobson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Pincus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Rapp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Day</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Honig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Shaw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Friesner</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/prot.10613</idno>
+		<ptr target="https://doi.org/10.1002/prot.10613" />
+	</analytic>
+	<monogr>
+		<title level="j">Proteins</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="page" from="351" to="367" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">A new measure of rank correlation</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Kendall</surname></persName>
+		</author>
+		<idno type="DOI">10.2307/2332226</idno>
+		<ptr target="https://doi.org/10.2307/2332226" />
+	</analytic>
+	<monogr>
+		<title level="j">Biometrika</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="81" to="93" />
+			<date type="published" when="1938">1938</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">The treatment of ties in ranking problems</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Kendall</surname></persName>
+		</author>
+		<idno type="DOI">10.2307/2332303</idno>
+		<ptr target="https://doi.org/10.2307/2332303" />
+	</analytic>
+	<monogr>
+		<title level="j">Biometrika</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="239" to="251" />
+			<date type="published" when="1945">1945</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<monogr>
+		<title level="m" type="main">CRC standard probability and statistics tables and formulae</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zwillinger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kokoska</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1999">1999</date>
+			<publisher>CRC Press</publisher>
+			<pubPlace>Boca Raton</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Prediction of physicochemical parameters by atomic contributions</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Wildman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Crippen</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ci990307l</idno>
+		<ptr target="https://doi.org/10.1021/ci990307l" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Comput Sci</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="868" to="873" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Random forests</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Breiman</surname></persName>
+		</author>
+		<idno type="DOI">10.1023/A:1010933404324</idno>
+		<ptr target="https://doi.org/10.1023/A:1010933404" />
+	</analytic>
+	<monogr>
+		<title level="j">Mach Learn</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page">324</biblScope>
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Scikit-learn: machine learning in Python</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Pedregosa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Varoquaux</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gramfort</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Mach Learn Res</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="2825" to="2830" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<monogr>
+		<title level="m" type="main">API design for machine learning software: experiences from the scikit-learn project</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Buitinck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Louppe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Blondel</surname></persName>
+		</author>
+		<idno>arXiv :13090</idno>
+		<imprint>
+			<date type="published" when="2013">2013</date>
+			<biblScope unit="page">238</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">The ChEMBL database in 2017</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gaulton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hersey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Nowotka</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/nar/gkw1074</idno>
+		<ptr target="https://doi.org/10.1093/nar/gkw1074" />
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Res</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="945" to="D954" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Role of BACE1 in Alzheimer&apos;s synaptic function</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Das</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Yan</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s40035-017-0093-5</idno>
+		<idno>4003 5-017-0093-5</idno>
+		<ptr target="https://doi.org/10.1186/s" />
+	</analytic>
+	<monogr>
+		<title level="j">Transl Neurodegener</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">23</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Trott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Olson</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jcc.21334</idno>
+		<ptr target="https://doi.org/10.1002/jcc.21334" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Chem</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="455" to="461" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Glide: a new approach for rapid, accurate docking and scoring. 1. Method and assessment of docking accuracy</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Friesner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Banks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Murphy</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/jm0306430</idno>
+		<ptr target="https://doi.org/10.1021/jm0306430" />
+	</analytic>
+	<monogr>
+		<title level="j">J Med Chem</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page" from="1739" to="1749" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Glide: a new approach for rapid, accurate docking and scoring. 2. Enrichment factors in database screening</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Halgren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Murphy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Friesner</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/jm030644s</idno>
+		<ptr target="https://doi.org/10.1021/jm030644s" />
+	</analytic>
+	<monogr>
+		<title level="j">J Med Chem</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page" from="1750" to="1759" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">ICM-a new method for protein modeling and design: applications to docking and structure prediction from the distorted native conformation</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Abagyan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Totrov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kuznetsov</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jcc.540150503</idno>
+		<ptr target="https://doi.org/10.1002/jcc.540150503" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Chem</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="488" to="506" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Virtual computational chemistry laboratory-design and description</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">V</forename><surname>Tetko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gasteiger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Todeschini</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-005-8694-y</idno>
+		<ptr target="https://doi.org/10.1007/s10822-005-8694-y" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="453" to="463" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<analytic>
+		<title level="a" type="main">Improved protein-ligand docking using GOLD</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Verdonk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Cole</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Hartshorn</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/prot.10465</idno>
+		<ptr target="https://doi.org/10.1002/prot.10465" />
+	</analytic>
+	<monogr>
+		<title level="j">Proteins</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="609" to="623" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<analytic>
+		<title level="a" type="main">Computation and management of chemical properties in CACTVS: an extensible networked approach toward modularity and compatibility</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Ihlenfeldt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Takahashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Abe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">I</forename><surname>Sasaki</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ci00017a013</idno>
+		<idno>1021/ ci000 17a01 3</idno>
+		<ptr target="https://doi.org/10" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Model</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="109" to="116" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<analytic>
+		<title level="a" type="main">Conformer selection and induced fit in flexible backbone protein-protein docking using computational and NMR ensembles</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chaudhury</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Gray</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jmb.2008.05.042</idno>
+		<ptr target="https://doi.org/10.1016/j.jmb.2008.05.042" />
+	</analytic>
+	<monogr>
+		<title level="j">J Mol Biol</title>
+		<imprint>
+			<biblScope unit="volume">381</biblScope>
+			<biblScope unit="page" from="1068" to="1087" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b70">
+	<analytic>
+		<title level="a" type="main">FindSite: enhanced fingerprint-based virtual screening against predicted ligand binding sites in protein models</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">P</forename><surname>Feinstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brylinski</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/minf.201300143</idno>
+		<ptr target="https://doi.org/10.1002/minf.201300143" />
+	</analytic>
+	<monogr>
+		<title level="j">Mol Inform</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="135" to="150" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b71">
+	<analytic>
+		<title level="a" type="main">Exhaustive conformational sampling of complex fused ring macrocycles using inverse kinematics</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Coutsias</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">W</forename><surname>Lexa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Wester</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jctc.6b00250</idno>
+		<ptr target="https://doi.org/10.1021/acs.jctc.6b00250" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Theory Comput</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="4674" to="4687" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b72">
+	<analytic>
+		<title level="a" type="main">Open babel: an open chemical toolbox</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">M</forename><surname>O'boyle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Banck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>James</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/1758-2946-3-33</idno>
+		<ptr target="https://doi.org/10.1186/1758-2946-3-33" />
+	</analytic>
+	<monogr>
+		<title level="j">J Cheminform</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page">33</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b73">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">Schrödinger</forename><surname>Maestro</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2019-04">2019-4</date>
+			<publisher>Schrödinger</publisher>
+			<pubPlace>New York</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b74">
+	<analytic>
+		<title level="a" type="main">Conformational analysis of macrocycles: finding what common search methods miss</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bonnet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Agrafiotis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Martin</forename><forename type="middle">E</forename></persName>
+		</author>
+		<idno type="DOI">10.1021/ci900238a</idno>
+		<ptr target="https://doi.org/10.1021/ci" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Model</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page">238</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b75">
+	<analytic>
+		<title level="a" type="main">AutoDock4 and AutoDockTools4: automated docking with selective receptor flexibility</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Morris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Huey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Lindstrom</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jcc.21256</idno>
+		<ptr target="https://doi.org/10.1002/jcc.21256" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Chem</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="2785" to="2791" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b76">
+	<analytic>
+		<title level="a" type="main">Ensemble docking in drug discovery</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Amaro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Baudry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chodera</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bpj.2018.02.038</idno>
+		<ptr target="https://doi.org/10.1016/j.bpj.2018.02.038" />
+	</analytic>
+	<monogr>
+		<title level="j">Biophys J</title>
+		<imprint>
+			<biblScope unit="volume">114</biblScope>
+			<biblScope unit="page" from="2271" to="2278" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b77">
+	<analytic>
+		<title level="a" type="main">An improved relaxed complex scheme for receptor flexibility in computer-aided drug design</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Amaro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Baron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Mccammon</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10822-007-9159-2</idno>
+		<ptr target="https://doi.org/" />
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Aided Mol Des</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="693" to="705" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b78">
+	<analytic>
+		<title level="a" type="main">Potential and limitations of ensemble docking</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Korb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Tsg</forename><surname>Olsson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Bowden</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ci2005934</idno>
+		<ptr target="https://doi.org/10.1021/ci2005934" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Model</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="1262" to="1274" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b79">
+	<analytic>
+		<title level="a" type="main">Protein kinases: docking and homology modeling reliability</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Tuccinardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Botta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Giordano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Martinelli</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ci100161z</idno>
+		<ptr target="https://doi.org/10.1021/ci" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Model</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page">161</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b80">
+	<analytic>
+		<title level="a" type="main">Development and validation of a genetic algorithm for flexible docking</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Willett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Glen</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/jmbi.1996.0897</idno>
+		<ptr target="https://doi.org/10.1006/jmbi.1996.0897" />
+	</analytic>
+	<monogr>
+		<title level="j">J Mol Biol</title>
+		<imprint>
+			<biblScope unit="volume">267</biblScope>
+			<biblScope unit="page" from="727" to="748" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b81">
+	<analytic>
+		<title level="a" type="main">KDEEP: protein-ligand absolute binding affinity prediction via 3D-convolutional neural networks</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Jiménez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Škalič</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Martínez-Rosell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">De</forename><surname>Fabritiis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jcim.7b00650</idno>
+		<ptr target="https://doi.org/10.1021/acs.jcim.7b00650" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Model</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="page" from="287" to="296" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b82">
+	<analytic>
+		<title level="a" type="main">Biased probability Monte Carlo conformational searches and electrostatic calculations for peptides and proteins</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Abagyan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Totrov</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/jmbi.1994.1052</idno>
+		<ptr target="https://doi.org/10.1006/jmbi.1994.1052" />
+	</analytic>
+	<monogr>
+		<title level="j">J Mol Biol</title>
+		<imprint>
+			<biblScope unit="volume">235</biblScope>
+			<biblScope unit="page" from="983" to="1002" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b83">
+	<analytic>
+		<title level="a" type="main">Derivation of sensitive discrimination potential for virtual ligand screening</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Totrov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Abagyan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the third annual international conference on Computational molecular biology-RECOMB &apos;99</title>
+		<meeting>the third annual international conference on Computational molecular biology-RECOMB &apos;99<address><addrLine>Lyon</addrLine></address></meeting>
+		<imprint>
+			<publisher>ACM Press</publisher>
+			<date type="published" when="1999">1999</date>
+			<biblScope unit="page" from="312" to="320" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b84">
+	<analytic>
+		<title level="a" type="main">Multiscale weighted colored graphs for protein flexibility and rigidity analysis</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bramer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G-W</forename><surname>Wei</surname></persName>
+		</author>
+		<idno type="DOI">10.1063/1.5016562</idno>
+		<ptr target="https://doi.org/10.1063/1.5016562" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Phys</title>
+		<imprint>
+			<biblScope unit="volume">148</biblScope>
+			<biblScope unit="page">54103</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b85">
+	<analytic>
+		<title level="a" type="main">Rigidity strengthening: a mechanism for protein-ligand binding</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">D</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Xiao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G-W</forename><surname>Wei</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jcim.7b00226</idno>
+		<ptr target="https://doi.org/10.1021/acs.jcim.7b00226" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Model</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="page" from="1715" to="1721" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b86">
+	<analytic>
+		<title level="a" type="main">Integration of element specific persistent homology and machine learning for protein-ligand binding affinity prediction</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Cang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G-W</forename><surname>Wei</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/cnm.2914</idno>
+		<ptr target="https://doi.org/10.1002/cnm.2914" />
+	</analytic>
+	<monogr>
+		<title level="j">Int J Numer Methods Biomed Eng</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page">2914</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b87">
+	<analytic>
+		<title level="a" type="main">TopologyNet: topology based deep convolutional and multi-task neural networks for biomolecular property predictions</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Cang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G-W</forename><surname>Wei</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pcbi.1005690</idno>
+		<ptr target="https://doi.org/10.1371/journal.pcbi" />
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Comput Biol</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">90</biblScope>
+			<date type="published" when="2017">2017. 10056</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b88">
+	<analytic>
+		<title level="a" type="main">Representability of algebraic topology for biomolecules in machine learning based scoring and virtual screening</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Cang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Mu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G-W</forename><surname>Wei</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pcbi.1005929</idno>
+		<ptr target="https://doi.org/10.1371/journal.pcbi.10059" />
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Comput Biol</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">29</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b89">
+	<analytic>
+		<title level="a" type="main">Perspective on free-energy perturbation calculations for chemical equilibria</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">L</forename><surname>Jorgensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Thomas</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ct800011m</idno>
+		<ptr target="https://doi.org/10.1021/ct800011m" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Theory Comput</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="869" to="876" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b90">
+	<analytic>
+		<title level="a" type="main">Perspective: alchemical free energy calculations for drug discovery</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Mobley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">V</forename><surname>Klimovich</surname></persName>
+		</author>
+		<idno type="DOI">10.1063/1.4769292</idno>
+		<ptr target="https://doi.org/10.1063/1.4769292" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Phys</title>
+		<imprint>
+			<biblScope unit="volume">137</biblScope>
+			<biblScope unit="page">230901</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b91">
+	<analytic>
+		<title level="a" type="main">Alchemical free energy methods for drug discovery: progress and challenges</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Chodera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Mobley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Shirts</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.sbi.2011.01.011</idno>
+		<ptr target="https://doi.org/10.1016/j.sbi.2011.01.011" />
+	</analytic>
+	<monogr>
+		<title level="j">Curr Opin Struct Biol</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="150" to="160" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b92">
+	<analytic>
+		<title level="a" type="main">Relative binding free energy calculations in drug discovery: recent advances and practical considerations</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Cournia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Allen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Sherman</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jcim.7b00564</idno>
+		<ptr target="https://doi.org/10.1021/acs.jcim.7b00564" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Model</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="page" from="2911" to="2937" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b93">
+	<analytic>
+		<title level="a" type="main">Accuracy assessment and automation of free energy calculations for drug design</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Christ</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fox</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ci4004199</idno>
+		<ptr target="https://doi.org/10.1021/ci" />
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Model</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="page">4199</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b94">
+	<analytic>
+		<title level="a" type="main">Predicting binding free energies: frontiers and benchmarks</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Mobley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Gilson</surname></persName>
+		</author>
+		<idno type="DOI">10.1146/annurev-biophys-070816-033654</idno>
+		<idno>ys-07081 6-03365 4</idno>
+		<ptr target="https://doi.org/10.1146/annur" />
+	</analytic>
+	<monogr>
+		<title level="j">Annu Rev Biophys</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="531" to="558" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

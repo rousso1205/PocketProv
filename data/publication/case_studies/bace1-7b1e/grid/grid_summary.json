@@ -1,0 +1,55 @@
+{
+  "docking_box_available": true,
+  "evidence_metrics_source": "inherited_from_step8_not_recomputed",
+  "final_grid_point_count": 217,
+  "generated_at": "2026-08-23T17:23:01+00:00",
+  "generation_warnings": [
+    "insufficient_convex_hull_atoms",
+    "no_protein_atoms_for_steric_filter"
+  ],
+  "grid_center": {
+    "x": 7.566000000000001,
+    "y": 76.4,
+    "z": 35.852
+  },
+  "grid_construction_method": "production_alpha_sphere_grid_with_configured_hull_and_steric_filters",
+  "grid_dimensions": {
+    "x": 9.0,
+    "y": 10.5,
+    "z": 11.999999999999996
+  },
+  "grid_maximum": {
+    "x": 12.066,
+    "y": 81.65,
+    "z": 41.852
+  },
+  "grid_minimum": {
+    "x": 3.066,
+    "y": 71.15,
+    "z": 29.852
+  },
+  "grid_spacing": 1.5,
+  "output_files": {
+    "docking_box": "grid/docking_box.json",
+    "docking_site_notes": "grid/docking_site_notes.md",
+    "grid_points_csv": "grid/grid_points.csv",
+    "grid_points_json": "grid/grid_points.json",
+    "grid_points_pdb": "grid/grid_points.pdb",
+    "grid_summary": "grid/grid_summary.json"
+  },
+  "pocket_merging_status": "unmerged_selected_pocket",
+  "ranking_score_label": "score_not_probability",
+  "raw_grid_point_count": 720,
+  "requested_pdb": "7B1E",
+  "retained_grid_point_count": 217,
+  "selected_pocket_evidence_recall": 0.4,
+  "selected_pocket_id": "pocket20",
+  "selected_pocket_jaccard": 0.38095238095238093,
+  "selected_pocket_kind": "unmerged",
+  "selected_pocket_precision": 0.8888888888888888,
+  "selected_pocket_production_ranking_score": 0.5065228174603175,
+  "source_alpha_sphere_count": 27,
+  "source_pocket_residue_count": 9,
+  "source_selection_step": "production_ranking_step9",
+  "target_id": "bace1-7b1e"
+}

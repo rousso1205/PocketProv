@@ -1,0 +1,3 @@
+unique_residue_id,normalized_literature_label,supporting_article_count,support_category,mapping_status,reason,mapping_warnings
+bace1-7b1e:ASP93,ASP93,1,primary_experimental,unmapped,direct residue number has residue-name mismatch,direct residue number has residue-name mismatch
+bace1-7b1e:ASP289,ASP289,1,primary_experimental,unmapped,direct residue number has residue-name mismatch,direct residue number has residue-name mismatch

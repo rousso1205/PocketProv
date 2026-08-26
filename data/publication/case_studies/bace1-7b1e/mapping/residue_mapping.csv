@@ -1,0 +1,23 @@
+unique_residue_id,literature_residue_name,literature_residue_number,normalized_literature_label,supporting_article_count,support_category,mapping_status,mapped_chain,mapped_pdb_residue_name,mapped_pdb_residue_number,insertion_code,mapped_normalized_label,residue_identity_agreement,mapping_method,sequence_alignment_position,mapping_confidence,ambiguity_flag,candidate_mappings,mapping_warnings
+bace1-7b1e:GLU1,GLU,1,GLU1,1,primary_experimental,mapped,A,GLU,1,,GLU1,true,direct_numbering_without_target_sequence,,0.500,false,A:GLU1,accepted_direct_numbering_fallback
+bace1-7b1e:MET2,MET,2,MET2,1,primary_experimental,mapped,A,MET,2,,MET2,true,direct_numbering_without_target_sequence,,0.500,false,A:MET2,accepted_direct_numbering_fallback
+bace1-7b1e:VAL3,VAL,3,VAL3,1,primary_experimental,mapped,A,VAL,3,,VAL3,true,direct_numbering_without_target_sequence,,0.500,false,A:VAL3,accepted_direct_numbering_fallback
+bace1-7b1e:ASP32,ASP,32,ASP32,1,uncertain,mapped,A,ASP,32,,ASP32,true,direct_numbering_without_target_sequence,,0.500,false,A:ASP32,accepted_direct_numbering_fallback
+bace1-7b1e:SER86,SER,86,SER86,1,primary_experimental,mapped,A,SER,86,,SER86,true,direct_numbering_without_target_sequence,,0.500,false,A:SER86,accepted_direct_numbering_fallback
+bace1-7b1e:ILE87,ILE,87,ILE87,1,primary_experimental,mapped,A,ILE,87,,ILE87,true,direct_numbering_without_target_sequence,,0.500,false,A:ILE87,accepted_direct_numbering_fallback
+bace1-7b1e:PRO88,PRO,88,PRO88,1,primary_experimental,mapped,A,PRO,88,,PRO88,true,direct_numbering_without_target_sequence,,0.500,false,A:PRO88,accepted_direct_numbering_fallback
+bace1-7b1e:HIS89,HIS,89,HIS89,1,primary_experimental,mapped,A,HIS,89,,HIS89,true,direct_numbering_without_target_sequence,,0.500,false,A:HIS89,accepted_direct_numbering_fallback
+bace1-7b1e:GLY90,GLY,90,GLY90,1,primary_experimental,mapped,A,GLY,90,,GLY90,true,direct_numbering_without_target_sequence,,0.500,false,A:GLY90,accepted_direct_numbering_fallback
+bace1-7b1e:PRO91,PRO,91,PRO91,1,primary_experimental,mapped,A,PRO,91,,PRO91,true,direct_numbering_without_target_sequence,,0.500,false,A:PRO91,accepted_direct_numbering_fallback
+bace1-7b1e:ASN92,ASN,92,ASN92,1,primary_experimental,mapped,A,ASN,92,,ASN92,true,direct_numbering_without_target_sequence,,0.500,false,A:ASN92,accepted_direct_numbering_fallback
+bace1-7b1e:ASP93,ASP,93,ASP93,1,primary_experimental,unmapped,,,,,,,,,,false,,direct residue number has residue-name mismatch
+bace1-7b1e:VAL93,VAL,93,VAL93,1,primary_experimental,mapped,A,VAL,93,,VAL93,true,direct_numbering_without_target_sequence,,0.500,false,A:VAL93,accepted_direct_numbering_fallback
+bace1-7b1e:HIS145,HIS,145,HIS145,1,primary_experimental,mapped,A,HIS,145,,HIS145,true,direct_numbering_without_target_sequence,,0.500,false,A:HIS145,accepted_direct_numbering_fallback
+bace1-7b1e:VAL146,VAL,146,VAL146,1,primary_experimental,mapped,A,VAL,146,,VAL146,true,direct_numbering_without_target_sequence,,0.500,false,A:VAL146,accepted_direct_numbering_fallback
+bace1-7b1e:PRO147,PRO,147,PRO147,1,primary_experimental,mapped,A,PRO,147,,PRO147,true,direct_numbering_without_target_sequence,,0.500,false,A:PRO147,accepted_direct_numbering_fallback
+bace1-7b1e:ILE175,ILE,175,ILE175,1,primary_experimental,mapped,A,ILE,175,,ILE175,true,direct_numbering_without_target_sequence,,0.500,false,A:ILE175,accepted_direct_numbering_fallback
+bace1-7b1e:ILE176,ILE,176,ILE176,1,primary_experimental,mapped,A,ILE,176,,ILE176,true,direct_numbering_without_target_sequence,,0.500,false,A:ILE176,accepted_direct_numbering_fallback
+bace1-7b1e:GLY177,GLY,177,GLY177,1,primary_experimental,mapped,A,GLY,177,,GLY177,true,direct_numbering_without_target_sequence,,0.500,false,A:GLY177,accepted_direct_numbering_fallback
+bace1-7b1e:GLY178,GLY,178,GLY178,1,primary_experimental,mapped,A,GLY,178,,GLY178,true,direct_numbering_without_target_sequence,,0.500,false,A:GLY178,accepted_direct_numbering_fallback
+bace1-7b1e:ASP228,ASP,228,ASP228,1,uncertain,mapped,A,ASP,228,,ASP228,true,direct_numbering_without_target_sequence,,0.500,false,A:ASP228,accepted_direct_numbering_fallback
+bace1-7b1e:ASP289,ASP,289,ASP289,1,primary_experimental,unmapped,,,,,,,,,,false,,direct residue number has residue-name mismatch

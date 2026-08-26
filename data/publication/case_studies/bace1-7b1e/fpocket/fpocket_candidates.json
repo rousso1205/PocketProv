@@ -1,0 +1,2304 @@
+{
+  "candidates": [
+    {
+      "alpha_sphere_count": 125,
+      "alpha_sphere_density": 0.11843379361442884,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket1_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 20.953599999999998,
+        "y": 83.34744,
+        "z": 12.696544
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.038,
+      "fpocket_score": 1.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.832,
+      "native_fpocket_rank": 1,
+      "pocket_id": "pocket1",
+      "pocket_residue_count": 31,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:7",
+          "residue_name": "ARG",
+          "residue_number": 7
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:8",
+          "residue_name": "GLY",
+          "residue_number": 8
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LYS:9",
+          "residue_name": "LYS",
+          "residue_number": 9
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:10",
+          "residue_name": "SER",
+          "residue_number": 10
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:11",
+          "residue_name": "GLY",
+          "residue_number": 11
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLN:12",
+          "residue_name": "GLN",
+          "residue_number": 12
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:13",
+          "residue_name": "GLY",
+          "residue_number": 13
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TYR:14",
+          "residue_name": "TYR",
+          "residue_number": 14
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LEU:30",
+          "residue_name": "LEU",
+          "residue_number": 30
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ILE:110",
+          "residue_name": "ILE",
+          "residue_number": 110
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TRP:115",
+          "residue_name": "TRP",
+          "residue_number": 115
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:CYS:155",
+          "residue_name": "CYS",
+          "residue_number": 155
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:156",
+          "residue_name": "GLY",
+          "residue_number": 156
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ALA:157",
+          "residue_name": "ALA",
+          "residue_number": 157
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:169",
+          "residue_name": "SER",
+          "residue_number": 169
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:170",
+          "residue_name": "VAL",
+          "residue_number": 170
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:171",
+          "residue_name": "GLY",
+          "residue_number": 171
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:229",
+          "residue_name": "SER",
+          "residue_number": 229
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:230",
+          "residue_name": "GLY",
+          "residue_number": 230
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:231",
+          "residue_name": "THR",
+          "residue_number": 231
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:232",
+          "residue_name": "THR",
+          "residue_number": 232
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLN:303",
+          "residue_name": "GLN",
+          "residue_number": 303
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLN:304",
+          "residue_name": "GLN",
+          "residue_number": 304
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:307",
+          "residue_name": "ARG",
+          "residue_number": 307
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PRO:308",
+          "residue_name": "PRO",
+          "residue_number": 308
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:310",
+          "residue_name": "GLU",
+          "residue_number": 310
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ALA:335",
+          "residue_name": "ALA",
+          "residue_number": 335
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:339",
+          "residue_name": "GLU",
+          "residue_number": 339
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:340",
+          "residue_name": "GLY",
+          "residue_number": 340
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:CYS:359",
+          "residue_name": "CYS",
+          "residue_number": 359
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:361",
+          "residue_name": "VAL",
+          "residue_number": 361
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket1_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket1_vert.pqr"
+      ],
+      "volume": 1055.442
+    },
+    {
+      "alpha_sphere_count": 52,
+      "alpha_sphere_density": 0.07650512805045807,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket2_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 30.68803846153846,
+        "y": 63.82407692307692,
+        "z": 23.061115384615384
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.001,
+      "fpocket_score": -2.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.896,
+      "native_fpocket_rank": 2,
+      "pocket_id": "pocket2",
+      "pocket_residue_count": 19,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:34",
+          "residue_name": "GLY",
+          "residue_number": 34
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:35",
+          "residue_name": "SER",
+          "residue_number": 35
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:36",
+          "residue_name": "SER",
+          "residue_number": 36
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASN:37",
+          "residue_name": "ASN",
+          "residue_number": 37
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ALA:39",
+          "residue_name": "ALA",
+          "residue_number": 39
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:69",
+          "residue_name": "VAL",
+          "residue_number": 69
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PRO:70",
+          "residue_name": "PRO",
+          "residue_number": 70
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TYR:71",
+          "residue_name": "TYR",
+          "residue_number": 71
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TRP:76",
+          "residue_name": "TRP",
+          "residue_number": 76
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ILE:118",
+          "residue_name": "ILE",
+          "residue_number": 118
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:125",
+          "residue_name": "GLU",
+          "residue_number": 125
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ILE:126",
+          "residue_name": "ILE",
+          "residue_number": 126
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ALA:127",
+          "residue_name": "ALA",
+          "residue_number": 127
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:128",
+          "residue_name": "ARG",
+          "residue_number": 128
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PRO:129",
+          "residue_name": "PRO",
+          "residue_number": 129
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:130",
+          "residue_name": "ASP",
+          "residue_number": 130
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:131",
+          "residue_name": "ASP",
+          "residue_number": 131
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TRP:197",
+          "residue_name": "TRP",
+          "residue_number": 197
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TYR:198",
+          "residue_name": "TYR",
+          "residue_number": 198
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket2_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket2_vert.pqr"
+      ],
+      "volume": 679.693
+    },
+    {
+      "alpha_sphere_count": 19,
+      "alpha_sphere_density": 0.0526550622299696,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket3_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 36.02215789473684,
+        "y": 75.59647368421054,
+        "z": -8.000842105263157
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.014,
+      "fpocket_score": 1.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.977,
+      "native_fpocket_rank": 3,
+      "pocket_id": "pocket3",
+      "pocket_residue_count": 6,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PHE:241",
+          "residue_name": "PHE",
+          "residue_number": 241
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:242",
+          "residue_name": "GLU",
+          "residue_number": 242
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:245",
+          "residue_name": "VAL",
+          "residue_number": 245
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LYS:246",
+          "residue_name": "LYS",
+          "residue_number": 246
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LYS:249",
+          "residue_name": "LYS",
+          "residue_number": 249
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ALA:250",
+          "residue_name": "ALA",
+          "residue_number": 250
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket3_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket3_vert.pqr"
+      ],
+      "volume": 360.839
+    },
+    {
+      "alpha_sphere_count": 28,
+      "alpha_sphere_density": 0.0422392855526558,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket4_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 32.32739285714286,
+        "y": 72.11153571428572,
+        "z": 17.081714285714288
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.001,
+      "fpocket_score": -1.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 4.226,
+      "native_fpocket_rank": 4,
+      "pocket_id": "pocket4",
+      "pocket_residue_count": 12,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LEU:30",
+          "residue_name": "LEU",
+          "residue_number": 30
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:32",
+          "residue_name": "ASP",
+          "residue_number": 32
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:34",
+          "residue_name": "GLY",
+          "residue_number": 34
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:35",
+          "residue_name": "SER",
+          "residue_number": 35
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TYR:71",
+          "residue_name": "TYR",
+          "residue_number": 71
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:72",
+          "residue_name": "THR",
+          "residue_number": 72
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLN:73",
+          "residue_name": "GLN",
+          "residue_number": 73
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ILE:118",
+          "residue_name": "ILE",
+          "residue_number": 118
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:228",
+          "residue_name": "ASP",
+          "residue_number": 228
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:230",
+          "residue_name": "GLY",
+          "residue_number": 230
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:231",
+          "residue_name": "THR",
+          "residue_number": 231
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:235",
+          "residue_name": "ARG",
+          "residue_number": 235
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket4_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket4_vert.pqr"
+      ],
+      "volume": 662.89
+    },
+    {
+      "alpha_sphere_count": 20,
+      "alpha_sphere_density": 0.24572741457900749,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket5_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 12.293099999999999,
+        "y": 71.81245,
+        "z": 32.042649999999995
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.002,
+      "fpocket_score": 0.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.583,
+      "native_fpocket_rank": 5,
+      "pocket_id": "pocket5",
+      "pocket_residue_count": 8,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:85",
+          "residue_name": "VAL",
+          "residue_number": 85
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:86",
+          "residue_name": "SER",
+          "residue_number": 86
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ILE:87",
+          "residue_name": "ILE",
+          "residue_number": 87
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PRO:91",
+          "residue_name": "PRO",
+          "residue_number": 91
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:93",
+          "residue_name": "VAL",
+          "residue_number": 93
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:95",
+          "residue_name": "VAL",
+          "residue_number": 95
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PHE:136",
+          "residue_name": "PHE",
+          "residue_number": 136
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LEU:140",
+          "residue_name": "LEU",
+          "residue_number": 140
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket5_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket5_vert.pqr"
+      ],
+      "volume": 81.391
+    },
+    {
+      "alpha_sphere_count": 15,
+      "alpha_sphere_density": 0.04970244801123938,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket6_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 5.840999999999999,
+        "y": 64.94046666666667,
+        "z": 36.48526666666667
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.0,
+      "fpocket_score": 2.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 4.088,
+      "native_fpocket_rank": 6,
+      "pocket_id": "pocket6",
+      "pocket_residue_count": 6,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:93",
+          "residue_name": "VAL",
+          "residue_number": 93
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:94",
+          "residue_name": "THR",
+          "residue_number": 94
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LYS:142",
+          "residue_name": "LYS",
+          "residue_number": 142
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLN:143",
+          "residue_name": "GLN",
+          "residue_number": 143
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:144",
+          "residue_name": "THR",
+          "residue_number": 144
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:HIS:145",
+          "residue_name": "HIS",
+          "residue_number": 145
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket6_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket6_vert.pqr"
+      ],
+      "volume": 301.796
+    },
+    {
+      "alpha_sphere_count": 15,
+      "alpha_sphere_density": 0.04829751267809708,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket7_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 16.232066666666665,
+        "y": 56.9878,
+        "z": 23.06
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.0,
+      "fpocket_score": -1.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.975,
+      "native_fpocket_rank": 7,
+      "pocket_id": "pocket7",
+      "pocket_residue_count": 9,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TYR:123",
+          "residue_name": "TYR",
+          "residue_number": 123
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ALA:124",
+          "residue_name": "ALA",
+          "residue_number": 124
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:125",
+          "residue_name": "GLU",
+          "residue_number": 125
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:138",
+          "residue_name": "ASP",
+          "residue_number": 138
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASN:148",
+          "residue_name": "ASN",
+          "residue_number": 148
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:196",
+          "residue_name": "GLU",
+          "residue_number": 196
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:347",
+          "residue_name": "ARG",
+          "residue_number": 347
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ALA:348",
+          "residue_name": "ALA",
+          "residue_number": 348
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LYS:350",
+          "residue_name": "LYS",
+          "residue_number": 350
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket7_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket7_vert.pqr"
+      ],
+      "volume": 310.575
+    },
+    {
+      "alpha_sphere_count": 39,
+      "alpha_sphere_density": 0.08878871700303931,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket8_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 27.453179487179487,
+        "y": 89.30966666666667,
+        "z": 26.483666666666668
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.001,
+      "fpocket_score": 2.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.894,
+      "native_fpocket_rank": 8,
+      "pocket_id": "pocket8",
+      "pocket_residue_count": 13,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:7",
+          "residue_name": "ARG",
+          "residue_number": 7
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:8",
+          "residue_name": "GLY",
+          "residue_number": 8
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LYS:9",
+          "residue_name": "LYS",
+          "residue_number": 9
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TYR:15",
+          "residue_name": "TYR",
+          "residue_number": 15
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PRO:46",
+          "residue_name": "PRO",
+          "residue_number": 46
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PHE:47",
+          "residue_name": "PHE",
+          "residue_number": 47
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LEU:48",
+          "residue_name": "LEU",
+          "residue_number": 48
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:HIS:49",
+          "residue_name": "HIS",
+          "residue_number": 49
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASN:111",
+          "residue_name": "ASN",
+          "residue_number": 111
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:112",
+          "residue_name": "GLY",
+          "residue_number": 112
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASN:114",
+          "residue_name": "ASN",
+          "residue_number": 114
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TRP:115",
+          "residue_name": "TRP",
+          "residue_number": 115
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:116",
+          "residue_name": "GLU",
+          "residue_number": 116
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket8_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket8_vert.pqr"
+      ],
+      "volume": 439.245
+    },
+    {
+      "alpha_sphere_count": 19,
+      "alpha_sphere_density": 0.05291299988860421,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket9_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 13.142315789473685,
+        "y": 76.47589473684211,
+        "z": 39.99126315789474
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.001,
+      "fpocket_score": 0.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 4.095,
+      "native_fpocket_rank": 9,
+      "pocket_id": "pocket9",
+      "pocket_residue_count": 8,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:19",
+          "residue_name": "THR",
+          "residue_number": 19
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:21",
+          "residue_name": "GLY",
+          "residue_number": 21
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:22",
+          "residue_name": "SER",
+          "residue_number": 22
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PRO:24",
+          "residue_name": "PRO",
+          "residue_number": 24
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LEU:84",
+          "residue_name": "LEU",
+          "residue_number": 84
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:86",
+          "residue_name": "SER",
+          "residue_number": 86
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PRO:88",
+          "residue_name": "PRO",
+          "residue_number": 88
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:94",
+          "residue_name": "THR",
+          "residue_number": 94
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket9_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket9_vert.pqr"
+      ],
+      "volume": 359.08
+    },
+    {
+      "alpha_sphere_count": 77,
+      "alpha_sphere_density": 0.10188702713502942,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket10_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 17.527688311688312,
+        "y": 56.226922077922076,
+        "z": -2.3695194805194806
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.662,
+      "fpocket_score": -6.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.97,
+      "native_fpocket_rank": 10,
+      "pocket_id": "pocket10",
+      "pocket_residue_count": 19,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:204",
+          "residue_name": "VAL",
+          "residue_number": 204
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:212",
+          "residue_name": "ASP",
+          "residue_number": 212
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:MET:215",
+          "residue_name": "MET",
+          "residue_number": 215
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:216",
+          "residue_name": "ASP",
+          "residue_number": 216
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:CYS:217",
+          "residue_name": "CYS",
+          "residue_number": 217
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:MET:288",
+          "residue_name": "MET",
+          "residue_number": 288
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:289",
+          "residue_name": "GLY",
+          "residue_number": 289
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:290",
+          "residue_name": "GLU",
+          "residue_number": 290
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:291",
+          "residue_name": "VAL",
+          "residue_number": 291
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:292",
+          "residue_name": "THR",
+          "residue_number": 292
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASN:293",
+          "residue_name": "ASN",
+          "residue_number": 293
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLN:294",
+          "residue_name": "GLN",
+          "residue_number": 294
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:295",
+          "residue_name": "SER",
+          "residue_number": 295
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:376",
+          "residue_name": "THR",
+          "residue_number": 376
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:378",
+          "residue_name": "ASP",
+          "residue_number": 378
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:MET:379",
+          "residue_name": "MET",
+          "residue_number": 379
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:380",
+          "residue_name": "GLU",
+          "residue_number": 380
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:381",
+          "residue_name": "ASP",
+          "residue_number": 381
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:CYS:382",
+          "residue_name": "CYS",
+          "residue_number": 382
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket10_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket10_vert.pqr"
+      ],
+      "volume": 755.739
+    },
+    {
+      "alpha_sphere_count": 16,
+      "alpha_sphere_density": 0.07732270146188232,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket11_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 8.022875,
+        "y": 83.3176875,
+        "z": -2.62425
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.0,
+      "fpocket_score": 1.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.949,
+      "native_fpocket_rank": 11,
+      "pocket_id": "pocket11",
+      "pocket_residue_count": 7,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:HIS:360",
+          "residue_name": "HIS",
+          "residue_number": 360
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:HIS:362",
+          "residue_name": "HIS",
+          "residue_number": 362
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:363",
+          "residue_name": "ASP",
+          "residue_number": 363
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:364",
+          "residue_name": "GLU",
+          "residue_number": 364
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PHE:365",
+          "residue_name": "PHE",
+          "residue_number": 365
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:366",
+          "residue_name": "ARG",
+          "residue_number": 366
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:367",
+          "residue_name": "THR",
+          "residue_number": 367
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket11_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket11_vert.pqr"
+      ],
+      "volume": 206.925
+    },
+    {
+      "alpha_sphere_count": 27,
+      "alpha_sphere_density": 0.06361443058016361,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket12_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 25.572814814814816,
+        "y": 53.67448148148148,
+        "z": 11.602555555555556
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.001,
+      "fpocket_score": 0.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.98,
+      "native_fpocket_rank": 12,
+      "pocket_id": "pocket12",
+      "pocket_residue_count": 6,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:194",
+          "residue_name": "ARG",
+          "residue_number": 194
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:195",
+          "residue_name": "ARG",
+          "residue_number": 195
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TRP:197",
+          "residue_name": "TRP",
+          "residue_number": 197
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:200",
+          "residue_name": "GLU",
+          "residue_number": 200
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:223",
+          "residue_name": "ASP",
+          "residue_number": 223
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASN:385",
+          "residue_name": "ASN",
+          "residue_number": 385
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket12_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket12_vert.pqr"
+      ],
+      "volume": 424.432
+    },
+    {
+      "alpha_sphere_count": 39,
+      "alpha_sphere_density": 0.07017101936900061,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket13_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 30.99907692307692,
+        "y": 77.62392307692308,
+        "z": 44.653128205128205
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.001,
+      "fpocket_score": 1.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.885,
+      "native_fpocket_rank": 13,
+      "pocket_id": "pocket13",
+      "pocket_residue_count": 9,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ALA:42",
+          "residue_name": "ALA",
+          "residue_number": 42
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ALA:43",
+          "residue_name": "ALA",
+          "residue_number": 43
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PRO:44",
+          "residue_name": "PRO",
+          "residue_number": 44
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TYR:51",
+          "residue_name": "TYR",
+          "residue_number": 51
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLN:53",
+          "residue_name": "GLN",
+          "residue_number": 53
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:54",
+          "residue_name": "ARG",
+          "residue_number": 54
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLN:55",
+          "residue_name": "GLN",
+          "residue_number": 55
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LEU:56",
+          "residue_name": "LEU",
+          "residue_number": 56
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TYR:60",
+          "residue_name": "TYR",
+          "residue_number": 60
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket13_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket13_vert.pqr"
+      ],
+      "volume": 555.785
+    },
+    {
+      "alpha_sphere_count": 23,
+      "alpha_sphere_density": 0.05456495127112612,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket14_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 41.677,
+        "y": 75.43008695652175,
+        "z": 20.00017391304348
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.0,
+      "fpocket_score": 1.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.951,
+      "native_fpocket_rank": 14,
+      "pocket_id": "pocket14",
+      "pocket_residue_count": 8,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PRO:70",
+          "residue_name": "PRO",
+          "residue_number": 70
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TYR:71",
+          "residue_name": "TYR",
+          "residue_number": 71
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:72",
+          "residue_name": "THR",
+          "residue_number": 72
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLN:73",
+          "residue_name": "GLN",
+          "residue_number": 73
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:74",
+          "residue_name": "GLY",
+          "residue_number": 74
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LYS:75",
+          "residue_name": "LYS",
+          "residue_number": 75
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:106",
+          "residue_name": "ASP",
+          "residue_number": 106
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LYS:107",
+          "residue_name": "LYS",
+          "residue_number": 107
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket14_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket14_vert.pqr"
+      ],
+      "volume": 421.516
+    },
+    {
+      "alpha_sphere_count": 17,
+      "alpha_sphere_density": 0.053282683441309125,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket15_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 20.397882352941178,
+        "y": 64.53511764705883,
+        "z": 46.14817647058823
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.0,
+      "fpocket_score": 2.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 4.317,
+      "native_fpocket_rank": 15,
+      "pocket_id": "pocket15",
+      "pocket_residue_count": 6,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:58",
+          "residue_name": "SER",
+          "residue_number": 58
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:59",
+          "residue_name": "THR",
+          "residue_number": 59
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TYR:60",
+          "residue_name": "TYR",
+          "residue_number": 60
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:61",
+          "residue_name": "ARG",
+          "residue_number": 61
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:82",
+          "residue_name": "THR",
+          "residue_number": 82
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:96",
+          "residue_name": "ARG",
+          "residue_number": 96
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket15_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket15_vert.pqr"
+      ],
+      "volume": 319.053
+    },
+    {
+      "alpha_sphere_count": 33,
+      "alpha_sphere_density": 0.09423886410755797,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket16_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 14.392818181818182,
+        "y": 84.946,
+        "z": 26.598333333333333
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.001,
+      "fpocket_score": 1.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.912,
+      "native_fpocket_rank": 16,
+      "pocket_id": "pocket16",
+      "pocket_residue_count": 9,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:3",
+          "residue_name": "VAL",
+          "residue_number": 3
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:4",
+          "residue_name": "ASP",
+          "residue_number": 4
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASN:5",
+          "residue_name": "ASN",
+          "residue_number": 5
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:7",
+          "residue_name": "ARG",
+          "residue_number": 7
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TYR:15",
+          "residue_name": "TYR",
+          "residue_number": 15
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:17",
+          "residue_name": "GLU",
+          "residue_number": 17
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASN:28",
+          "residue_name": "ASN",
+          "residue_number": 28
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:50",
+          "residue_name": "ARG",
+          "residue_number": 50
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:HIS:89",
+          "residue_name": "HIS",
+          "residue_number": 89
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket16_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket16_vert.pqr"
+      ],
+      "volume": 350.174
+    },
+    {
+      "alpha_sphere_count": 15,
+      "alpha_sphere_density": 0.1411512294272083,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket17_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 20.83646666666667,
+        "y": 61.18826666666667,
+        "z": -6.572666666666667
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.0,
+      "fpocket_score": 0.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.643,
+      "native_fpocket_rank": 17,
+      "pocket_id": "pocket17",
+      "pocket_residue_count": 6,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:204",
+          "residue_name": "VAL",
+          "residue_number": 204
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:205",
+          "residue_name": "ARG",
+          "residue_number": 205
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:212",
+          "residue_name": "ASP",
+          "residue_number": 212
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:MET:215",
+          "residue_name": "MET",
+          "residue_number": 215
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TYR:220",
+          "residue_name": "TYR",
+          "residue_number": 220
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:376",
+          "residue_name": "THR",
+          "residue_number": 376
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket17_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket17_vert.pqr"
+      ],
+      "volume": 106.269
+    },
+    {
+      "alpha_sphere_count": 18,
+      "alpha_sphere_density": 0.13280212483399736,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket18_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 36.591277777777776,
+        "y": 79.01261111111111,
+        "z": 33.07888888888888
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.0,
+      "fpocket_score": 0.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.747,
+      "native_fpocket_rank": 18,
+      "pocket_id": "pocket18",
+      "pocket_residue_count": 8,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ALA:43",
+          "residue_name": "ALA",
+          "residue_number": 43
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PRO:44",
+          "residue_name": "PRO",
+          "residue_number": 44
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:HIS:45",
+          "residue_name": "HIS",
+          "residue_number": 45
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ILE:102",
+          "residue_name": "ILE",
+          "residue_number": 102
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:103",
+          "residue_name": "THR",
+          "residue_number": 103
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:104",
+          "residue_name": "GLU",
+          "residue_number": 104
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:105",
+          "residue_name": "SER",
+          "residue_number": 105
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PHE:109",
+          "residue_name": "PHE",
+          "residue_number": 109
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket18_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket18_vert.pqr"
+      ],
+      "volume": 135.54
+    },
+    {
+      "alpha_sphere_count": 28,
+      "alpha_sphere_density": 0.12147768932080956,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket19_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 41.45628571428572,
+        "y": 73.49796428571429,
+        "z": 29.928535714285715
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.009,
+      "fpocket_score": -2.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.976,
+      "native_fpocket_rank": 19,
+      "pocket_id": "pocket19",
+      "pocket_residue_count": 7,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TYR:68",
+          "residue_name": "TYR",
+          "residue_number": 68
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LYS:75",
+          "residue_name": "LYS",
+          "residue_number": 75
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TRP:76",
+          "residue_name": "TRP",
+          "residue_number": 76
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:77",
+          "residue_name": "GLU",
+          "residue_number": 77
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:104",
+          "residue_name": "GLU",
+          "residue_number": 104
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:105",
+          "residue_name": "SER",
+          "residue_number": 105
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:106",
+          "residue_name": "ASP",
+          "residue_number": 106
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket19_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket19_vert.pqr"
+      ],
+      "volume": 230.495
+    },
+    {
+      "alpha_sphere_count": 27,
+      "alpha_sphere_density": 0.1196294146577048,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket20_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 7.588962962962962,
+        "y": 76.37925925925927,
+        "z": 35.18425925925926
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.0,
+      "fpocket_score": -1.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.658,
+      "native_fpocket_rank": 20,
+      "pocket_id": "pocket20",
+      "pocket_residue_count": 9,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:1",
+          "residue_name": "GLU",
+          "residue_number": 1
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:86",
+          "residue_name": "SER",
+          "residue_number": 86
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ILE:87",
+          "residue_name": "ILE",
+          "residue_number": 87
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PRO:88",
+          "residue_name": "PRO",
+          "residue_number": 88
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:90",
+          "residue_name": "GLY",
+          "residue_number": 90
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PRO:91",
+          "residue_name": "PRO",
+          "residue_number": 91
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASN:92",
+          "residue_name": "ASN",
+          "residue_number": 92
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:93",
+          "residue_name": "VAL",
+          "residue_number": 93
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:94",
+          "residue_name": "THR",
+          "residue_number": 94
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket20_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket20_vert.pqr"
+      ],
+      "volume": 225.697
+    },
+    {
+      "alpha_sphere_count": 17,
+      "alpha_sphere_density": 0.07145349008267589,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket21_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 14.508176470588236,
+        "y": 63.67870588235294,
+        "z": -8.361941176470587
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.0,
+      "fpocket_score": 1.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 3.919,
+      "native_fpocket_rank": 21,
+      "pocket_id": "pocket21",
+      "pocket_residue_count": 8,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:205",
+          "residue_name": "ARG",
+          "residue_number": 205
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:207",
+          "residue_name": "GLU",
+          "residue_number": 207
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:TYR:286",
+          "residue_name": "TYR",
+          "residue_number": 286
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:295",
+          "residue_name": "SER",
+          "residue_number": 295
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:297",
+          "residue_name": "ARG",
+          "residue_number": 297
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:PHE:374",
+          "residue_name": "PHE",
+          "residue_number": 374
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:375",
+          "residue_name": "VAL",
+          "residue_number": 375
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:376",
+          "residue_name": "THR",
+          "residue_number": 376
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket21_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket21_vert.pqr"
+      ],
+      "volume": 237.917
+    },
+    {
+      "alpha_sphere_count": 48,
+      "alpha_sphere_density": 0.08024528308195383,
+      "alpha_sphere_file": "fpocket/alpha_spheres/pocket22_alpha_spheres.json",
+      "apolar_alpha_sphere_proportion": null,
+      "centroid": {
+        "atom_name": "centroid",
+        "element": null,
+        "x": 29.98075,
+        "y": 89.58889583333332,
+        "z": 14.637333333333332
+      },
+      "centroid_source": "alpha_sphere_derived",
+      "charge_score": null,
+      "descriptor_missing_reasons": {},
+      "druggability_score": 0.001,
+      "fpocket_score": 1.0,
+      "hydrophobicity_score": null,
+      "mean_alpha_sphere_radius": 4.023,
+      "native_fpocket_rank": 22,
+      "pocket_id": "pocket22",
+      "pocket_residue_count": 14,
+      "pocket_residues": [
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LYS:9",
+          "residue_name": "LYS",
+          "residue_number": 9
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:SER:10",
+          "residue_name": "SER",
+          "residue_number": 10
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:11",
+          "residue_name": "GLY",
+          "residue_number": 11
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLN:12",
+          "residue_name": "GLN",
+          "residue_number": 12
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASN:111",
+          "residue_name": "ASN",
+          "residue_number": 111
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLY:112",
+          "residue_name": "GLY",
+          "residue_number": 112
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LEU:267",
+          "residue_name": "LEU",
+          "residue_number": 267
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ARG:307",
+          "residue_name": "ARG",
+          "residue_number": 307
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:309",
+          "residue_name": "VAL",
+          "residue_number": 309
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:GLU:310",
+          "residue_name": "GLU",
+          "residue_number": 310
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:ASP:311",
+          "residue_name": "ASP",
+          "residue_number": 311
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:VAL:312",
+          "residue_name": "VAL",
+          "residue_number": 312
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:THR:314",
+          "residue_name": "THR",
+          "residue_number": 314
+        },
+        {
+          "chain_id": "A",
+          "insertion_code": null,
+          "normalized_structure_residue_identifier": "A:LYS:321",
+          "residue_name": "LYS",
+          "residue_number": 321
+        }
+      ],
+      "polarity_score": null,
+      "source_files": [
+        "fpocket/docker_work/7B1E_out/7B1E_info.txt",
+        "fpocket/docker_work/7B1E_out/pockets/pocket22_atm.pdb",
+        "fpocket/docker_work/7B1E_out/pockets/pocket22_vert.pqr"
+      ],
+      "volume": 598.166
+    }
+  ]
+}

@@ -1,0 +1,2507 @@
+{
+  "unique_residues": [
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0002"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0002",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "GLU",
+          "residue_number": 1,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "GLU1",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "GLU1",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "GLU",
+      "residue_number": 1,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:GLU1",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0003"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0003",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "MET",
+          "residue_number": 2,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "MET2",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "MET2",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "MET",
+      "residue_number": 2,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:MET2",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0004"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0004",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "VAL",
+          "residue_number": 3,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "VAL3",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "VAL3",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "VAL",
+      "residue_number": 3,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:VAL3",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0004-0001"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0004",
+          "article_title": "Crystal Structure of an Active Form of BACE1, an Enzyme Responsible for Amyloid \u2424 Protein Production \u1c14",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0004-0001",
+          "evidence_type": "uncertain",
+          "experimental_method": null,
+          "residue_name": "ASP",
+          "residue_number": 32,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "Asp32",
+          "section_title": "2 FIG. 2 .",
+          "source_filename": "bace1_article4.pdf",
+          "source_text": "The side chains of Asp32 and Asp228 in the active site are represented by a red ball-and-stick model.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "uncertain"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": false,
+      "mutagenesis_support": false,
+      "normalized_label": "ASP32",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "ASP",
+      "residue_number": 32,
+      "review_support": false,
+      "source_sections": [
+        "2 FIG. 2 ."
+      ],
+      "support_category": "uncertain",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0004"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:ASP32",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0005"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0005",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "SER",
+          "residue_number": 86,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "SER86",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "SER86",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "SER",
+      "residue_number": 86,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:SER86",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0006"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0006",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "ILE",
+          "residue_number": 87,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "ILE87",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "ILE87",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "ILE",
+      "residue_number": 87,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:ILE87",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0007"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0007",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "PRO",
+          "residue_number": 88,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "PRO88",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "PRO88",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "PRO",
+      "residue_number": 88,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:PRO88",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0008"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0008",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "HIS",
+          "residue_number": 89,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "HIS89",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "HIS89",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "HIS",
+      "residue_number": 89,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:HIS89",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0009"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0009",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "GLY",
+          "residue_number": 90,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "GLY90",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "GLY90",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "GLY",
+      "residue_number": 90,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:GLY90",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0010"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0010",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "PRO",
+          "residue_number": 91,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "PRO91",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "PRO91",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "PRO",
+      "residue_number": 91,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:PRO91",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0011"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0011",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "ASN",
+          "residue_number": 92,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "ASN92",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "ASN92",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "ASN",
+      "residue_number": 92,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:ASN92",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": true,
+      "computational_support": false,
+      "conflicts": [
+        "same_residue_number_different_names:ASP93,VAL93"
+      ],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0002-0001"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0002",
+          "article_title": "BACE1: More than just a \u03b2-secretase",
+          "chain_id": null,
+          "confidence": 0.9,
+          "evidence_id": "evidence-0002-0001",
+          "evidence_type": "catalytic_or_functional",
+          "experimental_method": null,
+          "residue_name": "ASP",
+          "residue_number": 93,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "D93",
+          "section_title": "Section 1",
+          "source_filename": "bace1_article2.pdf",
+          "source_text": "The protease activity of BACE1 is dependent on two aspartyl active sites at D93 and D289, as well as the position of the regulatory antiparallel-hairpin flap relative to the substrate binding site (Figure 1B).",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": [
+            "one_letter_residue_notation_normalized"
+          ]
+        }
+      ],
+      "evidence_types": [
+        "catalytic_or_functional"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": false,
+      "mutagenesis_support": false,
+      "normalized_label": "ASP93",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "ASP",
+      "residue_number": 93,
+      "review_support": false,
+      "source_sections": [
+        "Section 1"
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0002"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:ASP93",
+      "warnings": [
+        "one_letter_residue_notation_normalized"
+      ]
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [
+        "same_residue_number_different_names:ASP93,VAL93"
+      ],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0012"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0012",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "VAL",
+          "residue_number": 93,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "VAL93",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "VAL93",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "VAL",
+      "residue_number": 93,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:VAL93",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0013"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0013",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "HIS",
+          "residue_number": 145,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "HIS145",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "HIS145",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "HIS",
+      "residue_number": 145,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:HIS145",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0014"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0014",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "VAL",
+          "residue_number": 146,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "VAL146",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "VAL146",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "VAL",
+      "residue_number": 146,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:VAL146",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0015"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0015",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "PRO",
+          "residue_number": 147,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "PRO147",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "PRO147",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "PRO",
+      "residue_number": 147,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:PRO147",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0016"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0016",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "ILE",
+          "residue_number": 175,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "ILE175",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "ILE175",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "ILE",
+      "residue_number": 175,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:ILE175",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0017"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0017",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "ILE",
+          "residue_number": 176,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "ILE176",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "ILE176",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "ILE",
+      "residue_number": 176,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:ILE176",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0018"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0018",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "GLY",
+          "residue_number": 177,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "GLY177",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "GLY177",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "GLY",
+      "residue_number": 177,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:GLY177",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0001-0019"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0001",
+          "article_title": "Developing Novel Beta-Secretase Inhibitors in a Computer Model as a Possible Treatment for Alzheimer's Disease",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0001-0019",
+          "evidence_type": "ligand_or_substrate_contact",
+          "experimental_method": null,
+          "residue_name": "GLY",
+          "residue_number": 178,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "GLY178",
+          "section_title": "Ligand-Protein Interactions.",
+          "source_filename": "bace1_article1.pdf",
+          "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "ligand_or_substrate_contact"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": true,
+      "mutagenesis_support": false,
+      "normalized_label": "GLY178",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "GLY",
+      "residue_number": 178,
+      "review_support": false,
+      "source_sections": [
+        "Ligand-Protein Interactions."
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0001"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:GLY178",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": false,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0004-0002"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0004",
+          "article_title": "Crystal Structure of an Active Form of BACE1, an Enzyme Responsible for Amyloid \u2424 Protein Production \u1c14",
+          "chain_id": null,
+          "confidence": 0.0,
+          "evidence_id": "evidence-0004-0002",
+          "evidence_type": "uncertain",
+          "experimental_method": null,
+          "residue_name": "ASP",
+          "residue_number": 228,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "Asp228",
+          "section_title": "2 FIG. 2 .",
+          "source_filename": "bace1_article4.pdf",
+          "source_text": "The side chains of Asp32 and Asp228 in the active site are represented by a red ball-and-stick model.",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": []
+        }
+      ],
+      "evidence_types": [
+        "uncertain"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": false,
+      "mutagenesis_support": false,
+      "normalized_label": "ASP228",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "ASP",
+      "residue_number": 228,
+      "review_support": false,
+      "source_sections": [
+        "2 FIG. 2 ."
+      ],
+      "support_category": "uncertain",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0004"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:ASP228",
+      "warnings": []
+    },
+    {
+      "catalytic_or_functional_support": true,
+      "computational_support": false,
+      "conflicts": [],
+      "crystallographic_support": false,
+      "evidence_record_ids": [
+        "evidence-0002-0002"
+      ],
+      "evidence_records": [
+        {
+          "article_id": "bace1-7b1e-article-0002",
+          "article_title": "BACE1: More than just a \u03b2-secretase",
+          "chain_id": null,
+          "confidence": 0.9,
+          "evidence_id": "evidence-0002-0002",
+          "evidence_type": "catalytic_or_functional",
+          "experimental_method": null,
+          "residue_name": "ASP",
+          "residue_number": 289,
+          "residue_owner": "target_protein",
+          "residue_owner_confidence": 0.9,
+          "residue_owner_reason": "target_article_or_section_active_site_context",
+          "residue_raw": "D289",
+          "section_title": "Section 1",
+          "source_filename": "bace1_article2.pdf",
+          "source_text": "The protease activity of BACE1 is dependent on two aspartyl active sites at D93 and D289, as well as the position of the regulatory antiparallel-hairpin flap relative to the substrate binding site (Figure 1B).",
+          "status": "accepted",
+          "target_attributed": true,
+          "target_attribution_status": "target_attributed",
+          "target_mapping_eligible": true,
+          "target_name": "Beta-secretase 1",
+          "warnings": [
+            "one_letter_residue_notation_normalized"
+          ]
+        }
+      ],
+      "evidence_types": [
+        "catalytic_or_functional"
+      ],
+      "experimental_methods": [],
+      "explicitly_reported_chains": [],
+      "ligand_or_substrate_contact_support": false,
+      "mutagenesis_support": false,
+      "normalized_label": "ASP289",
+      "regulatory_or_allosteric_support": false,
+      "residue_name": "ASP",
+      "residue_number": 289,
+      "review_support": false,
+      "source_sections": [
+        "Section 1"
+      ],
+      "support_category": "primary_experimental",
+      "supporting_article_count": 1,
+      "supporting_article_ids": [
+        "bace1-7b1e-article-0002"
+      ],
+      "target_id": "bace1-7b1e",
+      "total_mentions": 1,
+      "unique_residue_id": "bace1-7b1e:ASP289",
+      "warnings": [
+        "one_letter_residue_notation_normalized"
+      ]
+    }
+  ],
+  "unresolved_records": [
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0001",
+      "residue_raw": "VAL0",
+      "source_text": "GLY-3, SER-2, PHE-1, VAL0, GLU1, MET2, VAL3, SER86, ILE87, PRO88, HIS89, GLY90, PRO91, ASN92, VAL93, HIS145, VAL146, PRO147, ILE175, ILE176, GLY177, and GLY178 were identifed to be the optimal binding sites and are included in Table 3.",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "non_positive_residue_number_rejected"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0020",
+      "residue_raw": "program",
+      "source_text": "Te program predicted cavity score, pKd, and drug score using experimental binding afnity data.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0021",
+      "residue_raw": "protein",
+      "source_text": "After identifying the binding site on the BACE-1 protein, the position that was most suitable for binding was selected to design a drug with the highest specifcity for the BACE-1 protein.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0022",
+      "residue_raw": "protein",
+      "source_text": "After identifying the binding site on the BACE-1 protein, the position that was most suitable for binding was selected to design a drug with the highest specifcity for the BACE-1 protein.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0023",
+      "residue_raw": "program",
+      "source_text": "Te ZINCPharmer program searched the ZINC database for hit compounds using a pharmacophore model developed from the best binding location of BACE-1 as determined by CavityPlus.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0024",
+      "residue_raw": "protein",
+      "source_text": "A pharmacophore is a 3D arrangement of molecular characteristics within a ligand that are deemed essential for optimal binding interactions with the target protein.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0025",
+      "residue_raw": "Argus",
+      "source_text": "All of the best ligands for binding to BACE-1 were docked into the enzyme's active site with the use of Argus Lab, AutoDock Vina, and AutoDock.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0026",
+      "residue_raw": "PRODRG",
+      "source_text": "Te PRODRG service was used to create topological data for protein-ligand complexes [40].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0027",
+      "residue_raw": "service",
+      "source_text": "Te PRODRG service was used to create topological data for protein-ligand complexes [40].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0028",
+      "residue_raw": "protein",
+      "source_text": "Te PRODRG service was used to create topological data for protein-ligand complexes [40].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0029",
+      "residue_raw": "server",
+      "source_text": "In order to determine the most likely binding site and the matching residues, this investigation made use of the Cavity module of the CavityPlus web server.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0030",
+      "residue_raw": "protein",
+      "source_text": "We identifed the surface of the receptor as an excluded zone to avoid docking-time clashes with protein side chains.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0031",
+      "residue_raw": "prompting",
+      "source_text": "However, the top ligand demonstrated poor bonding when compared to the positive control, prompting adjustments to enhance its inhibition and absorption properties through the gastrointestinal tract and bloodbrain barrier, ultimately optimizing its targeted efectiveness.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0032",
+      "residue_raw": "properties",
+      "source_text": "However, the top ligand demonstrated poor bonding when compared to the positive control, prompting adjustments to enhance its inhibition and absorption properties through the gastrointestinal tract and bloodbrain barrier, ultimately optimizing its targeted efectiveness.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0033",
+      "residue_raw": "through",
+      "source_text": "However, the top ligand demonstrated poor bonding when compared to the positive control, prompting adjustments to enhance its inhibition and absorption properties through the gastrointestinal tract and bloodbrain barrier, ultimately optimizing its targeted efectiveness.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0034",
+      "residue_raw": "process",
+      "source_text": "In the process of creating pharmaceuticals for the treatment of AD, molecular docking is essential for selecting viable candidates based on their binding afnity to the BACE1 receptor target.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0035",
+      "residue_raw": "method",
+      "source_text": "To investigate binding structures thoroughly, FarPPI [60] employs the MM/GBSA method to assess the binding free energy of a ligand-protein complex at the level of individual residues.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0036",
+      "residue_raw": "protein",
+      "source_text": "To investigate binding structures thoroughly, FarPPI [60] employs the MM/GBSA method to assess the binding free energy of a ligand-protein complex at the level of individual residues.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0037",
+      "residue_raw": "protein",
+      "source_text": "According to the fndings of the MM/GBSA calculations, the binding afnity between the ligand and the target protein molecule has increased.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0038",
+      "residue_raw": "protein",
+      "source_text": "Important residues at the binding interface of ligand-protein complexes have been identifed by using the per-residue energy decomposition process intrinsic to the MM/GBSA approach.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0039",
+      "residue_raw": "process",
+      "source_text": "Important residues at the binding interface of ligand-protein complexes have been identifed by using the per-residue energy decomposition process intrinsic to the MM/GBSA approach.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0040",
+      "residue_raw": "profles",
+      "source_text": "Table 6 depicts the free binding energy rescoring profles for M4 and donepezil bound to BACE1 in our investigation, which indicate the strength of the binding relationship.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0041",
+      "residue_raw": "proven",
+      "source_text": "Te MM/GBSA approach has proven to be quite efective for rescoring post-docking analytical results.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0042",
+      "residue_raw": "method",
+      "source_text": "Te MM-PB (GB)SA method is efective for predicting binding energies and displaying precise binding structures.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0043",
+      "residue_raw": "promising",
+      "source_text": "In terms of MM-PBSA binding energy, our results indicate that M4 is a good option for the development of competitive inhibitors of BACE1, since it demonstrated the most promising results.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0044",
+      "residue_raw": "server",
+      "source_text": "To accomplish this, the Cavity module of the CavityPlus web server was employed to predict the most likely binding site, while the CavPharmer module was utilized to ascertain the essential pharmacophores and their corresponding coordinates.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0045",
+      "residue_raw": "method",
+      "source_text": "In conclusion, molecular docking is a fast and costefective method for discovering new treatments for AD.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0046",
+      "residue_raw": "through",
+      "source_text": "Figure 2: Maximizing ligand binding afnity through identifcation of high-afnity pharmacophores and pocket binding coordinates: insights from pocket binding site 1.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0047",
+      "residue_raw": "methylidene",
+      "source_text": "Figure 3: Insights into ligand-receptor binding interactions of (a) donepezil and (b) (1R,3Z,4aS,12R,12aR)-3-[amino (hydroxy)methylidene]-1-(dimethyl amino)-4a,7-dihydroxy-12,12a-dimethyl-11-methylidene-2,4,6-trioxo-1,2,3,4,4a,6,11,11a,12,12a-decahydrotetracen-5-olate with BACE1: a ligand-receptor binding simulation using Discovery Studio Visualizer.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0048",
+      "residue_raw": "methylidene",
+      "source_text": "Figure 3: Insights into ligand-receptor binding interactions of (a) donepezil and (b) (1R,3Z,4aS,12R,12aR)-3-[amino (hydroxy)methylidene]-1-(dimethyl amino)-4a,7-dihydroxy-12,12a-dimethyl-11-methylidene-2,4,6-trioxo-1,2,3,4,4a,6,11,11a,12,12a-decahydrotetracen-5-olate with BACE1: a ligand-receptor binding simulation using Discovery Studio Visualizer.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0049",
+      "residue_raw": "protein",
+      "source_text": "Figure4: Te Discovery Studio Visualizer was utilized to conduct a simulated ligand-receptor interaction analysis for the beta-site amyloid precursor protein cleaving enzyme 1 (BACE1) with fve diferent ligands, namely (a) M1, (b) M2, (c) M3, (d) M4, and (e) M5.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0050",
+      "residue_raw": "three",
+      "source_text": "Te resulting ligand-receptor complex was then visualized in three dimensions (left), with the critical residues being marked in the 2D representation of the ligand-receptor interaction (right).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0051",
+      "residue_raw": "value",
+      "source_text": "Calculations of binding energy value, p-value signifcance, number of hydrogen bonds, and interacting residues in inhibitors of BACE1 using computational docking methods (AutoDock, ArgusLab, and AutoDock Vina).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0052",
+      "residue_raw": "value",
+      "source_text": "Calculations of binding energy value, p-value signifcance, number of hydrogen bonds, and interacting residues in inhibitors of BACE1 using computational docking methods (AutoDock, ArgusLab, and AutoDock Vina).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0053",
+      "residue_raw": "methods",
+      "source_text": "Calculations of binding energy value, p-value signifcance, number of hydrogen bonds, and interacting residues in inhibitors of BACE1 using computational docking methods (AutoDock, ArgusLab, and AutoDock Vina).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0001",
+      "evidence_id": "evidence-0001-0054",
+      "residue_raw": "ArgusLab",
+      "source_text": "Calculations of binding energy value, p-value signifcance, number of hydrogen bonds, and interacting residues in inhibitors of BACE1 using computational docking methods (AutoDock, ArgusLab, and AutoDock Vina).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0003",
+      "residue_raw": "protein",
+      "source_text": "\u03b2-site amyloid precursor protein cleaving enzyme-1 (BACE1) research has historically focused on its actions as the \u03b2-secretase responsible for the production of \u03b2-amyloid beta, observed in Alzheimer's disease.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0004",
+      "residue_raw": "production",
+      "source_text": "\u03b2-site amyloid precursor protein cleaving enzyme-1 (BACE1) research has historically focused on its actions as the \u03b2-secretase responsible for the production of \u03b2-amyloid beta, observed in Alzheimer's disease.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0005",
+      "residue_raw": "produces",
+      "source_text": "The signal peptide traffics the BACE1 preprotein to the endoplasmic reticulum (ER), where furin cleavage of the pro-domain produces a mature BACE1 protein.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0006",
+      "residue_raw": "protein",
+      "source_text": "The signal peptide traffics the BACE1 preprotein to the endoplasmic reticulum (ER), where furin cleavage of the pro-domain produces a mature BACE1 protein.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0007",
+      "residue_raw": "protease",
+      "source_text": "The protease activity of BACE1 is dependent on two aspartyl active sites at D93 and D289, as well as the position of the regulatory antiparallel-hairpin flap relative to the substrate binding site (Figure 1B).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0008",
+      "residue_raw": "aspartyl",
+      "source_text": "The protease activity of BACE1 is dependent on two aspartyl active sites at D93 and D289, as well as the position of the regulatory antiparallel-hairpin flap relative to the substrate binding site (Figure 1B).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0009",
+      "residue_raw": "protein",
+      "source_text": "Despite having around 64% homology to BACE1, BACE2 cleaves the APP protein at an alternative site and therefore does not elicit the same \u03b2-secretase action and A\u03b2 production.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0010",
+      "residue_raw": "production",
+      "source_text": "Despite having around 64% homology to BACE1, BACE2 cleaves the APP protein at an alternative site and therefore does not elicit the same \u03b2-secretase action and A\u03b2 production.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0011",
+      "residue_raw": "through",
+      "source_text": "20,21 It is well acknowledged that APP is a poor substrate for BACE1 and, through secretome enrichment experiments, nearly 70 BACE1 substrates have been identified to date.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0012",
+      "residue_raw": "metabolic",
+      "source_text": "In a variety of pathological conditions, including AD, cerebral amyloid angiopathy, and metabolic diseases such as type 2 diabetes and obesity, BACE1 expression and activity are increased and drive disease progression.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0013",
+      "residue_raw": "progression",
+      "source_text": "In a variety of pathological conditions, including AD, cerebral amyloid angiopathy, and metabolic diseases such as type 2 diabetes and obesity, BACE1 expression and activity are increased and drive disease progression.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0014",
+      "residue_raw": "protection",
+      "source_text": "43 In addition to its neuronal roles, changes in BACE1 activity have been associated with physiological functions including maintenance of the blood-brain barrier (BBB), angiogenesis, protection against obesity, immune and antimicrobial properties, inflammatory response, and tumor suppression.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0015",
+      "residue_raw": "properties",
+      "source_text": "43 In addition to its neuronal roles, changes in BACE1 activity have been associated with physiological functions including maintenance of the blood-brain barrier (BBB), angiogenesis, protection against obesity, immune and antimicrobial properties, inflammatory response, and tumor suppression.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0016",
+      "residue_raw": "produce",
+      "source_text": "BACE1 activity is regulated at the transcriptional, post-transcriptional, and translation level, with post-translational modifications (PTMs) required to produce the mature BACE1 protein.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0017",
+      "residue_raw": "protein",
+      "source_text": "BACE1 activity is regulated at the transcriptional, post-transcriptional, and translation level, with post-translational modifications (PTMs) required to produce the mature BACE1 protein.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0018",
+      "residue_raw": "promoter",
+      "source_text": "48 At the transcriptional level, BACE1 is tightly regulated by its promoter region, which contains numerous transcriptional binding sites.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0019",
+      "residue_raw": "protein",
+      "source_text": "Of specific interest to this review are the metabolically regulated transcription factors hypoxia-inducible factor-1 (HIF-1), cAMP-response element binding protein (CREB), signaling transducer and activator of transcription 1 (STAT1), and peroxisome proliferator-activated receptor gamma (PPARy).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0020",
+      "residue_raw": "promoter",
+      "source_text": "1 BACE1 levels and activity increase in response to hypoxia, energy disruption, and mitochondrial stress, owing to HIF-1 binding the BACE1 promoter.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0021",
+      "residue_raw": "protein",
+      "source_text": "Overexpression of BACE1 has been shown to decrease CREB phosphorylation, in turn decreasing protein kinase A (PKA) activity, and cyclic adenosine monophosphate (cAMP) levels.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0022",
+      "residue_raw": "promoter",
+      "source_text": "50 Although not well characterized, the presence of a CREB binding site within the BACE1 promoter suggests that BACE1 regulation of the cAMP/PKA/CREB pathway, significant in glucose metabolism and lipid homeostasis, may feedback to regulation of BACE1 gene expression.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0023",
+      "residue_raw": "glucose",
+      "source_text": "50 Although not well characterized, the presence of a CREB binding site within the BACE1 promoter suggests that BACE1 regulation of the cAMP/PKA/CREB pathway, significant in glucose metabolism and lipid homeostasis, may feedback to regulation of BACE1 gene expression.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0024",
+      "residue_raw": "metabolism",
+      "source_text": "50 Although not well characterized, the presence of a CREB binding site within the BACE1 promoter suggests that BACE1 regulation of the cAMP/PKA/CREB pathway, significant in glucose metabolism and lipid homeostasis, may feedback to regulation of BACE1 gene expression.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0025",
+      "residue_raw": "through",
+      "source_text": "The pro-inflammatory cytokine interferon-gamma (IFNy) causes an increase in BACE1 through subsequent Janus Kinase 2 (JAK2) and mitogen activated protein (MAP) kinase signaling causing phosphorylation of STAT1.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0026",
+      "residue_raw": "protein",
+      "source_text": "The pro-inflammatory cytokine interferon-gamma (IFNy) causes an increase in BACE1 through subsequent Janus Kinase 2 (JAK2) and mitogen activated protein (MAP) kinase signaling causing phosphorylation of STAT1.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0027",
+      "residue_raw": "promoter",
+      "source_text": "52 The phosphorylation of STAT1 leads to its binding of the BACE1 promoter, increasing BACE1 gene expression.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0028",
+      "residue_raw": "Tyrosine",
+      "source_text": "52 This action of STAT1 can be inhibited by suppressor of cytokine signaling (SOCS) 1 and 3, which prevent phosphorylation of STAT1 on the Tyrosine 701 residue.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0029",
+      "residue_raw": "through",
+      "source_text": "Cleavage site of PSGL-1 by BACE1 was mapped through deletion constructs and enzymatic deglycosylation of the Cterminal PSGL-1 fragment.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0030",
+      "residue_raw": "through",
+      "source_text": "84 Cells detect increased levels of insulin through insulin receptors, which then stimulates a phosphorylation cascade.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0031",
+      "residue_raw": "production",
+      "source_text": "88 Furthermore, therapeutic inhibition of BACE2 in mice, has been linked to increased pancreatic \u03b2-cell function and mass, enhanced insulin production and BACE1 and BACE2 activity can modulate insulin sensitivity indirectly via the production of A\u03b2.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0032",
+      "residue_raw": "production",
+      "source_text": "88 Furthermore, therapeutic inhibition of BACE2 in mice, has been linked to increased pancreatic \u03b2-cell function and mass, enhanced insulin production and BACE1 and BACE2 activity can modulate insulin sensitivity indirectly via the production of A\u03b2.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0033",
+      "residue_raw": "metabolism",
+      "source_text": "As leptin functions via binding of the leptin receptor, changes in its expression and splicing can reduce metabolism at a given concentration of leptin.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0034",
+      "residue_raw": "proteins",
+      "source_text": "104 The Janus Kinases (JAK) associated with the LepR phosphorylate the receptor, which in turn phosphorylates signal transducer and activator of transcription 3 (STAT3) proteins.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0035",
+      "residue_raw": "proteins",
+      "source_text": "Subsequently, two phosphorylated STAT3 proteins dimerize and bind target genes in the nucleus, leading to a feeling of satiety.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0036",
+      "residue_raw": "glucagon",
+      "source_text": "165 Liraglutide is a long-acting glucagon-like peptide-1 (GLP)-1 receptor agonist, which functions via increasing the release of insulin from the pancreas while simultaneously decreasing glucagon release.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0037",
+      "residue_raw": "glucagon",
+      "source_text": "165 Liraglutide is a long-acting glucagon-like peptide-1 (GLP)-1 receptor agonist, which functions via increasing the release of insulin from the pancreas while simultaneously decreasing glucagon release.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0038",
+      "residue_raw": "production",
+      "source_text": "[166][167][168] The action of liraglutide regarding both A\u03b2 production and alleviating insulin resistance has been shown to occur via reducing BACE1 activity.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0039",
+      "residue_raw": "protein",
+      "source_text": "BACE1 protein or markers of activity have shown promise to be blood-based biomarkers for a number of diseases, including AD.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0040",
+      "residue_raw": "promise",
+      "source_text": "BACE1 protein or markers of activity have shown promise to be blood-based biomarkers for a number of diseases, including AD.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0041",
+      "residue_raw": "Protein",
+      "source_text": "(B) The variable regions shown on the BACE1 crystal structure with inhibitor C3 (red) made using structure 3TPR, on RSCB Protein DataBank (https://www.rcsb.org/).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0042",
+      "residue_raw": "proximity",
+      "source_text": "Variable regions 1 (190-214) (green), 2 (146-189) (blue), and 3 (21-120) (yellow) show close proximity to the inhibitor binding site.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0043",
+      "residue_raw": "Protein",
+      "source_text": "(B) BACE1 crystal structure with inhibitor C3 (red) made using structure 3TPR on RSCB Protein DataBank (https://www.rcsb.org/).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0044",
+      "residue_raw": "through",
+      "source_text": "PI3K/Akt signaling can also be inhibited by ER stress and A\u03b2 mediated interruption of phosphoinositidedependent kinase-1 (PDK) activity through binding with its target protein kinase B (PKB/Akt).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0002",
+      "evidence_id": "evidence-0002-0045",
+      "residue_raw": "protein",
+      "source_text": "PI3K/Akt signaling can also be inhibited by ER stress and A\u03b2 mediated interruption of phosphoinositidedependent kinase-1 (PDK) activity through binding with its target protein kinase B (PKB/Akt).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0001",
+      "residue_raw": "methods",
+      "source_text": "The Drug Design Data Resource (D3R) aims to identify best practice methods for computer aided drug design through blinded ligand pose prediction and affinity challenges.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0002",
+      "residue_raw": "through",
+      "source_text": "The Drug Design Data Resource (D3R) aims to identify best practice methods for computer aided drug design through blinded ligand pose prediction and affinity challenges.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0003",
+      "residue_raw": "aspects",
+      "source_text": "As in GC3, the pose prediction component in Stage 1 was further divided into two substages, wherein structural information was released incrementally to evaluate different aspects of docking.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0004",
+      "residue_raw": "Protein",
+      "source_text": "Participants thus needed to select their own receptors for docking from the Protein Data Bank (PDB) archive (www.rcsb.orgwww.//rcsb.org).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0005",
+      "residue_raw": "proteins",
+      "source_text": "These were calculated with the binding site alignment tool in the Maestro Prime Suite (align-binding-sites), where a secondary structure alignment of the full proteins is performed, followed by an alignment of the binding site C\u03b1 atoms within 5 \u00c5 of the ligand atoms [53].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0006",
+      "residue_raw": "produced",
+      "source_text": "Our experience shows that multiple docking/cheminformatics software tools produced submissions of comparable accuracy.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0007",
+      "residue_raw": "protein",
+      "source_text": "In this section, we evaluate the accuracy of the predicted ligand-potency rankings and binding free energies for protein targets BACE1 and CatS.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0008",
+      "residue_raw": "procedure",
+      "source_text": "One submission uses a custom ICM-docking procedure and iterative 3D atomic property field quantitative structure-activity relationships (QSAR) model from Molsoft LLC (D3R Receipt ID: x4svd) [19,32,83,84,66].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0009",
+      "residue_raw": "property",
+      "source_text": "One submission uses a custom ICM-docking procedure and iterative 3D atomic property field quantitative structure-activity relationships (QSAR) model from Molsoft LLC (D3R Receipt ID: x4svd) [19,32,83,84,66].",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0010",
+      "residue_raw": "methods",
+      "source_text": "In GC4, we evaluated computationally demanding alchemical methods of predicting relative binding free energy [90][91][92][93][94][95] within sets of chemically similar ligands binding two targets: BACE1 (34 ligands) and CatS (39 ligands), respectively.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0011",
+      "residue_raw": "methods",
+      "source_text": "Although the challenge was designed to test explicit solvent alchemical free energy methods, as in prior GCs, only one and five methods were of this type, for BACE1 Stage 2 and CatS, respectively, while the rest of the submissions were structure-based and ligand-based scoring methods that provided relative binding free energies between pairs of ligands.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0012",
+      "residue_raw": "methods",
+      "source_text": "Although the challenge was designed to test explicit solvent alchemical free energy methods, as in prior GCs, only one and five methods were of this type, for BACE1 Stage 2 and CatS, respectively, while the rest of the submissions were structure-based and ligand-based scoring methods that provided relative binding free energies between pairs of ligands.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0013",
+      "residue_raw": "methods",
+      "source_text": "Although the challenge was designed to test explicit solvent alchemical free energy methods, as in prior GCs, only one and five methods were of this type, for BACE1 Stage 2 and CatS, respectively, while the rest of the submissions were structure-based and ligand-based scoring methods that provided relative binding free energies between pairs of ligands.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0014",
+      "residue_raw": "provided",
+      "source_text": "Although the challenge was designed to test explicit solvent alchemical free energy methods, as in prior GCs, only one and five methods were of this type, for BACE1 Stage 2 and CatS, respectively, while the rest of the submissions were structure-based and ligand-based scoring methods that provided relative binding free energies between pairs of ligands.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0015",
+      "residue_raw": "methods",
+      "source_text": "Purple columns are for structurebased scoring methods, red bars are for ligand-based scoring, and green bars are for the null models where ligands are ranked based on",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0016",
+      "residue_raw": "methods",
+      "source_text": "Purple bars are for structure-based scoring with free energy estimates, red bars are for ligand-based scoring with free energy estimates, and cyan bars are for methods using explicit solvent alchemical free energy simulations.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0017",
+      "residue_raw": "problem",
+      "source_text": "Top-performing pose predictions for BACE1 Stage 1a (A) and Stage 1b (B), based on median Pose 1 RMSD (\u00c5), one strategy to reduce this problem is ligand-guided similarity docking, where receptors co-crystallized with similar ligands to the one under question are selected as the docking receptor.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0018",
+      "residue_raw": "protocols",
+      "source_text": "Examination of the protocols provided by participants revealed that all of top-performing methods in Stage 1a used ligand-guided similarity docking, and 8/10 top-performing methods used this approach in Stage 1b.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0019",
+      "residue_raw": "provided",
+      "source_text": "Examination of the protocols provided by participants revealed that all of top-performing methods in Stage 1a used ligand-guided similarity docking, and 8/10 top-performing methods used this approach in Stage 1b.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0020",
+      "residue_raw": "methods",
+      "source_text": "Examination of the protocols provided by participants revealed that all of top-performing methods in Stage 1a used ligand-guided similarity docking, and 8/10 top-performing methods used this approach in Stage 1b.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0021",
+      "residue_raw": "methods",
+      "source_text": "Examination of the protocols provided by participants revealed that all of top-performing methods in Stage 1a used ligand-guided similarity docking, and 8/10 top-performing methods used this approach in Stage 1b.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0022",
+      "residue_raw": "methods",
+      "source_text": "Moreover, although 10/10 of the top performing methods in Stage 1a used ligand guided similarity docking, so did 7/10 of the bottom performing methods.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0023",
+      "residue_raw": "methods",
+      "source_text": "Moreover, although 10/10 of the top performing methods in Stage 1a used ligand guided similarity docking, so did 7/10 of the bottom performing methods.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0024",
+      "residue_raw": "protein",
+      "source_text": "Visual Inspection lists the participant's response to the standard question \"Did you use visual inspection to select, eliminate, and/or manually adjust your final predicted poses?\" Similar Ligands lists the participant's response to the standard question \"Did you use publicly available co-crystal structures of this protein with similar ligands to guide your pose predictions?\"",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0025",
+      "residue_raw": "methods",
+      "source_text": "BACE1 macrocycle inhibitor ligand docking accuracy was of high quality, with all top ten performing methods in both Stages 1a and 1b obtaining median pose 1 RMSD < 2 .0 \u00c5.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0003",
+      "evidence_id": "evidence-0003-0026",
+      "residue_raw": "methods",
+      "source_text": "Multiple methods and software packages (mostly open source) achieved high docking accuracy.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0004",
+      "evidence_id": "evidence-0004-0003",
+      "residue_raw": "Asp2",
+      "source_text": "The transmembrane aspartic protease BACE1 (also called Asp2 or memapsin 2) is reported to be a \u2424-secretase that is involved in Alzheimer's disease (AD) and cleaves the amyloid precursor protein (APP) to generate an amyloid \u2424 peptide (A\u2424) following cleavage by \u2425-secretase (17,31,36,41).",
+      "unresolved_reason": "record_status_rejected",
+      "warnings": [
+        "target_attribution_rejected",
+        "residue_owner_ambiguous"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0004",
+      "evidence_id": "evidence-0004-0004",
+      "residue_raw": "aspartic",
+      "source_text": "BACE1 (\u2424-secretase) is a transmembrane aspartic protease that cleaves the \u2424-amyloid precursor protein and generates the amyloid \u2424 peptide (A\u2424).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0004",
+      "evidence_id": "evidence-0004-0005",
+      "residue_raw": "protease",
+      "source_text": "BACE1 (\u2424-secretase) is a transmembrane aspartic protease that cleaves the \u2424-amyloid precursor protein and generates the amyloid \u2424 peptide (A\u2424).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0004",
+      "evidence_id": "evidence-0004-0006",
+      "residue_raw": "protein",
+      "source_text": "BACE1 (\u2424-secretase) is a transmembrane aspartic protease that cleaves the \u2424-amyloid precursor protein and generates the amyloid \u2424 peptide (A\u2424).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0004",
+      "evidence_id": "evidence-0004-0007",
+      "residue_raw": "promote",
+      "source_text": "The active form has novel structural features involving the conformation of the flap and subsites that promote substrate binding.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0004",
+      "evidence_id": "evidence-0004-0008",
+      "residue_raw": "properties",
+      "source_text": "We further describe the crystal structure of the dehydrated form of BACE1, showing that BACE1 activity is dependent on the dynamics of a catalytically required Asp-bound water molecule, which directly affects its catalytic properties.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0004",
+      "evidence_id": "evidence-0004-0009",
+      "residue_raw": "provide",
+      "source_text": "These findings provide insight into a novel regulation of BACE1 activity and elucidate how BACE1 modulates its activity during cellular trafficking.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0004",
+      "evidence_id": "evidence-0004-0010",
+      "residue_raw": "aspartic",
+      "source_text": "The transmembrane aspartic protease BACE1 (also called Asp2 or memapsin 2) is reported to be a \u2424-secretase that is involved in Alzheimer's disease (AD) and cleaves the amyloid precursor protein (APP) to generate an amyloid \u2424 peptide (A\u2424) following cleavage by \u2425-secretase (17,31,36,41).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0004",
+      "evidence_id": "evidence-0004-0011",
+      "residue_raw": "protease",
+      "source_text": "The transmembrane aspartic protease BACE1 (also called Asp2 or memapsin 2) is reported to be a \u2424-secretase that is involved in Alzheimer's disease (AD) and cleaves the amyloid precursor protein (APP) to generate an amyloid \u2424 peptide (A\u2424) following cleavage by \u2425-secretase (17,31,36,41).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0004",
+      "evidence_id": "evidence-0004-0012",
+      "residue_raw": "protein",
+      "source_text": "The transmembrane aspartic protease BACE1 (also called Asp2 or memapsin 2) is reported to be a \u2424-secretase that is involved in Alzheimer's disease (AD) and cleaves the amyloid precursor protein (APP) to generate an amyloid \u2424 peptide (A\u2424) following cleavage by \u2425-secretase (17,31,36,41).",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0004",
+      "evidence_id": "evidence-0004-0013",
+      "residue_raw": "value",
+      "source_text": "In the structure at pH 4.5, Wat1 had a slightly weak electron density, with a value of 1.9 and a B factor of 27.7 \u00c5 2 , even though the X-ray data for this crystal were of better quality and higher resolution than that at pH 5.0 (Fig.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0004",
+      "evidence_id": "evidence-0004-0014",
+      "residue_raw": "propose",
+      "source_text": "According to these results, we propose that BACE1 has a dual regulatory mechanism of enzymatic activity at different pH values (Fig.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0004",
+      "evidence_id": "evidence-0004-0015",
+      "residue_raw": "values",
+      "source_text": "According to these results, we propose that BACE1 has a dual regulatory mechanism of enzymatic activity at different pH values (Fig.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    },
+    {
+      "article_id": "bace1-7b1e-article-0004",
+      "evidence_id": "evidence-0004-0016",
+      "residue_raw": "profile",
+      "source_text": "Consequently, BACE1 exhibits the pH profile for optimal activity at pH 4.5, at which both the presence of Wat1 and the structural switching of the active site cleft are observed.",
+      "unresolved_reason": "record_status_uncertain",
+      "warnings": [
+        "residue_normalization_failed"
+      ]
+    }
+  ]
+}

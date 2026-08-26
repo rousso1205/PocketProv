@@ -1,0 +1,31 @@
+{
+    "target_id":  "bace1-7b1e",
+    "pdb_id":  "7B1E",
+    "reference_type":  "ligand_and_known_site",
+    "ligand":  {
+                   "residue_name":  "SKW",
+                   "chain_id":  "A",
+                   "residue_number":  501,
+                   "insertion_code":  null
+               },
+    "known_site_residues":  [
+                                {
+                                    "residue_name":  "ASP",
+                                    "residue_number":  32,
+                                    "chain_id":  "A",
+                                    "insertion_code":  null,
+                                    "provenance":  "BACE1 active-site literature evidence"
+                                },
+                                {
+                                    "residue_name":  "ASP",
+                                    "residue_number":  228,
+                                    "chain_id":  "A",
+                                    "insertion_code":  null,
+                                    "provenance":  "BACE1 active-site literature evidence"
+                                }
+                            ],
+    "known_site_residue_provenance":  "Post-hoc validation only; not used for production ranking",
+    "post_hoc_only":  true,
+    "scientific_use":  "retrospective_validation_only",
+    "notes":  "SKW ligand and known-site residues are retrospective validation only and must not influence production matching, ranking, or grid generation."
+}

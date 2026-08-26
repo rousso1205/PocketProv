@@ -1,0 +1,2925 @@
+{
+  "available_protein_chains": [
+    "A"
+  ],
+  "hetero_residues_detected": [
+    {
+      "chain_id": "A",
+      "residue_name": "SKW",
+      "residue_number": 501,
+      "role": "ligand"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 601,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 602,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 603,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 604,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 605,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 606,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 607,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 608,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 609,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 610,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 611,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 612,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 613,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 614,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 615,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 616,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 617,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 618,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 619,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 620,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 621,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 622,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 623,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 624,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 625,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 626,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 627,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 628,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 629,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 630,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 631,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 632,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 633,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 634,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 635,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 636,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 637,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 638,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 639,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 640,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 641,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 642,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 643,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 644,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 645,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 646,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 647,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 648,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 649,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 650,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 651,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 652,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 653,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 654,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 655,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 656,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 657,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 658,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 659,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 660,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 661,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 662,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 663,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 664,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 665,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 666,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 667,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 668,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 669,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 670,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 671,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 672,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 673,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 674,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 675,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 676,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 677,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 678,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 679,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 680,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 681,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 682,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 683,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 684,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 685,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 686,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 687,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 688,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 689,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 690,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 691,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 692,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 693,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 694,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 695,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 696,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 697,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 698,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 699,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 700,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 701,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 702,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 703,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 704,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 705,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 706,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 707,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 708,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 709,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 710,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 711,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 712,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 713,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 714,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 715,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 716,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 717,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 718,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 719,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 720,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 721,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 722,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 723,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 724,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 725,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 726,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 727,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 728,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 729,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 730,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 731,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 732,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 733,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 734,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 735,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 736,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 737,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 738,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 739,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 740,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 741,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 742,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 743,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 744,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 745,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 746,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 747,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 748,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 749,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 750,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 751,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 752,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 753,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 754,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 755,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 756,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 757,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 758,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 759,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 760,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 761,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 762,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 763,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 764,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 765,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 766,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 767,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 768,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 769,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 770,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 771,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 772,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 773,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 774,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 775,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 776,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 777,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 778,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 779,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 780,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 781,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 782,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 783,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 784,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 785,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 786,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 787,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 788,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 789,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 790,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 791,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 792,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 793,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 794,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 795,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 796,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 797,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 798,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 799,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 800,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 801,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 802,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 803,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 804,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 805,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 806,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 807,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 808,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 809,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 810,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 811,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 812,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 813,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 814,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 815,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 816,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 817,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 818,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 819,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 820,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 821,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 822,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 823,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 824,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 825,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 826,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 827,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 828,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 829,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 830,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 831,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 832,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 833,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 834,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 835,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 836,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 837,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 838,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 839,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 840,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 841,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 842,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 843,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 844,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 845,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 846,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 847,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 848,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 849,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 850,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 851,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 852,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 853,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 854,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 855,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 856,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 857,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 858,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 859,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 860,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 861,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 862,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 863,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 864,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 865,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 866,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 867,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 868,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 869,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 870,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 871,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 872,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 873,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 874,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 875,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 876,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 877,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 878,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 879,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 880,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 881,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 882,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 883,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 884,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 885,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 886,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 887,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 888,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 889,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 890,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 891,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 892,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 893,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 894,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 895,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 896,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 897,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 898,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 899,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 900,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 901,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 902,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 903,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 904,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 905,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 906,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 907,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 908,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 909,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 910,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 911,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 912,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 913,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 914,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 915,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 916,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 917,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 918,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 919,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 920,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 921,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 922,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 923,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 924,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 925,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 926,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 927,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 928,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 929,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 930,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 931,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 932,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 933,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 934,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 935,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 936,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 937,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 938,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 939,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 940,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 941,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 942,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 943,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 944,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 945,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 946,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 947,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 948,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 949,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 950,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 951,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 952,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 953,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 954,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 955,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 956,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 957,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 958,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 959,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 960,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 961,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 962,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 963,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 964,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 965,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 966,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 967,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 968,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 969,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 970,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 971,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 972,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 973,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 974,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 975,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 976,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 977,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 978,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 979,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 980,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 981,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 982,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 983,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 984,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 985,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 986,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 987,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 988,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 989,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 990,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 991,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 992,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 993,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 994,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 995,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 996,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 997,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 998,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 999,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 1000,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 1001,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 1002,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 1003,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 1004,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 1005,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 1006,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 1007,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 1008,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 1009,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 1010,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 1011,
+      "role": "water"
+    },
+    {
+      "chain_id": "A",
+      "residue_name": "HOH",
+      "residue_number": 1012,
+      "role": "water"
+    }
+  ],
+  "insertion_codes_present": [
+    {
+      "chain_id": "A",
+      "insertion_code": "P",
+      "residue_number": 46
+    },
+    {
+      "chain_id": "A",
+      "insertion_code": "P",
+      "residue_number": 47
+    },
+    {
+      "chain_id": "A",
+      "insertion_code": "P",
+      "residue_number": 48
+    }
+  ],
+  "missing_residue_gaps": [
+    {
+      "after_residue_number": 157,
+      "before_residue_number": 169,
+      "chain_id": "A",
+      "missing_count": 11
+    }
+  ],
+  "requested_pdb": "7B1E",
+  "sequence_length_by_chain": {
+    "A": 377
+  },
+  "structure_file_parsed_successfully": true,
+  "warnings": [
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "unsupported_record",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location",
+    "alternate_location"
+  ]
+}

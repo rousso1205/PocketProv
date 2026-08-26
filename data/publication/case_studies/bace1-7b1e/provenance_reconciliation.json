@@ -1,0 +1,265 @@
+{
+  "artifacts_inspected": [
+    "case_study_report.md",
+    "case_study_summary.json",
+    "evidence/evidence_consolidation_summary.json",
+    "evidence/evidence_extraction_summary.json",
+    "figures/figure_asset_summary.json",
+    "fpocket/fpocket_candidates.json",
+    "fpocket/fpocket_summary.json",
+    "grid/docking_box.json",
+    "grid/grid_points.json",
+    "grid/grid_summary.json",
+    "literature/literature_processing_summary.json",
+    "mapping/mapping_summary.json",
+    "mapping/residue_mapping.json",
+    "matching/evidence_geometry_metrics.json",
+    "matching/evidence_geometry_summary.json",
+    "ranking/ranking_summary.json",
+    "ranking/ranking_table.json",
+    "validation/validation_summary.json"
+  ],
+  "fields_reconciled": [
+    "runtime_summary.publication_reconciliation",
+    "runtime_summary.stage_runtimes.final_artifact_status",
+    "runtime_summary.stage_runtimes.historical_execution_status",
+    "runtime_summary.stage_runtimes.reconciliation_status",
+    "case_study_summary.provenance_reconciliation",
+    "case_study_report.Provenance Reconciliation"
+  ],
+  "final_artifact_statuses": {
+    "case_study_report": {
+      "missing_artifacts": [],
+      "required_artifacts": [
+        "case_study_summary.json",
+        "case_study_report.md"
+      ],
+      "status": "complete"
+    },
+    "evidence_consolidation": {
+      "missing_artifacts": [],
+      "required_artifacts": [
+        "evidence/evidence_consolidation_summary.json"
+      ],
+      "status": "complete"
+    },
+    "evidence_extraction": {
+      "missing_artifacts": [],
+      "required_artifacts": [
+        "evidence/evidence_extraction_summary.json"
+      ],
+      "status": "complete"
+    },
+    "evidence_geometry_matching": {
+      "missing_artifacts": [],
+      "required_artifacts": [
+        "matching/evidence_geometry_summary.json",
+        "matching/evidence_geometry_metrics.json"
+      ],
+      "status": "complete"
+    },
+    "explainable_ranking": {
+      "missing_artifacts": [],
+      "required_artifacts": [
+        "ranking/ranking_summary.json",
+        "ranking/ranking_table.json"
+      ],
+      "status": "complete"
+    },
+    "figure_export": {
+      "missing_artifacts": [],
+      "required_artifacts": [
+        "figures/figure_asset_summary.json"
+      ],
+      "status": "complete"
+    },
+    "fpocket_export": {
+      "missing_artifacts": [],
+      "required_artifacts": [
+        "fpocket/fpocket_summary.json",
+        "fpocket/fpocket_candidates.json"
+      ],
+      "status": "complete"
+    },
+    "grid_generation": {
+      "missing_artifacts": [],
+      "required_artifacts": [
+        "grid/grid_summary.json",
+        "grid/grid_points.json",
+        "grid/docking_box.json"
+      ],
+      "status": "complete"
+    },
+    "literature_ingestion": {
+      "missing_artifacts": [],
+      "required_artifacts": [
+        "literature/literature_processing_summary.json"
+      ],
+      "status": "complete"
+    },
+    "residue_mapping": {
+      "missing_artifacts": [],
+      "required_artifacts": [
+        "mapping/mapping_summary.json",
+        "mapping/residue_mapping.json"
+      ],
+      "status": "complete"
+    },
+    "retrospective_validation": {
+      "missing_artifacts": [],
+      "required_artifacts": [
+        "validation/validation_summary.json"
+      ],
+      "status": "complete"
+    }
+  },
+  "historical_failures_retained": [
+    {
+      "final_artifact_status": "complete",
+      "historical_status": "failed",
+      "historical_warning": "refusing to write absolute paths",
+      "reconciliation_status": "superseded_by_final_artifacts",
+      "stage_name": "evidence_consolidation"
+    },
+    {
+      "final_artifact_status": "complete",
+      "historical_status": "failed",
+      "historical_warning": "could not load unique residue evidence",
+      "reconciliation_status": "superseded_by_final_artifacts",
+      "stage_name": "residue_mapping"
+    },
+    {
+      "final_artifact_status": "complete",
+      "historical_status": "failed",
+      "historical_warning": "could not load residue_mapping.json",
+      "reconciliation_status": "superseded_by_final_artifacts",
+      "stage_name": "evidence_geometry_matching"
+    },
+    {
+      "final_artifact_status": "complete",
+      "historical_status": "failed",
+      "historical_warning": "could not load evidence_geometry_metrics.json",
+      "reconciliation_status": "superseded_by_final_artifacts",
+      "stage_name": "explainable_ranking"
+    },
+    {
+      "final_artifact_status": "complete",
+      "historical_status": "failed",
+      "historical_warning": "could not load ranking_summary.json",
+      "reconciliation_status": "superseded_by_final_artifacts",
+      "stage_name": "grid_generation"
+    },
+    {
+      "final_artifact_status": "complete",
+      "historical_status": "failed",
+      "historical_warning": "upstream artifacts required for leakage audit are missing: matching/evidence_geometry_metrics.json, ranking/ranking_summary.json, ranking/ranking_table.json, grid/grid_summary.json, grid/grid_points.json, grid/docking_box.json",
+      "reconciliation_status": "superseded_by_final_artifacts",
+      "stage_name": "retrospective_validation"
+    }
+  ],
+  "inconsistencies_found": [
+    "historical_failure_with_complete_final_artifacts:evidence_consolidation",
+    "historical_failure_with_complete_final_artifacts:evidence_geometry_matching",
+    "historical_failure_with_complete_final_artifacts:explainable_ranking",
+    "historical_failure_with_complete_final_artifacts:grid_generation",
+    "historical_failure_with_complete_final_artifacts:residue_mapping",
+    "historical_failure_with_complete_final_artifacts:retrospective_validation",
+    "runtime_explainable_ranking_failure_superseded_by_final_artifacts",
+    "runtime_grid_generation_failure_superseded_by_final_artifacts",
+    "runtime_retrospective_failure_superseded_by_validation_summary"
+  ],
+  "no_ligand_leakage_policy_changed": true,
+  "no_scientific_rerun_performed": true,
+  "reconciled_at": "2026-08-26T02:57:02+00:00",
+  "reconciliation_scope": "publication_metadata_only",
+  "runtime_after_statuses": {
+    "case_study_report": "succeeded",
+    "evidence_consolidation": "failed",
+    "evidence_extraction": "succeeded",
+    "evidence_geometry_matching": "failed",
+    "explainable_ranking": "failed",
+    "figure_export": "succeeded",
+    "fpocket_export": "succeeded",
+    "grid_generation": "failed",
+    "literature_ingestion": "succeeded",
+    "residue_mapping": "failed",
+    "retrospective_validation": "failed"
+  },
+  "runtime_before_statuses": {
+    "case_study_report": "succeeded",
+    "evidence_consolidation": "failed",
+    "evidence_extraction": "succeeded",
+    "evidence_geometry_matching": "failed",
+    "explainable_ranking": "failed",
+    "figure_export": "succeeded",
+    "fpocket_export": "succeeded",
+    "grid_generation": "failed",
+    "literature_ingestion": "succeeded",
+    "residue_mapping": "failed",
+    "retrospective_validation": "failed"
+  },
+  "scientific_fields_checked": {
+    "grid": {
+      "final_grid_point_count": 217,
+      "grid_center": {
+        "x": 7.566000000000001,
+        "y": 76.4,
+        "z": 35.852
+      },
+      "grid_dimensions": {
+        "x": 9.0,
+        "y": 10.5,
+        "z": 11.999999999999996
+      },
+      "selected_pocket_id": "pocket20"
+    },
+    "matching": {
+      "maximum_jaccard": 0.38095238095238093,
+      "maximum_precision": 0.8888888888888888,
+      "maximum_recall": 0.4,
+      "rankable_candidates": 6,
+      "total_fpocket_candidates": 22
+    },
+    "ranking": {
+      "accepted_candidates": 0,
+      "rankable_candidates": 6,
+      "selected_pocket_id": "pocket20",
+      "selected_ranking_score": 0.5065228174603175
+    },
+    "validation": {
+      "grid_ligand_coverage": {
+        "reason": null,
+        "value": 0.0
+      },
+      "ligand_best_candidate": "pocket4",
+      "selected_pocket": "pocket20",
+      "selected_pocket_equals_ligand_best": false,
+      "selected_pocket_ligand_coverage": {
+        "reason": null,
+        "value": 0.0
+      }
+    }
+  },
+  "scientific_files_sha256_after": {
+    "grid/docking_box.json": "50d04fe060edac14d7bf8897413cc5a811789a3af3944bf6125640c13fc35c39",
+    "grid/grid_points.json": "919a1527a49fa5af5fa2758c3b1278c22098f80c0ce4723979d5c036e9964c53",
+    "grid/grid_summary.json": "5f3883d1da360df2e2168457994195fa30aaeb638d11de88ef72ea6e26145db1",
+    "matching/evidence_geometry_metrics.json": "b8cc7a06666d3c70c90497a6f0b849529a8f5e854644d793ccf41665f83ec9cc",
+    "matching/evidence_geometry_summary.json": "afd4fa4ad2914a66594f4f50d524c0f738b7d83d17dc77d66947c7174c1b93f9",
+    "ranking/ranking_summary.json": "5d1056ce236c56016b47d414f4492bca027af5af3d649a13ed162eb4ae78d1b3",
+    "ranking/ranking_table.json": "b686af86b389fbb3836c1ff4dad353ece3cd8d8dcfd6bc1381e43afc77540adf",
+    "validation/validation_summary.json": "6278bd7b31e8176a96b9b70be7cef3fc1af779756c84dd635d8ad5fb1f857e17"
+  },
+  "scientific_files_sha256_before": {
+    "grid/docking_box.json": "50d04fe060edac14d7bf8897413cc5a811789a3af3944bf6125640c13fc35c39",
+    "grid/grid_points.json": "919a1527a49fa5af5fa2758c3b1278c22098f80c0ce4723979d5c036e9964c53",
+    "grid/grid_summary.json": "5f3883d1da360df2e2168457994195fa30aaeb638d11de88ef72ea6e26145db1",
+    "matching/evidence_geometry_metrics.json": "b8cc7a06666d3c70c90497a6f0b849529a8f5e854644d793ccf41665f83ec9cc",
+    "matching/evidence_geometry_summary.json": "afd4fa4ad2914a66594f4f50d524c0f738b7d83d17dc77d66947c7174c1b93f9",
+    "ranking/ranking_summary.json": "5d1056ce236c56016b47d414f4492bca027af5af3d649a13ed162eb4ae78d1b3",
+    "ranking/ranking_table.json": "b686af86b389fbb3836c1ff4dad353ece3cd8d8dcfd6bc1381e43afc77540adf",
+    "validation/validation_summary.json": "6278bd7b31e8176a96b9b70be7cef3fc1af779756c84dd635d8ad5fb1f857e17"
+  },
+  "scientific_outputs_unchanged": true,
+  "target_id": "bace1-7b1e"
+}

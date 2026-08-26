@@ -1,0 +1,28 @@
+{
+  "counts_by_evidence_type": {
+    "catalytic_or_functional": 2,
+    "ligand_or_substrate_contact": 18,
+    "uncertain": 2
+  },
+  "counts_by_support_category": {
+    "primary_experimental": 20,
+    "uncertain": 2
+  },
+  "generated_at": "2026-08-23T17:22:33+00:00",
+  "normalized_residue_mentions": 22,
+  "residues_supported_by_at_least_2_independent_articles": 0,
+  "residues_supported_by_at_least_3_independent_articles": 0,
+  "residues_supported_by_exactly_1_article": 22,
+  "residues_supported_only_by_computational_evidence": 0,
+  "residues_supported_only_by_review_background_evidence": 0,
+  "residues_with_crystallographic_support": 0,
+  "residues_with_ligand_or_substrate_contact_support": 18,
+  "residues_with_mutagenesis_support": 0,
+  "residues_with_primary_experimental_support": 20,
+  "target_id": "bace1-7b1e",
+  "total_raw_evidence_records": 141,
+  "total_residue_mentions": 141,
+  "unique_normalized_residue_positions": 22,
+  "unresolved_or_rejected_mentions": 119,
+  "warnings": []
+}

@@ -1,0 +1,66 @@
+{
+  "article_qc_counts": {
+    "bace1-7b1e-article-0001": {
+      "ambiguous_unresolved_residues": 36,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 19,
+      "raw_residue_mentions": 54,
+      "substrate_peptide_residues": 0,
+      "target_mapping_eligible_residues": 18,
+      "target_protein_residues": 18
+    },
+    "bace1-7b1e-article-0002": {
+      "ambiguous_unresolved_residues": 43,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 2,
+      "raw_residue_mentions": 45,
+      "substrate_peptide_residues": 0,
+      "target_mapping_eligible_residues": 2,
+      "target_protein_residues": 2
+    },
+    "bace1-7b1e-article-0003": {
+      "ambiguous_unresolved_residues": 26,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 0,
+      "raw_residue_mentions": 26,
+      "substrate_peptide_residues": 0,
+      "target_mapping_eligible_residues": 0,
+      "target_protein_residues": 0
+    },
+    "bace1-7b1e-article-0004": {
+      "ambiguous_unresolved_residues": 14,
+      "comparison_other_protein_residues": 0,
+      "normalized_residue_mentions": 3,
+      "raw_residue_mentions": 16,
+      "substrate_peptide_residues": 0,
+      "target_mapping_eligible_residues": 2,
+      "target_protein_residues": 2
+    }
+  },
+  "articles_available": 4,
+  "articles_processed": 4,
+  "articles_with_at_least_one_residue_record": 4,
+  "evidence_counts_by_article": {
+    "bace1-7b1e-article-0001": 54,
+    "bace1-7b1e-article-0002": 45,
+    "bace1-7b1e-article-0003": 26,
+    "bace1-7b1e-article-0004": 16
+  },
+  "evidence_counts_by_evidence_type": {
+    "catalytic_or_functional": 2,
+    "computational_only": 31,
+    "ligand_or_substrate_contact": 18,
+    "uncertain": 90
+  },
+  "evidence_counts_by_experimental_method": {
+    "X-ray crystallography": 5,
+    "computational modeling": 31
+  },
+  "generated_at": "2026-08-23T17:22:25+00:00",
+  "rejected_or_uncertain_residue_mentions": 119,
+  "successfully_normalized_residue_mentions": 24,
+  "target_attributed_evidence_records": 22,
+  "target_id": "bace1-7b1e",
+  "total_residue_mentions": 141,
+  "warnings": []
+}

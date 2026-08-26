@@ -1,0 +1,57 @@
+{
+  "accepted_candidates": 0,
+  "f1_vs_production_agreement": true,
+  "generated_at": "2026-08-23T17:22:55+00:00",
+  "geometry_only_best_candidate": "pocket1",
+  "geometry_vs_production_agreement": false,
+  "jaccard_vs_production_agreement": true,
+  "max_f1_candidate": "pocket20",
+  "max_jaccard_candidate": "pocket20",
+  "max_recall_candidate": "pocket20",
+  "policy_variants": [
+    {
+      "eligible_candidate_count": 6,
+      "policy_name": "production_rankable_policy",
+      "reason": null,
+      "selected_candidate_id": "pocket20",
+      "selected_same_as_production": true,
+      "status": "evaluated"
+    },
+    {
+      "eligible_candidate_count": null,
+      "policy_name": "baseline_hard_threshold",
+      "reason": "benchmark policy thresholds are not production ranking inputs",
+      "selected_candidate_id": null,
+      "selected_same_as_production": null,
+      "status": "not_configured_for_case_study"
+    },
+    {
+      "eligible_candidate_count": null,
+      "policy_name": "recall_driven",
+      "reason": "benchmark policy thresholds are not production ranking inputs",
+      "selected_candidate_id": null,
+      "selected_same_as_production": null,
+      "status": "not_configured_for_case_study"
+    },
+    {
+      "eligible_candidate_count": null,
+      "policy_name": "mmef",
+      "reason": "benchmark policy thresholds are not production ranking inputs",
+      "selected_candidate_id": null,
+      "selected_same_as_production": null,
+      "status": "not_configured_for_case_study"
+    }
+  ],
+  "production_selected_candidate": "pocket20",
+  "rankable_candidates": 6,
+  "ranking_score_label": "score_not_probability",
+  "recall_vs_production_agreement": true,
+  "selected_final_rank": 1,
+  "selected_pocket_id": "pocket20",
+  "selected_pocket_kind": "unmerged",
+  "selected_ranking_score": 0.5065228174603175,
+  "selection_reason": "pocket20 was selected because it was rankable under the case-study production eligibility rule and had the highest production ranking score among rankable candidates (0.506523).",
+  "target_id": "bace1-7b1e",
+  "total_candidates": 22,
+  "warnings": []
+}
