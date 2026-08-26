@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import csv
 import json
 import os
+import re
 import tempfile
 from datetime import UTC, datetime
 from pathlib import Path
@@ -30,6 +32,7 @@ class CaseStudyReportSummary(BaseModel):
     ranking: dict[str, Any] = Field(default_factory=dict)
     grid: dict[str, Any] = Field(default_factory=dict)
     retrospective_validation: dict[str, Any] = Field(default_factory=dict)
+    provenance_reconciliation: dict[str, Any] = Field(default_factory=dict)
     runtime: dict[str, Any] = Field(default_factory=dict)
     warnings: list[str] = Field(default_factory=list)
 
@@ -58,8 +61,16 @@ def run_case_study_report_generation(
     report = _markdown_report(summary)
     report_path = case_root / "case_study_report.md"
     summary_path = case_root / "case_study_summary.json"
+    mapping_audit_csv_path = case_root / "mapping" / "mapping_audit_table.csv"
+    mapping_audit_md_path = case_root / "mapping" / "mapping_method_notes.md"
     _write_text(report_path, report)
     _write_json(summary_path, summary)
+    _write_mapping_audit_files(
+        csv_path=mapping_audit_csv_path,
+        notes_path=mapping_audit_md_path,
+        config=config,
+        artifacts=artifacts,
+    )
     return CaseStudyReportRunResult(
         case_study_root=case_root,
         report_path=report_path,
@@ -94,6 +105,7 @@ def _summary(
         ranking=artifacts["ranking_summary"],
         grid=artifacts["grid_summary"],
         retrospective_validation=artifacts["validation_summary"],
+        provenance_reconciliation=artifacts["provenance_reconciliation"],
         runtime=artifacts["runtime_summary"],
         warnings=warnings,
     )
@@ -105,11 +117,13 @@ def _markdown_report(summary: CaseStudyReportSummary) -> str:
         ("Literature Processing", summary.literature),
         ("Residue Evidence", _evidence_section(summary)),
         ("Residue Mapping", summary.mapping),
+        ("Residue Mapping Audit", _mapping_audit_section(summary)),
         ("Pocket Detection", summary.pocket_detection),
         ("Evidence-to-Geometry Integration", summary.evidence_geometry),
         ("Explainable Ranking", summary.ranking),
         ("Docking-Ready Grid", summary.grid),
         ("Retrospective Validation", summary.retrospective_validation),
+        ("Provenance Reconciliation", summary.provenance_reconciliation),
         ("Runtime", summary.runtime),
     ]
     lines = [
@@ -142,6 +156,97 @@ def _evidence_section(summary: CaseStudyReportSummary) -> dict[str, Any]:
             "unavailable",
         ),
     }
+
+
+def _mapping_audit_section(summary: CaseStudyReportSummary) -> dict[str, Any]:
+    mapping = summary.mapping
+    total = mapping.get("total_unique_literature_residues")
+    mapped = mapping.get("mapped_residues")
+    ambiguous = mapping.get("ambiguous_residues")
+    mismatches = mapping.get("identity_mismatches")
+    missing = mapping.get("unmapped_residues")
+    return {
+        "literature_residues": total,
+        "mapped": mapped,
+        "ambiguous": ambiguous,
+        "identity_mismatch": mismatches,
+        "missing_or_unmapped": missing,
+        "mapping_rate": mapping.get("mapping_rate"),
+        "interpretation": (
+            "ambiguous residues are retained as auditable evidence and are not "
+            "silently converted into unique chain assignments"
+        ),
+    }
+
+
+def _write_mapping_audit_files(
+    *,
+    csv_path: Path,
+    notes_path: Path,
+    config: PublicationCaseStudyConfig,
+    artifacts: dict[str, dict[str, Any]],
+) -> None:
+    mapping = artifacts["mapping_summary"]
+    rows = [
+        {
+            "target_id": config.case_study_id,
+            "requested_pdb": config.requested_pdb,
+            "literature_residues": _csv_value(mapping.get("total_unique_literature_residues")),
+            "mapped": _csv_value(mapping.get("mapped_residues")),
+            "ambiguous": _csv_value(mapping.get("ambiguous_residues")),
+            "identity_mismatch": _csv_value(mapping.get("identity_mismatches")),
+            "missing_or_unmapped": _csv_value(mapping.get("unmapped_residues")),
+            "mapping_rate": _csv_value(mapping.get("mapping_rate")),
+            "mapping_rate_definition": _csv_value(mapping.get("mapping_rate_definition")),
+        }
+    ]
+    _write_csv(
+        csv_path,
+        [
+            "target_id",
+            "requested_pdb",
+            "literature_residues",
+            "mapped",
+            "ambiguous",
+            "identity_mismatch",
+            "missing_or_unmapped",
+            "mapping_rate",
+            "mapping_rate_definition",
+        ],
+        rows,
+    )
+    _write_text(notes_path, _mapping_notes(config, mapping))
+
+
+def _mapping_notes(config: PublicationCaseStudyConfig, mapping: dict[str, Any]) -> str:
+    lines = [
+        f"# {config.case_study_id} Residue Mapping Notes",
+        "",
+        "This publication-only note summarizes the frozen mapping audit.",
+        "It does not change mapping, matching, ranking, or grid generation.",
+        "",
+        "## Mapping Outcomes",
+        "",
+        f"- Literature residues: {_display(mapping.get('total_unique_literature_residues'))}",
+        f"- Mapped: {_display(mapping.get('mapped_residues'))}",
+        f"- Ambiguous: {_display(mapping.get('ambiguous_residues'))}",
+        f"- Identity mismatch: {_display(mapping.get('identity_mismatches'))}",
+        f"- Missing or unmapped: {_display(mapping.get('unmapped_residues'))}",
+        f"- Mapping rate: {_display(mapping.get('mapping_rate'))}",
+        "",
+        "## Interpretation",
+        "",
+        "ambiguous residues are retained as auditable evidence but are not silently "
+        "converted into unique chain assignments. This distinction prevents the "
+        "case study from implying chain-specific certainty that is not present in "
+        "the structure-mapping output.",
+        "",
+        "For GSK3B/8VME, structurally compatible equivalent-chain assignments may "
+        "be evaluated by downstream publication matching as uncertainty-preserved "
+        "candidate correspondences. The original mapping status remains ambiguous.",
+        "",
+    ]
+    return "\n".join(lines)
 
 
 def _payload_lines(payload: dict[str, Any]) -> list[str]:
@@ -185,6 +290,9 @@ def _load_artifacts(case_root: Path) -> dict[str, dict[str, Any]]:
         "ranking_summary": _load_json(case_root / "ranking" / "ranking_summary.json"),
         "grid_summary": _load_json(case_root / "grid" / "grid_summary.json"),
         "validation_summary": _load_json(case_root / "validation" / "validation_summary.json"),
+        "provenance_reconciliation": _load_json(
+            case_root / "provenance_reconciliation.json"
+        ),
         "runtime_summary": _load_json(case_root / "runtime_summary.json"),
     }
 
@@ -213,6 +321,24 @@ def _write_json(path: Path, payload: BaseModel | dict[str, Any]) -> None:
     _write_text(path, json.dumps(data, indent=2, sort_keys=True) + "\n")
 
 
+def _write_csv(path: Path, fieldnames: list[str], rows: list[dict[str, object]]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, temporary_name = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=path.parent)
+    temporary_path = Path(temporary_name)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="") as handle:
+            writer = csv.DictWriter(handle, fieldnames=fieldnames)
+            writer.writeheader()
+            writer.writerows(rows)
+        text = temporary_path.read_text(encoding="utf-8")
+        if _looks_absolute(text):
+            raise CaseStudyReportError("refusing to write absolute paths")
+        temporary_path.replace(path)
+    finally:
+        if temporary_path.exists():
+            temporary_path.unlink()
+
+
 def _write_text(path: Path, text: str) -> None:
     if _looks_absolute(text):
         raise CaseStudyReportError("refusing to write absolute paths")
@@ -230,7 +356,12 @@ def _write_text(path: Path, text: str) -> None:
 
 def _looks_absolute(value: str) -> bool:
     normalized = value.replace("\\", "/")
-    drive_letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
-    return normalized.startswith("/") or any(
-        f"{letter}:/" in normalized for letter in drive_letters
-    )
+    return normalized.startswith("/") or re.search(r"(^|[\s\"'])[A-Za-z]:/", normalized) is not None
+
+
+def _display(value: object | None) -> object:
+    return "unavailable" if value is None else value
+
+
+def _csv_value(value: object | None) -> object:
+    return "" if value is None else value

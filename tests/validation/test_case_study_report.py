@@ -22,9 +22,15 @@ def test_report_generation_writes_factual_markdown_and_summary(tmp_path: Path) -
     assert "Ranking scores are scores, not probabilities." in markdown
     assert "Retrospective ligand data is validation-only." in markdown
     assert "selected_pocket_id: pocket1" in markdown
+    assert "Residue Mapping Audit" in markdown
     assert str(tmp_path).replace("\\", "/") not in markdown.replace("\\", "/")
     summary = json.loads(result.summary_path.read_text("utf-8"))
     assert summary["target"]["target_id"] == "gsk3b-8vme"
+    audit_table = case_root / "mapping" / "mapping_audit_table.csv"
+    audit_notes = case_root / "mapping" / "mapping_method_notes.md"
+    assert audit_table.exists()
+    assert audit_notes.exists()
+    assert "ambiguous residues are retained" in audit_notes.read_text("utf-8")
 
 
 def _write_config(tmp_path: Path) -> Path:
