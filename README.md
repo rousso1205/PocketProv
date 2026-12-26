@@ -1,6 +1,6 @@
-# Pocket Platform
+# PocketProv
 
-Pocket Platform is research software under development for auditable,
+PocketProv is research software under development for auditable,
 literature-guided protein binding-pocket prioritization.
 
 The project is inspired by the workflow described in "Leveraging large language
